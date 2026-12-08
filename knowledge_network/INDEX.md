@@ -38,4 +38,4 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [L1 activation](../research/L1_ACTIVATION.md) — owner authorization and scope, links PROOF/SCHEMA/BUILD/FREEZE obligations to L0 design and XR evidence.
 
-[L1 proof dossier](../research/L1_PROOF_DOSSIER.md) — analytical finite closure, rank/witness, transport, worklist and circuit proofs, scoped epistemic/SCC lemmas; independent exact-revision check pending.
+[L1 proof dossier](../research/L1_PROOF_DOSSIER.md) — analytical finite closure, rank/witness, transport, worklist and circuit proofs, scoped epistemic/SCC lemmas; external mathematical review recorded; [disposition](../research/L1_PROOF_DISPOSITION.md), implementation checks pending.
