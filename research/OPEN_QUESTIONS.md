@@ -14,7 +14,7 @@
 | GEO-0 | Assess relevance of real, complex, quaternionic and octonionic Hopf fibrations and Spin(9) | FORWARD |
 | NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | INTAKE_INTEGRATED — L0 disposition pending |
 
-L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. F0 and F4 are complete as owner ratifications, not scientific GREEN verdicts. All other L0 records are integrated provisionally; work issues remain OPEN pending [boundary review and disposition](L0_BOUNDARY_REVIEW.md). Scientific verification and deferred obligations remain unresolved.
+L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. F0 and F4 are complete as owner ratifications, not scientific GREEN verdicts. All other L0 records are integrated provisionally; work issues remain OPEN pending [final administrative disposition](L0_BOUNDARY_REVIEW.md); [external findings adjudicated](L0_EXTERNAL_REVIEW_DISPOSITION.md). Scientific verification and deferred obligations remain unresolved.
 
 ## GitHub coordination links
 

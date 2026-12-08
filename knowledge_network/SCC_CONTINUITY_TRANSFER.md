@@ -42,4 +42,4 @@ Proposed experiment design, not execution: use a deterministic symbolic referenc
 
 ## 4. Recommended route
 
-F0 remains pending owner ratification. F1 should first specify typed finite relational objects and observational quotients. F2 should exploit PCR's evidence, supersession and authority distinctions. F5 should introduce the finite witness/transport obligations and a separately evaluated deliberative capacity. LAB-0 remains protocol design only. Do not add new infrastructure, download models or change donor projects. Formal proof or executable replay requires its own scoped evidence and authorization under the existing roadmap.
+Historical recommendation at first intake: F0 was pending owner ratification; F1, F2 and F5 were proposed next. At the L0 boundary, F0 is owner ratified and those specifications are integrated provisionally; see [current obligations](../research/OPEN_QUESTIONS.md). The original transfer burdens remain. LAB-0 remains protocol design only. Do not add new infrastructure, download models or change donor projects. Formal proof or executable replay requires its own scoped evidence and authorization under the existing roadmap.
