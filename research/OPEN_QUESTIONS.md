@@ -9,7 +9,7 @@
 | F4 | Ratify governance, independent evaluation and qualification protocol | OWNER_RATIFIED — 2026-12-08 ([PR #19](https://github.com/etblink/relational-intelligence/pull/19)) |
 | F5 | Define universal and reflexive SCC, intervention boundaries and causal identification | L0_DESIGN_COMPLETE — scientific obligations open |
 | LIT-0 | Read original weight-space report, response, replications and critiques; classify evidence and limitations | L0_INTAKE_COMPLETE — scoped follow-up retained |
-| LAB-0 | Design bounded positive-rule closure experiment with independent symbolic control | PROTOCOL_L0_DESIGN_COMPLETE — scientific obligations open |
+| LAB-0 | Design bounded positive-rule closure experiment with independent symbolic control | L0_PROTOCOL_DESIGN_COMPLETE — L1 freeze pending |
 | SUB-0 | Define candidate selection rubric before choosing any model | L0_RUBRIC_COMPLETE — no selection |
 | GEO-0 | Assess relevance of real, complex, quaternionic and octonionic Hopf fibrations and Spin(9) | FORWARD |
 | NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | L0_INTAKE_COMPLETE — scoped follow-up retained |
