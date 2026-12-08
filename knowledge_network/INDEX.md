@@ -1,0 +1,19 @@
+# Knowledge network — canonical starting index
+
+Each record has one canonical location; link rather than duplicate. Use typed relations such as motivates, specifies, depends_on, tests, supports, challenges, supersedes and related_to. A related_to or motivates link does not imply proof dependency. Pin external code, mathematical results and model revisions before a qualified result relies on them. Preserve negative evidence as first-class nodes.
+
+| Node | Canonical record | Related nodes |
+|---|---|---|
+| F0 | [Foundations](../charter/FOUNDATIONS.md) | motivates F1,F2,F3,F5 |
+| F4 | [Governance](../charter/GOVERNANCE.md) | constrains qualification and experiments |
+| F1 | [Relational semantics](../specifications/RELATIONAL_SEMANTICS.md) | specifies initial closure target; related_to F2,F3,F5 |
+| F2 | [Epistemic semantics](../specifications/EPISTEMIC_SEMANTICS.md) | specifies evidence handling |
+| F3 | [Compilation semantics](../specifications/COMPILATION_SEMANTICS.md) | tests F1 through backend implementations |
+| F5 | [SCC](../specifications/STRUCTURAL_COUNTERFACTUALS.md) | investigates structural implementations of all nodes |
+| LIT | [Literature](../literature/INDEX.md) | informs F1,F3,F5 |
+| PLAN | [Roadmap](../research/ROADMAP.md) | sequences obligations |
+| OPEN | [Open questions](../research/OPEN_QUESTIONS.md) | records unresolved work |
+| Q | [Qualification template](../qualification/TEMPLATE.md) | evidence schema |
+| MATH | [etblink/math](https://github.com/etblink/math) | related_to F0, geometry and information track; no pinned proof dependency yet |
+
+Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.

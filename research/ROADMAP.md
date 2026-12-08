@@ -1,0 +1,23 @@
+# Research roadmap
+L0 is the sole active gate. All later gates are proposed and depend on review; the sequence may change with evidence.
+
+| Gate | Scope | Exit condition |
+|---|---|---|
+| L0 | Foundational establishment | Owner-reviewed charter, terminology, governance, literature map, linked obligations; documented unresolved decisions |
+| L1 | Mathematical specification | Precise admissible domains, relational/evidence semantics, compilation and SCC definitions; independently checked first targets |
+| L2 | Constructive laboratory | Exact bounded relational computation with independent reference, exhaustive tests where feasible, relabeling checks and complexity analysis |
+| L3 | Counterfactual laboratory | Controlled interventions, prediction and causal attribution on held-out cases, compared with conventional alternatives |
+| L4 | Candidate integration | Evidence-based substrate choice and controlled integration; no pretrained model assumed |
+| L5 | Research-network application | Provenance-preserving cross-project experiment, held-out graphs, negative knowledge and evidence checks |
+| L6 | Scaling and comparison | Cost, accuracy, robustness, safety and interpretability comparisons across justified substrates; no compulsory large model |
+| L7 | Research feedback | Independent qualification of useful research capability; authorized release or documented reasons not to release |
+
+## Tracks
+
+- RWSP: direct neural weight construction and editing, beginning with known computations and replication.
+- SCC: structural intervention semantics, causal prediction and reflexivity.
+- Relational/epistemic IR: typed dependencies, context and evidence preservation.
+- Substrate comparison: symbolic, graph, dense/other neural, hybrid and custom architectures.
+- Geometry and information (forward): candidate symmetries, all four classical Hopf fibrations, Spin(9), information persistence. Require separately justified computational relevance; no physical hypothesis imported as truth.
+
+First active work: resolve L0 obligations in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). No experiment or model modification authorized by this roadmap.
