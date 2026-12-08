@@ -31,3 +31,5 @@ Operational links: [L0 tracker](https://github.com/etblink/relational-intelligen
 [SUB-0 substrate rubric](../research/SUB_0_RUBRIC.md) — target-specific eligibility, evidence-qualified comparative dimensions and nondominance; informs LAB-0 and later L3/L4, not an architecture selection.
 
 [NFC-LING transfer](LING_TRANSFER.md) — source-pinned context-response semantics, congruence and reference identification, with explicit recursion/minimality counterexamples and later candidate language-interface tests; related to F1/F2/F3/F5/SUB-0, not an L1/L2 prerequisite.
+
+[L0 boundary reconciliation](../research/L0_BOUNDARY_REVIEW.md) — pinned baseline, dispositions and deferrals; [external review request](../research/L0_EXTERNAL_REVIEW.md) — independent-context challenge, not qualification.
