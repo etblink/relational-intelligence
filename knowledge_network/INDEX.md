@@ -23,3 +23,5 @@ Operational links: [L0 tracker](https://github.com/etblink/relational-intelligen
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
+
+[LIT-0 scoped audit](../literature/AUDIT_2026_12_08.md) links literature source IDs to F1/F2/F3/F5 and LAB-0/SUB-0 design controls. External results are methodological precedents, candidate baselines or negative controls, not RI qualification.
