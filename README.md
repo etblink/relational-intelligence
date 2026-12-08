@@ -2,7 +2,7 @@
 
 An independent, evidence-driven investigation into the structure, emergence, and responsible purpose of intelligence.
 
-**Status: L0 — foundational establishment (OPEN).** No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. No experimental results are claimed.
+**Status: L0 — foundational establishment (OPEN; design baseline assembled, boundary review pending).** No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. No experimental results are claimed.
 
 ## Foundational inspiration
 
@@ -20,7 +20,7 @@ The related [mathematical research](https://github.com/etblink/math) may inform 
 
 We seek truth, not confirmation of a preferred theory. Preserve negative results, unresolved obligations, assumptions, baselines and independent evidence. Do not equate a failed method with a refuted proposition. Claims of understanding require behavioral and causal evidence, not fluent explanations alone.
 
-L0 is the sole active gate; model downloads, weight interventions and experimental execution are outside this initialization.
+L0 is the sole active gate. The [boundary reconciliation](research/L0_BOUNDARY_REVIEW.md) records the pinned design baseline and remaining obligations; [external review](research/L0_EXTERNAL_REVIEW.md) is pending. Model downloads, weight interventions and experimental execution are outside this initialization.
 
 ## Participate and track progress
 
