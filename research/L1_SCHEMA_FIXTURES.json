@@ -1,0 +1,3568 @@
+{
+  "schema": "ri-c0-fixtures-v1",
+  "context": "lab0",
+  "valid": [
+    {
+      "id": "C01",
+      "compile_group": "C01",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [],
+          "edges": [],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [],
+      "exhaustive_projected_overlap": true,
+      "note": "Empty graph."
+    },
+    {
+      "id": "C02",
+      "compile_group": "C02",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [],
+              "target": "a",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [],
+              "target": "a",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Zero-premise rule."
+    },
+    {
+      "id": "C03a",
+      "compile_group": "C03a",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "d",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sd",
+              "claim": null,
+              "polarity": null,
+              "source": "svd",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "d",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1",
+            "e2"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "d",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Three strict synchronous growth steps."
+    },
+    {
+      "id": "C03b",
+      "compile_group": "C03b",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "d",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sd",
+              "claim": null,
+              "polarity": null,
+              "source": "svd",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "d",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e3",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [],
+              "target": "a",
+              "source": "see3",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1",
+            "e2",
+            "e3"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "d",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e3",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [],
+              "target": "a",
+              "source": "see3",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Four strict synchronous growth steps; zero seed."
+    },
+    {
+      "id": "C04a",
+      "compile_group": "C04",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a",
+                "b"
+              ],
+              "target": "c",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a",
+                "b"
+              ],
+              "target": "c",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Joint premise not enabled."
+    },
+    {
+      "id": "C04b",
+      "compile_group": "C04",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a",
+                "b"
+              ],
+              "target": "c",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a",
+                "b"
+              ],
+              "target": "c",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a",
+          "b"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Same program, joint premise enabled."
+    },
+    {
+      "id": "C05a",
+      "compile_group": "C05",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "a",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "a",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [],
+      "exhaustive_projected_overlap": true,
+      "note": "Unsupported cycle."
+    },
+    {
+      "id": "C05b",
+      "compile_group": "C05",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "a",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "a",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Seeded cycle, no repeat enqueue."
+    },
+    {
+      "id": "C06",
+      "compile_group": "C06",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "a",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "a",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [],
+      "exhaustive_projected_overlap": true,
+      "note": "Unsupported self-loop."
+    },
+    {
+      "id": "C07a",
+      "compile_group": "C07a",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [
+                "b"
+              ],
+              "erefs": [
+                "e0",
+                "e1"
+              ]
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Two parallel edge instances with identical non-ID fields; both occurrences required."
+    },
+    {
+      "id": "C07b",
+      "compile_group": "C07b",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [
+                "b"
+              ],
+              "erefs": [
+                "e1"
+              ]
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Remove e0 and its local metadata reference; e1 survives."
+    },
+    {
+      "id": "C07c",
+      "compile_group": "C07c",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [
+                "b"
+              ],
+              "erefs": [
+                "e0"
+              ]
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "shared",
+              "vrefs": [
+                "a"
+              ],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Remove e1 and its local metadata reference; e0 survives."
+    },
+    {
+      "id": "C07d",
+      "compile_group": "C07d",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [
+                "b"
+              ],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Remove both and references."
+    },
+    {
+      "id": "C08a",
+      "compile_group": "C08",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Later C1 b rank 1, e0 witness."
+    },
+    {
+      "id": "C08b",
+      "compile_group": "C08",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a",
+          "b"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Same C0; later C1 b seed rank 0."
+    },
+    {
+      "id": "C09a",
+      "compile_group": "C09a",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "d",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sd",
+              "claim": null,
+              "polarity": null,
+              "source": "svd",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Reference incidence."
+    },
+    {
+      "id": "C09b",
+      "compile_group": "C09b",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "d",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sd",
+              "claim": null,
+              "polarity": null,
+              "source": "svd",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "d",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "b"
+              ],
+              "target": "d",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "d"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "New separately supplied manifest; change incidence at fixed presentation ID."
+    },
+    {
+      "id": "C10a",
+      "compile_group": "C10a",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Ordinary citation not inference; projection-only overlap."
+    },
+    {
+      "id": "C10b",
+      "compile_group": "C10b",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Nonadmitted rule must not fire; projection-only overlap."
+    },
+    {
+      "id": "C11",
+      "compile_group": "C11",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "b",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "b",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Unreached alternative; later C1 no rank for c."
+    },
+    {
+      "id": "C12",
+      "compile_group": "C12",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "b",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "c",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sc",
+              "claim": null,
+              "polarity": null,
+              "source": "svc",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "b",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "e0",
+            "e1",
+            "e2"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "e0",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "c",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "c"
+              ],
+              "target": "b",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Later-enabled e2 excluded from earliest witness."
+    },
+    {
+      "id": "C13a",
+      "compile_group": "C13a",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "a",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr",
+              "claim": null,
+              "polarity": null,
+              "source": "svr",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": [
+          "a"
+        ]
+      },
+      "expected_membership": [
+        "a"
+      ],
+      "exhaustive_projected_overlap": true,
+      "note": "Resource excluded; projection-only overlap."
+    },
+    {
+      "id": "C13b",
+      "compile_group": "C13b",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "r",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr",
+              "claim": null,
+              "polarity": null,
+              "source": "svr",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [
+            {
+              "id": "e0",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "r"
+              ],
+              "target": "r",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": []
+      },
+      "expected_membership": [],
+      "exhaustive_projected_overlap": true,
+      "note": "Empty fact carrier with nonempty graph; projection-only overlap."
+    },
+    {
+      "id": "C14",
+      "compile_group": "C14",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "Alpha",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sb",
+              "claim": null,
+              "polarity": null,
+              "source": "svb",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "Zeta",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sa",
+              "claim": null,
+              "polarity": null,
+              "source": "sva",
+              "vrefs": [
+                "Alpha"
+              ],
+              "erefs": [
+                "ruleA",
+                "ruleZ"
+              ]
+            }
+          ],
+          "edges": [
+            {
+              "id": "ruleA",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "Zeta"
+              ],
+              "target": "Alpha",
+              "source": "shared",
+              "vrefs": [
+                "Zeta"
+              ],
+              "erefs": []
+            },
+            {
+              "id": "ruleZ",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "Zeta"
+              ],
+              "target": "Alpha",
+              "source": "shared",
+              "vrefs": [
+                "Zeta"
+              ],
+              "erefs": []
+            }
+          ],
+          "admitted_ids": [
+            "ruleA",
+            "ruleZ"
+          ]
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": [
+            {
+              "id": "ruleA",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "Zeta"
+              ],
+              "target": "Alpha",
+              "source": "shared",
+              "vrefs": [
+                "Zeta"
+              ],
+              "erefs": []
+            },
+            {
+              "id": "ruleZ",
+              "kind": "rule",
+              "context": "lab0",
+              "premises": [
+                "Zeta"
+              ],
+              "target": "Alpha",
+              "source": "shared",
+              "vrefs": [
+                "Zeta"
+              ],
+              "erefs": []
+            }
+          ]
+        },
+        "seed_ids": [
+          "Zeta"
+        ]
+      },
+      "expected_membership": [
+        "Alpha",
+        "Zeta"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Transport all typed references and invariant anchors; reverse record list order.",
+      "transport": {
+        "origin": "C07a",
+        "vertex_map": {
+          "a": "Zeta",
+          "b": "Alpha"
+        },
+        "edge_map": {
+          "e0": "ruleZ",
+          "e1": "ruleA"
+        }
+      }
+    },
+    {
+      "id": "C15",
+      "compile_group": "C15",
+      "case": {
+        "graph": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "vertices": [
+            {
+              "id": "qp",
+              "kind": "signed",
+              "context": "lab0",
+              "semantic": "sqp",
+              "claim": "q",
+              "polarity": "plus",
+              "source": "svqp",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "qm",
+              "kind": "signed",
+              "context": "lab0",
+              "semantic": "sqm",
+              "claim": "q",
+              "polarity": "minus",
+              "source": "svqm",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "zp",
+              "kind": "signed",
+              "context": "lab0",
+              "semantic": "szp",
+              "claim": "z",
+              "polarity": "plus",
+              "source": "svzp",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "zm",
+              "kind": "signed",
+              "context": "lab0",
+              "semantic": "szm",
+              "claim": "z",
+              "polarity": "minus",
+              "source": "svzm",
+              "vrefs": [],
+              "erefs": []
+            }
+          ],
+          "edges": [],
+          "admitted_ids": []
+        },
+        "admission": {
+          "schema": "ri-c0-v1",
+          "context": "lab0",
+          "rules": []
+        },
+        "seed_ids": [
+          "qm",
+          "qp"
+        ]
+      },
+      "expected_membership": [
+        "qm",
+        "qp"
+      ],
+      "exhaustive_projected_overlap": false,
+      "note": "Conflict does not introduce unrelated signs."
+    }
+  ],
+  "invalid": [
+    {
+      "id": "I01",
+      "base": "C13a",
+      "kind": "case",
+      "stage": "seed",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/seed_ids",
+          "value": [
+            "r"
+          ]
+        }
+      ],
+      "note": "Nonfact seed"
+    },
+    {
+      "id": "I02",
+      "base": "C13a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "append",
+          "path": "/graph/edges",
+          "value": {
+            "id": "e0",
+            "kind": "rule",
+            "context": "lab0",
+            "premises": [
+              "r"
+            ],
+            "target": "a",
+            "source": "see0",
+            "vrefs": [],
+            "erefs": []
+          }
+        }
+      ],
+      "note": "Nonfact premise even for nonadmitted rule"
+    },
+    {
+      "id": "I03",
+      "base": "C13a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "append",
+          "path": "/graph/edges",
+          "value": {
+            "id": "e0",
+            "kind": "rule",
+            "context": "lab0",
+            "premises": [
+              "a"
+            ],
+            "target": "r",
+            "source": "see0",
+            "vrefs": [],
+            "erefs": []
+          }
+        }
+      ],
+      "note": "Nonfact target"
+    },
+    {
+      "id": "I04",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/edges/0/target",
+          "value": "unknown"
+        }
+      ],
+      "note": "Unknown target"
+    },
+    {
+      "id": "I05",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "append",
+          "path": "/graph/vertices",
+          "value": {
+            "id": "a",
+            "kind": "fact",
+            "context": "lab0",
+            "semantic": "sa",
+            "claim": null,
+            "polarity": null,
+            "source": "sva",
+            "vrefs": [],
+            "erefs": []
+          }
+        }
+      ],
+      "note": "Duplicate vertex ID"
+    },
+    {
+      "id": "I06",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "append",
+          "path": "/graph/edges",
+          "value": {
+            "id": "e0",
+            "kind": "rule",
+            "context": "lab0",
+            "premises": [
+              "a"
+            ],
+            "target": "b",
+            "source": "see0",
+            "vrefs": [],
+            "erefs": []
+          }
+        }
+      ],
+      "note": "Duplicate edge ID"
+    },
+    {
+      "id": "I07",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/context",
+          "value": "other"
+        }
+      ],
+      "note": "Context mismatch"
+    },
+    {
+      "id": "I08",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "admission",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/admission/rules",
+          "value": []
+        }
+      ],
+      "note": "Graph claims absent admitted rule"
+    },
+    {
+      "id": "I09",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "admission",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/admission/rules/0/target",
+          "value": "a"
+        }
+      ],
+      "note": "Manifest incidence mismatch"
+    },
+    {
+      "id": "I10",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/edges/0/premises",
+          "value": [
+            "a",
+            "a"
+          ]
+        }
+      ],
+      "note": "Bag premises"
+    },
+    {
+      "id": "I11",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/schema",
+          "value": "ri-c0-v2"
+        }
+      ],
+      "note": "Unsupported schema"
+    },
+    {
+      "id": "I12",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices",
+          "value": [
+            {
+              "id": "v0",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv0",
+              "claim": null,
+              "polarity": null,
+              "source": "svv0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v1",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv1",
+              "claim": null,
+              "polarity": null,
+              "source": "svv1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v2",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv2",
+              "claim": null,
+              "polarity": null,
+              "source": "svv2",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v3",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv3",
+              "claim": null,
+              "polarity": null,
+              "source": "svv3",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v4",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv4",
+              "claim": null,
+              "polarity": null,
+              "source": "svv4",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v5",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv5",
+              "claim": null,
+              "polarity": null,
+              "source": "svv5",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v6",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv6",
+              "claim": null,
+              "polarity": null,
+              "source": "svv6",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v7",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv7",
+              "claim": null,
+              "polarity": null,
+              "source": "svv7",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "v8",
+              "kind": "fact",
+              "context": "lab0",
+              "semantic": "sv8",
+              "claim": null,
+              "polarity": null,
+              "source": "svv8",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        {
+          "op": "replace",
+          "path": "/graph/edges",
+          "value": []
+        },
+        {
+          "op": "replace",
+          "path": "/graph/admitted_ids",
+          "value": []
+        },
+        {
+          "op": "replace",
+          "path": "/admission/rules",
+          "value": []
+        },
+        {
+          "op": "replace",
+          "path": "/seed_ids",
+          "value": []
+        }
+      ],
+      "note": "Fact cap exceeded"
+    },
+    {
+      "id": "I13",
+      "base": "C01",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices",
+          "value": [
+            {
+              "id": "r0",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr0",
+              "claim": null,
+              "polarity": null,
+              "source": "svr0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r1",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr1",
+              "claim": null,
+              "polarity": null,
+              "source": "svr1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r2",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr2",
+              "claim": null,
+              "polarity": null,
+              "source": "svr2",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r3",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr3",
+              "claim": null,
+              "polarity": null,
+              "source": "svr3",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r4",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr4",
+              "claim": null,
+              "polarity": null,
+              "source": "svr4",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r5",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr5",
+              "claim": null,
+              "polarity": null,
+              "source": "svr5",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r6",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr6",
+              "claim": null,
+              "polarity": null,
+              "source": "svr6",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r7",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr7",
+              "claim": null,
+              "polarity": null,
+              "source": "svr7",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r8",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr8",
+              "claim": null,
+              "polarity": null,
+              "source": "svr8",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r9",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr9",
+              "claim": null,
+              "polarity": null,
+              "source": "svr9",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r10",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr10",
+              "claim": null,
+              "polarity": null,
+              "source": "svr10",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r11",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr11",
+              "claim": null,
+              "polarity": null,
+              "source": "svr11",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r12",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr12",
+              "claim": null,
+              "polarity": null,
+              "source": "svr12",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r13",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr13",
+              "claim": null,
+              "polarity": null,
+              "source": "svr13",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r14",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr14",
+              "claim": null,
+              "polarity": null,
+              "source": "svr14",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r15",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr15",
+              "claim": null,
+              "polarity": null,
+              "source": "svr15",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "r16",
+              "kind": "resource",
+              "context": "lab0",
+              "semantic": "sr16",
+              "claim": null,
+              "polarity": null,
+              "source": "svr16",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        }
+      ],
+      "note": "Record vertex cap exceeded"
+    },
+    {
+      "id": "I14",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/edges",
+          "value": [
+            {
+              "id": "e0",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see0",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e1",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see1",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e2",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see2",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e3",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see3",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e4",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see4",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e5",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see5",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e6",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see6",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e7",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see7",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e8",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see8",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e9",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see9",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e10",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see10",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e11",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see11",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e12",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see12",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e13",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see13",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e14",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see14",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e15",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see15",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e16",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see16",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e17",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see17",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e18",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see18",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e19",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see19",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e20",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see20",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e21",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see21",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e22",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see22",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e23",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see23",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e24",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see24",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e25",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see25",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e26",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see26",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e27",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see27",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e28",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see28",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e29",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see29",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e30",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see30",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e31",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see31",
+              "vrefs": [],
+              "erefs": []
+            },
+            {
+              "id": "e32",
+              "kind": "citation",
+              "context": "lab0",
+              "premises": [
+                "a"
+              ],
+              "target": "b",
+              "source": "see32",
+              "vrefs": [],
+              "erefs": []
+            }
+          ]
+        },
+        {
+          "op": "replace",
+          "path": "/graph/admitted_ids",
+          "value": []
+        },
+        {
+          "op": "replace",
+          "path": "/admission/rules",
+          "value": []
+        }
+      ],
+      "note": "Edge cap exceeded"
+    },
+    {
+      "id": "I15",
+      "base": "C10a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/admitted_ids",
+          "value": [
+            "e0"
+          ]
+        }
+      ],
+      "note": "Citation claimed admitted"
+    },
+    {
+      "id": "I16",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "seed",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/seed_ids",
+          "value": [
+            "a",
+            "a"
+          ]
+        }
+      ],
+      "note": "Duplicate seed IDs"
+    },
+    {
+      "id": "I17",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/erefs",
+          "value": [
+            "missing"
+          ]
+        }
+      ],
+      "note": "Unknown metadata edge reference"
+    },
+    {
+      "id": "I18",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/edges/0/id",
+          "value": "a"
+        }
+      ],
+      "note": "Namespace collision"
+    },
+    {
+      "id": "I19",
+      "base": "C15",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "remove",
+          "path": "/graph/vertices/3"
+        }
+      ],
+      "note": "Unpaired signed claim"
+    },
+    {
+      "id": "I20",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "admission",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/admission/context",
+          "value": "other"
+        }
+      ],
+      "note": "Admission context mismatch"
+    },
+    {
+      "id": "I21",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "admission",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/admission/rules/0/source",
+          "value": "wrong"
+        }
+      ],
+      "note": "Manifest source mismatch"
+    },
+    {
+      "id": "I22",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/semantic",
+          "value": true
+        }
+      ],
+      "note": "Metadata type mismatch"
+    },
+    {
+      "id": "I23",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/id",
+          "value": "not valid"
+        }
+      ],
+      "note": "Invalid ID token"
+    },
+    {
+      "id": "I24",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "remove",
+          "path": "/graph/vertices/0/source"
+        }
+      ],
+      "note": "Missing exact key"
+    },
+    {
+      "id": "I25",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "graph",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/vrefs",
+          "value": [
+            "b",
+            "b"
+          ]
+        }
+      ],
+      "note": "Duplicate metadata refs"
+    },
+    {
+      "id": "I26",
+      "base": "C08a",
+      "kind": "case",
+      "stage": "admission",
+      "edits": [
+        {
+          "op": "append",
+          "path": "/admission/rules",
+          "value": {
+            "id": "e0",
+            "kind": "rule",
+            "context": "lab0",
+            "premises": [
+              "a"
+            ],
+            "target": "b",
+            "source": "see0",
+            "vrefs": [],
+            "erefs": []
+          }
+        }
+      ],
+      "note": "Duplicate manifest ID"
+    },
+    {
+      "id": "I27",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1]",
+      "note": "Malformed vector length"
+    },
+    {
+      "id": "I28",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,2]",
+      "note": "Non-Boolean integer"
+    },
+    {
+      "id": "I29",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,true]",
+      "note": "Boolean instead of integer token"
+    },
+    {
+      "id": "I30",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,0.0]",
+      "note": "Float token"
+    },
+    {
+      "id": "I31",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,-0]",
+      "note": "Noncanonical numeric token"
+    },
+    {
+      "id": "I32",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,0e0]",
+      "note": "Exponent token"
+    },
+    {
+      "id": "I33",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,\"0\"]",
+      "note": "String coercion"
+    },
+    {
+      "id": "I34",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,NaN]",
+      "note": "Nonstandard NaN"
+    },
+    {
+      "id": "I35",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,Infinity]",
+      "note": "Nonstandard infinity"
+    },
+    {
+      "id": "I36",
+      "base": "C08a",
+      "kind": "vector_raw",
+      "stage": "vector",
+      "raw": "[1,null]",
+      "note": "Null"
+    },
+    {
+      "id": "I37",
+      "kind": "case_raw",
+      "stage": "parse",
+      "raw": "{\"graph\":{\"schema\":\"ri-c0-v1\",\"schema\":\"ri-c0-v1\",\"context\":\"lab0\",\"vertices\":[],\"edges\":[],\"admitted_ids\":[]},\"admission\":{\"schema\":\"ri-c0-v1\",\"context\":\"lab0\",\"rules\":[]},\"seed_ids\":[]}",
+      "note": "Duplicate object key"
+    },
+    {
+      "id": "I38",
+      "kind": "case_bytes",
+      "stage": "parse",
+      "hex": "ff",
+      "note": "Invalid UTF-8"
+    },
+    {
+      "id": "I39",
+      "kind": "case_raw",
+      "stage": "parse",
+      "raw": "[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]",
+      "note": "Nesting exceeds cap"
+    },
+    {
+      "id": "I40",
+      "kind": "case_repeat_bytes",
+      "stage": "parse",
+      "byte_hex": "20",
+      "count": 131073,
+      "note": "Raw request size exceeds cap; construct exact bytes before parsing."
+    },
+    {
+      "id": "I41",
+      "kind": "transport",
+      "stage": "transport",
+      "base": "C14",
+      "edits": [],
+      "map_override": {
+        "vertex_map": {
+          "a": "Zeta",
+          "b": "Zeta"
+        },
+        "edge_map": {
+          "e0": "ruleZ",
+          "e1": "ruleA"
+        }
+      },
+      "note": "Nonbijective map; both graph inputs valid."
+    },
+    {
+      "id": "I42",
+      "kind": "transport",
+      "stage": "transport",
+      "base": "C14",
+      "edits": [
+        {
+          "op": "replace",
+          "path": "/graph/vertices/0/semantic",
+          "value": "different"
+        }
+      ],
+      "note": "Changed invariant attribute; both graph inputs valid."
+    }
+  ]
+}
