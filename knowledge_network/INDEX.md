@@ -27,3 +27,5 @@ Operational links: [L0 tracker](https://github.com/etblink/relational-intelligen
 [LIT-0 scoped audit](../literature/AUDIT_2026_12_08.md) links literature source IDs to F1/F2/F3/F5 and LAB-0/SUB-0 design controls. External results are methodological precedents, candidate baselines or negative controls, not RI qualification.
 
 [LAB-0 protocol design](../research/LAB_0_PROTOCOL.md) — finite C0 candidate, closed-superset oracle, worklist and explicit ReLU compilation; tests F1/F3 only after authorization. Links F2/F5 controls as later targets, not implied capabilities.
+
+[SUB-0 substrate rubric](../research/SUB_0_RUBRIC.md) — target-specific eligibility, evidence-qualified comparative dimensions and nondominance; informs LAB-0 and later L3/L4, not an architecture selection.
