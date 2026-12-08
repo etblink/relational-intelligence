@@ -22,11 +22,11 @@ Use stable research IDs and short descriptive titles. Reuse existing issues rath
 2. Create a focused branch; make reproducible changes with evidence and links.
 3. Open a PR referencing the issue, not an automatic closing keyword unless the entire obligation is demonstrably resolved and reviewed.
 4. Review evidence, assumptions, regressions, negative results, links, and scope. Record independent review where required.
-5. Merge when authorized and reviewed. Update the canonical obligation and gate tracker; close an issue only with a linked disposition (complete, superseded, deferred or not planned). Do not delete failed evidence.
+5. Merge when authorized and reviewed. Update the canonical obligation and gate tracker; close an issue only with a linked disposition (complete, superseded, deferred or not planned). Preserve required negative evidence under the declared retention contract; routine lossless garbage collection and authorized deletion follow [F4](charter/GOVERNANCE.md#5-purposeful-retention-garbage-collection-and-deletion).
 6. Record qualification independently using [the qualification template](qualification/TEMPLATE.md). A merged PR or closed issue is not a GREEN verdict.
 
 No experimental model access, paid compute, weight edits or deployment without authorization. SCC inquiry may target all constraints, including its own, but operational authority remains separate.
 
 ## Scaling deliberately
 
-A native GitHub milestone and Projects board may be useful after initial setup. Until configured, the L0 tracker is the operational gate checklist. Suggested board columns: Backlog, Ready, In progress, Review, Done; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
+The [L0 milestone](https://github.com/etblink/relational-intelligence/milestone/1) is active, with the L0 tracker as the operational gate checklist. Projects boards remain deferred until a demonstrated need; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
