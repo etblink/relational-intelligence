@@ -77,9 +77,9 @@ def exhaustive_rows():
                             "key": f"{prefix}/{seed_mask}",
                             "compile_key": prefix,
                             "origin_key": f"E/{n}/{mask}/{identity}/0/0/{seed_mask}",
-                            "case": {"graph": graph, "admission": admission,
+                            "case": {"graph": deepcopy(graph), "admission": deepcopy(admission),
                                      "seed_ids": seed_ids},
-                            "transport": {"vertex_map": vm, "edge_map": em},
+                            "transport": {"vertex_map": dict(vm), "edge_map": dict(em)},
                             "expected_membership": None, "kind": "exhaustive",
                         }
 
@@ -89,10 +89,10 @@ def named_rows(fixtures):
         yield {
             "key": "N/"+row["id"], "compile_key": "N/"+row["compile_group"],
             "origin_key": None if mapping is None else "N/"+mapping["origin"],
-            "case": row["case"],
+            "case": deepcopy(row["case"]),
             "transport": None if mapping is None else
-                {k: mapping[k] for k in ("vertex_map", "edge_map")},
-            "expected_membership": row["expected_membership"], "kind": "named",
+                {k: dict(mapping[k]) for k in ("vertex_map", "edge_map")},
+            "expected_membership": list(row["expected_membership"]), "kind": "named",
         }
 
 def valid_rows(fixtures):
@@ -101,7 +101,7 @@ def valid_rows(fixtures):
 
 def invalid_rows(fixtures):
     for definition in fixtures["invalid"]:
-        yield {"key": "I/"+definition["id"], "definition": definition}
+        yield {"key": "I/"+definition["id"], "definition": deepcopy(definition)}
 
 def write_rows(rows, stream):
     """Write canonical JSONL to caller-owned binary stream; no inference."""
@@ -110,7 +110,8 @@ def write_rows(rows, stream):
     count = 0
     for row in rows:
         data = canonical(row)
-        stream.write(data)
+        if stream.write(data) != len(data):
+            raise OSError("short manifest write")
         digest.update(data)
         count += 1
     return {"rows": count, "sha256": digest.hexdigest()}

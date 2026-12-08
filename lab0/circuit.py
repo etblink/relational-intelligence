@@ -114,6 +114,12 @@ def execute(program_bytes, vector_raw):
     return Execution(sha(program_bytes), sha(vector_raw), tuple(values), outputs)
 
 def evaluate(graph, program_bytes, vector_raw):
+    # This is the outer index/binding boundary, not primitive execution.
+    p = json.loads(program_bytes)
+    if (p["facts"] != list(graph.facts) or
+            p["graph_sha256"] != sha(graph.graph_bytes) or
+            p["admission_sha256"] != sha(graph.admission_bytes)):
+        raise RuntimeError("artifact/decoder graph binding mismatch")
     receipt = execute(program_bytes, vector_raw)
     return decode(graph, receipt.outputs), receipt
 

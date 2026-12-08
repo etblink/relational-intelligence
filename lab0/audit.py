@@ -107,7 +107,12 @@ def inspect(raw_compile, artifact):
     return {
         "program_sha256": sha(artifact), "logical": logical,
         "primitive_counts": counts, "nodes": cursor,
-        "operand_occurrences": operand_count, "artifact_bytes": len(artifact)
+        "operand_occurrences": operand_count, "artifact_bytes": len(artifact),
+        "affine_coefficient_occurrences": 2*counts["add"]+counts["shift"]+2*counts["sub"],
+        "bias_occurrences": counts["shift"], "literal_constants": counts["const"],
+        "round_state_slots": n*n, "rule_root_slots": n*len(g.rules),
+        "input_slots": n, "output_slots": n,
+        "graph_bytes": len(g.graph_bytes), "admission_bytes": len(g.admission_bytes)
     }
 
 def check_trace(artifact, raw_vector, receipt, structural_report):

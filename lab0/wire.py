@@ -222,9 +222,11 @@ def membership(graph, indices):
     return {"status": "ok", "membership": [graph.facts[i] for i in sorted(set(indices))]}
 
 def decode(graph, values):
-    need(len(values) == len(graph.facts), "vector", "output length")
-    need(all(type(x) is float and x in (0.0, 1.0) for x in values),
-         "vector", "output not exact Boolean")
+    # An invalid computed output is an implementation failure, not a
+    # public input rejection. Never let guard() turn it into one.
+    if len(values) != len(graph.facts) or not all(
+            type(x) is float and x in (0.0, 1.0) for x in values):
+        raise RuntimeError("computed output outside exact Boolean contract")
     return membership(graph, (i for i, x in enumerate(values) if x == 1.0))
 
 def guard(fn, *args):
