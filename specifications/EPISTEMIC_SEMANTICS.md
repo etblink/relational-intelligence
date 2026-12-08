@@ -1,4 +1,4 @@
-# F2 — Contextual epistemic semantics (revision 0.3)
+# F2 — Contextual epistemic semantics (revision 0.4)
 
 Status: L0 specification proposal, 2026-12-08; not GREEN_QUALIFIED. Work: [F2 #4](https://github.com/etblink/relational-intelligence/issues/4).
 Depends on the bounded contract in [F1](RELATIONAL_SEMANTICS.md). Motivated by PCR-COMP, PCR-CCP0, PCR-DEF, TFP-ORIENT, FCP-RULES and RSKA in the [source register](../knowledge_network/INHERITANCE.md); no donor proof or theological conclusion imported.
@@ -69,6 +69,12 @@ Let X denote admissible snapshots with record identities, context, evidence and 
 For example, two snapshots each have supported-only p but differ in source identity or admission history. Encoding only e_t(p) maps them together and cannot recover the required provenance. A representation may preserve bits while losing required evidence distinctions. Such a projection may still be useful if declared narrower; it must not be labeled lossless epistemic conservation.
 
 Separate transport of an unchanged snapshot from a deliberate evidence-producing or revising operation. The latter must specify the accepted event and resulting scoped change. Conservation does not freeze false beliefs: it preserves traceable evidence and revision history, while permitting justified correction. No result for learned weights has been established. An approximate encoding requires a separately specified metric, error contract and treatment of discrete identity/provenance loss under F3; exact required source identity is not satisfied by approximate similarity.
+
+### Retention, garbage collection and authorized deletion
+
+Owner clarification (2026-12-08): preservation of evidence does not entail a prohibition on garbage collection or deletion. The append-only ledger describes accepted semantic history under the stated initial contract, not an obligation to retain every physical copy, raw intermediate, cache or storage layout. Deduplication, lossless compaction, migration, and garbage collection are compatible with that contract when required identities, distinctions and recovery remain available.
+
+Retention is scoped, purposeful and subject to authorization, privacy, safety, licensing and applicable deletion obligations. An authorized narrower retention contract may permit intentional loss, including removal of records when required. Distinguish such a revision from a lossless transport: record the changed scope and limits where lawful, and do not assert recovery of deleted content, substitute a tombstone for evidence, or retain prohibited copies merely to preserve an audit. Prior results that depended on now-unavailable evidence retain their historical status with a clearly marked current verification limitation; reassess any current claim that requires the missing evidence. Exact replay is conditional on the applicable retention contract. No deletion is authorized or executed by this clarification. F4 will specify authority and retention disposition; [F3](COMPILATION_SEMANTICS.md) formulates the transport criterion.
 
 ## 6. Reference cases (design only)
 
