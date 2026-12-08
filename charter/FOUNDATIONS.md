@@ -1,6 +1,6 @@
 # Foundations — F0
 
-Status: proposed charter revision 0.2, 2026-12-08; pending owner ratification.
+Status: charter revision 0.2 — OWNER_RATIFIED, 2026-12-08.
 Work record: [F0 #2](https://github.com/etblink/relational-intelligence/issues/2).
 This is a declaration of research intent, not a qualified mathematical or empirical result.
 
@@ -70,7 +70,7 @@ Relational Weight-Space Programming (RWSP) is a research track. The Qwen 4 annou
 
 ## Handoff and ratification
 
-F0 concerns intent and boundaries, not completion of later mathematics. Its acceptance requires owner review of this charter and explicit disposition of any disagreement. Formalization and experiments remain separate obligations:
+F0 concerns intent and boundaries, not completion of later mathematics. The owner ratified revision 0.2 on 2026-12-08 without requesting changes; F0 is complete as a statement of research intent. See [decision log](../research/DECISIONS.md). Formalization and experiments remain separate obligations:
 
 - [F1 relational semantics](../specifications/RELATIONAL_SEMANTICS.md): domains, incidence and admissible equivalence.
 - [F2 epistemic semantics](../specifications/EPISTEMIC_SEMANTICS.md): evidence, context and provenance.
