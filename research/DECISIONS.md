@@ -10,3 +10,5 @@
 - Separate repository relationship to etblink/math; no modification of that repository authorized by this initialization.
 
 Implementation decisions in initialization: use concise Markdown records and a human-maintained knowledge index; defer package layout, CI, model choice, compute and executable artifacts. Repository visibility was set by the owner and is not changed.
+
+2026-12-08 — F0 revision 0.2 proposed for owner ratification (not yet accepted): clarify complementary roles, scope of universal inquiry versus feasibility and authority, distinction between normative assumptions and empirical consequences, and explicit ways implementations could fail. Preserve all later formal and experimental obligations. See [foundations](../charter/FOUNDATIONS.md) and [F0 issue](https://github.com/etblink/relational-intelligence/issues/2).
