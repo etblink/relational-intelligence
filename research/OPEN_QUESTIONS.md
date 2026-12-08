@@ -15,3 +15,21 @@
 | NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | OPEN |
 
 L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. No closed or GREEN obligations at initialization.
+
+## GitHub coordination links
+
+The canonical scientific status remains above; [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1) coordinates work. Issue state is not a qualification verdict.
+
+| Obligation | Work issue |
+|---|---|
+| F0 | [#2](https://github.com/etblink/relational-intelligence/issues/2) |
+| F1 | [#3](https://github.com/etblink/relational-intelligence/issues/3) |
+| F2 | [#4](https://github.com/etblink/relational-intelligence/issues/4) |
+| F3 | [#5](https://github.com/etblink/relational-intelligence/issues/5) |
+| F4 | [#6](https://github.com/etblink/relational-intelligence/issues/6) |
+| F5 | [#7](https://github.com/etblink/relational-intelligence/issues/7) |
+| LIT-0 | [#8](https://github.com/etblink/relational-intelligence/issues/8) |
+| LAB-0 | [#9](https://github.com/etblink/relational-intelligence/issues/9) |
+| SUB-0 | [#10](https://github.com/etblink/relational-intelligence/issues/10) |
+| NET-0 | [#11](https://github.com/etblink/relational-intelligence/issues/11) |
+| GEO-0 | [#12](https://github.com/etblink/relational-intelligence/issues/12) |

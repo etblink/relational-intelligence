@@ -17,3 +17,5 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 | MATH | [etblink/math](https://github.com/etblink/math) | related_to F0, geometry and information track; no pinned proof dependency yet |
 
 Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.
+
+Operational links: [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.

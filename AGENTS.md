@@ -12,3 +12,7 @@ Read [foundations](charter/FOUNDATIONS.md), [governance](charter/GOVERNANCE.md),
 - Do not claim tests ran unless they ran. No self-certification by a candidate model. Owner review and independent evidence precede promotion or release.
 
 Current gate: **L0 OPEN**. This initial documentation is not scientific qualification.
+
+## GitHub coordination
+
+Start with the [active gate tracker](https://github.com/etblink/relational-intelligence/issues/1) and [issue queue](https://github.com/etblink/relational-intelligence/issues). Use the stable research ID in issue and PR titles. Before creating a new issue, check existing open and closed issues. Record dependencies and explicit deferrals; link reviewed commits and canonical records back to the issue. Follow [CONTRIBUTING.md](CONTRIBUTING.md). Do not close the gate or promote a qualification merely because a checklist is complete.
