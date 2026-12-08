@@ -1,13 +1,13 @@
-# Literature map — LIT-0 revision 0.2
+# Literature map — LIT-0 revision 0.3
 
 2026-12-08; L0 literature intake and scoped comparison, not a replication or scientific qualification. [LIT-0 #8](https://github.com/etblink/relational-intelligence/issues/8). [Detailed audit and laboratory consequences](AUDIT_2026_12_08.md).
 
-Evidence tiers: primary publication/report inspected (P); pinned repository documentation inspected (R); abstract or bibliographic record only (A); deferred lead (L). P does not imply complete proof, data, or implementation audit. All empirical results are source-reported, not independently reproduced by RI. Use versioned papers and commit-pinned code when relying on a specific result; a mutable web article is dated, not asserted immutable.
+Evidence tiers: selected substantive sections of a primary publication/report inspected (P); pinned repository documentation inspected, not code audit (R); abstract or bibliographic record only (A); deferred lead (L). P does not mean complete reading, proof, data, or implementation audit. These 20 rows are source groups, not 20 full audits. Publication type matters: blog reports and recent preprints/working notes are provisional evidence; Tracr (NeurIPS 2023), Geiger et al. (NeurIPS 2021 / ICML 2022), and foundational conference/book records have distinct publication histories. All empirical results are source-reported, not independently reproduced by RI. Use versioned papers and commit-pinned code when relying on a specific result; a mutable web article is dated, not asserted immutable.
 
 | ID | Primary source / revision | Intake | Relevant target |
 |---|---|---|---|
 | LIT-WSP-01 | [Takehi, Teoh, Zhang, Khattab, Sparks, Nov 2; response Nov 12 2026](https://rikiyat.github.io/blog/weight-space-programming/); [logs](https://github.com/RikiyaT/lm_understand-logs/blob/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f/README.md) | P/R | F3, F5, LAB-0 |
-| LIT-WSP-02 | [Huang, I Tried to Break Weight Programming, Nov 3 2026](https://flecart.github.io/posts/2026-11-03-i-tried-to-break-weight-programming/); [repository](https://github.com/Flecart/weight-programming/blob/31d02f6a9489f29dca29397186e2b4f59dd767c9/README.md) | P/R | F3, F5 |
+| LIT-WSP-02 | [Huang, I Tried to Break Weight Programming, Nov 3 2026](https://flecart.github.io/posts/2026-11-03-i-tried-to-break-weight-programming/); [repository](https://github.com/Flecart/weight-programming/blob/31d02f6a9489f29dca29397186e2b4f59dd767c9/README.md) | R | F3, F5 |
 | LIT-WSP-03 | [shapor, independent replication, pinned README](https://github.com/shapor/weight-space-experiments/blob/0a6e2b919ee5a14cbeb6338bc685279bfa4ff41c/README.md) | R | F5, SUB-0 |
 | LIT-WSP-04 | [Honnibal critique, Nov 3 2026](https://honnibal.dev/blog/astra-read-write-misleading) | P | access/feedback distinctions |
 | LIT-WSP-05 | [Goworek et al., Replicating and Extending WSP, arXiv:2611.21449v1](https://arxiv.org/html/2611.21449v1) | P | F3, F5, SUB-0 |
