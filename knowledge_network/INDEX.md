@@ -19,3 +19,7 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.
 
 Operational links: [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.
+
+## Cross-project source intake
+
+[NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
