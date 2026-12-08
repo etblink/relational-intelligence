@@ -1,4 +1,4 @@
-# F1 — Finite typed relational semantics (revision 0.2)
+# F1 — Finite typed relational semantics (revision 0.3)
 
 Status: L0 specification proposal, 2026-12-08; not GREEN_QUALIFIED. Work: [F1 #3](https://github.com/etblink/relational-intelligence/issues/3).
 This is an architecture-independent bounded mathematical contract. It does not claim a universal model of intelligence or a new theorem in BFSS. [Foundations](../charter/FOUNDATIONS.md); [source inheritance](../knowledge_network/INHERITANCE.md).
@@ -7,36 +7,38 @@ This is an architecture-independent bounded mathematical contract. It does not c
 
 Fix type sets T_V,T_E, a context key c (including assumptions, scope and version), and an explicitly chosen schema. A finite record graph G consists of finite vertex and edge-instance sets V,E, vertex and edge type maps, incidence maps e -> (U_e,v_e) with U_e a subset of V and v_e in V, typed attributes and provenance for each record. Keep parallel edge instances distinct. A vertex may encode a scoped proposition, a resource or another typed object. Its semantic attributes, including context, are not arbitrary vertex identifiers.
 
-A rule instance is an edge whose type is positive inference and whose premises and target are admissible in c under the schema. Supply a distinguished subset R of these admitted rules, external to graph reachability. An ordinary citation, dependency, challenges or related_to edge is not automatically a rule. Supply an externally accepted seed set S0 subset V of fact vertices in c. Neither R nor S0 is certified by this graph algorithm. Rule admission requires an independent F2/F4 standard. Invalid references, types or context mismatches are rejected rather than silently dropped.
+Define the fact carrier V_f(c) subset V to contain exactly the vertices eligible as scoped fact tokens under the declared schema and context c. Eligibility is not acceptance or truth. A rule instance is an edge whose type is positive inference and whose premises and target belong to V_f(c). Supply a distinguished subset R of admitted rule instances, external to graph reachability. An ordinary citation, dependency, challenges or related_to edge is not automatically a rule. Supply an externally accepted seed set S0 subset V_f(c). Neither R nor S0 is certified by this graph algorithm. Rule admission requires an independent F2/F4 standard. Invalid references, types or context mismatches are rejected rather than silently dropped.
 
 The initial fragment uses finite, unordered, set-valued premises, one target per rule, and a single context. Empty premises are allowed only for an admitted rule. Ordered premises, multiplicities, quantifiers, cross-context inference, defeasibility and negation are excluded. Disjoint contexts may be processed separately. Negative or conflicting evidence can be represented as separate scoped positive tokens only after F2 supplies their semantics. Non-reachability does not imply falsehood.
 
 ## 2. Admissible relabeling
 
-An admissible isomorphism from (G,R,S0) to (G',R',S0') is a pair of bijections phi_V,phi_E preserving incidence, vertex/edge types, context, relevant semantic attributes and provenance under a specified transport. In particular phi_E(R)=R', phi_V(S0)=S0', phi_V(U_e)=U'_{phi_E(e)} and phi_V(v_e)=v'_{phi_E(e)}. Provenance references to vertices and edges must be transported consistently; immutable external artifact identities remain unchanged. Require the admissible transports to compose and have inverses on this domain. Pure presentation identifiers may change; source identities and meanings may not.
+An admissible isomorphism from (G,R,S0) to (G',R',S0') is a pair of bijections phi_V,phi_E preserving incidence, vertex/edge types, context, relevant semantic attributes and provenance under a specified transport. In particular phi_V(V_f(c))=V'_f(c), phi_E(R)=R', phi_V(S0)=S0', phi_V(U_e)=U'_{phi_E(e)} and phi_V(v_e)=v'_{phi_E(e)}. Provenance references to vertices and edges must be transported consistently; immutable external artifact identities remain unchanged. Require the admissible transports to compose and have inverses on this domain. Pure presentation identifiers may change; source identities and meanings may not.
 
 For graph-indexed inputs and outputs, write equivariance with these specified transports rather than assuming all graphs inhabit one fixed vector space. A scalar output with no transported identifiers may be invariant. Non-isomorphic graphs need not be distinguishable by a particular evaluator; see Section 5.
 
 ## 3. Positive closure and proof obligations
 
-Define the inflationary synchronous operator on subsets S of V:
+Define the inflationary synchronous operator T_R:P(V_f(c))->P(V_f(c)) on subsets S of the fact carrier:
 ```
 T_R(S) = S union { v_e | e in R and U_e subset S }
 S_(k+1) = T_R(S_k)
 ```
-Only the designated fact vertices can enter S. Fix n=|V| and s=|S0|. Empty seeds, isolated vertices, parallel rules, self-loops, and admitted empty-premise rules are included.
+The operator is closed on the fact carrier because every admitted target lies in V_f(c). Fix n=|V_f(c)| and s=|S0|. The full record graph may also contain resources and other non-fact vertices, but they never enter this closure. Empty seeds, isolated vertices, parallel rules, self-loops, and admitted empty-premise rules are included.
 
-**F1-P1 (least closed superset).** T_R is monotone by subset inclusion of enabled premise sets, and inflationary by the explicit union. Each nonstationary iteration adds at least one vertex, so at most n-s strict growth rounds occur. Equality at any round persists; S_(n-s) is fixed (if all n-s rounds grow, the result is V). Any T_R-fixed set Q containing S0 contains each S_k by induction. Thus C_R(S0)=S_(n-s) is the least fixed set containing S0. In particular closure is extensive, monotone and idempotent for fixed R and context.
+**F1-P1 (least closed superset).** T_R is monotone by subset inclusion of enabled premise sets, and inflationary by the explicit union. Each nonstationary iteration adds at least one vertex, so at most n-s strict growth rounds occur. Equality at any round persists; S_(n-s) is fixed (if all n-s rounds grow, the result is V_f(c)). Any T_R-fixed subset Q of V_f(c) containing S0 contains each S_k by induction. Thus C_R(S0)=S_(n-s) is the least fixed set containing S0. In particular closure is extensive, monotone and idempotent for fixed R and context.
 
 **F1-P2 (equivariance).** For any admissible relabeling, phi_V(T_R(S))=T_R'(phi_V(S)), since enabled premise inclusion is equivalent under a bijection and rule images have the matching targets. Induction on k gives phi_V(S_k)=S'_k and hence transport of the least closure.
 
-**F1-P3 (derivation versus truth).** For each reached vertex define r(v)=min{k:v in S_k}; for unreached vertices leave r undefined. Seeds have rank zero. For a reached nonseed of rank k>=1, at least one rule targets it with all premises reached at ranks <k. Conversely such a rule supplies a finite derivation. Induction on rank yields a finite proof tree terminating in seeds or admitted empty-premise rules. Conversely induction on tree height shows every finite derivation reaches its root. This is derivability from admitted rules and seeds, not external truth or permission to act.
+**F1-P3 (derivation versus truth).** For each reached vertex define r(v)=min{k:v in S_k}; for unreached vertices leave r undefined. Seeds have rank zero. For a reached nonseed of rank k>=1, at least one rule targets it with all premises in S_(k-1), hence with defined ranks <k. Conversely a rule with all premises already reached at ranks <k yields its target by round k. Induction on rank yields a finite proof tree terminating in seeds or admitted empty-premise rules. Conversely induction on tree height shows every finite derivation reaches its root. This is derivability from admitted rules and seeds, not external truth or permission to act.
 
 Unsupported cycles (including self-loops) cannot bootstrap themselves. A cycle with an independent seed or an admitted zero-premise entry can propagate. Cyclic incidence is allowed; it is not equivalent to circular justification.
 
 ## 4. Evidence witness output and symmetry
 
-Return all reached vertices, their earliest ranks, seed markers, and, for each reached nonseed, the set of all admitted edge instances with the corresponding target and every premise at a strictly lower rank. This rank-decreasing witness graph is finite and acyclic when following premise dependencies; it preserves every rank-compatible justification in the initial contract, not all possible proof trees or all later redundant/cyclic derivations. A rule and seed remain linked to their original provenance. An empty premise edge is a terminal justification, not an unreferenced fact.
+Return all reached vertices, their earliest ranks, seed markers, and, for each reached nonseed v, the set W(v) of all admitted edge instances e with target v, U_e subset C_R(S0), and r(u)<r(v) for every u in U_e. Rank comparisons are performed only after membership in the reached set is established; undefined ranks are never compared. This rank-decreasing witness graph is finite and acyclic when following premise dependencies. Every reached nonseed has at least one such witness by F1-P3. It preserves every rank-compatible justification, not all possible proof trees or all later redundant/cyclic derivations. A rule and seed remain linked to their original provenance. An empty premise edge is a terminal justification, not an unreferenced fact.
+
+Keep the complete input record graph and its provenance available separately from this derived witness projection. An omitted rule is not thereby invalid or refuted. For example, with seed a and admitted a=>b, a=>c, c=>b, both b and c have rank 1. The later-enabled c=>b is a valid additional derivation but is not in W(b); its input record must remain accessible. The witness output is an earliest-rank derivation certificate, not complete provenance.
 
 **F1-P4 (witness transport).** By F1-P2, ranks and seed markers are preserved under an admissible isomorphism. Each witness edge condition is a predicate on incidence, rank and admission preserved by the bijection; therefore the entire witness family transports equivariantly. Preserve parallel witnesses even if they have identical premise sets and targets. No arbitrary lexicographic tie-break is part of the semantics.
 
@@ -64,6 +66,12 @@ These statements are elementary finite semantics, not a quantum transfer theorem
 | Parallel edges | a; two a=>b instances | b:1; both witnesses |
 | Ordinary citation | a; non-rule a->b | a only |
 | Context mismatch | admitted rule outside c | input rejected |
+| Non-fact seed | seed is a resource outside V_f(c) | input rejected |
+| Non-fact target | admitted a=>resource outside V_f(c) | input rejected |
+| Non-fact premise | admitted {resource}=>a outside V_f(c) | input rejected |
+| Unreachable alternative premise | a; a=>b, z=>b, z never reached | b:1, only a=>b in W(b); z has no rank |
+| Later-enabled alternative | a; a=>b, a=>c, c=>b | b:1,c:1; W(b) contains a=>b only; c=>b retained in input |
+| Empty fact carrier with resources | V nonempty, V_f empty, no seeds or admitted rules | empty closure, input resources preserved |
 
 Additionally test arbitrary isomorphic relabelings; isolated vertices; non-rule edges; self-loops; stable ranks; idempotence; witness coverage and provenance binding. Observational controls include an input-hidden bit becoming visible after coordinate swap and an input distinction erased by projection. No tests executed here; these are expected outcomes for LAB-0/F5 preregistration.
 
@@ -76,3 +84,7 @@ Additionally test arbitrary isomorphic relabelings; isolated vertices; non-rule 
 - No donor proof imported. IBI-17, QIT-DIST, QIT-WIT and RSKA inspire the relational, witness and invariance distinctions; their original evidence ceilings remain in [NET-0](../knowledge_network/INHERITANCE.md). This fragment needs no physics premise, neural substrate or quantum hardware.
 
 L0 disposition proposed: freeze this bounded fragment as a candidate for L1 review, defer the excluded extensions explicitly, and do not advance the scientific gate before ratification and independent qualification as appropriate.
+
+## Review history
+
+Revision 0.3 addresses [F1-RV1](https://github.com/etblink/relational-intelligence/pull/16#pullrequestreview-6248273429): explicit fact carrier and domain, defined ranks before comparison, and separation of the derived witness projection from complete input provenance. Six additional reference cases preserve the negative and boundary findings. This is a correction of the proposed specification, not a new qualified theorem or experimental result.
