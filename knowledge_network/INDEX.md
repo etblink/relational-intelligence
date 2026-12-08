@@ -18,7 +18,7 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 
 Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.
 
-Operational links: [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.
+Operational links: [active L1 tracker](https://github.com/etblink/relational-intelligence/issues/28), [historical L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.
 
 ## Cross-project source intake
 
@@ -35,3 +35,5 @@ Operational links: [L0 tracker](https://github.com/etblink/relational-intelligen
 [L0 boundary reconciliation](../research/L0_BOUNDARY_REVIEW.md) — pinned baseline, dispositions and deferrals; [external review request](../research/L0_EXTERNAL_REVIEW.md) — independent-context challenge, not qualification.
 
 [L0 external review disposition](../research/L0_EXTERNAL_REVIEW_DISPOSITION.md) — linked Grok artifact, XR findings and L1 acceptance obligations; external review is not qualification.
+
+[L1 activation](../research/L1_ACTIVATION.md) — owner authorization and scope, links PROOF/SCHEMA/BUILD/FREEZE obligations to L0 design and XR evidence.

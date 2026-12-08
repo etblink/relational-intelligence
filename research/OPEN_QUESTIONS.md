@@ -3,22 +3,22 @@
 | ID | Question | Status |
 |---|---|---|
 | F0 | Ratify charter and distinguish inspiration from testable claims | OWNER_RATIFIED — 2026-12-08 ([PR #14](https://github.com/etblink/relational-intelligence/pull/14)) |
-| F1 | Specify typed incidence, attributes, equivalence, closure and witness semantics | DESIGN_INTEGRATED — L0 disposition pending |
-| F2 | Define evidence admissibility, context, conflict and negative knowledge | DESIGN_INTEGRATED — L0 disposition pending |
-| F3 | Define compiler correctness, numeric semantics, baseline interfaces | DESIGN_INTEGRATED — L0 disposition pending |
+| F1 | Specify typed incidence, attributes, equivalence, closure and witness semantics | L0_DESIGN_COMPLETE — scientific obligations open |
+| F2 | Define evidence admissibility, context, conflict and negative knowledge | L0_DESIGN_COMPLETE — scientific obligations open |
+| F3 | Define compiler correctness, numeric semantics, baseline interfaces | L0_DESIGN_COMPLETE — scientific obligations open |
 | F4 | Ratify governance, independent evaluation and qualification protocol | OWNER_RATIFIED — 2026-12-08 ([PR #19](https://github.com/etblink/relational-intelligence/pull/19)) |
-| F5 | Define universal and reflexive SCC, intervention boundaries and causal identification | DESIGN_INTEGRATED — L0 disposition pending |
-| LIT-0 | Read original weight-space report, response, replications and critiques; classify evidence and limitations | INTAKE_INTEGRATED — L0 disposition pending |
-| LAB-0 | Design bounded positive-rule closure experiment with independent symbolic control | PROTOCOL_DESIGN_INTEGRATED — L0 disposition pending |
-| SUB-0 | Define candidate selection rubric before choosing any model | RUBRIC_INTEGRATED — L0 disposition pending |
+| F5 | Define universal and reflexive SCC, intervention boundaries and causal identification | L0_DESIGN_COMPLETE — scientific obligations open |
+| LIT-0 | Read original weight-space report, response, replications and critiques; classify evidence and limitations | L0_INTAKE_COMPLETE — scoped follow-up retained |
+| LAB-0 | Design bounded positive-rule closure experiment with independent symbolic control | L0_PROTOCOL_DESIGN_COMPLETE — L1 freeze pending |
+| SUB-0 | Define candidate selection rubric before choosing any model | L0_RUBRIC_COMPLETE — no selection |
 | GEO-0 | Assess relevance of real, complex, quaternionic and octonionic Hopf fibrations and Spin(9) | FORWARD |
-| NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | INTAKE_INTEGRATED — L0 disposition pending |
+| NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | L0_INTAKE_COMPLETE — scoped follow-up retained |
 
-L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. F0 and F4 are complete as owner ratifications, not scientific GREEN verdicts. All other L0 records are integrated provisionally; work issues remain OPEN pending [final administrative disposition](L0_BOUNDARY_REVIEW.md); [external findings adjudicated](L0_EXTERNAL_REVIEW_DISPOSITION.md). Scientific verification and deferred obligations remain unresolved.
+L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. F0 and F4 are complete as owner ratifications, not scientific GREEN verdicts. L0 scoped administrative completion accepted by owner on 2026-12-08. Scientific verification and deferred obligations remain unresolved. See [L0 disposition](L0_EXTERNAL_REVIEW_DISPOSITION.md) and [L1 activation](L1_ACTIVATION.md).
 
 ## GitHub coordination links
 
-The canonical scientific status remains above; [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1) coordinates work. Issue state is not a qualification verdict.
+The table above records administrative dispositions and retained scientific burdens. [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1) is historical; [L1 tracker](https://github.com/etblink/relational-intelligence/issues/28) coordinates active work. Issue state is not a qualification verdict.
 
 | Obligation | Work issue |
 |---|---|
@@ -33,3 +33,12 @@ The canonical scientific status remains above; [L0 tracker](https://github.com/e
 | SUB-0 | [#10](https://github.com/etblink/relational-intelligence/issues/10) |
 | NET-0 | [#11](https://github.com/etblink/relational-intelligence/issues/11) |
 | GEO-0 | [#12](https://github.com/etblink/relational-intelligence/issues/12) |
+
+## Active L1 obligations
+
+| ID | Work issue | Status / dependency |
+|---|---|---|
+| L1-PROOF | [#29](https://github.com/etblink/relational-intelligence/issues/29) | OPEN — first priority; independent mathematical checks |
+| L1-SCHEMA | [#30](https://github.com/etblink/relational-intelligence/issues/30) | OPEN — depends on PROOF; typed schema, transport, exact fixtures |
+| L1-BUILD | [#31](https://github.com/etblink/relational-intelligence/issues/31) | OPEN — depends on SCHEMA; separate implementation preparation and structural audit |
+| L1-FREEZE | [#32](https://github.com/etblink/relational-intelligence/issues/32) | OPEN — depends on PROOF, SCHEMA, BUILD; independent evaluation and frozen L2 protocol |

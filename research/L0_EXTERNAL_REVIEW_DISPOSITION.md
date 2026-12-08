@@ -32,3 +32,7 @@ Proposed administrative completion: F0/F4 owner ratified; F1/F2/F3/F5 design dis
 L1 proposed scope for explicit owner approval: independently check the elementary finite proofs and hypotheses; define concrete typed fact/rule and transport schemas; implement separate reference A, baseline B and explicit fixed-incidence circuit C and structural audit preparation; freeze exact test/invalid-input manifest, binary64 operation/lowering contract, actual independent verification route, evaluator/adjudicator, resource controls and acceptance record. Determine whether selective Lean formalization materially improves assurance. Write implementation only under L1 authorization; no actual LAB-0 suite execution without separate L2 authorization. Keep L3 SCC, F2 admission/workflow, language grounding, geometry, model/weight access, paid compute, and deployment out of the first C0 execution. A closed L0 issue is not the closure of its scientific question.
 
 No new architecture, CI or experiment authorized. If additional independent checks cannot be arranged, mark the required L1 obligation BLOCKED. Gate #1 stays open until owner authorizes L1 and the transition is recorded.
+
+## Owner disposition — 2026-12-08
+
+The owner accepted L0's scoped administrative completion and authorized L1 within the proposed scope above. Earlier pending-authorization language is historical. See [L1 activation](L1_ACTIVATION.md) for effective authority and work coordination. No scientific GREEN or L2 execution authorized.

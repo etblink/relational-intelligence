@@ -2,7 +2,7 @@
 
 An independent, evidence-driven investigation into the structure, emergence, and responsible purpose of intelligence.
 
-**Status: L0 — foundational establishment (OPEN; design baseline reviewed; owner gate decision pending).** No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. No experimental results are claimed.
+**Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. No experimental results are claimed.
 
 ## Foundational inspiration
 
@@ -20,11 +20,11 @@ The related [mathematical research](https://github.com/etblink/math) may inform 
 
 We seek truth, not confirmation of a preferred theory. Preserve negative results, unresolved obligations, assumptions, baselines and independent evidence. Do not equate a failed method with a refuted proposition. Claims of understanding require behavioral and causal evidence, not fluent explanations alone.
 
-L0 is the sole active gate. The [boundary reconciliation](research/L0_BOUNDARY_REVIEW.md) records the pinned design baseline and remaining obligations; [external review and disposition](research/L0_EXTERNAL_REVIEW_DISPOSITION.md) is recorded; L1 authorization remains pending. Model downloads, weight interventions and experimental execution are outside this initialization.
+L1 is the sole active gate. The [transition record](research/L1_ACTIVATION.md) specifies its bounded authority, work packages and exit criteria. The [L0 reconciliation](research/L0_BOUNDARY_REVIEW.md) and [external review disposition](research/L0_EXTERNAL_REVIEW_DISPOSITION.md) preserve the reviewed foundation. LAB-0 suite execution remains reserved for separately authorized L2. No model downloads, weight interventions, paid compute or deployment authorized.
 
 ## Participate and track progress
 
-- [Current L0 gate](https://github.com/etblink/relational-intelligence/issues/1) and [open issues](https://github.com/etblink/relational-intelligence/issues)
+- [Current L1 gate](https://github.com/etblink/relational-intelligence/issues/28) and [open issues](https://github.com/etblink/relational-intelligence/issues)
 - [Research roadmap](research/ROADMAP.md), [obligations and issue mapping](research/OPEN_QUESTIONS.md), [knowledge index](knowledge_network/INDEX.md)
 - [Contribution and review process](CONTRIBUTING.md), [Project Lead instructions](AGENTS.md)
 

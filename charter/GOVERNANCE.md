@@ -1,6 +1,6 @@
 # F4 — Governance and qualification (revision 0.3)
 
-Status: OWNER_RATIFIED — 2026-12-08. L0 OPEN. [F4 #6](https://github.com/etblink/relational-intelligence/issues/6).
+Status: OWNER_RATIFIED — 2026-12-08. Ratification at L0; current gate authority is recorded in [roadmap](../research/ROADMAP.md). [F4 #6](https://github.com/etblink/relational-intelligence/issues/6).
 Read the [owner-ratified foundations](FOUNDATIONS.md), [roadmap](../research/ROADMAP.md), and [qualification template](../qualification/TEMPLATE.md).
 
 ## 1. Purpose and minimum authority
