@@ -22,3 +22,10 @@ We seek truth, not confirmation of a preferred theory. Preserve negative results
 
 L0 is the sole active gate; model downloads, weight interventions and experimental execution are outside this initialization.
 
+## Participate and track progress
+
+- [Current L0 gate](https://github.com/etblink/relational-intelligence/issues/1) and [open issues](https://github.com/etblink/relational-intelligence/issues)
+- [Research roadmap](research/ROADMAP.md), [obligations and issue mapping](research/OPEN_QUESTIONS.md), [knowledge index](knowledge_network/INDEX.md)
+- [Contribution and review process](CONTRIBUTING.md), [Project Lead instructions](AGENTS.md)
+
+GitHub Issues coordinate work; reviewed canonical documents preserve scientific evidence. Issue closure is not equivalent to GREEN qualification.
