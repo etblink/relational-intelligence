@@ -29,3 +29,5 @@ Operational links: [L0 tracker](https://github.com/etblink/relational-intelligen
 [LAB-0 protocol design](../research/LAB_0_PROTOCOL.md) — finite C0 candidate, closed-superset oracle, worklist and explicit ReLU compilation; tests F1/F3 only after authorization. Links F2/F5 controls as later targets, not implied capabilities.
 
 [SUB-0 substrate rubric](../research/SUB_0_RUBRIC.md) — target-specific eligibility, evidence-qualified comparative dimensions and nondominance; informs LAB-0 and later L3/L4, not an architecture selection.
+
+[NFC-LING transfer](LING_TRANSFER.md) — source-pinned context-response semantics, congruence and reference identification, with explicit recursion/minimality counterexamples and later candidate language-interface tests; related to F1/F2/F3/F5/SUB-0, not an L1/L2 prerequisite.
