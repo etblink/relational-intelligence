@@ -1,0 +1,15 @@
+# L1-BUILD — independent implementation request (revision 0.1)
+
+Purpose: separate authorship and independent fixture interpretation. Fresh external context, read only the pinned specifications below before producing source. Do not read the local lab0 implementations, previous code drafts, or generated outputs. Do not execute LAB-0, edit GitHub or claim qualification. A syntax-only check may be reported as such; do not run the inference suite.
+
+- Exact schema: https://github.com/etblink/relational-intelligence/blob/f2d97881b9be14772204cae876c092a46661b0bd/research/L1_SCHEMA.md
+- Manifest recipe: https://github.com/etblink/relational-intelligence/blob/f2d97881b9be14772204cae876c092a46661b0bd/research/L1_SCHEMA_MANIFEST.md
+- Named and invalid definitions: https://github.com/etblink/relational-intelligence/blob/f2d97881b9be14772204cae876c092a46661b0bd/research/L1_SCHEMA_FIXTURES.json
+- Mathematical proof disposition: https://github.com/etblink/relational-intelligence/blob/f2d97881b9be14772204cae876c092a46661b0bd/research/L1_PROOF_DISPOSITION.md
+- LAB-0 protocol design: https://github.com/etblink/relational-intelligence/blob/f2d97881b9be14772204cae876c092a46661b0bd/research/LAB_0_PROTOCOL.md
+
+Independently implement a standalone standard-library Python reference A that receives raw case bytes and returns the exact membership or validation-error object from the schema. Use intersection of all closed supersets by independent subset-mask or combination enumeration, not forward chaining, learned methods or the candidate. Implement the complete public case validation boundary separately (UTF-8, bytes/depth, duplicate JSON keys, exact object fields, type checks, graph/admission binding, signed pairs, set-valued references, seed checks, correct rejection stage). No imports from our project, no fixture-specific answers or access to expected labels. Include an independently derived argument for correctness and identify shared assumptions with the schema. Public entry function infer(raw_case: bytes) -> dict; unexpected implementation errors must propagate, not be treated as input rejections.
+
+Also provide a separate evaluator-only manifest interpretation note or source (not used by A): derive exact counts and row keys, independent generation strategy and validation of named/invalid cases, including transport references and graph/manifest association. Do not compute or run the laboratory results. If source access is limited, say so rather than inventing a spec. No dependencies, network calls, automatic execution on import or paid compute.
+
+Return exact source as a file, accompanying review/provenance note including model/version/date and source commits actually read, and license/provenance statement (no copied third-party source, identify any external source used). Describe any static-only checks and unresolved issues. Do not label it independent qualification; authorship separation is evidence for later evaluation, not proof of actual independence or correctness. We will review the returned source and record residual shared assumptions. Do not substitute a prose description for executable source.

@@ -41,3 +41,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [L1 proof dossier](../research/L1_PROOF_DOSSIER.md) — analytical finite closure, rank/witness, transport, worklist and circuit proofs, scoped epistemic/SCC lemmas; external mathematical review recorded; [disposition](../research/L1_PROOF_DISPOSITION.md), implementation checks pending.
 
 [L1 schema](../research/L1_SCHEMA.md) — typed C0 wire/admission/transport contract; [declarative manifest](../research/L1_SCHEMA_MANIFEST.md) and [fixture definitions](../research/L1_SCHEMA_FIXTURES.json); executable validation and independent interpretation pending.
+
+[L1-BUILD source checkpoint](../research/L1_BUILD.md) — separate computational paths, explicit DAG, validation/transport, manifest and audit sources; [independent implementation request](../research/L1_BUILD_INDEPENDENT_REQUEST.md). Not executed or qualified.
