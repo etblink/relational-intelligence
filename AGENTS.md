@@ -11,8 +11,8 @@ Read [foundations](charter/FOUNDATIONS.md), [governance](charter/GOVERNANCE.md),
 - Preserve a single canonical record for each claim; link related records with typed relationships and pinned source revisions. Keep README, roadmap and knowledge index synchronized at gate boundaries.
 - Do not claim tests ran unless they ran. No self-certification by a candidate model. Owner review and independent evidence precede promotion or release.
 
-Current gate: **L0 OPEN**. This initial documentation is not scientific qualification.
+Current gate: **L1 OPEN** — see [owner-authorized scope](research/L1_ACTIVATION.md). L0 closed administratively, not scientifically qualified. Prepare and independently check mathematical contracts, schema, separate implementations and frozen evaluation protocol. Do not run the actual LAB-0 suite before L2 authorization.
 
 ## GitHub coordination
 
-Start with the [active gate tracker](https://github.com/etblink/relational-intelligence/issues/1) and [issue queue](https://github.com/etblink/relational-intelligence/issues). Use the stable research ID in issue and PR titles. Before creating a new issue, check existing open and closed issues. Record dependencies and explicit deferrals; link reviewed commits and canonical records back to the issue. Follow [CONTRIBUTING.md](CONTRIBUTING.md). Do not close the gate or promote a qualification merely because a checklist is complete.
+Start with the [active gate tracker](https://github.com/etblink/relational-intelligence/issues/28) and [issue queue](https://github.com/etblink/relational-intelligence/issues). Use the stable research ID in issue and PR titles. Before creating a new issue, check existing open and closed issues. Record dependencies and explicit deferrals; link reviewed commits and canonical records back to the issue. Follow [CONTRIBUTING.md](CONTRIBUTING.md). Do not close the gate or promote a qualification merely because a checklist is complete.

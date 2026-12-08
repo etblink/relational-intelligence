@@ -1,6 +1,6 @@
 # Research contribution and review
 
-Start with the [roadmap](research/ROADMAP.md), [open obligations](research/OPEN_QUESTIONS.md), [governance](charter/GOVERNANCE.md) and [current gate](https://github.com/etblink/relational-intelligence/issues/1).
+Start with the [roadmap](research/ROADMAP.md), [open obligations](research/OPEN_QUESTIONS.md), [governance](charter/GOVERNANCE.md) and [current gate](https://github.com/etblink/relational-intelligence/issues/28).
 
 ## GitHub roles
 
@@ -29,4 +29,4 @@ No experimental model access, paid compute, weight edits or deployment without a
 
 ## Scaling deliberately
 
-The [L0 milestone](https://github.com/etblink/relational-intelligence/milestone/1) is active, with the L0 tracker as the operational gate checklist. Projects boards remain deferred until a demonstrated need; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
+The [L0 milestone](https://github.com/etblink/relational-intelligence/milestone/1) is historical; the [L1 tracker](https://github.com/etblink/relational-intelligence/issues/28) is the active operational checklist. An L1 native milestone may be set by the owner. Delete merged branch refs only after verifying the exact head is reachable from main and required evidence/links survive; prefer immutable commit or canonical document links over temporary branch URLs. Projects boards remain deferred until a demonstrated need; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
