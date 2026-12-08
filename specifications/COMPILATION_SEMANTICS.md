@@ -1,4 +1,4 @@
-# F3 — Architecture-independent compilation semantics (revision 0.3)
+# F3 — Architecture-independent compilation semantics (revision 0.4)
 
 Status: L0 specification proposal, 2026-12-08; not GREEN_QUALIFIED. Work: [F3 #5](https://github.com/etblink/relational-intelligence/issues/5).
 Source contracts: [F1](RELATIONAL_SEMANTICS.md), [F2](EPISTEMIC_SEMANTICS.md). No substrate selected.
@@ -36,7 +36,7 @@ Execute n synchronous rounds, not an in-place sequential update. If n=0, return 
 
 Let L=sum_e |U_e|. With binary fan-in, a round uses at most L AND gates and m OR gates for the per-target reductions including the previous bit. Constants and identity wires are separate. Thus n rounds use O(n(L+m+n)) elementary operations/wires including state wires; this is a sparse arithmetic circuit estimate, not a dense tensor parameter bound or an end-to-end cost estimate. It excludes metadata payload size, arbitrary identifier lookup, validation, compiler time, witness decoding and storage/retrieval costs. Index association metadata and its storage must be measured separately. A balanced tree construction has per-round depth O(1+log(1+max_e |U_e|)+log(1+max_v indegree_R(v))), with empty maxima set to zero. Constants may be shared. Actual architecture, fan-out, memory layout, scheduling, gate lowering and packing are backend obligations. An efficient symbolic worklist may avoid repeated full rounds and is a required comparison.
 
-For the stated Boolean expressions, all arithmetic intermediates are small integers between -1 and 2. With exact Boolean inputs, exact weights/biases in {-1,0,1}, arithmetic that evaluates these gate expressions exactly, and ReLU=max(0,z), the Boolean outputs follow. This does not automatically certify arbitrary floating-point kernels, activation approximations, quantization schemes, mixed precision, large fan-in sums or learned perturbations. Declare operation order and execution dtype, record backend versions, and separately test numeric semantics. Do not assume real-arithmetic equality transfers to a pretrained network. Approximate input decoding requires validation and a declared error/rejection policy; no robustness radius is claimed.
+For the stated binary Boolean expressions, all arithmetic intermediates are small integers between -1 and 2. Binary fan-in and the declared reduction/lowering are mandatory for this exact numeric contract; a flattened k-ary expression may compute the same Boolean output but falls outside this intermediate-range argument. For example, a three-input AND on three zeros has pre-activation -2 if flattened. With exact Boolean inputs, exact weights/biases in {-1,0,1}, arithmetic that evaluates these gate expressions exactly, and ReLU=max(0,z), the Boolean outputs follow. This does not automatically certify arbitrary floating-point kernels, activation approximations, quantization schemes, mixed precision, large fan-in sums or learned perturbations. Declare operation order and execution dtype, record backend versions, and separately test numeric semantics. Do not assume real-arithmetic equality transfers to a pretrained network. Approximate input decoding requires validation and a declared error/rejection policy; no robustness radius is claimed.
 
 ## 4. Output levels and retention
 
@@ -87,3 +87,5 @@ Open: concrete IR serialization, backend choice, dynamic rule interfaces, proof 
 ## Review history
 
 Revision 0.3 addresses [F3-RV1](https://github.com/etblink/relational-intelligence/pull/18#pullrequestreview-6248611320): fixed-program/full-input collision scope, cost and round-zero accounting, retention across covered snapshots and separate workflow/deliberation targets. Seven adversarial reference cases added. No execution or independent qualification claimed.
+
+Revision 0.4 records the [XR-01/XR-05](../research/L0_EXTERNAL_REVIEW_DISPOSITION.md) scope: a final-output match does not certify the actual compiled schedule, and the binary-gate numeric argument does not license unrestricted lowering. The structural audit and numeric contract are to be frozen at L1.

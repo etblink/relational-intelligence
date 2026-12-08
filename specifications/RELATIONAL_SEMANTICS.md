@@ -1,4 +1,4 @@
-# F1 — Finite typed relational semantics (revision 0.3)
+# F1 — Finite typed relational semantics (revision 0.4)
 
 Status: L0 specification proposal, 2026-12-08; not GREEN_QUALIFIED. Work: [F1 #3](https://github.com/etblink/relational-intelligence/issues/3).
 This is an architecture-independent bounded mathematical contract. It does not claim a universal model of intelligence or a new theorem in BFSS. [Foundations](../charter/FOUNDATIONS.md); [source inheritance](../knowledge_network/INHERITANCE.md).
@@ -13,7 +13,7 @@ The initial fragment uses finite, unordered, set-valued premises, one target per
 
 ## 2. Admissible relabeling
 
-An admissible isomorphism from (G,R,S0) to (G',R',S0') is a pair of bijections phi_V,phi_E preserving incidence, vertex/edge types, context, relevant semantic attributes and provenance under a specified transport. In particular phi_V(V_f(c))=V'_f(c), phi_E(R)=R', phi_V(S0)=S0', phi_V(U_e)=U'_{phi_E(e)} and phi_V(v_e)=v'_{phi_E(e)}. Provenance references to vertices and edges must be transported consistently; immutable external artifact identities remain unchanged. Require the admissible transports to compose and have inverses on this domain. Pure presentation identifiers may change; source identities and meanings may not.
+An admissible isomorphism from (G,R,S0) to (G',R',S0') is a pair of bijections phi_V,phi_E preserving incidence, vertex/edge types, context, the predeclared semantic-attribute signature and provenance under a specified transport. Before a qualification, freeze the attribute fields, their types and transformations (including those invariant under relabeling), the identifier associations and admissible map domain; do not reclassify fields after failures. Closure equivariance itself uses only the explicit carrier, incidence, admission and seed preservation premises. In particular phi_V(V_f(c))=V'_f(c), phi_E(R)=R', phi_V(S0)=S0', phi_V(U_e)=U'_{phi_E(e)} and phi_V(v_e)=v'_{phi_E(e)}. Provenance references to vertices and edges must be transported consistently; immutable external artifact identities remain unchanged. Require the admissible transports to compose and have inverses on this domain. Pure presentation identifiers may change; source identities and meanings may not.
 
 For graph-indexed inputs and outputs, write equivariance with these specified transports rather than assuming all graphs inhabit one fixed vector space. A scalar output with no transported identifiers may be invariant. Non-isomorphic graphs need not be distinguishable by a particular evaluator; see Section 5.
 
@@ -88,3 +88,5 @@ L0 disposition proposed: freeze this bounded fragment as a candidate for L1 revi
 ## Review history
 
 Revision 0.3 addresses [F1-RV1](https://github.com/etblink/relational-intelligence/pull/16#pullrequestreview-6248273429): explicit fact carrier and domain, defined ranks before comparison, and separation of the derived witness projection from complete input provenance. Six additional reference cases preserve the negative and boundary findings. This is a correction of the proposed specification, not a new qualified theorem or experimental result.
+
+Revision 0.4 clarifies the predeclared attribute/transport contract in response to [XR-04](../research/L0_EXTERNAL_REVIEW_DISPOSITION.md). Concrete schema/transport signature remains an L1 obligation, not a newly checked property.
