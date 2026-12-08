@@ -37,3 +37,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [L0 external review disposition](../research/L0_EXTERNAL_REVIEW_DISPOSITION.md) — linked Grok artifact, XR findings and L1 acceptance obligations; external review is not qualification.
 
 [L1 activation](../research/L1_ACTIVATION.md) — owner authorization and scope, links PROOF/SCHEMA/BUILD/FREEZE obligations to L0 design and XR evidence.
+
+[L1 proof dossier](../research/L1_PROOF_DOSSIER.md) — analytical finite closure, rank/witness, transport, worklist and circuit proofs, scoped epistemic/SCC lemmas; independent exact-revision check pending.
