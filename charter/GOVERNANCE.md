@@ -1,6 +1,6 @@
 # F4 — Governance and qualification (revision 0.3)
 
-Status: PROPOSED; owner ratification pending. L0 OPEN. [F4 #6](https://github.com/etblink/relational-intelligence/issues/6).
+Status: OWNER_RATIFIED — 2026-12-08. L0 OPEN. [F4 #6](https://github.com/etblink/relational-intelligence/issues/6).
 Read the [owner-ratified foundations](FOUNDATIONS.md), [roadmap](../research/ROADMAP.md), and [qualification template](../qualification/TEMPLATE.md).
 
 ## 1. Purpose and minimum authority
@@ -60,8 +60,8 @@ Experiments involving harmful alternatives use synthetic bounded environments, r
 
 Use existing GitHub [L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), milestone and obligation issues. Main is canonical; PRs retain review and revision trail. Issue closure requires a reviewed, linked disposition, not necessarily a qualified result. At a gate boundary reconcile roadmap, obligations and evidence; record open items with explicit disposition or justified deferral. A gate exit requires its declared exit criteria and owner authorization for the next scope, not merely a complete checklist.
 
-This governance proposal consolidates the practices already used in F1-RV1/RV2, F2-RV1/RV2 and F3-RV1/RV2; it does not introduce new GitHub rulesets, CI or additional approval layers. Review its retention and authority boundaries before owner ratification. Later findings may revise this governance prospectively with the relevant authorization and preserved historical meaning.
+This ratified governance consolidates the practices already used in F1-RV1/RV2, F2-RV1/RV2 and F3-RV1/RV2; it does not introduce new GitHub rulesets, CI or additional approval layers. The owner ratified revision 0.3 on 2026-12-08 without requesting substantive changes; see the [decision log](../research/DECISIONS.md). Later findings may revise this governance prospectively with the relevant authorization and preserved historical meaning.
 
 ## Review history
 
-Revision 0.3 addresses [F4-RV1](https://github.com/etblink/relational-intelligence/pull/19#pullrequestreview-6248800505): independence with shared frozen inputs, scoped adjudication and no retroactive waivers, and delegated retention/accidental loss/mandatory deletion boundaries. Owner ratification remains pending. No scientific qualification or new execution authority follows from this revision.
+Revision 0.3 addresses [F4-RV1](https://github.com/etblink/relational-intelligence/pull/19#pullrequestreview-6248800505): independence with shared frozen inputs, scoped adjudication and no retroactive waivers, and delegated retention/accidental loss/mandatory deletion boundaries. Owner ratification subsequently received on 2026-12-08. No scientific qualification or new execution authority follows from this revision.
