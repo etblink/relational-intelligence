@@ -2,7 +2,7 @@
 
 | ID | Question | Status |
 |---|---|---|
-| F0 | Ratify charter and distinguish inspiration from testable claims | OPEN |
+| F0 | Ratify charter and distinguish inspiration from testable claims | OWNER_RATIFIED — 2026-12-08 ([PR #14](https://github.com/etblink/relational-intelligence/pull/14)) |
 | F1 | Specify typed incidence, attributes, equivalence, closure and witness semantics | OPEN |
 | F2 | Define evidence admissibility, context, conflict and negative knowledge | OPEN |
 | F3 | Define compiler correctness, numeric semantics, baseline interfaces | OPEN |
@@ -14,7 +14,7 @@
 | GEO-0 | Assess relevance of real, complex, quaternionic and octonionic Hopf fibrations and Spin(9) | FORWARD |
 | NET-0 | Define version-pinned cross-project links, evidence scope and transfer obligations | OPEN |
 
-L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. No closed or GREEN obligations at initialization.
+L0 review should resolve what is needed for launch, not require solving later research problems. Record explicit deferrals and acceptance criteria. F0 is complete as a charter ratification, not a scientific GREEN verdict. Other obligations remain open or deferred as shown.
 
 ## GitHub coordination links
 
