@@ -87,10 +87,24 @@ def parse(raw, stage="parse"):
     def constant(_):
         raise Rejected(stage, "nonstandard number")
     try:
-        return json.loads(text, object_pairs_hook=pairs, parse_int=NumberToken,
-                          parse_float=NumberToken, parse_constant=constant)
+        obj = json.loads(text, object_pairs_hook=pairs, parse_int=NumberToken,
+                         parse_float=NumberToken, parse_constant=constant)
     except json.JSONDecodeError as exc:
         raise Rejected(stage, "malformed JSON") from exc
+    # JSON escape syntax can encode lone surrogates that strict UTF-8 alone
+    # cannot catch. Reject them at the wire stage, including object keys.
+    stack = [obj]
+    while stack:
+        value = stack.pop()
+        if type(value) is str:
+            need(not any(0xD800 <= ord(ch) <= 0xDFFF for ch in value),
+                 stage, "unpaired surrogate escape")
+        elif type(value) is dict:
+            stack.extend(value.keys())
+            stack.extend(value.values())
+        elif type(value) is list:
+            stack.extend(value)
+    return obj
 
 def keys(obj, required, stage):
     need(type(obj) is dict and set(obj) == set(required), stage, "object keys")
