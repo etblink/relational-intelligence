@@ -45,3 +45,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [L1-BUILD source checkpoint](../research/L1_BUILD.md) — separate computational paths, explicit DAG, validation/transport, manifest and audit sources; [independent implementation request](../research/L1_BUILD_INDEPENDENT_REQUEST.md). Not executed or qualified.
 
 [L1 independent source intake](../research/L1_BUILD_INDEPENDENT_INTAKE.md) — exact file identities, IA-01–05 review, separate-author source rights/correction hold; [evaluator orchestration](../research/L1_BUILD_HARNESS.md). Not executed or qualified.
+
+[External source recovery](../research/L1_BUILD_EXTERNAL_RECOVERY.md) — exact original artifacts, supplied license, unavailable revision hashes and local derivative repair pins. Separate review still required.
