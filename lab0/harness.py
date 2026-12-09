@@ -25,13 +25,26 @@ class Independent:
     validate_vector: object
     validate_transport: object
 
+def _detail(value):
+    """Bounded diagnostic rendering of returned unexpected observations."""
+    try:
+        text = json.dumps(value, ensure_ascii=True, sort_keys=True, default=repr)
+    except Exception:
+        text = repr(value)
+    return text[:2048]
+
+def _bytes(value, message):
+    if type(value) is not bytes:
+        raise EvaluationFailure(message + ": " + _detail(value))
+
 def _ok(response):
-    require(type(response) is dict and response == {"status": "ok"},
-            "invalid success response")
+    if not (type(response) is dict and response == {"status": "ok"}):
+        raise EvaluationFailure("invalid success response: " + _detail(response))
 
 def _members(response, facts):
-    require(type(response) is dict and set(response) == {"status", "membership"}
-            and response["status"] == "ok", "invalid membership response")
+    if not (type(response) is dict and set(response) == {"status", "membership"}
+            and response["status"] == "ok"):
+        raise EvaluationFailure("invalid membership response: " + _detail(response))
     out = response["membership"]
     require(type(out) is list and all(type(v) is str for v in out),
             "invalid membership shape")
@@ -40,10 +53,10 @@ def _members(response, facts):
     return out
 
 def _reject(response, stage):
-    require(type(response) is dict and set(response) == {"status", "stage", "reason"}
+    if not (type(response) is dict and set(response) == {"status", "stage", "reason"}
             and response["status"] == "error" and response["stage"] == stage
-            and type(response["reason"]) is str and bool(response["reason"]),
-            "wrong rejection class or malformed response")
+            and type(response["reason"]) is str and bool(response["reason"])):
+        raise EvaluationFailure("wrong rejection class or malformed response: " + _detail(response))
 
 def check_materialized(stream, other_rows, other_canonical_row, expected_rows, expected_compiles, expected_digest):
     """L1 manifest-only preflight: compare every byte to separately authored rows.
@@ -91,7 +104,7 @@ def timed(fn, *args):
 
 def _compile(raw_compile):
     artifact = circuit.compile_request(raw_compile)
-    require(type(artifact) is bytes, "compile rejected valid graph")
+    _bytes(artifact, "compile rejected valid graph")
     return artifact, audit.inspect(raw_compile, artifact)
 
 def _compile_raw(case):
@@ -130,7 +143,7 @@ def evaluate_valid(rows, independent, record):
             record({"kind": "start_compile", "key": active_key,
                     "input_sha256": sha(raw_compile)})
             artifact, compilation_ns = timed(circuit.compile_request, raw_compile)
-            require(type(artifact) is bytes, "compile rejected valid graph")
+            _bytes(artifact, "compile rejected valid graph")
             record({"kind": "compile_artifact", "key": active_key,
                     "input_sha256": sha(raw_compile), "program": artifact.decode("ascii")})
             structural, audit_ns = timed(audit.inspect, raw_compile, artifact)
@@ -152,7 +165,7 @@ def evaluate_valid(rows, independent, record):
         vector_raw, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
         record({"kind": "encoded_seed", "key": key,
                 "vector": vector_raw.decode("ascii") if type(vector_raw) is bytes else vector_raw})
-        require(type(vector_raw) is bytes, "seed rejected valid input")
+        _bytes(vector_raw, "seed rejected valid input")
         seed_set = set(case["seed_ids"])
         expected_vector = canonical([int(v in seed_set) for v in expected_facts])
         require(vector_raw == expected_vector, "seed encoding association")
@@ -318,7 +331,7 @@ def evaluate_structural_controls(fixtures, independent, record):
         graph, _ = read_case(raw_case)
         normal, report = compiled[name]
         vector = circuit.encode_request(graph, canonical(case["seed_ids"]))
-        require(type(vector) is bytes, "control seed rejected")
+        _bytes(vector, "control seed rejected")
         expected = _members(independent.infer(raw_case), graph.facts)
         accepted, receipt = circuit.evaluate(graph, normal, vector)
         _ok(audit.check_trace(normal, vector, receipt, report))
@@ -409,12 +422,12 @@ def measure_named(fixtures, independent, record, expected_programs):
             record({"kind": "start_measurement", "key": key, "case_sha256": sha(raw)})
             (graph, _), validation_ns = timed(read_case, raw)
             artifact, compile_ns = timed(circuit.compile_request, comp)
-            require(type(artifact) is bytes, "measurement compile rejection")
+            _bytes(artifact, "measurement compile rejection")
             report, audit_ns = timed(audit.inspect, comp, artifact)
             require(sha(artifact) == expected_programs[group],
                     "repeated compilation differs from audited valid program")
             vector, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
-            require(type(vector) is bytes, "measurement encode rejection")
+            _bytes(vector, "measurement encode rejection")
             expected_vector = canonical([int(v in set(case["seed_ids"])) for v in graph.facts])
             require(vector == expected_vector, "measurement seed association")
             receipt, execute_ns = timed(circuit.execute, artifact, vector)
@@ -468,11 +481,11 @@ def measure_memory_named(fixtures, independent, record, expected_programs):
         record({"kind": "start_memory", "key": key, "case_sha256": sha(raw)})
         (graph, _), validation_peak = _allocated(read_case, raw)
         artifact, compile_peak = _allocated(circuit.compile_request, comp)
-        require(type(artifact) is bytes, "memory compile rejection")
+        _bytes(artifact, "memory compile rejection")
         report, audit_peak = _allocated(audit.inspect, comp, artifact)
         require(sha(artifact) == expected_programs[group], "memory compile identity")
         vector, encode_peak = _allocated(circuit.encode_request, graph, canonical(case["seed_ids"]))
-        require(type(vector) is bytes, "memory encode rejection")
+        _bytes(vector, "memory encode rejection")
         require(vector == canonical([int(v in set(case["seed_ids"])) for v in graph.facts]),
                 "memory seed association")
         (response, receipt), evaluate_peak = _allocated(circuit.evaluate, graph, artifact, vector)
