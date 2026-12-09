@@ -51,3 +51,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [Claude L1-BUILD review disposition](../research/L1_BUILD_CLAUDE_DISPOSITION.md) — separate-context reference evidence, gate defects B1/B2, restored distinct serializer and mandatory raw-byte/validation-only entry; exact repair review and runner pending.
 
 [Durable runner source checkpoint](../research/L1_BUILD_RUNNER.md) — supervisor/worker, pinned manifests, hash-linked receipt schedule, resource and failure controls, and exact-source review handoff. Not executed or qualified.
+
+[Final runner review disposition](../research/L1_BUILD_RUNNER_REVIEW_DISPOSITION.md) — B1/B2 and schedule corroboration, four blocking findings and source repairs, receipt/attempt custody, remaining freeze obligations.

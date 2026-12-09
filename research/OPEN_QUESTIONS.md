@@ -40,5 +40,5 @@ The table above records administrative dispositions and retained scientific burd
 |---|---|---|
 | L1-PROOF | [#29](https://github.com/etblink/relational-intelligence/issues/29) | MATHEMATICAL_REVIEW_COMPLETE — scoped disposition; implementation checks remain |
 | L1-SCHEMA | [#30](https://github.com/etblink/relational-intelligence/issues/30) | SCHEMA_REVIEW_COMPLETE — declarative contract and manifest; executable checks remain |
-| L1-BUILD | [#31](https://github.com/etblink/relational-intelligence/issues/31) | IN_PROGRESS — durable runner source prepared; independent exact-source review and freeze preflight pending |
+| L1-BUILD | [#31](https://github.com/etblink/relational-intelligence/issues/31) | IN_PROGRESS — runner review preserved; blocker repairs prepared, exact-diff reassessment pending |
 | L1-FREEZE | [#32](https://github.com/etblink/relational-intelligence/issues/32) | OPEN — depends on PROOF, SCHEMA, BUILD; independent evaluation and frozen L2 protocol |
