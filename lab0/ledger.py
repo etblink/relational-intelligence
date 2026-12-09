@@ -122,16 +122,25 @@ def planned_events(valid_rows, invalid_rows, supplement_rows):
     group = None
     for row in valid_rows:
         key = row["key"]
-        yield "start_valid", key
+        case_sha = digest(canonical(row["case"]))
+        facts = sorted(v["id"] for v in row["case"]["graph"]["vertices"]
+                       if v["kind"] in ("fact", "signed"))
+        seeds = set(row["case"]["seed_ids"])
+        vector = canonical([int(v in seeds) for v in facts])
+        vector_sha = digest(vector)
+        yield "start_valid", key, {"case_sha256": case_sha}
         if row["compile_key"] != group:
             group = row["compile_key"]
+            compile_sha = digest(canonical({k: row["case"][k] for k in ("graph", "admission")}))
             for kind in ("start_compile", "compile_artifact", "compile"):
-                yield kind, group
-        for kind in ("reference_outputs", "encoded_seed", "circuit_observed"):
-            yield kind, key
+                yield kind, group, {"input_sha256": compile_sha}
+        yield "reference_outputs", key
+        yield "encoded_seed", key, {"vector": vector.decode("ascii")}
+        yield "circuit_observed", key, {"vector_sha256": vector_sha}
         if row["origin_key"] is not None:
             yield "transport_observed", key
-        yield "valid", key
+        yield "valid", key, {"case_sha256": case_sha, "compile_key": group,
+                            "vector_sha256": vector_sha}
     for rows in (invalid_rows, supplement_rows):
         for row in rows:
             key = row["key"]
@@ -173,10 +182,42 @@ def reconcile(path, schedule):
     counts = {}
     count = 0
     final = ZERO
+    program = None
+    pending_program = None
+    observed = None
+    refs = None
     for item, expected in zip_longest(events(path), schedule, fillvalue=absent):
         require(item is not absent and expected is not absent, "ledger incomplete or extra events")
         event = item["event"]
-        require((event["kind"], event["key"]) == expected, "ledger event schedule mismatch")
+        require((event["kind"], event["key"]) == tuple(expected[:2]), "ledger event schedule mismatch")
+        for field, value in (expected[2] if len(expected) == 3 else {}).items():
+            require(field in event and canonical(event[field]) == canonical(value),
+                    "ledger payload not bound to manifest: " + field)
+        kind = event["kind"]
+        if kind == "compile_artifact":
+            pending_program = digest(event["program"].encode("ascii"))
+        elif kind == "compile":
+            program = digest(event["program"].encode("ascii"))
+            require(program == pending_program == event["audit"]["program_sha256"],
+                    "compiled artifact/audit identity drift")
+        elif kind == "reference_outputs":
+            refs = event
+        elif kind == "circuit_observed":
+            require(event.get("program_sha256") == program, "observed program identity drift")
+            observed = event
+        elif kind == "valid":
+            require(event.get("program_sha256") == program, "valid program identity drift")
+            for field in ("primitive_values", "output_values", "vector_sha256"):
+                require(canonical(event[field]) == canonical(observed[field]),
+                        "observed/completed payload drift: " + field)
+            answers = event["answers"]
+            membership = event["membership"]
+            require(set(answers) == {"external_A", "local_A", "B", "C"}, "answer inventory")
+            for label in ("external_A", "local_A", "B"):
+                require(refs[label] == {"status": "ok", "membership": membership}
+                        and answers[label] == membership, "reference answer drift")
+            require(observed["response"] == {"status": "ok", "membership": membership}
+                    and answers["C"] == membership, "candidate answer drift")
         counts[event["kind"]] = counts.get(event["kind"], 0) + 1
         count += 1
         final = item["event_sha256"]

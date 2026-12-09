@@ -57,3 +57,7 @@ Close/reopen receipt reconciliation derives schedule independently of event emis
 ## 5. Review and handoff
 
 Same-context source inspection reconciled event kinds, actual C08 group identity, external gate and encoder binding, counts, and source-level resource/authorization/custody paths. The C08 group naming mismatch was corrected before integration. This is not Python syntax/executable verification or independent acceptance. Remaining L1-BUILD task: exact-source independent review of post-Claude B1/B2 gate/serializer, harness, runner and ledger, including entry-path reachability, pin/auth/source custody, event order/failure evidence, resource and timing limits and possible counterexamples; repair and re-review. L1-FREEZE: non-inference syntax and environment/cap checks, manifest-only preparation and independent byte reconciliation, actual exact environment/source/protocol/manifest pins, ledger/replay checks, resource feasibility and adjudicator/owner authorization. No actual LAB-0 evaluation before separate L2. No model access, CI or scientific GREEN. #31 OPEN; #32 OPEN pending dependencies.
+
+## Independent final-runner review follow-up
+
+[Disposition](L1_BUILD_RUNNER_REVIEW_DISPOSITION.md) supersedes this checkpoint's launch flags, runtime pin, receipt payload, retry and supervisor reconciliation details. B1/B2 and counts were independently supported; BL-1–4 source repairs and M-1/2/4/8 hardening are prepared, not executed or independently re-reviewed. M-3/5/6/7 remain freeze obligations. No laboratory execution.
