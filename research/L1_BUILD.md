@@ -52,3 +52,7 @@ Remaining #31 work: integrate independent source path, reconcile exact interface
 ## Independent source intake and orchestration preparation
 
 See [intake disposition](L1_BUILD_INDEPENDENT_INTAKE.md) and [harness checkpoint](L1_BUILD_HARNESS.md). The supplied independent sources remain off-repository pending rights and correction; no source import or fallback. Schema revision 0.3 clarifies wire scalar/escape behavior without changing original scheduled rows. Evaluator-only orchestration is prepared, not executed. Freeze still requires verified manifest stream binding, independent source identity, failure receipts, resource isolation, measurement and explicit L2 authorization.
+
+## External source recovery follow-up
+
+The original external files and supplied Apache-2.0 grant are archived. Missing author-revised bytes are documented, not reconstructed as original evidence. Local derivative repairs are prepared with distinct identities, pending independent review. See [recovery disposition](L1_BUILD_EXTERNAL_RECOVERY.md). Earlier statements about the rights hold are historical.

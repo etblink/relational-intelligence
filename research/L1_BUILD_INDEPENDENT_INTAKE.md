@@ -40,3 +40,7 @@ Prepare evaluator-only orchestration against an injected, separately pinned inde
 
 
 Revision 0.2 intake addendum: [harness preparation](L1_BUILD_HARNESS.md) includes R01–R06 regression definitions separate from the 42 original invalid rows, and the exact local wire clarification. No original external source bytes uploaded; external correction and rights disposition remain open.
+
+## Recovery follow-up — 2026-12-08
+
+The owner supplied a superseding Apache-2.0 grant for the original and revised files. The original sources are now archived byte-for-byte. The reported revised files are unavailable; local recovery derivatives carry distinct hashes and modification notices. The earlier rights hold and missing-source repair request above are historical; review of actual local repairs remains outstanding. See [recovery disposition](L1_BUILD_EXTERNAL_RECOVERY.md) and [license/follow-up](reviews/L1_BUILD_GROK_ORIGINAL/LICENSE_AND_FOLLOWUP.md).

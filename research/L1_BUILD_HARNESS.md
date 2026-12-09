@@ -18,3 +18,7 @@ Correct and license-clear the independent sources, retain original/revised pins 
 At this checkpoint only original external files passed local AST parsing; new local harness/wire source is statically authored and requires syntax/executable checks within the authorized scope. No lab or manifest generation has been run. External author source review is not a substitute for F4 independent evaluation. The exact later execution schedule, permissions and resources are frozen only after these obligations are resolved.
 
 Revision 0.2 adds explicit fact/seed/output association checks, compile-label count enforcement at materialized preflight, strict numerical output type, attempt events and invalid auxiliary program receipts. Attempt events are not completion records. Durable sink implementation and independent event completeness reconciliation remain mandatory at freeze; no runtime check claimed.
+
+## Source recovery follow-up
+
+See [external recovery](L1_BUILD_EXTERNAL_RECOVERY.md). Original externally authored source is preserved under the supplied grant. Local repair derivatives exist but are not independently accepted. Do not inject them as qualified reference implementations before exact-source review and frozen evaluator/runner disposition.
