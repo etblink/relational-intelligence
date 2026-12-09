@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "binary64": true,
+    "default_alarm_exit": true,
+    "disk_screen_4_gib": true,
+    "exclusive_create_sync_reopen": true,
+    "hard_limits_set_readback": true,
+    "linux_cpython_isolated": true,
+    "namespace_isolation": false
+  },
+  "details": {
+    "alarm": {
+      "elapsed_seconds": 0.107836,
+      "exit": -14,
+      "stderr": "",
+      "stdout": "",
+      "timeout": false
+    },
+    "available_bytes": 48731500544,
+    "limits": {
+      "elapsed_seconds": 0.021184,
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[[536870912, 536870912], [1800, 1800], [536870912, 536870912], [0, 0]]\n",
+      "timeout": false
+    },
+    "namespace": {
+      "elapsed_seconds": 0.037824,
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nAssertionError\n",
+      "stdout": "",
+      "timeout": false
+    }
+  },
+  "environment": {
+    "float": {
+      "double_format": "IEEE, little-endian",
+      "mant_dig": 53,
+      "max_exp": 1024,
+      "min_exp": -1021,
+      "one_be_hex": "3ff0000000000000",
+      "radix": 2,
+      "rounds": 1
+    },
+    "machine": "x86_64",
+    "python": "CPython 3.10.22",
+    "python_executable_sha256": "415b48c5f62e9184695faa59e061e04c15901324f83d82b0da3c8ef51c3fa3d0",
+    "release": "6.12.8+",
+    "system": "Linux",
+    "unshare_sha256": "9fb85770a4a0b5cb2bff8e64c2934dd1b0674eaaae18fd550dea2520c69a45d9"
+  },
+  "not_checked": [
+    "target host selection and immutability",
+    "full supervisor watchdog and cleanup",
+    "aggregate disk cap",
+    "actual runtime inventory",
+    "manifest materialization",
+    "LAB-0 execution"
+  ],
+  "operator_uid": 0,
+  "schema": "ri-freeze-host-probe-v1",
+  "scope": "non-inference only",
+  "status": "BLOCKED"
+}
