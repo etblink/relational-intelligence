@@ -22,3 +22,7 @@ Synthetic evidence tests (no real network mutation): valid lo-only, verified ine
 ## Immediate next decision
 
 Request independent critique of this proposal and a concrete least-privilege launcher design compatible with Python 3.10+ without ip/capsh. No command to change privileges or security settings is authorized by this document. Ask whether the external host can retain a controlled evidence directory and support the full watchdog/time budget, without claiming that a chatbot tool session can act as target host. Retain original failed receipts. If verified privilege separation and complete isolation evidence are impractical, select another trusted Linux environment rather than silently waive checks. Do not install WSL or request elevated access simply to pass. FZ-PRECHECK remains BLOCKED; no authority consumed or LAB-0 execution.
+
+## External design critique — disposition pending owner decision
+
+See [exact external review](../reviews/CLAUDE_NETWORK_ISOLATION_2026_12_09.md) and [revision 0.2 review disposition](network-isolation-review-disposition.md). Separates provenance, topology, bounded trusted-code isolation and hostile-code containment; proposes scoped T2 for C0, not operative. No executable change. Historical BLOCKED receipts retained.
