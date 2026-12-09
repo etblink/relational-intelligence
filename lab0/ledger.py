@@ -163,6 +163,9 @@ def planned_events(valid_rows, invalid_rows, supplement_rows):
             key = f"M/{name}/{rep}"
             for kind in ("start_measurement", "measurement_observed", "measurement"):
                 yield kind, key
+    for name in ("C03b", "C07a", "C08a"):
+        for kind in ("start_memory", "memory_observed", "memory_measurement"):
+            yield kind, "P/"+name
     yield "complete", "run"
 
 def reconcile(path, schedule):

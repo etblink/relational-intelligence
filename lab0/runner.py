@@ -311,6 +311,8 @@ def worker(args, pin, caps):
                 "wrong_transport": harness.evaluate_wrong_transport(fixtures, independent, log.record)}
             results["measurement"] = harness.measure_named(fixtures, independent, log.record,
                                       results["valid"]["measurement_program_sha256"])
+            results["memory"] = harness.measure_memory_named(fixtures, independent, log.record,
+                                      results["valid"]["measurement_program_sha256"])
             check_sources(pin["sources"])
             log.record({"kind": "complete", "key": "run", "results": results})
         except BaseException as exc:

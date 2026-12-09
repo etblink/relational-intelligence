@@ -443,3 +443,56 @@ def measure_named(fixtures, independent, record, expected_programs):
                         "decode": decode_ns, "external_A_end_to_end": a_ns,
                         "local_A_end_to_end": local_a_ns, "B_end_to_end": b_ns}})
     return {"measurements": 9, "auxiliary_compilations": 9}
+
+
+def _allocated(fn, *args):
+    """Separate traced Python-allocation pass, not process RSS or timed latency."""
+    import tracemalloc
+    require(not tracemalloc.is_tracing(), "unexpected preexisting allocation tracer")
+    tracemalloc.start()
+    try:
+        result = fn(*args)
+        _, peak = tracemalloc.get_traced_memory()
+        return result, peak
+    finally:
+        tracemalloc.stop()
+
+def measure_memory_named(fixtures, independent, record, expected_programs):
+    """One untimed allocation pass on each of the three fixed measurement cases."""
+    for name in ("C03b", "C07a", "C08a"):
+        fixture = next(r for r in fixtures["valid"] if r["id"] == name)
+        case = fixture["case"]
+        group = "N/"+fixture["compile_group"]
+        key = "P/"+name
+        raw, comp = canonical(case), _compile_raw(case)
+        record({"kind": "start_memory", "key": key, "case_sha256": sha(raw)})
+        (graph, _), validation_peak = _allocated(read_case, raw)
+        artifact, compile_peak = _allocated(circuit.compile_request, comp)
+        require(type(artifact) is bytes, "memory compile rejection")
+        report, audit_peak = _allocated(audit.inspect, comp, artifact)
+        require(sha(artifact) == expected_programs[group], "memory compile identity")
+        vector, encode_peak = _allocated(circuit.encode_request, graph, canonical(case["seed_ids"]))
+        require(type(vector) is bytes, "memory encode rejection")
+        require(vector == canonical([int(v in set(case["seed_ids"])) for v in graph.facts]),
+                "memory seed association")
+        (response, receipt), evaluate_peak = _allocated(circuit.evaluate, graph, artifact, vector)
+        a, a_peak = _allocated(independent.infer, raw)
+        b, b_peak = _allocated(worklist.infer, raw)
+        local_a, local_a_peak = _allocated(reference.infer, raw)
+        record({"kind": "memory_observed", "key": key,
+                "program": artifact.decode("ascii"), "program_sha256": receipt.program_sha256,
+                "vector_sha256": receipt.vector_sha256,
+                "primitive_values": list(receipt.values), "output_values": list(receipt.outputs),
+                "responses": {"external_A": a, "local_A": local_a, "B": b, "C": response}})
+        _ok(audit.check_trace(artifact, vector, receipt, report))
+        answer = _members(response, graph.facts)
+        require(answer == _members(a, graph.facts) == _members(b, graph.facts)
+                == _members(local_a, graph.facts), "memory pass membership")
+        record({"kind": "memory_measurement", "key": key, "compile_key": group,
+                "case_sha256": sha(raw), "program_sha256": sha(artifact),
+                "membership": answer, "metric": "peak_traced_python_bytes_per_call",
+                "peak_bytes": {"validation": validation_peak, "compile_with_validation": compile_peak,
+                    "audit": audit_peak, "encode": encode_peak, "C_evaluate_with_decode": evaluate_peak,
+                    "external_A_end_to_end": a_peak, "local_A_end_to_end": local_a_peak,
+                    "B_end_to_end": b_peak}})
+    return {"memory_measurements": 3, "auxiliary_compilations": 3}
