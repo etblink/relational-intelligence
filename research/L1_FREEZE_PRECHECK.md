@@ -46,3 +46,7 @@ Owner proposed screening the local machine. Use the exact revised precheck.py wi
 ## Namespace diagnostic follow-up — 2026-12-09
 
 [Owner-relayed diagnostic](freeze/grok-sit0-diagnostic.md) resolves the original assertion ambiguity: distinct namespace and parent/session binding passed; interface inventory was lo plus sit0, violating exact lo-only predicate. Linux fallback tunnel behavior provides a plausible explanation, not proof of no external network path. Diagnostic exit 0 is not a probe PASS. Original BLOCKED status and both executable predicates remain unchanged. Obtain read-only link/type/address/route/rule/capability evidence before considering any prospective reviewed isolation specification. No host changes, elevation, inference, or authority consumption. Local WSL installation deferred.
+
+## Inactive fallback and process authority — 2026-12-09
+
+[Detailed external inspection](freeze/grok-sit0-inspection.md) supports inactive sit0, no assigned addresses and no observed usable routes; rule dumps unsupported, full effective/permitted/bounding capabilities present. Evidence is a reported snapshot, not durable isolation. [Prospective isolation specification](freeze/network-isolation-proposal.md) separates topology, state and enforcement, proposes reviewed least-privilege worker and strict fallback variant. Not operative; no predicate, host or capability change authorized. Independent design review and owner decision pending. FZ-PRECHECK remains BLOCKED.
