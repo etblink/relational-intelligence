@@ -27,6 +27,8 @@ FIXTURE = "research/L1_SCHEMA_FIXTURES.json"
 NAMES = {"valid": "valid.jsonl", "invalid": "invalid.jsonl",
          "supplement": "supplement.jsonl"}
 COUNTS = {"valid": (66045, 9314), "invalid": (42, 0), "supplement": (6, 0)}
+EXPECTED_EVENTS = 424470
+EXPECTED_COMPILATIONS = 9340
 PIN_FIELDS = {"schema", "phase", "scope", "sources", "environment", "manifest_sha256",
               "protocol_sha256"}
 
@@ -313,6 +315,11 @@ def worker(args, pin, caps):
                                       results["valid"]["measurement_program_sha256"])
             results["memory"] = harness.measure_memory_named(fixtures, independent, log.record,
                                       results["valid"]["measurement_program_sha256"])
+            total_compilations = results["valid"]["valid_compilations"] + sum(
+                results[k]["auxiliary_compilations"] for k in
+                ("invalid", "supplement", "structural", "measurement", "memory"))
+            require(total_compilations == EXPECTED_COMPILATIONS, "compilation count mismatch")
+            results["total_compilations"] = total_compilations
             check_sources(pin["sources"])
             log.record({"kind": "complete", "key": "run", "results": results})
         except BaseException as exc:
@@ -322,6 +329,7 @@ def worker(args, pin, caps):
             raise
     reconciliation = ledger.reconcile(out / "events.jsonl",
                     ledger.planned_events(rows("valid"), rows("invalid"), rows("supplement")))
+    require(reconciliation["event_count"] == EXPECTED_EVENTS, "receipt event count mismatch")
     write_new(out / "worker-result.json", {
         "status": "EXECUTION_COMPLETE_NOT_ADJUDICATED", "phase": "evaluate",
         "pin_sha256": args.pin_sha256, "authorization_sha256": args.authority_sha256,
