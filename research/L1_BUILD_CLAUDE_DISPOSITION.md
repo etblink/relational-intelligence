@@ -1,0 +1,41 @@
+# L1-BUILD — Claude review disposition (revision 0.1)
+
+2026-12-08 Pacific. #31 remains OPEN. External reviewed revision `72015b308f65033444ced4ae1879e911f19de3c9`. [Complete submitted review](reviews/CLAUDE_L1_BUILD_2026_12_08.md), original CRLF bytes (no added terminal newline), SHA-256 `42f74a5dc285b171c3f57f83e8f5cbceea505349edbc9b92d6c3a39063dce8d0`, Git blob `c0fd5fd8930b051c3110930c5ed5c5e037ab07a4`. Exact byte identity confirmed before commit `6b8d5ada6aa47dfc5f62b215d762654df3c2f4f3`. Reviewer context: owner proposed Claude Sonnet 5.5 High and returned this review; finer model/build and internal execution not independently authenticated. Reviewer reports a read-only clone, Python 3.12.3, original/derivative diffs, scratch probes and separate comparison code. Reviewer did not read B/C/audit/local reference/local transport. Review code and machine receipts were not supplied. No LAB-0 execution by Project Lead, scientific qualification or L2 authority.
+
+## Separate-context evidence
+
+The review supports IA-01: two string-kind guards fix all reported original crashes without changing the reference's least-closure algorithm or parser. Reported results, not locally reproduced:
+- 45,836 type mutation probes: original 882 TypeError crash sites, repaired 0 crashes; 44,954 noncrashing original outputs identical.
+- 44,710 random cases compared with a separately written naive fixpoint, zero membership discrepancies. 25 named cases compared between versions, not against design labels.
+- 45 raw wire and 23 vector probes agree with the reviewer's schema reading; stage oracle agrees on the mutations; all 42 declared invalid definitions rejected at their expected reference boundary. Own invalid expansion, no local harness or candidate.
+- 66,020 in-memory exhaustive rows compared with a separately written generator, zero byte/key-order differences; 9,292 compile labels. No full manifest files or pinned full-manifest digests. Reported 200,000 serializer probes plus BMP and sampled supplementary code points matched the old encoder on the tested domain.
+- Reported 67-row named+invalid subset digest `63d6fec965611cdfac29bb0aeff34269af5801f1053f02eee36dc0cdde3f1c2b` matches the unavailable author's reported digest. Corroboration only, neither the prescribed full valid nor invalid hash, not proof of missing source identity. No local digest re-evaluation.
+
+These are useful independently authored review/test reports, not a laboratory receipt. The reviewer's stage oracle/generator were written after reading the reviewed sources; they are not blind and may share assumptions. The reviewer ran reference-only dynamic probes, including the 42 invalid cases, and manifest comparisons outside the project harness. This goes beyond pure static source review but is not the LAB-0 suite or L2 authorization. Keep that scope explicit. No inference, manifest generation, module import or syntax execution performed by Project Lead for the present repair. No runtime bound promoted from the reported 31 ms observation.
+
+## Findings and repair disposition
+
+| Finding | Action |
+|---|---|
+| IA-01 | Accept separate-context evidence for the exact two-line guard correction. Preserve original and reviewed blobs. Re-run the frozen regressions at the authorized execution gate. |
+| B1 | Accept blocking gate-entry defect. All supported generation and subset-writer entry points now require exact fixture raw bytes, internally pinned SHA-256, byte cap and strict duplicate-key reader. No production parsed-dict entry or caller-chosen digest. Private structural helper remains; its direct use does not establish input custody. |
+| B2 | Accept blocking named-case validation omission. Add validation-only external A entry point calling existing _load_case, never _least_closed, catching only Reject. Gate requires the callable, not optional; require exact status-ok response for every named case. Runner must bind the exact callable and verify source, not accept arbitrary stubs. This checks schema validity, not design-label truth. |
+| N1 / serialization independence | Accept. Restore original external hand-written serializer, rejecting nonstring keys before sorting, out-of-vocabulary values and lone surrogates. The local stdlib serializer and distinct external encoder must agree on specified bytes. Common schema and escape rules are shared; not independent semantics. |
+| N2 | Accept file flush/fsync before close/reopen on subset writer. This is a source-level durability improvement, not filesystem crash/power-loss proof. Parent directory sync and final receipt persistence belong to runner design. |
+| N3 | Accept. 67-row digest is historical subset corroboration, not either full-manifest hash or expected acceptance digest for current source. |
+| N4 | Preserve original/reviewed source pins and prominent modification notices; local changes remain in versioned derivatives with exact diff. Do not rewrite original evidence. |
+| N5 | Export supported APIs; strict read additionally applies closed vocabulary and scalar string check to decoded outer fixture data, including keys. Raw invalid payload text and hex remain evaluator definitions, not accepted case strings. |
+| N6 | Accept C14 limitation: swapping indistinguishable parallel edges is valid automorphism, not a rejection case. Existing exhaustive distinct-shape transports provide discrimination. Add a separately specified nonparallel-edge wrong-map control to FREEZE review rather than silently alter original 42 or supplemental R01–R06. |
+| N7 | Accept R01–R03 as targeted regressions for observed three malformed-kind locations. No inference about untested malformed inputs. |
+
+## New source identity
+
+Repairs at commit `51a746d84a33386311e97db5d32704567086f70c`:
+- external reference `74b6288bccca55a3e80eafd057af0ad5d76b2dcb` (Git blob). Existing infer/least-closure body matches original; guards and validation-only export/addition are the only operational reference modifications.
+- external manifest interpreter `4890f6d0a7e4c124fea96737f37934c5a7f855fe` (Git blob). Original generation strategy retained; restored distinct serializer and stronger mandatory raw-input gate. The pinned fixture blob is unchanged `18ca9970b53c15c802f171f37952dadd86b59b53`. Source pins and fixed fixture SHA-256 (`81ae7c0e609c34a9817445f5c64c10b5c8f4a768782e98bf381298fafc759883`, previously reported from exact schema pin) are inputs to runtime verification. Static inspection of the actual fixture JSON found 25 named and 42 invalid records, no negative/fractional numbers or lone surrogate code points in decoded data. This was not executable manifest/validator verification.
+
+The reviewer proposed optional validation and caller-supplied expected digest. We intentionally strengthened them into mandatory validation and a fixed digest; these changes exceed the reviewed patch. The new reference validator and new production gate are not the reviewed 72015b3 bytes. Obtain independent exact-diff reassessment and verify the actual runner entry path. Restoring distinct serialization reduces shared implementation coupling but does not make the entire evaluator independent; original parser and closure methodology have materially separate authorship. No scientific GREEN from this acceptance. A missing check remains BLOCKED.
+
+## Runner and freeze handoff
+
+Runner must read exact fixture bytes, check hash and cap before parsing, bind external validation-only entry and invoke the mandatory raw gate for both separate generation paths; use actual local and external independently produced rows and distinct encoders, not duplicate local serialization. Validate named cases without closure during permitted preflight; no named expected-label reconciliation or inference until L2. Compare full valid and invalid manifest bytes independently; freeze both exact digests and compile/row counts. Keep original 42 and R01–R06 unchanged until any explicitly versioned additional control. Source identity, complete durable receipts, process isolation, numerical environment, resource caps, independent structural/transport checks and authorized adjudication remain outstanding. Reviewer reports Python 3.12.3; no equivalence to 3.10.22 established. #31 remains open; #32 not yet active; L2 requires owner authorization.

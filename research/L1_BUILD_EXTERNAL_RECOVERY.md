@@ -30,3 +30,7 @@ SHA-256 calculated on the retrieved Git UTF-8 content; the same hash calculation
 ## Next gate obligations
 
 The original independently authored source is preserved and the local derivative is an inspectable replacement candidate for the unavailable repair. Obtain separate-context review of the precise local diff and compare the accepted scope with F4; the shared author of the changes cannot claim independent acceptance. Preserve the review record and exact operational source pins. If independence cannot be established for the required claim, mark BLOCKED rather than use a substitute or waive the check. Independently reconcile materialized manifest bytes, verify regression/transport and structural controls, complete the durable fail-closed runner, measurement/resources and freeze plan. No LAB-0 suite execution before separately authorized L2. #31 remains open.
+
+## Claude review and repair follow-up
+
+[Review disposition](L1_BUILD_CLAUDE_DISPOSITION.md) supersedes the earlier source-recovery status. Claude independently reviewed the precise prior derivatives and found two fixture-gate defects; both have source-level repairs, with original hand-written serializer restored. Earlier source identities and findings above are historical. The new production gate is mandatory pinned raw bytes plus validation-only callable; no parsed-dict bypass at supported entry points. The new source and stronger gate require exact-diff reassessment and runner binding. No qualified or executed result claimed.
