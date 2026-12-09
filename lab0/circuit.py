@@ -6,6 +6,7 @@ from .wire import (read_compile, read_case, read_seed, read_vector, encode,
                    canonical, sha, decode, guard)
 
 PROGRAM_SCHEMA = "ri-c0-dag-v1"
+MAX_PROGRAM_BYTES = 2 * 1024 * 1024
 
 @dataclass(frozen=True)
 class Execution:
@@ -49,28 +50,39 @@ def compile_graph(graph):
                      for v in range(n)]
         rounds.append({"edge_roots": roots, "state": new_state})
         state = new_state
-    return canonical({
+    artifact = canonical({
         "schema": PROGRAM_SCHEMA, "graph_sha256": sha(graph.graph_bytes),
         "admission_sha256": sha(graph.admission_bytes),
         "facts": list(graph.facts), "rules": [r.id for r in graph.rules],
         "inputs": inputs, "unit": unit, "nodes": nodes, "rounds": rounds,
         "outputs": state,
     })
+    if len(artifact) > MAX_PROGRAM_BYTES:
+        raise RuntimeError("compiled artifact byte cap")
+    return artifact
 
 def compile_request(raw):
-    """Public compile input exactly graph + external admission; guard by caller."""
-    return compile_graph(read_compile(raw))
+    """Public compile adapter: return artifact bytes or validation error object."""
+    return guard(lambda: compile_graph(read_compile(raw)))
+
+def encode_request(graph, raw_seed):
+    """Public seed adapter for the validated graph: bytes or validation error."""
+    return guard(lambda: encode(graph, read_seed(graph, raw_seed)))
+
+def _program(program_bytes):
+    if type(program_bytes) is not bytes or len(program_bytes) > MAX_PROGRAM_BYTES:
+        raise RuntimeError("internal artifact byte cap")
+    prog = json.loads(program_bytes)
+    if type(prog) is not dict or prog.get("schema") != PROGRAM_SCHEMA or canonical(prog) != program_bytes:
+        raise RuntimeError("noncanonical program")
+    return prog
 
 def execute(program_bytes, vector_raw):
     """Private execution boundary: internally emitted, separately audited bytes.
     Does not read graph, expected outputs, case metadata, or inference code.
     Unexpected artifact failures propagate and cannot count as validation passes.
     """
-    if type(program_bytes) is not bytes or len(program_bytes) > 2 * 1024 * 1024:
-        raise RuntimeError("internal artifact byte cap")
-    prog = json.loads(program_bytes)
-    if prog["schema"] != PROGRAM_SCHEMA or canonical(prog) != program_bytes:
-        raise RuntimeError("noncanonical program")
+    prog = _program(program_bytes)
     vector = read_vector(len(prog["facts"]), vector_raw)
     values = []
     def get(index):
@@ -115,7 +127,7 @@ def execute(program_bytes, vector_raw):
 
 def evaluate(graph, program_bytes, vector_raw):
     # This is the outer index/binding boundary, not primitive execution.
-    p = json.loads(program_bytes)
+    p = _program(program_bytes)
     if (p["facts"] != list(graph.facts) or
             p["graph_sha256"] != sha(graph.graph_bytes) or
             p["admission_sha256"] != sha(graph.admission_bytes)):
