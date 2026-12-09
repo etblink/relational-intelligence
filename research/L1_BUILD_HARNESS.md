@@ -26,3 +26,7 @@ See [external recovery](L1_BUILD_EXTERNAL_RECOVERY.md). Original externally auth
 ## Claude review follow-up
 
 [Disposition](L1_BUILD_CLAUDE_DISPOSITION.md): the external parser/closure and IA-01 have separate-context review evidence. B1/B2 source repairs require raw fixture bytes pinned inside the external loader and mandatory exact validation-only callback. Restore independent external encoder; bind the actual callback and both generation entry points in the runner. Never infer membership during pre-freeze validation. The previous combined 67-row digest is not a full-manifest identity. New source needs separate review; no run or qualification.
+
+## Durable runner checkpoint
+
+[Runner record](L1_BUILD_RUNNER.md) links the actual source preparation, mandatory pinned fixture gate, source/environment and authority custody, exact event schedule, wrong-map and measurement controls, and resource boundaries. All runtime and separate-review obligations remain; no LAB-0 execution or qualification.
