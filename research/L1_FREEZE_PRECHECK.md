@@ -1,0 +1,32 @@
+# L1-FREEZE — FZ-PRECHECK initial host screening (revision 0.1)
+
+2026-12-09 Pacific. [#32](https://github.com/etblink/relational-intelligence/issues/32); [BUILD boundary](L1_BUILD_BOUNDARY.md). **BLOCKED on available sandbox network-namespace capability; target host not selected.** This is a non-inference environment receipt, not scientific RED, L1 completion, or L2 authorization.
+
+## Exact probe and receipt
+
+The Project Lead executed the standalone [precheck.py](freeze/precheck.py) with the available sandbox CPython using `python3 -I -S -B precheck.py sandbox-receipt.json` (new output path). No lab0 imports, graph/closure evaluation, candidate compilation, manifest materialization, paid compute, or authority record. No privilege escalation attempted. Both original files archived byte-for-byte; Git blob identities verified against local git hash-object.
+
+| Artifact | Git blob SHA-1 | SHA-256 |
+|---|---|---|
+| Probe | 25e130113bb425a7eefbde61a54b90351897af74 | b702f144470b2a4601fabe2aeea718709c1199194f8c10bc7c5aa81712139166 |
+| [Sandbox receipt](freeze/sandbox-receipt.json) | b5f8071ec55d6c2685a95657dc11e7f7a43b38f3 | 363000e586b749f30d5e17f244f239a15f0515ed72f796359ea885eef70455df |
+
+Actual host: Linux 6.18.64 x86_64, CPython 3.13.5, sandbox uid 0 (not a chosen target operator). Probe exit 1. Six limited checks pass, one fails. Binary64 descriptors match runner contract. In isolated toy child, RLIMIT_AS=536870912, RLIMIT_CPU=1800, RLIMIT_FSIZE=536870912, RLIMIT_CORE=0 set and read back; this is not a stress test of enforcement. Toy default SIGALRM terminates with -14, not a subprocess wait timeout. Exclusive-create/fsync/directory sync/reopen test succeeds. Available filesystem bytes 32029646848 at receipt; provisional 4 GiB screening threshold passes, not aggregate quota guarantee. Actual `/usr/bin/unshare --net -- ...` returns exit 1, stderr "unshare: unshare failed: Operation not permitted". Namespace worker never reached its checks. Do not substitute an unisolated worker, run privileged, weaken limits, or treat missing capability as laboratory counterevidence.
+
+## H-3 source repair
+
+One source change in lab0/runner.py: terminal timeout classification becomes `timed_out or exit_code == -int(signal.SIGALRM)`. Previous exact blob 984db2300c7bc1564492d40b4f44f00654dfc794; revised blob 40b77e0b843f10fddfc8d0b2cf8fe6164ad9a1ad. The isolated toy alarm exit supplies supporting non-inference evidence for the classification rule. Actual runner terminal-receipt path has not been executed; targeted review and synthetic custody regression remain required. Scientific logic and all manifests unchanged.
+
+## Next preflight on intended host
+
+Use a trusted Linux environment with existing permission for the exact unshare command, Python 3.11+ for this standalone screening utility (actual version remains to be selected and pinned; CPython 3.12.3 remains a candidate, not a requirement established by this probe). Run as the intended operator with a new output path on the intended evidence filesystem. Example, from a clean repository checkout:
+
+```sh
+python3 -I -S -B research/freeze/precheck.py /path/to/new/host-precheck.json
+```
+
+Do not run with elevated privileges simply to make this test pass. Return the complete JSON receipt including failure. Successful screening is only LIMITed probes PASS (literal status LIMITED_PROBES_PASS), not approval to execute LAB-0. The probe's short bounded child operations test limited premises, not the runner's full watchdog or process-group cleanup. The script uses temporary files only under the receipt's parent directory; receipt exclusive-created, no overwrite. An unexpected exception or missing receipt is incomplete evidence, not success.
+
+FZ-PRECHECK remains OPEN/BLOCKED for selected target host and non-inference hard deadline/cleanup probes, actual runtime file inventory and host watchdog, aggregate disk budget and immutable source/environment/pin feasibility. FZ-CUSTODY test source may be prepared, but complete host-specific prechecks must precede manifest materialization. FZ-MANIFEST, FZ-PIN, FZ-BOUNDARY remain pending. No actual inference regression or L2 authorization. No authority consumed.
+
+The decision to use a 4 GiB screening floor is a conservative provisional engineering choice, not a frozen resource limit or measured storage need. Any host choice, final aggregate cap and resource policy require prospective documented review. Preserve this sandbox failure even if another host succeeds.
