@@ -36,3 +36,7 @@ Exact repair commit `a575bd3663a0203e947273172b4390497a95a1e4`:
 - ledger.py: `875e192c65bb83ebe0ddb15902f6c8f5aaf0616f`
 - external manifest interpreter: `e167eee29118b42e248ba8e07d9d1faa5d6bf98e` (exports only).
 Reference A, original fixtures, circuit, audit, transport, and scientific schedule unchanged. The preceding runner record describes the prior reviewed checkpoint; these revisions supersede its launch, runtime pin, receipt and attempt details. Actual patched source is not the reviewer's proposed exact diff: stronger parent/deadline binding, signal flag handling, inventory allowlist, attempt registry, payload cross-check and supervisor reconciliation were local design choices. Require separate exact-diff review and non-inference regressions, not another whole-repo speculative review. Missing mandatory evidence remains BLOCKED. #31 OPEN until accepted; #32 still requires actual environment, preparation/manifest pins, independent checks and final protocol. No L2 authority.
+
+## Targeted reassessment accepted — 2026-12-09
+
+[Exact reassessment](reviews/CLAUDE_L1_BUILD_REASSESSMENT_2026_12_09.md) found no remaining BUILD blocker. See [BUILD boundary and FREEZE handoff](L1_BUILD_BOUNDARY.md). This supersedes the pending exact-diff source review status, not actual runtime or scientific verification. H-1–H-4 and M-3/5/6/7 remain FREEZE obligations. No LAB-0 execution or L2 authority.

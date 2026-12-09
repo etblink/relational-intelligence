@@ -61,3 +61,7 @@ Same-context source inspection reconciled event kinds, actual C08 group identity
 ## Independent final-runner review follow-up
 
 [Disposition](L1_BUILD_RUNNER_REVIEW_DISPOSITION.md) supersedes this checkpoint's launch flags, runtime pin, receipt payload, retry and supervisor reconciliation details. B1/B2 and counts were independently supported; BL-1–4 source repairs and M-1/2/4/8 hardening are prepared, not executed or independently re-reviewed. M-3/5/6/7 remain freeze obligations. No laboratory execution.
+
+## BUILD boundary accepted
+
+[Scoped BUILD boundary and FREEZE handoff](L1_BUILD_BOUNDARY.md) records the final exact-diff review, accepts source-preparation completion only, and transfers all remaining checks and hazards to FREEZE. This historical runner record must not be used as the current launch specification; FREEZE will consolidate the actual current protocol. No actual laboratory execution.
