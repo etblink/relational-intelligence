@@ -575,7 +575,8 @@ def supervisor(args):
         reason = (reason or "") + "; wall budget exceeded or interrupted before terminal receipt"
     write_new(out / "supervisor-result.json", {
         "status": status, "phase": args.phase, "reason": reason, "exit_code": exit_code,
-        "timed_out": timed_out, "elapsed_seconds_before_terminal_sync": elapsed,
+        "timed_out": timed_out or exit_code == -int(signal.SIGALRM),
+        "elapsed_seconds_before_terminal_sync": elapsed,
         "pin_sha256": args.pin_sha256, "authorization_sha256": args.authority_sha256,
         "files": files})
     return 0 if status != "BLOCKED_OR_INCOMPLETE" else 1

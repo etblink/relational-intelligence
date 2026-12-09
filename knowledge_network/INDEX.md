@@ -55,3 +55,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [Final runner review disposition](../research/L1_BUILD_RUNNER_REVIEW_DISPOSITION.md) — B1/B2 and schedule corroboration, four blocking findings and source repairs, receipt/attempt custody, remaining freeze obligations.
 
 [L1-BUILD boundary and FREEZE handoff](../research/L1_BUILD_BOUNDARY.md) — exact final external reassessment, scoped source completion, four retained hazards, ordered preflight/custody/manifest/pin/boundary obligations. No scientific qualification.
+
+[FZ-PRECHECK initial host screening](../research/L1_FREEZE_PRECHECK.md) — exact non-inference probe and sandbox receipt; namespace unavailable, H-3 source repair, target host not selected. No LAB-0 execution.
