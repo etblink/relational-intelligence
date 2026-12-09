@@ -47,3 +47,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [L1 independent source intake](../research/L1_BUILD_INDEPENDENT_INTAKE.md) — exact file identities, IA-01–05 review, separate-author source rights/correction hold; [evaluator orchestration](../research/L1_BUILD_HARNESS.md). Not executed or qualified.
 
 [External source recovery](../research/L1_BUILD_EXTERNAL_RECOVERY.md) — exact original artifacts, supplied license, unavailable revision hashes and local derivative repair pins. Separate review still required.
+
+[Claude L1-BUILD review disposition](../research/L1_BUILD_CLAUDE_DISPOSITION.md) — separate-context reference evidence, gate defects B1/B2, restored distinct serializer and mandatory raw-byte/validation-only entry; exact repair review and runner pending.

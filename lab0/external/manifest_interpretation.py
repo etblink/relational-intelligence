@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 from typing import Iterator
 
 SCHEDULE_NS = (0, 1, 2, 3)
@@ -51,6 +52,11 @@ GRAPH_KEYS = frozenset(("schema", "context", "vertices", "edges", "admitted_ids"
 EDGE_KEYS = frozenset(("id", "kind", "context", "premises", "target", "source", "vrefs", "erefs"))
 
 __all__ = [
+    "read_fixture_document",
+    "load_checked_fixture_rows",
+    "write_checked_fixture_subset",
+    "independently_read_valid_rows",
+    "independently_read_invalid_rows",
     "analytical_schedule",
     "iter_masks",
     "iter_exhaustive_keys",
@@ -429,10 +435,72 @@ def invalid_row(fixture_row: dict) -> dict:
     return {"key": "I/" + fixture_row["id"], "definition": fixture_row}
 
 
+# Restore the original external encoder after Claude review N1/Q5.
+def _canon_string(text: str) -> bytes:
+    pieces = ['"']
+    for ch in text:
+        code = ord(ch)
+        if 0xD800 <= code <= 0xDFFF:
+            raise ValueError("unpaired surrogate in manifest string")
+        if ch == '"':
+            pieces.append('\\"')
+        elif ch == "\\":
+            pieces.append("\\\\")
+        elif ch == "\b":
+            pieces.append("\\b")
+        elif ch == "\f":
+            pieces.append("\\f")
+        elif ch == "\n":
+            pieces.append("\\n")
+        elif ch == "\r":
+            pieces.append("\\r")
+        elif ch == "\t":
+            pieces.append("\\t")
+        elif code < 0x20 or code > 0x7E:
+            if code > 0xFFFF:
+                code -= 0x10000
+                high = 0xD800 + (code >> 10)
+                low = 0xDC00 + (code & 0x3FF)
+                pieces.append("\\u%04x\\u%04x" % (high, low))
+            else:
+                pieces.append("\\u%04x" % code)
+        else:
+            pieces.append(ch)
+    pieces.append('"')
+    return "".join(pieces).encode("ascii")
+
+
 def canonical_json(value: object) -> bytes:
-    """Exact schema 0.3 serialization, without the row's final LF."""
-    return json.dumps(value, ensure_ascii=True, sort_keys=True,
-                      separators=(",", ":"), allow_nan=False).encode("ascii")
+    """ASCII JSON, keys sorted by code point, no insignificant whitespace.
+
+    Escape choice, where a string needs one, is short JSON escapes for the
+    common controls and lowercase ``\\u00xx`` otherwise. Slash is not escaped.
+    The scheduled names and the checked-in fixtures do not require escapes.
+    """
+    if value is None:
+        return b"null"
+    if value is True:
+        return b"true"
+    if value is False:
+        return b"false"
+    if type(value) is str:
+        return _canon_string(value)
+    if type(value) is int:
+        if value < 0:
+            raise ValueError("this encoder does not freeze a negative-number form")
+        return str(value).encode("ascii")
+    if type(value) is list:
+        return b"[" + b",".join(canonical_json(item) for item in value) + b"]"
+    if type(value) is dict:
+        if any(type(key) is not str for key in value):
+            raise TypeError("canonical object keys must be strings")
+        parts = []
+        for key in sorted(value):
+            if type(key) is not str:
+                raise TypeError("canonical object keys must be strings")
+            parts.append(_canon_string(key) + b":" + canonical_json(value[key]))
+        return b"{" + b",".join(parts) + b"}"
+    raise TypeError("value is outside the canonical manifest vocabulary")
 
 
 def canonical_row(value: dict) -> bytes:
@@ -821,7 +889,12 @@ def interpret_fixture_document(document: dict) -> dict:
     return report
 
 
-# Local recovery additions. No inference and no execution on import.
+# Local recovery additions; revised after Claude review B1/B2.
+# All production entry points take pinned raw bytes and mandatory validation.
+# The parsed-object helper is intentionally private.
+FIXTURE_SHA256 = "81ae7c0e609c34a9817445f5c64c10b5c8f4a768782e98bf381298fafc759883"
+MAX_FIXTURE_BYTES = 2 * 1024 * 1024
+
 def _no_duplicate_keys(pairs):
     obj = {}
     for key, value in pairs:
@@ -836,22 +909,26 @@ def _reject_constant(value):
 
 
 def read_fixture_document(raw: bytes) -> dict:
-    """Strict duplicate-key check for trusted evaluator fixture bytes."""
+    """Strict read of evaluator fixture bytes, not a public case parser."""
     if type(raw) is not bytes:
         raise TypeError("fixture bytes required")
+    if len(raw) > MAX_FIXTURE_BYTES:
+        raise ValueError("fixture byte cap")
     result = json.loads(raw.decode("utf-8"), object_pairs_hook=_no_duplicate_keys,
                         parse_constant=_reject_constant)
     if type(result) is not dict:
         raise ValueError("fixture document is not an object")
+    # The restored serializer rejects non-vocabulary values and unpaired
+    # surrogates in keys/values. Raw malformed requests are escaped text
+    # or hex recipes inside the evaluator definition, not malformed outer JSON.
+    canonical_json(result)
     return result
 
 
-def checked_fixture_rows(document: dict):
-    """Fail closed before returning the original 25 named + 42 invalid rows.
-
-    This checks the frozen fixture subset, not all exhaustive rows or any
-    closure. Does not accept duplicate labels even if their contents agree.
-    """
+def _checked_fixture_rows(document: dict, validate_case):
+    """Private structural + validation-only check of the pinned 67 rows."""
+    if not callable(validate_case):
+        raise TypeError("validation-only case callable required")
     report = interpret_fixture_document(document)
     for field in ("findings", "projection_disagreements", "association_failures",
                   "label_shape_failures", "compile_group_conflicts"):
@@ -859,6 +936,13 @@ def checked_fixture_rows(document: dict):
             raise ValueError("fixture interpretation failed: " + field)
     if any(not item["preserves_declared_map"] for item in report["transport"]):
         raise ValueError("transport declaration failed")
+    if (report["named_rows"], report["named_compile_groups"],
+        report["declared_projection_overlaps"], report["invalid_rows"]) != (25, 22, 17, 42):
+        raise ValueError("fixture count disagreement")
+    for row in document["valid"]:
+        answer = validate_case(canonical_json(row["case"]) + b"\n")
+        if type(answer) is not dict or answer != {"status": "ok"}:
+            raise ValueError("named case failed validation-only check: " + row["id"])
     rows = [named_row(row) for row in document["valid"]]
     rows.extend(invalid_row(row) for row in document["invalid"])
     ids = [row["id"] for row in document["valid"] + document["invalid"]]
@@ -880,17 +964,26 @@ def checked_fixture_rows(document: dict):
             "row_sha256": tuple(hashlib.sha256(row).hexdigest() for row in encoded)}
 
 
-def write_checked_fixture_subset(document: dict, destination):
-    """Create new subset artifact, close and reopen to verify exact bytes.
+def load_checked_fixture_rows(raw: bytes, validate_case):
+    """Supported pinned fixture entry point; no caller-selected digest."""
+    if type(raw) is not bytes:
+        raise TypeError("fixture bytes required")
+    if len(raw) > MAX_FIXTURE_BYTES or hashlib.sha256(raw).hexdigest() != FIXTURE_SHA256:
+        raise ValueError("fixture file digest or cap mismatch")
+    document = read_fixture_document(raw)
+    checked = _checked_fixture_rows(document, validate_case)
+    return document, checked
 
-    Caller selects a new path. No overwrite; no LAB-0 execution. Supplemental
-    R01-R06 remain evaluator-owned and outside these 67 rows.
-    """
-    checked = checked_fixture_rows(document)
+
+def write_checked_fixture_subset(raw: bytes, destination, validate_case):
+    """Exclusive-create and sync named+invalid subset, not a full manifest."""
+    _, checked = load_checked_fixture_rows(raw, validate_case)
     with open(destination, "xb") as stream:
-        for raw in checked["rows"]:
-            if stream.write(raw) != len(raw):
+        for row in checked["rows"]:
+            if stream.write(row) != len(row):
                 raise OSError("short fixture write")
+        stream.flush()
+        os.fsync(stream.fileno())
     with open(destination, "rb") as stream:
         reopened = stream.read()
     if reopened != b"".join(checked["rows"]) or hashlib.sha256(reopened).hexdigest() != checked["sha256"]:
@@ -899,13 +992,9 @@ def write_checked_fixture_subset(document: dict, destination):
             "row_sha256": checked["row_sha256"]}
 
 
-def independently_read_valid_rows(document: dict):
-    """Separate generation strategy, derived from the original author code.
-
-    Does not call the local manifest generator or inference. Verify the named
-    and invalid subset before the first exhaustive row is yielded.
-    """
-    checked_fixture_rows(document)
+def independently_read_valid_rows(raw: bytes, validate_case):
+    """External-derived generation strategy; gate raw bytes before first row."""
+    document, _ = load_checked_fixture_rows(raw, validate_case)
     for n in SCHEDULE_NS:
         for mask in iter_masks(n):
             for pi in lex_permutations(n):
@@ -917,7 +1006,7 @@ def independently_read_valid_rows(document: dict):
         yield named_row(row)
 
 
-def independently_read_invalid_rows(document: dict):
-    checked_fixture_rows(document)
+def independently_read_invalid_rows(raw: bytes, validate_case):
+    document, _ = load_checked_fixture_rows(raw, validate_case)
     for row in document["invalid"]:
         yield invalid_row(row)
