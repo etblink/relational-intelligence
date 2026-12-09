@@ -11,9 +11,7 @@ import os
 from pathlib import Path
 import platform
 import resource
-import shutil
 import signal
-import stat
 import struct
 import subprocess
 import sys
@@ -29,7 +27,8 @@ FIXTURE = "research/L1_SCHEMA_FIXTURES.json"
 NAMES = {"valid": "valid.jsonl", "invalid": "invalid.jsonl",
          "supplement": "supplement.jsonl"}
 COUNTS = {"valid": (66045, 9314), "invalid": (42, 0), "supplement": (6, 0)}
-PIN_FIELDS = {"schema", "phase", "scope", "sources", "environment", "manifest_sha256"}
+PIN_FIELDS = {"schema", "phase", "scope", "sources", "environment", "manifest_sha256",
+              "protocol_sha256"}
 
 def require(test, reason):
     if not test:
@@ -142,11 +141,13 @@ def check_sources(pins):
     require(actual == pins, "source inventory or exact bytes mismatch")
     return actual
 
-def check_pin(path, expected, phase):
+def check_pin(path, expected, phase, protocol):
     pin = pinned_record(path, expected)
     require(type(pin) is dict and set(pin) == PIN_FIELDS, "pin fields")
     require(pin["schema"] == "ri-lab0-runner-pin-v1" and pin["phase"] == phase
             and pin["scope"] == "C0", "pin phase/scope")
+    require(digest_token(pin["protocol_sha256"]) and
+            sha(bounded_file(protocol)) == pin["protocol_sha256"], "protocol identity mismatch")
     check_sources(pin["sources"])
     check_environment(pin["environment"])
     if phase == "prepare":
@@ -297,7 +298,8 @@ def worker(args, pin, caps):
     with ledger.Ledger(out / "events.jsonl") as log:
         log.record({"kind": "begin", "key": "run", "pin_sha256": args.pin_sha256,
                     "authorization_sha256": args.authority_sha256, "manifests": verified,
-                    "caps": caps, "environment": pin["environment"]})
+                    "caps": caps, "environment": pin["environment"],
+                    "protocol_sha256": pin["protocol_sha256"]})
         try:
             results = {
                 "valid": harness.evaluate_valid(rows("valid"), independent, log.record),
@@ -306,8 +308,9 @@ def worker(args, pin, caps):
                                                        log.record, expected=6),
                 "numeric": harness.evaluate_numeric(log.record),
                 "structural": harness.evaluate_structural_controls(fixtures, independent, log.record),
-                "wrong_transport": harness.evaluate_wrong_transport(fixtures, independent, log.record),
-                "measurement": harness.measure_named(fixtures, independent, log.record)}
+                "wrong_transport": harness.evaluate_wrong_transport(fixtures, independent, log.record)}
+            results["measurement"] = harness.measure_named(fixtures, independent, log.record,
+                                      results["valid"]["measurement_program_sha256"])
             check_sources(pin["sources"])
             log.record({"kind": "complete", "key": "run", "results": results})
         except BaseException as exc:
@@ -328,81 +331,104 @@ def worker(args, pin, caps):
 
 def supervisor(args):
     start = time.monotonic()
-    pin = check_pin(args.pin, args.pin_sha256, args.phase)
-    if args.phase == "evaluate":
-        require(args.manifests is not None, "frozen manifests directory required")
-        check_authority(args)
-    else:
-        require(args.manifests is None and args.authority is None
-                and args.authority_sha256 is None, "prepare takes no L2 authority or manifests")
     out = args.out.resolve()
     require(out != ROOT and ROOT not in out.parents, "output must be outside source tree")
     out.mkdir(mode=0o700, parents=False, exist_ok=False)
     sync_directory(out.parent)
-    namespace = os.readlink("/proc/self/ns/net")
-    argv = ["/usr/bin/unshare", "--net", "--", str(Path(sys.executable).resolve()),
-            "-I", "-B", str(Path(__file__).resolve()), args.phase,
-            "--pin", str(args.pin.resolve()), "--pin-sha256", args.pin_sha256,
-            "--out", str(out), "--worker-parent-net", namespace]
-    if args.phase == "evaluate":
-        argv += ["--manifests", str(args.manifests.resolve()),
-                 "--authority", str(args.authority.resolve()),
-                 "--authority-sha256", args.authority_sha256]
-    write_new(out / "launch.json", {"argv": argv, "pin_sha256": args.pin_sha256,
-              "phase": args.phase, "wall_seconds": WALL_SECONDS,
-              "authorization_sha256": args.authority_sha256})
     status = "BLOCKED_OR_INCOMPLETE"
     reason = None
     exit_code = None
     timed_out = False
-    with open(out / "stdout.log", "xb") as stdout, open(out / "stderr.log", "xb") as stderr:
-        try:
-            remaining = WALL_SECONDS - (time.monotonic()-start)
-            require(remaining > 0, "wall budget exhausted before launch")
-            process = subprocess.Popen(argv, stdout=stdout, stderr=stderr, stdin=subprocess.DEVNULL,
-                       cwd=out, env={"PATH": "/usr/bin:/bin", "LC_ALL": "C", "TZ": "UTC"},
-                       start_new_session=True, close_fds=True)
+    try:
+        pin = check_pin(args.pin, args.pin_sha256, args.phase, args.protocol)
+        if args.phase == "evaluate":
+            require(args.manifests is not None, "frozen manifests directory required")
+            check_authority(args)
+        else:
+            require(args.manifests is None and args.authority is None
+                    and args.authority_sha256 is None, "prepare takes no L2 authority or manifests")
+        # Archive the actual externally pinned records before launch; worker
+        # consumes these copies rather than caller-mutable original paths.
+        copy_frozen(args.pin, out / "pin.json", args.pin_sha256)
+        copy_frozen(args.protocol, out / "protocol.md", pin["protocol_sha256"])
+        if args.phase == "evaluate":
+            copy_frozen(args.authority, out / "authorization.json", args.authority_sha256)
+        namespace = os.readlink("/proc/self/ns/net")
+        argv = ["/usr/bin/unshare", "--net", "--", str(Path(sys.executable).resolve()),
+                "-I", "-B", str(Path(__file__).resolve()), args.phase,
+                "--pin", str(out / "pin.json"), "--pin-sha256", args.pin_sha256,
+                "--protocol", str(out / "protocol.md"), "--out", str(out),
+                "--worker-parent-net", namespace]
+        if args.phase == "evaluate":
+            argv += ["--manifests", str(args.manifests.resolve()),
+                     "--authority", str(out / "authorization.json"),
+                     "--authority-sha256", args.authority_sha256]
+        write_new(out / "launch.json", {"argv": argv, "pin_sha256": args.pin_sha256,
+                  "phase": args.phase, "wall_seconds": WALL_SECONDS,
+                  "protocol_sha256": pin["protocol_sha256"],
+                  "authorization_sha256": args.authority_sha256})
+        with open(out / "stdout.log", "xb") as stdout, open(out / "stderr.log", "xb") as stderr:
             try:
-                exit_code = process.wait(timeout=remaining)
-            except BaseException as exc:
-                timed_out = isinstance(exc, subprocess.TimeoutExpired)
+                remaining = WALL_SECONDS - (time.monotonic()-start)
+                require(remaining > 0, "wall budget exhausted before launch")
+                process = subprocess.Popen(argv, stdout=stdout, stderr=stderr, stdin=subprocess.DEVNULL,
+                           cwd=out, env={"PATH": "/usr/bin:/bin", "LC_ALL": "C", "TZ": "UTC"},
+                           start_new_session=True, close_fds=True)
                 try:
-                    os.killpg(process.pid, signal.SIGKILL)
-                except ProcessLookupError:
-                    pass
-                exit_code = process.wait()
-                raise
-            require(exit_code == 0, "worker nonzero exit")
-            result = strict_json(bounded_file(out / "worker-result.json"))
-            expected_status = ("MANIFEST_PREPARATION_COMPLETE" if args.phase == "prepare"
-                               else "EXECUTION_COMPLETE_NOT_ADJUDICATED")
-            require(result["status"] == expected_status and result["phase"] == args.phase
-                    and result["pin_sha256"] == args.pin_sha256, "worker receipt identity")
+                    exit_code = process.wait(timeout=remaining)
+                except BaseException as exc:
+                    timed_out = isinstance(exc, subprocess.TimeoutExpired)
+                    try:
+                        os.killpg(process.pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                    exit_code = process.wait()
+                    raise
+            finally:
+                for stream in (stdout, stderr):
+                    stream.flush()
+                    os.fsync(stream.fileno())
+        require(exit_code == 0, "worker nonzero exit")
+        result = strict_json(bounded_file(out / "worker-result.json"))
+        expected_status = ("MANIFEST_PREPARATION_COMPLETE" if args.phase == "prepare"
+                           else "EXECUTION_COMPLETE_NOT_ADJUDICATED")
+        require(result["status"] == expected_status and result["phase"] == args.phase
+                and result["pin_sha256"] == args.pin_sha256, "worker receipt identity")
+        if args.phase == "evaluate":
+            require(result["authorization_sha256"] == args.authority_sha256
+                    and result["ledger_file"] == file_digest(out / "events.jsonl"),
+                    "worker receipt/ledger binding")
+        for name in NAMES:
+            observed = file_digest(out / NAMES[name])["sha256"]
+            require(result["manifests"][name]["sha256"] == observed, "manifest output binding")
             if args.phase == "evaluate":
-                require(result["authorization_sha256"] == args.authority_sha256
-                        and result["ledger_file"] == file_digest(out / "events.jsonl"),
-                        "worker receipt/ledger binding")
-            for name in NAMES:
-                observed = file_digest(out / NAMES[name])["sha256"]
-                require(result["manifests"][name]["sha256"] == observed, "manifest output binding")
-                if args.phase == "evaluate":
-                    require(observed == pin["manifest_sha256"][name], "frozen manifest drift")
-            check_sources(pin["sources"])
-            require(time.monotonic()-start <= WALL_SECONDS, "wall budget exceeded")
-            status = expected_status
-        except BaseException as exc:
-            reason = type(exc).__name__ + ": " + str(exc)[:8192]
-        finally:
-            for stream in (stdout, stderr):
-                stream.flush()
-                os.fsync(stream.fileno())
+                require(observed == pin["manifest_sha256"][name], "frozen manifest drift")
+        require(sha(bounded_file(out / "pin.json")) == args.pin_sha256 and
+                sha(bounded_file(out / "protocol.md")) == pin["protocol_sha256"],
+                "archived pin or protocol drift")
+        if args.phase == "evaluate":
+            require(sha(bounded_file(out / "authorization.json")) == args.authority_sha256,
+                    "archived authority drift")
+        check_sources(pin["sources"])
+        require(time.monotonic()-start <= WALL_SECONDS, "wall budget exceeded")
+        status = expected_status
+    except BaseException as exc:
+        reason = type(exc).__name__ + ": " + str(exc)[:8192]
     files = {}
-    for p in sorted(out.iterdir()):
-        if p.is_file() and not p.is_symlink():
+    try:
+        for p in sorted(out.iterdir()):
+            require(p.is_file() and not p.is_symlink(), "unexpected receipt directory entry")
             files[p.name] = file_digest(p)
+    except BaseException as exc:
+        status = "BLOCKED_OR_INCOMPLETE"
+        reason = (reason or "") + "; custody verification: " + type(exc).__name__ + ": " + str(exc)[:8192]
+    elapsed = time.monotonic()-start
+    if elapsed > WALL_SECONDS:
+        status = "BLOCKED_OR_INCOMPLETE"
+        reason = (reason or "") + "; wall budget exceeded before terminal receipt"
     write_new(out / "supervisor-result.json", {
         "status": status, "phase": args.phase, "reason": reason, "exit_code": exit_code,
-        "timed_out": timed_out, "elapsed_seconds": time.monotonic()-start,
+        "timed_out": timed_out, "elapsed_seconds_before_terminal_sync": elapsed,
         "pin_sha256": args.pin_sha256, "authorization_sha256": args.authority_sha256,
         "files": files})
     return 0 if status != "BLOCKED_OR_INCOMPLETE" else 1
@@ -412,6 +438,7 @@ def main():
     parser.add_argument("phase", choices=("prepare", "evaluate"))
     parser.add_argument("--pin", type=Path, required=True)
     parser.add_argument("--pin-sha256", required=True)
+    parser.add_argument("--protocol", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--manifests", type=Path)
     parser.add_argument("--authority", type=Path)
@@ -421,7 +448,7 @@ def main():
     if args.worker_parent_net is None:
         return supervisor(args)
     caps = cap_worker(args.worker_parent_net)
-    pin = check_pin(args.pin, args.pin_sha256, args.phase)
+    pin = check_pin(args.pin, args.pin_sha256, args.phase, args.protocol)
     worker(args, pin, caps)
     return 0
 

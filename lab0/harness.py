@@ -108,6 +108,7 @@ def evaluate_valid(rows, independent, record):
     """
     seen, completed_groups, origins = set(), set(), {}
     active_key = active_raw = artifact = structural = graph = None
+    measurement_programs = {}
     for row in rows:
         key = row["key"]
         require(key not in seen, "duplicate valid row")
@@ -133,6 +134,8 @@ def evaluate_valid(rows, independent, record):
             record({"kind": "compile_artifact", "key": active_key,
                     "input_sha256": sha(raw_compile), "program": artifact.decode("ascii")})
             structural, audit_ns = timed(audit.inspect, raw_compile, artifact)
+            if active_key in ("N/C03b", "N/C07a", "N/C08a"):
+                measurement_programs[active_key] = sha(artifact)
             record({"kind": "compile", "key": active_key,
                     "input_sha256": sha(raw_compile),
                     "program": artifact.decode("ascii"), "audit": structural,
@@ -196,7 +199,10 @@ def evaluate_valid(rows, independent, record):
     if active_key is not None:
         completed_groups.add(active_key)
     require(len(seen) == 66045 and len(completed_groups) == 9314, "incomplete valid schedule")
-    return {"valid_rows": len(seen), "valid_compilations": len(completed_groups)}
+    require(set(measurement_programs) == {"N/C03b", "N/C07a", "N/C08a"},
+            "missing measurement program identity")
+    return {"valid_rows": len(seen), "valid_compilations": len(completed_groups),
+            "measurement_program_sha256": measurement_programs}
 
 def evaluate_invalid(rows, fixtures, independent, record, expected=42):
     """Reject at the declared boundary; unexpected exceptions fail the run."""
@@ -387,7 +393,7 @@ def evaluate_wrong_transport(fixtures, independent, record):
             "responses": {"external": a, "local": b}})
     return {"wrong_transport_controls": 1}
 
-def measure_named(fixtures, independent, record):
+def measure_named(fixtures, independent, record, expected_programs):
     """Three fixed repetitions per named case; descriptive only.
     Timed endpoints include their declared boundary overhead. No speed threshold.
     Recompile every repetition; measure separately from valid compile labels.
@@ -403,6 +409,8 @@ def measure_named(fixtures, independent, record):
             artifact, compile_ns = timed(circuit.compile_request, comp)
             require(type(artifact) is bytes, "measurement compile rejection")
             report, audit_ns = timed(audit.inspect, comp, artifact)
+            require(sha(artifact) == expected_programs["N/"+name],
+                    "repeated compilation differs from audited valid program")
             vector, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
             require(type(vector) is bytes, "measurement encode rejection")
             expected_vector = canonical([int(v in set(case["seed_ids"])) for v in graph.facts])
