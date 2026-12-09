@@ -47,3 +47,8 @@ Remaining #31 work: integrate independent source path, reconcile exact interface
 ## Static source review
 
 [BUILD-RV1](https://github.com/etblink/relational-intelligence/pull/37#pullrequestreview-6251732279) reviewed the exact source checkpoint in the same authoring context. Revision 0.2 tightens artifact caps before parsing, explicit compile/seed error adapters and manifest persistence obligations. No executable check, syntax check or independent source acceptance has occurred. Normal evaluation must inspect exact artifact bytes before execution, validate trace and membership, enforce row completeness, and distinguish expected input rejection from unexpected failures. #31 remains OPEN.
+
+
+## Independent source intake and orchestration preparation
+
+See [intake disposition](L1_BUILD_INDEPENDENT_INTAKE.md) and [harness checkpoint](L1_BUILD_HARNESS.md). The supplied independent sources remain off-repository pending rights and correction; no source import or fallback. Schema revision 0.3 clarifies wire scalar/escape behavior without changing original scheduled rows. Evaluator-only orchestration is prepared, not executed. Freeze still requires verified manifest stream binding, independent source identity, failure receipts, resource isolation, measurement and explicit L2 authorization.
