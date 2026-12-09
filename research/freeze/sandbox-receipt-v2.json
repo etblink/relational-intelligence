@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "binary64": true,
+    "default_alarm_exit": true,
+    "disk_screen_4_gib": true,
+    "exclusive_create_sync_reopen": true,
+    "hard_limits_set_readback": true,
+    "linux_cpython_isolated": true,
+    "namespace_isolation": false
+  },
+  "details": {
+    "alarm": {
+      "elapsed_seconds": 0.112096,
+      "exit": -14,
+      "stderr": "",
+      "stdout": "",
+      "timeout": false
+    },
+    "available_bytes": 32029630464,
+    "limits": {
+      "elapsed_seconds": 0.01626,
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[[536870912, 536870912], [1800, 1800], [536870912, 536870912], [0, 0]]\n",
+      "timeout": false
+    },
+    "namespace": {
+      "elapsed_seconds": 0.001406,
+      "exit": 1,
+      "stderr": "unshare: unshare failed: Operation not permitted\n",
+      "stdout": "",
+      "timeout": false
+    }
+  },
+  "environment": {
+    "float": {
+      "double_format": "IEEE, little-endian",
+      "mant_dig": 53,
+      "max_exp": 1024,
+      "min_exp": -1021,
+      "one_be_hex": "3ff0000000000000",
+      "radix": 2,
+      "rounds": 1
+    },
+    "machine": "x86_64",
+    "python": "CPython 3.13.5",
+    "python_executable_sha256": "17b78e0a93175e86f9ac03141924fd7a7f0c0c52e66b34bfa0de20ffef989df1",
+    "release": "6.18.64",
+    "system": "Linux",
+    "unshare_sha256": "e7d3961bd874d5a4fe531efe6feb61b358b8000bd8c5fe91c5f1bdd9af81a002"
+  },
+  "not_checked": [
+    "target host selection and immutability",
+    "full supervisor watchdog and cleanup",
+    "aggregate disk cap",
+    "actual runtime inventory",
+    "manifest materialization",
+    "LAB-0 execution"
+  ],
+  "operator_uid": 0,
+  "schema": "ri-freeze-host-probe-v1",
+  "scope": "non-inference only",
+  "status": "BLOCKED"
+}
