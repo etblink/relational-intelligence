@@ -55,7 +55,7 @@ FACT_KINDS = frozenset(("fact", "signed"))
 VERTEX_KINDS = frozenset(("fact", "signed", "resource"))
 EDGE_KINDS = frozenset(("rule", "citation"))
 
-__all__ = ["infer", "validate_vector", "validate_transport"]
+__all__ = ["infer", "validate_case", "validate_vector", "validate_transport"]
 
 
 class Reject(Exception):
@@ -651,6 +651,16 @@ def infer(raw_case: bytes) -> dict:
     except Reject as rejection:
         return _error(rejection.stage, rejection.reason)
     return {"status": "ok", "membership": membership}
+
+
+# Additive validation-only entry point following Claude review B2.
+def validate_case(raw_case: bytes) -> dict:
+    """Run public case validation, without computing membership."""
+    try:
+        _load_case(raw_case)
+    except Reject as rejection:
+        return _error(rejection.stage, rejection.reason)
+    return {"status": "ok"}
 
 
 def validate_vector(raw: bytes, width: int) -> dict:
