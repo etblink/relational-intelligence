@@ -50,3 +50,7 @@ Owner proposed screening the local machine. Use the exact revised precheck.py wi
 ## Inactive fallback and process authority — 2026-12-09
 
 [Detailed external inspection](freeze/grok-sit0-inspection.md) supports inactive sit0, no assigned addresses and no observed usable routes; rule dumps unsupported, full effective/permitted/bounding capabilities present. Evidence is a reported snapshot, not durable isolation. [Prospective isolation specification](freeze/network-isolation-proposal.md) separates topology, state and enforcement, proposes reviewed least-privilege worker and strict fallback variant. Not operative; no predicate, host or capability change authorized. Independent design review and owner decision pending. FZ-PRECHECK remains BLOCKED.
+
+## External isolation review — 2026-12-09
+
+[Review disposition and revised prospective contract](freeze/network-isolation-review-disposition.md) records authority as relational, non-IP channels, post-exec checks, strict topology evidence, lifecycle/custody scope, and tiered claims. Review covered proposal only, no execution. Owner decision required before operative gate changes; prefer established host/runtime rather than custom sandbox. Both existing predicates unchanged. FZ-PRECHECK BLOCKED.

@@ -57,3 +57,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [L1-BUILD boundary and FREEZE handoff](../research/L1_BUILD_BOUNDARY.md) — exact final external reassessment, scoped source completion, four retained hazards, ordered preflight/custody/manifest/pin/boundary obligations. No scientific qualification.
 
 [FZ-PRECHECK initial host screening](../research/L1_FREEZE_PRECHECK.md) — exact non-inference probe and sandbox receipt; namespace unavailable, H-3 source repair, target host not selected. No LAB-0 execution.
+
+[Network isolation review disposition](../research/freeze/network-isolation-review-disposition.md) — source-preserved external critique of topology vs authority; prospective tiered trusted-code isolation contract, owner decision pending. No executable or host changes.
