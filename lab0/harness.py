@@ -44,7 +44,7 @@ def _reject(response, stage):
             and type(response["reason"]) is str and bool(response["reason"]),
             "wrong rejection class or malformed response")
 
-def check_materialized(stream, other_rows, other_canonical_row, expected_rows, expected_digest):
+def check_materialized(stream, other_rows, other_canonical_row, expected_rows, expected_compiles, expected_digest):
     """L1 manifest-only preflight: compare every byte to separately authored rows.
 
     The caller must use a closed/reopened file, an independently sourced
@@ -77,8 +77,9 @@ def check_materialized(stream, other_rows, other_canonical_row, expected_rows, e
             compile_labels.add(row["compile_key"])
         digest.update(raw)
         count += 1
-    require(count == expected_rows and digest.hexdigest() == expected_digest,
-            "manifest count or digest mismatch")
+    require(count == expected_rows and len(compile_labels) == expected_compiles
+            and digest.hexdigest() == expected_digest,
+            "manifest count, compile labels or digest mismatch")
     return {"rows": count, "compilation_labels": len(compile_labels),
             "sha256": digest.hexdigest()}
 
@@ -107,7 +108,11 @@ def evaluate_valid(rows, independent, record):
         seen.add(key)
         case = row["case"]
         raw_case, raw_compile = canonical(case), _compile_raw(case)
+        record({"kind": "start_valid", "key": key, "case_sha256": sha(raw_case)})
         g, seed = read_case(raw_case)
+        expected_facts = tuple(sorted(v["id"] for v in case["graph"]["vertices"]
+                                      if v["kind"] in ("fact", "signed")))
+        require(g.facts == expected_facts, "fact index disagrees with input records")
         # Compiler receives only graph/admission. No case key or answer.
         if row["compile_key"] != active_key:
             if active_key is not None:
@@ -115,6 +120,8 @@ def evaluate_valid(rows, independent, record):
             active_key = row["compile_key"]
             require(active_key not in completed_groups, "noncontiguous compile group")
             active_raw, graph = raw_compile, read_compile(raw_compile)
+            record({"kind": "start_compile", "key": active_key,
+                    "input_sha256": sha(raw_compile)})
             artifact, structural = _compile(raw_compile)
             record({"kind": "compile", "key": active_key,
                     "input_sha256": sha(raw_compile),
@@ -125,10 +132,15 @@ def evaluate_valid(rows, independent, record):
         baseline = _members(worklist.infer(raw_case), graph.facts)
         vector_raw = circuit.encode_request(graph, canonical(case["seed_ids"]))
         require(type(vector_raw) is bytes, "seed rejected valid input")
+        seed_set = set(case["seed_ids"])
+        expected_vector = canonical([int(v in seed_set) for v in expected_facts])
+        require(vector_raw == expected_vector, "seed encoding association")
         _ok(independent.validate_vector(vector_raw, len(graph.facts)))
         response, receipt = circuit.evaluate(graph, artifact, vector_raw)
         _ok(audit.check_trace(artifact, vector_raw, receipt, structural))
         computed = _members(response, graph.facts)
+        require(computed == [v for v, bit in zip(expected_facts, receipt.outputs)
+                             if bit == 1.0], "output decoding association")
         require(computed == baseline == local_answer == independent_answer,
                 "membership disagreement at " + key)
         if row["expected_membership"] is not None:
@@ -164,8 +176,11 @@ def evaluate_invalid(rows, fixtures, independent, record, expected=42):
         key, definition = row["key"], row["definition"]
         require(key not in seen, "duplicate invalid label")
         seen.add(key)
+        record({"kind": "start_invalid", "key": key})
         inputs = manifest.expand_invalid(definition, fixtures)
         stage = definition["stage"]
+        record({"kind": "invalid_inputs", "key": key,
+                "input_sha256": {k: sha(v) for k, v in inputs.items()}})
         if "case_raw" in inputs:
             raw = inputs["case_raw"]
             responses = {"independent": independent.infer(raw),
@@ -176,6 +191,9 @@ def evaluate_invalid(rows, fixtures, independent, record, expected=42):
             graph = read_compile(raw_compile)
             artifact, report = _compile(raw_compile)
             auxiliary_compiles += 1
+            record({"kind": "auxiliary_compile", "key": key,
+                    "input_sha256": sha(raw_compile), "program": artifact.decode("ascii"),
+                    "audit": report})
             def invalid_vector():
                 result, _ = circuit.evaluate(graph, artifact, vector)
                 return result
@@ -214,6 +232,7 @@ def evaluate_numeric(record):
                 expected = [x, y, total, total-1, int(x == 1 and y == 1)]
                 if gate == "or":
                     expected.append(int(x == 1 or y == 1))
+                record({"kind": "start_numeric", "key": f"T/{gate}/{x}/{y}"})
                 receipt = circuit.execute(artifact, vector)
                 require(receipt.program_sha256 == sha(artifact) and
                         receipt.vector_sha256 == sha(vector), "unit receipt identity")
@@ -221,7 +240,8 @@ def evaluate_numeric(record):
                         all(type(v) is float and -1 <= v <= 2 and v == e
                             for v, e in zip(receipt.values, expected)),
                         "unit primitive trace")
-                require(receipt.outputs == (float(expected[-1]),), "unit output")
+                require(len(receipt.outputs) == 1 and type(receipt.outputs[0]) is float
+                        and receipt.outputs[0] == float(expected[-1]), "unit output")
                 record({"kind": "numeric", "key": f"T/{gate}/{x}/{y}",
                         "program": artifact.decode("ascii"), "vector": [x, y],
                         "values": list(receipt.values), "outputs": list(receipt.outputs)})
@@ -240,6 +260,8 @@ def evaluate_structural_controls(fixtures, independent, record):
     for name, mutant in mutants.items():
         case = cases[name]
         raw_case, raw_compile = canonical(case), _compile_raw(case)
+        record({"kind": "start_structural_negative", "key": "S/"+name,
+                "case_sha256": sha(raw_case)})
         graph, _ = read_case(raw_case)
         normal, report = compiled[name]
         vector = circuit.encode_request(graph, canonical(case["seed_ids"]))
