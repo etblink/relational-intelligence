@@ -134,7 +134,7 @@ def evaluate_valid(rows, independent, record):
             record({"kind": "compile_artifact", "key": active_key,
                     "input_sha256": sha(raw_compile), "program": artifact.decode("ascii")})
             structural, audit_ns = timed(audit.inspect, raw_compile, artifact)
-            if active_key in ("N/C03b", "N/C07a", "N/C08a"):
+            if active_key in ("N/C03b", "N/C07a", "N/C08"):
                 measurement_programs[active_key] = sha(artifact)
             record({"kind": "compile", "key": active_key,
                     "input_sha256": sha(raw_compile),
@@ -199,7 +199,7 @@ def evaluate_valid(rows, independent, record):
     if active_key is not None:
         completed_groups.add(active_key)
     require(len(seen) == 66045 and len(completed_groups) == 9314, "incomplete valid schedule")
-    require(set(measurement_programs) == {"N/C03b", "N/C07a", "N/C08a"},
+    require(set(measurement_programs) == {"N/C03b", "N/C07a", "N/C08"},
             "missing measurement program identity")
     return {"valid_rows": len(seen), "valid_compilations": len(completed_groups),
             "measurement_program_sha256": measurement_programs}
@@ -400,7 +400,9 @@ def measure_named(fixtures, independent, record, expected_programs):
     """
     from .wire import decode
     for name in ("C03b", "C07a", "C08a"):
-        case = next(r["case"] for r in fixtures["valid"] if r["id"] == name)
+        fixture = next(r for r in fixtures["valid"] if r["id"] == name)
+        case = fixture["case"]
+        group = "N/"+fixture["compile_group"]
         raw, comp = canonical(case), _compile_raw(case)
         for rep in range(3):
             key = f"M/{name}/{rep}"
@@ -409,7 +411,7 @@ def measure_named(fixtures, independent, record, expected_programs):
             artifact, compile_ns = timed(circuit.compile_request, comp)
             require(type(artifact) is bytes, "measurement compile rejection")
             report, audit_ns = timed(audit.inspect, comp, artifact)
-            require(sha(artifact) == expected_programs["N/"+name],
+            require(sha(artifact) == expected_programs[group],
                     "repeated compilation differs from audited valid program")
             vector, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
             require(type(vector) is bytes, "measurement encode rejection")
@@ -435,6 +437,7 @@ def measure_named(fixtures, independent, record, expected_programs):
                     "program_sha256": receipt.program_sha256, "membership": answer,
                     "primitive_values": list(receipt.values),
                     "output_values": list(receipt.outputs),
+                    "compile_key": group,
                     "timing_ns": {"validation": validation_ns, "compile_with_validation": compile_ns,
                         "audit": audit_ns, "encode": encode_ns, "C_execute": execute_ns,
                         "decode": decode_ns, "external_A_end_to_end": a_ns,
