@@ -49,3 +49,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [External source recovery](../research/L1_BUILD_EXTERNAL_RECOVERY.md) — exact original artifacts, supplied license, unavailable revision hashes and local derivative repair pins. Separate review still required.
 
 [Claude L1-BUILD review disposition](../research/L1_BUILD_CLAUDE_DISPOSITION.md) — separate-context reference evidence, gate defects B1/B2, restored distinct serializer and mandatory raw-byte/validation-only entry; exact repair review and runner pending.
+
+[Durable runner source checkpoint](../research/L1_BUILD_RUNNER.md) — supervisor/worker, pinned manifests, hash-linked receipt schedule, resource and failure controls, and exact-source review handoff. Not executed or qualified.

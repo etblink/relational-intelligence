@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from hashlib import sha256
 from itertools import zip_longest
 import json
+from time import perf_counter_ns
 from . import audit, circuit, controls, manifest, reference, transport, worklist
 from .wire import canonical, sha, read_case, read_compile, guard
 
@@ -83,6 +84,11 @@ def check_materialized(stream, other_rows, other_canonical_row, expected_rows, e
     return {"rows": count, "compilation_labels": len(compile_labels),
             "sha256": digest.hexdigest()}
 
+def timed(fn, *args):
+    start = perf_counter_ns()
+    result = fn(*args)
+    return result, perf_counter_ns() - start
+
 def _compile(raw_compile):
     artifact = circuit.compile_request(raw_compile)
     require(type(artifact) is bytes, "compile rejected valid graph")
@@ -102,6 +108,7 @@ def evaluate_valid(rows, independent, record):
     """
     seen, completed_groups, origins = set(), set(), {}
     active_key = active_raw = artifact = structural = graph = None
+    measurement_programs = {}
     for row in rows:
         key = row["key"]
         require(key not in seen, "duplicate valid row")
@@ -109,7 +116,7 @@ def evaluate_valid(rows, independent, record):
         case = row["case"]
         raw_case, raw_compile = canonical(case), _compile_raw(case)
         record({"kind": "start_valid", "key": key, "case_sha256": sha(raw_case)})
-        g, seed = read_case(raw_case)
+        (g, seed), validation_ns = timed(read_case, raw_case)
         expected_facts = tuple(sorted(v["id"] for v in case["graph"]["vertices"]
                                       if v["kind"] in ("fact", "signed")))
         require(g.facts == expected_facts, "fact index disagrees with input records")
@@ -122,22 +129,40 @@ def evaluate_valid(rows, independent, record):
             active_raw, graph = raw_compile, read_compile(raw_compile)
             record({"kind": "start_compile", "key": active_key,
                     "input_sha256": sha(raw_compile)})
-            artifact, structural = _compile(raw_compile)
+            artifact, compilation_ns = timed(circuit.compile_request, raw_compile)
+            require(type(artifact) is bytes, "compile rejected valid graph")
+            record({"kind": "compile_artifact", "key": active_key,
+                    "input_sha256": sha(raw_compile), "program": artifact.decode("ascii")})
+            structural, audit_ns = timed(audit.inspect, raw_compile, artifact)
+            if active_key in ("N/C03b", "N/C07a", "N/C08"):
+                measurement_programs[active_key] = sha(artifact)
             record({"kind": "compile", "key": active_key,
                     "input_sha256": sha(raw_compile),
-                    "program": artifact.decode("ascii"), "audit": structural})
+                    "program": artifact.decode("ascii"), "audit": structural,
+                    "timing_ns": {"compile_with_validation": compilation_ns, "audit": audit_ns}})
         require(active_raw == raw_compile and graph == g, "compile group input drift")
-        independent_answer = _members(independent.infer(raw_case), graph.facts)
-        local_answer = _members(reference.infer(raw_case), graph.facts)
-        baseline = _members(worklist.infer(raw_case), graph.facts)
-        vector_raw = circuit.encode_request(graph, canonical(case["seed_ids"]))
+        external_result, independent_ns = timed(independent.infer, raw_case)
+        local_result, local_ns = timed(reference.infer, raw_case)
+        baseline_result, baseline_ns = timed(worklist.infer, raw_case)
+        record({"kind": "reference_outputs", "key": key,
+                "external_A": external_result, "local_A": local_result, "B": baseline_result})
+        independent_answer = _members(external_result, graph.facts)
+        local_answer = _members(local_result, graph.facts)
+        baseline = _members(baseline_result, graph.facts)
+        vector_raw, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
+        record({"kind": "encoded_seed", "key": key,
+                "vector": vector_raw.decode("ascii") if type(vector_raw) is bytes else vector_raw})
         require(type(vector_raw) is bytes, "seed rejected valid input")
         seed_set = set(case["seed_ids"])
         expected_vector = canonical([int(v in seed_set) for v in expected_facts])
         require(vector_raw == expected_vector, "seed encoding association")
         _ok(independent.validate_vector(vector_raw, len(graph.facts)))
-        response, receipt = circuit.evaluate(graph, artifact, vector_raw)
-        _ok(audit.check_trace(artifact, vector_raw, receipt, structural))
+        (response, receipt), evaluate_ns = timed(circuit.evaluate, graph, artifact, vector_raw)
+        record({"kind": "circuit_observed", "key": key, "response": response,
+                "vector_sha256": receipt.vector_sha256, "program_sha256": receipt.program_sha256,
+                "primitive_values": list(receipt.values), "output_values": list(receipt.outputs)})
+        trace_check, trace_ns = timed(audit.check_trace, artifact, vector_raw, receipt, structural)
+        _ok(trace_check)
         computed = _members(response, graph.facts)
         require(computed == [v for v, bit in zip(expected_facts, receipt.outputs)
                              if bit == 1.0], "output decoding association")
@@ -151,9 +176,13 @@ def evaluate_valid(rows, independent, record):
         if origin_key is not None:
             require(origin_key in origins and maps is not None, "missing origin or map")
             origin_raw, original = origins[origin_key]
-            _ok(transport.check(origin_raw, raw_case, canonical(maps)))
-            _ok(independent.validate_transport(origin_raw, raw_case,
-                                               maps["vertex_map"], maps["edge_map"]))
+            local_transport = transport.check(origin_raw, raw_case, canonical(maps))
+            external_transport = independent.validate_transport(origin_raw, raw_case,
+                                               maps["vertex_map"], maps["edge_map"])
+            record({"kind": "transport_observed", "key": key,
+                    "local": local_transport, "external": external_transport})
+            _ok(local_transport)
+            _ok(external_transport)
             require(independent_answer == sorted(maps["vertex_map"][v] for v in original),
                     "transported membership disagreement")
         else:
@@ -161,12 +190,19 @@ def evaluate_valid(rows, independent, record):
         record({"kind": "valid", "key": key, "compile_key": active_key,
                 "case_sha256": sha(raw_case), "vector_sha256": receipt.vector_sha256,
                 "program_sha256": receipt.program_sha256,
-                "membership": computed, "primitive_values": list(receipt.values),
-                "output_values": list(receipt.outputs)})
+                "membership": computed, "answers": {"external_A": independent_answer,
+                    "local_A": local_answer, "B": baseline, "C": computed},
+                "primitive_values": list(receipt.values), "output_values": list(receipt.outputs),
+                "timing_ns": {"validation": validation_ns, "external_A_end_to_end": independent_ns,
+                    "local_A_end_to_end": local_ns, "B_end_to_end": baseline_ns,
+                    "encode": encode_ns, "C_evaluate_with_decode": evaluate_ns, "trace_audit": trace_ns}})
     if active_key is not None:
         completed_groups.add(active_key)
     require(len(seen) == 66045 and len(completed_groups) == 9314, "incomplete valid schedule")
-    return {"valid_rows": len(seen), "valid_compilations": len(completed_groups)}
+    require(set(measurement_programs) == {"N/C03b", "N/C07a", "N/C08"},
+            "missing measurement program identity")
+    return {"valid_rows": len(seen), "valid_compilations": len(completed_groups),
+            "measurement_program_sha256": measurement_programs}
 
 def evaluate_invalid(rows, fixtures, independent, record, expected=42):
     """Reject at the declared boundary; unexpected exceptions fail the run."""
@@ -197,7 +233,11 @@ def evaluate_invalid(rows, fixtures, independent, record, expected=42):
             def invalid_vector():
                 result, _ = circuit.evaluate(graph, artifact, vector)
                 return result
-            responses = {"independent": independent.validate_vector(vector, len(graph.facts)),
+            # Derive width from validated input records too, not only local index.
+            compile_doc = json.loads(raw_compile)
+            width = sum(v["kind"] in ("fact", "signed") for v in compile_doc["graph"]["vertices"])
+            require(width == len(graph.facts), "invalid vector width association")
+            responses = {"independent": independent.validate_vector(vector, width),
                          "C": guard(invalid_vector)}
         elif "mapping_raw" in inputs:
             origin, target = inputs["origin_raw"], inputs["target_raw"]
@@ -207,6 +247,7 @@ def evaluate_invalid(rows, fixtures, independent, record, expected=42):
                          "local": transport.check(origin, target, inputs["mapping_raw"])}
         else:
             raise EvaluationFailure("unknown invalid expansion")
+        record({"kind": "invalid_observed", "key": key, "responses": responses})
         for response in responses.values():
             _reject(response, stage)
         record({"kind": "invalid", "key": key,
@@ -234,6 +275,10 @@ def evaluate_numeric(record):
                     expected.append(int(x == 1 or y == 1))
                 record({"kind": "start_numeric", "key": f"T/{gate}/{x}/{y}"})
                 receipt = circuit.execute(artifact, vector)
+                record({"kind": "numeric_observed", "key": f"T/{gate}/{x}/{y}",
+                        "program": artifact.decode("ascii"), "vector": [x, y],
+                        "program_sha256": receipt.program_sha256, "vector_sha256": receipt.vector_sha256,
+                        "values": list(receipt.values), "outputs": list(receipt.outputs)})
                 require(receipt.program_sha256 == sha(artifact) and
                         receipt.vector_sha256 == sha(vector), "unit receipt identity")
                 require(len(receipt.values) == len(expected) and
@@ -252,7 +297,15 @@ def evaluate_structural_controls(fixtures, independent, record):
     named = {r["id"]: r for r in fixtures["valid"]}
     require(len(named) == len(fixtures["valid"]), "duplicate named id")
     cases = {k: named[k]["case"] for k in ("C07a", "C07b", "C03a")}
-    compiled = {k: _compile(_compile_raw(case)) for k, case in cases.items()}
+    compiled = {}
+    for key, case in cases.items():
+        raw = _compile_raw(case)
+        record({"kind": "start_control_compile", "key": "S/compile/"+key,
+                "input_sha256": sha(raw)})
+        compiled[key] = _compile(raw)
+        artifact, report = compiled[key]
+        record({"kind": "control_compile", "key": "S/compile/"+key,
+                "input_sha256": sha(raw), "program": artifact.decode("ascii"), "audit": report})
     mutants = {
         "C07a": controls.omit_parallel_occurrence(compiled["C07a"][0], compiled["C07b"][0]),
         "C03a": controls.inplace_chain(compiled["C03a"][0]),
@@ -270,6 +323,9 @@ def evaluate_structural_controls(fixtures, independent, record):
         accepted, receipt = circuit.evaluate(graph, normal, vector)
         _ok(audit.check_trace(normal, vector, receipt, report))
         require(_members(accepted, graph.facts) == expected, "normal control failed")
+        record({"kind": "structural_mutant", "key": "S/"+name,
+                "normal_program": normal.decode("ascii"), "mutant_program": mutant.decode("ascii"),
+                "case_sha256": sha(raw_case), "vector_sha256": sha(vector)})
         try:
             audit.inspect(raw_compile, mutant)
         except audit.AuditFailure as rejection:
@@ -280,6 +336,11 @@ def evaluate_structural_controls(fixtures, independent, record):
         # Deliberate exception to ordinary pre-execution structural acceptance,
         # limited to these two fixture-derived falsifiers. No audit pass forged.
         observed, wrong_receipt = circuit.evaluate(graph, mutant, vector)
+        record({"kind": "structural_observed", "key": "S/"+name,
+                "audit_rejection": reason, "response": observed,
+                "program_sha256": wrong_receipt.program_sha256,
+                "vector_sha256": wrong_receipt.vector_sha256,
+                "primitive_values": list(wrong_receipt.values), "output_values": list(wrong_receipt.outputs)})
         require(wrong_receipt.program_sha256 == sha(mutant) and
                 wrong_receipt.vector_sha256 == sha(vector), "mutant receipt identity")
         require(_members(observed, graph.facts) == expected,
@@ -307,3 +368,131 @@ def supplemental_invalid_rows():
         "id": "R05", "base": "C08a", "kind": "vector_raw",
         "stage": "vector", "raw": '[1,"\\ud800"]'}}
     yield edit("R06", "graph", "/graph/vertices/0/semantic", "\U00010000")
+
+
+def evaluate_wrong_transport(fixtures, independent, record):
+    """Distinct-shape identity transport, deliberately wrong edge bijection."""
+    case = next(r["case"] for r in fixtures["valid"] if r["id"] == "C03a")
+    raw = canonical(case)
+    vm = {v["id"]: v["id"] for v in case["graph"]["vertices"]}
+    correct = {e["id"]: e["id"] for e in case["graph"]["edges"]}
+    wrong = {**correct, "e0": "e1", "e1": "e0"}
+    require(set(correct) == {"e0", "e1", "e2"}, "wrong-map fixture drift")
+    key = "X/nonparallel-edge-swap"
+    record({"kind": "start_wrong_transport", "key": key, "case_sha256": sha(raw)})
+    _ok(transport.check(raw, raw, canonical({"vertex_map": vm, "edge_map": correct})))
+    _ok(independent.validate_transport(raw, raw, vm, correct))
+    a = independent.validate_transport(raw, raw, vm, wrong)
+    b = transport.check(raw, raw, canonical({"vertex_map": vm, "edge_map": wrong}))
+    record({"kind": "wrong_transport_observed", "key": key,
+            "vertex_map": vm, "wrong_edge_map": wrong, "responses": {"external": a, "local": b}})
+    _reject(a, "transport")
+    _reject(b, "transport")
+    record({"kind": "wrong_transport", "key": key, "case_sha256": sha(raw),
+            "vertex_map": vm, "correct_edge_map": correct, "wrong_edge_map": wrong,
+            "responses": {"external": a, "local": b}})
+    return {"wrong_transport_controls": 1}
+
+def measure_named(fixtures, independent, record, expected_programs):
+    """Three fixed repetitions per named case; descriptive only.
+    Timed endpoints include their declared boundary overhead. No speed threshold.
+    Recompile every repetition; measure separately from valid compile labels.
+    """
+    from .wire import decode
+    for name in ("C03b", "C07a", "C08a"):
+        fixture = next(r for r in fixtures["valid"] if r["id"] == name)
+        case = fixture["case"]
+        group = "N/"+fixture["compile_group"]
+        raw, comp = canonical(case), _compile_raw(case)
+        for rep in range(3):
+            key = f"M/{name}/{rep}"
+            record({"kind": "start_measurement", "key": key, "case_sha256": sha(raw)})
+            (graph, _), validation_ns = timed(read_case, raw)
+            artifact, compile_ns = timed(circuit.compile_request, comp)
+            require(type(artifact) is bytes, "measurement compile rejection")
+            report, audit_ns = timed(audit.inspect, comp, artifact)
+            require(sha(artifact) == expected_programs[group],
+                    "repeated compilation differs from audited valid program")
+            vector, encode_ns = timed(circuit.encode_request, graph, canonical(case["seed_ids"]))
+            require(type(vector) is bytes, "measurement encode rejection")
+            expected_vector = canonical([int(v in set(case["seed_ids"])) for v in graph.facts])
+            require(vector == expected_vector, "measurement seed association")
+            receipt, execute_ns = timed(circuit.execute, artifact, vector)
+            response, decode_ns = timed(decode, graph, receipt.outputs)
+            _ok(audit.check_trace(artifact, vector, receipt, report))
+            a, a_ns = timed(independent.infer, raw)
+            b, b_ns = timed(worklist.infer, raw)
+            local_a, local_a_ns = timed(reference.infer, raw)
+            record({"kind": "measurement_observed", "key": key,
+                    "program": artifact.decode("ascii"), "vector_sha256": receipt.vector_sha256,
+                    "program_sha256": receipt.program_sha256, "responses": {"C": response, "A": a,
+                    "local_A": local_a, "B": b}, "primitive_values": list(receipt.values),
+                    "output_values": list(receipt.outputs)})
+            answer = _members(response, graph.facts)
+            require(answer == _members(a, graph.facts) == _members(b, graph.facts)
+                    == _members(local_a, graph.facts), "measurement membership")
+            record({"kind": "measurement", "key": key, "case_sha256": sha(raw),
+                    "program": artifact.decode("ascii"), "audit": report,
+                    "vector_sha256": receipt.vector_sha256,
+                    "program_sha256": receipt.program_sha256, "membership": answer,
+                    "primitive_values": list(receipt.values),
+                    "output_values": list(receipt.outputs),
+                    "compile_key": group,
+                    "timing_ns": {"validation": validation_ns, "compile_with_validation": compile_ns,
+                        "audit": audit_ns, "encode": encode_ns, "C_execute": execute_ns,
+                        "decode": decode_ns, "external_A_end_to_end": a_ns,
+                        "local_A_end_to_end": local_a_ns, "B_end_to_end": b_ns}})
+    return {"measurements": 9, "auxiliary_compilations": 9}
+
+
+def _allocated(fn, *args):
+    """Separate traced Python-allocation pass, not process RSS or timed latency."""
+    import tracemalloc
+    require(not tracemalloc.is_tracing(), "unexpected preexisting allocation tracer")
+    tracemalloc.start()
+    try:
+        result = fn(*args)
+        _, peak = tracemalloc.get_traced_memory()
+        return result, peak
+    finally:
+        tracemalloc.stop()
+
+def measure_memory_named(fixtures, independent, record, expected_programs):
+    """One untimed allocation pass on each of the three fixed measurement cases."""
+    for name in ("C03b", "C07a", "C08a"):
+        fixture = next(r for r in fixtures["valid"] if r["id"] == name)
+        case = fixture["case"]
+        group = "N/"+fixture["compile_group"]
+        key = "P/"+name
+        raw, comp = canonical(case), _compile_raw(case)
+        record({"kind": "start_memory", "key": key, "case_sha256": sha(raw)})
+        (graph, _), validation_peak = _allocated(read_case, raw)
+        artifact, compile_peak = _allocated(circuit.compile_request, comp)
+        require(type(artifact) is bytes, "memory compile rejection")
+        report, audit_peak = _allocated(audit.inspect, comp, artifact)
+        require(sha(artifact) == expected_programs[group], "memory compile identity")
+        vector, encode_peak = _allocated(circuit.encode_request, graph, canonical(case["seed_ids"]))
+        require(type(vector) is bytes, "memory encode rejection")
+        require(vector == canonical([int(v in set(case["seed_ids"])) for v in graph.facts]),
+                "memory seed association")
+        (response, receipt), evaluate_peak = _allocated(circuit.evaluate, graph, artifact, vector)
+        a, a_peak = _allocated(independent.infer, raw)
+        b, b_peak = _allocated(worklist.infer, raw)
+        local_a, local_a_peak = _allocated(reference.infer, raw)
+        record({"kind": "memory_observed", "key": key,
+                "program": artifact.decode("ascii"), "program_sha256": receipt.program_sha256,
+                "vector_sha256": receipt.vector_sha256,
+                "primitive_values": list(receipt.values), "output_values": list(receipt.outputs),
+                "responses": {"external_A": a, "local_A": local_a, "B": b, "C": response}})
+        _ok(audit.check_trace(artifact, vector, receipt, report))
+        answer = _members(response, graph.facts)
+        require(answer == _members(a, graph.facts) == _members(b, graph.facts)
+                == _members(local_a, graph.facts), "memory pass membership")
+        record({"kind": "memory_measurement", "key": key, "compile_key": group,
+                "case_sha256": sha(raw), "program_sha256": sha(artifact),
+                "membership": answer, "metric": "peak_traced_python_bytes_per_call",
+                "peak_bytes": {"validation": validation_peak, "compile_with_validation": compile_peak,
+                    "audit": audit_peak, "encode": encode_peak, "C_evaluate_with_decode": evaluate_peak,
+                    "external_A_end_to_end": a_peak, "local_A_end_to_end": local_a_peak,
+                    "B_end_to_end": b_peak}})
+    return {"memory_measurements": 3, "auxiliary_compilations": 3}
