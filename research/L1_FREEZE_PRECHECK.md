@@ -54,3 +54,7 @@ Owner proposed screening the local machine. Use the exact revised precheck.py wi
 ## External isolation review — 2026-12-09
 
 [Review disposition and revised prospective contract](freeze/network-isolation-review-disposition.md) records authority as relational, non-IP channels, post-exec checks, strict topology evidence, lifecycle/custody scope, and tiered claims. Review covered proposal only, no execution. Owner decision required before operative gate changes; prefer established host/runtime rather than custom sandbox. Both existing predicates unchanged. FZ-PRECHECK BLOCKED.
+
+## T2 direction accepted — 2026-12-09
+
+Owner approved T2 direction. [Hosted execution feasibility design](freeze/hosted-execution-design.md) prioritizes standard Ubuntu hosted VM plus restricted Docker worker over custom namespace launcher. No workflow dispatched or host qualified; all original blockers, exact pins and resource limits retained. FZ-PRECHECK remains BLOCKED pending actual reviewed host screening.

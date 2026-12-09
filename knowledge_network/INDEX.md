@@ -59,3 +59,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [FZ-PRECHECK initial host screening](../research/L1_FREEZE_PRECHECK.md) — exact non-inference probe and sandbox receipt; namespace unavailable, H-3 source repair, target host not selected. No LAB-0 execution.
 
 [Network isolation review disposition](../research/freeze/network-isolation-review-disposition.md) — source-preserved external critique of topology vs authority; prospective tiered trusted-code isolation contract, owner decision pending. No executable or host changes.
+
+[Hosted execution feasibility design](../research/freeze/hosted-execution-design.md) — owner-approved T2 direction, candidate comparison, trusted control plane / restricted worker boundary, non-inference screening and persistent custody obligations. No dispatch or host qualification.
