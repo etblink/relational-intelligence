@@ -40,6 +40,10 @@ Verified the signature on the Ubuntu `noble-updates` InRelease dated 2026-12-10 
 
 The downloaded archive bytes were inspected without executing the payloads. VM-side evidence came from the owner and was compared to the independently authenticated package payloads. The service being active and the build exposing seccomp are host intake evidence.
 
+## Local daemon response
+
+The owner reported a successful administrative `ctr version` query addressed to `/run/containerd/containerd.sock`. The socket reported mode `0660` and owner/group `root:root`. The client and server both reported 2.2.1. Systemd reported the daemon command as `/usr/bin/containerd` and PID 1337 at that observation. The PID is transient. The binary provenance above, rather than the blank upstream revision in the version output, identifies the Ubuntu binaries. This confirms a responsive local endpoint under the existing operator path. An actual screen must still rebind the live daemon and its configuration under the reviewed supervisor.
+
 ## Next boundary
 
-Bind the active daemon's systemd invocation, Unix socket ownership and local API version to the candidate host before preparing the adapter. The host runtime packages are separate from the worker rootfs and package-snapshot obligation. Complete the exact worker preparation and supervisor review before requesting authority for the inert screen. HOST-0 remains incomplete, FZ-PRECHECK remains blocked, and HOST-1 is undispatched.
+The host runtime packages are separate from the worker rootfs and package-snapshot obligation. [OCI pre-start checks](OCI_RUNTIME_CANDIDATE.md#source-only-oci-bundle-checks) are prepared for adapter review. Complete the exact worker preparation and live supervisor source before requesting authority for the inert screen. HOST-0 remains incomplete, FZ-PRECHECK remains blocked, and HOST-1 is undispatched.
