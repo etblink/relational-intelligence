@@ -39,3 +39,7 @@ Deadline: same aggregate 1800-second evaluation budget covering pinned setup, wo
 - HOST-3: independent review exact adapter design and source diff, revise original runner/precheck consistently only after review, retain no-inference entry points. Then complete FZ-CUSTODY, manifest-only preparation on exact environment, FZ-PIN and FZ-BOUNDARY. Freeze actual image/runtime and host assumptions. Hosted VM kernel/image can vary across jobs; exact pins must match or block. If exact reproducibility cannot be maintained, seek prospective alternative before any run; never treat mutable label as exact pin.
 
 Current status: T2 direction approved, preferred candidate selected for investigation only. No workflow created or dispatched, image pulled, host provisioned, laboratory code executed, or L2 authorization consumed. Existing FZ-PRECHECK BLOCKED. Next deliverable: reviewed manual-only non-inference host screening implementation with exact config and provenance, not the LAB-0 workflow. 
+
+## HOST-0 source checkpoint
+
+[HOST-0 implementation record](hosted/HOST_0.md) pins manual-only screening workflow and inert worker, local synthetic checks, mutable provisioning limits and independent review boundary. No actual host tests, dispatch or L2 authorization.
