@@ -1,0 +1,526 @@
+{
+  "schema": "ri.host0.worker-package-lock.v1-draft",
+  "platform": "linux/amd64",
+  "base": {
+    "manifest_sha256": "b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+    "config_sha256": "c847a562cd51fccc7a4a756c7afe6fba01e5249a7c8d611e7501137f4bcbb7bd",
+    "layer": {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "size": 29793821,
+      "digest": "sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71"
+    },
+    "diff_id": "sha256:2dbe8c98febd7694a110964da523db76d0540c7a6477b38c2f25122d81b5b24a",
+    "dpkg_status_sha256": "946ee91b4c3038af731e525078907b94b9b0172e75736b0f8d1e0d6e9ca26e03"
+  },
+  "archive_key_fingerprint": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "archive_indexes": [
+    {
+      "pocket": "noble",
+      "release_date": "Thu, 25 Apr 2024 15:10:33 UTC",
+      "inrelease_sha256": "cdb2f31d809f589719a53c6ad15f255b27569c4059542ada282aaa21b8e164b0",
+      "packages_xz_sha256": "2a6a199e1031a5c279cb346646d594993f35b1c03dd4a82aaa0323980dd92451",
+      "packages_xz_bytes": 1401160
+    },
+    {
+      "pocket": "noble-updates",
+      "release_date": "Thu, 10 Dec 2026  6:06:05 UTC",
+      "inrelease_sha256": "64532e02286998b00efd02e824c8a4c90212906649fc3fc48d68c365079d1023",
+      "packages_xz_sha256": "9cce6ba8ae7f848cb83daaf2fc181f02ad8ac0d223b44052065ac57f74093bae",
+      "packages_xz_bytes": 1549572
+    },
+    {
+      "pocket": "noble-security",
+      "release_date": "Thu, 10 Dec 2026  4:03:29 UTC",
+      "inrelease_sha256": "2e09becfe880006b6be04a8cdc8a135e9797a3d6b913f16728c322d64b24032d",
+      "packages_xz_sha256": "1b828a41c33b682565f3cafed4db31695aa48f2aab5b62d4bbc1e05e9f8ecb96",
+      "packages_xz_bytes": 1309632
+    }
+  ],
+  "requested": [
+    "python3",
+    "iproute2"
+  ],
+  "solver": {
+    "apt_version": "3.0.3",
+    "flags": [
+      "--simulate",
+      "--no-install-recommends",
+      "--no-remove"
+    ],
+    "new": 20,
+    "upgraded": 12,
+    "removed": 0,
+    "explicit_base_security_versions": [
+      "bsdutils=1:2.39.3-9ubuntu6.7",
+      "tar=1.35+dfsg-3ubuntu0.5",
+      "util-linux=2.39.3-9ubuntu6.7",
+      "libc6=2.39-0ubuntu8.13",
+      "libc-bin=2.39-0ubuntu8.13",
+      "mount=2.39.3-9ubuntu6.7",
+      "libblkid1=2.39.3-9ubuntu6.7",
+      "libmount1=2.39.3-9ubuntu6.7",
+      "libsmartcols1=2.39.3-9ubuntu6.7",
+      "libssl3t64=3.0.13-0ubuntu3.18",
+      "libuuid1=2.39.3-9ubuntu6.7",
+      "libzstd1=1.5.5+dfsg2-2ubuntu0.1"
+    ]
+  },
+  "packages": [
+    {
+      "package": "bsdutils",
+      "version": "1:2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "eed5a443b29f2e55bba5ac9a7f8e2f0f54d32133a09d74cb27ea8de0a443c493",
+      "bytes": 96762,
+      "filename": "pool/main/u/util-linux/bsdutils_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "1:2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "tar",
+      "version": "1.35+dfsg-3ubuntu0.5",
+      "architecture": "amd64",
+      "sha256": "179af9f65a1823b510bd298b4007b7948b339c939e5e2bd48c1d441051c4d8ef",
+      "bytes": 258902,
+      "filename": "pool/main/t/tar/tar_1.35+dfsg-3ubuntu0.5_amd64.deb",
+      "pockets": [
+        "noble-security"
+      ],
+      "replaces_version": "1.35+dfsg-3ubuntu0.4"
+    },
+    {
+      "package": "util-linux",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "87935e6e31f3619836c2976dfd3febf4c0f9a4a5b9c63a40adc77934f2ad5086",
+      "bytes": 1128238,
+      "filename": "pool/main/u/util-linux/util-linux_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libc6",
+      "version": "2.39-0ubuntu8.13",
+      "architecture": "amd64",
+      "sha256": "e6fe66bfd5bbb40043020611458689937464965f928832128bb952deb6c4e37f",
+      "bytes": 3265412,
+      "filename": "pool/main/g/glibc/libc6_2.39-0ubuntu8.13_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39-0ubuntu8.12"
+    },
+    {
+      "package": "libc-bin",
+      "version": "2.39-0ubuntu8.13",
+      "architecture": "amd64",
+      "sha256": "12b06e00f91375635149b5f6a20da4bb85da6f916a57128dbb429653764fb18b",
+      "bytes": 681618,
+      "filename": "pool/main/g/glibc/libc-bin_2.39-0ubuntu8.13_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39-0ubuntu8.12"
+    },
+    {
+      "package": "mount",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "240ce50f6385da193e7d0b622e40b3b780bf2ba1755bf88ee6cf4709a1c53cd7",
+      "bytes": 118184,
+      "filename": "pool/main/u/util-linux/mount_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libssl3t64",
+      "version": "3.0.13-0ubuntu3.18",
+      "architecture": "amd64",
+      "sha256": "c2c941886904b537c1ce781eb0f6a4ff212c57daa699a1c721863693422049b9",
+      "bytes": 1944668,
+      "filename": "pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3.18_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "3.0.13-0ubuntu3.16"
+    },
+    {
+      "package": "libpython3.12-minimal",
+      "version": "3.12.3-1ubuntu0.18",
+      "architecture": "amd64",
+      "sha256": "d79b8b27a0c92f47658ee72dd5c120063dba237c7d2e54c3748496ec867b17db",
+      "bytes": 840094,
+      "filename": "pool/main/p/python3.12/libpython3.12-minimal_3.12.3-1ubuntu0.18_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "libexpat1",
+      "version": "2.6.1-2ubuntu0.9",
+      "architecture": "amd64",
+      "sha256": "a0e034d5f62655f7176c888da29ce30578513d8fdfebccad7d0bc3decae224c2",
+      "bytes": 103734,
+      "filename": "pool/main/e/expat/libexpat1_2.6.1-2ubuntu0.9_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "python3.12-minimal",
+      "version": "3.12.3-1ubuntu0.18",
+      "architecture": "amd64",
+      "sha256": "b39f263f2d9e91a82b118b24d3ff16ddd4d1739b9c885972d52ca01185c21d2d",
+      "bytes": 2337872,
+      "filename": "pool/main/p/python3.12/python3.12-minimal_3.12.3-1ubuntu0.18_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "python3-minimal",
+      "version": "3.12.3-0ubuntu2.1",
+      "architecture": "amd64",
+      "sha256": "9ba5dd55cdcf6121c147dc5cb87403169b5933e3a56da0de57774f2ce819cf06",
+      "bytes": 27442,
+      "filename": "pool/main/p/python3-defaults/python3-minimal_3.12.3-0ubuntu2.1_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "media-types",
+      "version": "10.1.0",
+      "architecture": "all",
+      "sha256": "31bfb7eec55ab6d34a50ba995150e1498d4cb897714085d8025e330d3b529747",
+      "bytes": 27474,
+      "filename": "pool/main/m/media-types/media-types_10.1.0_all.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "netbase",
+      "version": "6.4",
+      "architecture": "all",
+      "sha256": "8cdbc9c3dca01e660759bf9d840f72e45ac72faf5d19ca1faecacaf6a60c1a87",
+      "bytes": 13112,
+      "filename": "pool/main/n/netbase/netbase_6.4_all.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "tzdata",
+      "version": "2026f-0ubuntu0.24.04.1",
+      "architecture": "all",
+      "sha256": "9e6592d18ebbe2ac04f931089bb1d01836fc9702eb2514e3ad4a65eac5b50ca3",
+      "bytes": 283204,
+      "filename": "pool/main/t/tzdata/tzdata_2026f-0ubuntu0.24.04.1_all.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "readline-common",
+      "version": "8.2-4build1",
+      "architecture": "all",
+      "sha256": "879bfd7f8a9bc4c0f7cdc777cdd8bc6de5f8c4a2ac80c060322a1b22f13504bb",
+      "bytes": 56484,
+      "filename": "pool/main/r/readline/readline-common_8.2-4build1_all.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "libreadline8t64",
+      "version": "8.2-4build1",
+      "architecture": "amd64",
+      "sha256": "563977a16df03b611f5239cc1e9a0426e86479fcc616b5c9e200ea32063119e5",
+      "bytes": 152856,
+      "filename": "pool/main/r/readline/libreadline8t64_8.2-4build1_amd64.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "libsqlite3-0",
+      "version": "3.45.1-1ubuntu2.12",
+      "architecture": "amd64",
+      "sha256": "37f8c86a04ede6f07344b78c1d8f49c5af06ceafd74f92f35e9db9275bef9ea4",
+      "bytes": 703124,
+      "filename": "pool/main/s/sqlite3/libsqlite3-0_3.45.1-1ubuntu2.12_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "libpython3.12-stdlib",
+      "version": "3.12.3-1ubuntu0.18",
+      "architecture": "amd64",
+      "sha256": "25749b7d11d40a3ee0b0acb8d6def294e9cdf5910a11d10ddb9a0114bfeaa1f9",
+      "bytes": 2070686,
+      "filename": "pool/main/p/python3.12/libpython3.12-stdlib_3.12.3-1ubuntu0.18_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "python3.12",
+      "version": "3.12.3-1ubuntu0.18",
+      "architecture": "amd64",
+      "sha256": "c5e74c035c59dfd74179f2a3490b34095728e1f5eac43c09adf50f6e5e3f2d4b",
+      "bytes": 650734,
+      "filename": "pool/main/p/python3.12/python3.12_3.12.3-1ubuntu0.18_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "libpython3-stdlib",
+      "version": "3.12.3-0ubuntu2.1",
+      "architecture": "amd64",
+      "sha256": "57ebb378c59d2f9ef479bee0abc933c560878cc10e2c3af8e05d6fdb2ed63da4",
+      "bytes": 10080,
+      "filename": "pool/main/p/python3-defaults/libpython3-stdlib_3.12.3-0ubuntu2.1_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "python3",
+      "version": "3.12.3-0ubuntu2.1",
+      "architecture": "amd64",
+      "sha256": "e691b9cc40841c41bbdc50bd794c876cb1b1801306ea27b06e9a1458180df1e9",
+      "bytes": 23004,
+      "filename": "pool/main/p/python3-defaults/python3_3.12.3-0ubuntu2.1_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "libblkid1",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "fc5c1719f0ab587554d299f8362523257fb1033aed987168d50697b95cf50562",
+      "bytes": 124580,
+      "filename": "pool/main/u/util-linux/libblkid1_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libmount1",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "ba2d9375c6464167172a07578e89ab7487ce2cfa8159a2fdae664563990bf47b",
+      "bytes": 134208,
+      "filename": "pool/main/u/util-linux/libmount1_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libsmartcols1",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "d14cc8058ed0a3722294ea14019ac079b7040ab9e160bd67cb5cd04f2fd7d3ad",
+      "bytes": 66516,
+      "filename": "pool/main/u/util-linux/libsmartcols1_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libuuid1",
+      "version": "2.39.3-9ubuntu6.7",
+      "architecture": "amd64",
+      "sha256": "43c6f2ea80e8042f0635ba60e1d0aae78e83a07388ac6258befc938d492379a0",
+      "bytes": 36680,
+      "filename": "pool/main/u/util-linux/libuuid1_2.39.3-9ubuntu6.7_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "2.39.3-9ubuntu6.6"
+    },
+    {
+      "package": "libzstd1",
+      "version": "1.5.5+dfsg2-2ubuntu0.1",
+      "architecture": "amd64",
+      "sha256": "e1fde746dfc7e66f0606c2d4e2c55c8f1f430f37ac3a634680ba77e73c114bdb",
+      "bytes": 299934,
+      "filename": "pool/main/libz/libzstd/libzstd1_1.5.5+dfsg2-2ubuntu0.1_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ],
+      "replaces_version": "1.5.5+dfsg2-2build1.1"
+    },
+    {
+      "package": "libelf1t64",
+      "version": "0.190-1.1ubuntu0.2",
+      "architecture": "amd64",
+      "sha256": "5c801e4dcaa377b8d122f55551d9a1b846c75f126608ab053636c1472b44a008",
+      "bytes": 58042,
+      "filename": "pool/main/e/elfutils/libelf1t64_0.190-1.1ubuntu0.2_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "libbpf1",
+      "version": "1:1.3.0-2build2",
+      "architecture": "amd64",
+      "sha256": "5654cbb145c2b299472cd208dd06c7dc09bf06cad4c4663fc42a865a51a0d96f",
+      "bytes": 165734,
+      "filename": "pool/main/libb/libbpf/libbpf1_1.3.0-2build2_amd64.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "libmnl0",
+      "version": "1.0.5-2build1",
+      "architecture": "amd64",
+      "sha256": "5170658bf0eaf54a8c7d53061ca6b47a6cf33a83543a75fa521de7046cb7197a",
+      "bytes": 12272,
+      "filename": "pool/main/libm/libmnl/libmnl0_1.0.5-2build1_amd64.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "libxtables12",
+      "version": "1.8.10-3ubuntu2",
+      "architecture": "amd64",
+      "sha256": "c94063499d1b0b336f39607107efb7de95d52a5d4e7e6a9368a5f7308f05b714",
+      "bytes": 35704,
+      "filename": "pool/main/i/iptables/libxtables12_1.8.10-3ubuntu2_amd64.deb",
+      "pockets": [
+        "noble"
+      ]
+    },
+    {
+      "package": "libcap2-bin",
+      "version": "1:2.66-5ubuntu2.4",
+      "architecture": "amd64",
+      "sha256": "a8c875e1711a7a101e995814e6500c826cb658551660ef967ec15fbda79a3997",
+      "bytes": 34134,
+      "filename": "pool/main/libc/libcap2/libcap2-bin_2.66-5ubuntu2.4_amd64.deb",
+      "pockets": [
+        "noble-updates",
+        "noble-security"
+      ]
+    },
+    {
+      "package": "iproute2",
+      "version": "6.1.0-1ubuntu6.4",
+      "architecture": "amd64",
+      "sha256": "f6c91ec6dba02f8965c88f901205c7db72bc8bf38ef1fdfaaee51030dfa145ea",
+      "bytes": 1119922,
+      "filename": "pool/main/i/iproute2/iproute2_6.1.0-1ubuntu6.4_amd64.deb",
+      "pockets": [
+        "noble-updates"
+      ]
+    }
+  ],
+  "base_path_aliases": {
+    "/bin": "usr/bin",
+    "/sbin": "usr/sbin",
+    "/lib": "usr/lib",
+    "/lib64": "usr/lib64"
+  },
+  "runtime_payload_candidates": [
+    {
+      "provider": "published Ubuntu base layer",
+      "path": "/usr/bin/env",
+      "type": "file",
+      "bytes": 48072,
+      "sha256": "886e5fa8be716b03eeda48856e0f04493f2969fc148fb7812594ffac647fa050"
+    },
+    {
+      "provider": "libc6",
+      "path": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "type": "file",
+      "bytes": 236616,
+      "sha256": "bc3a160bc03c5b3d03f8eefada00cc99cb9dee5b0c1057565551b667e087df64"
+    },
+    {
+      "provider": "libc6",
+      "path": "/usr/lib64/ld-linux-x86-64.so.2",
+      "type": "symlink",
+      "target": "../lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+    },
+    {
+      "provider": "python3.12-minimal",
+      "path": "/usr/bin/python3.12",
+      "type": "file",
+      "bytes": 8025024,
+      "sha256": "6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410",
+      "elf_needed": [
+        "libm.so.6",
+        "libz.so.1",
+        "libexpat.so.1",
+        "libc.so.6"
+      ],
+      "elf_interpreter": "/lib64/ld-linux-x86-64.so.2"
+    },
+    {
+      "provider": "python3-minimal",
+      "path": "/usr/bin/python3",
+      "type": "symlink",
+      "target": "python3.12"
+    },
+    {
+      "provider": "iproute2",
+      "path": "/bin/ip",
+      "type": "file",
+      "bytes": 772920,
+      "sha256": "ea200fcc3a7bf723a8e0e2a21ceb3805324812fef36f6ba0552362a9a9e65f92",
+      "elf_needed": [
+        "libbpf.so.1",
+        "libelf.so.1",
+        "libmnl.so.0",
+        "libcap.so.2",
+        "libc.so.6"
+      ],
+      "elf_interpreter": "/lib64/ld-linux-x86-64.so.2"
+    },
+    {
+      "provider": "iproute2",
+      "path": "/sbin/ip",
+      "type": "symlink",
+      "target": "/bin/ip"
+    }
+  ]
+}
