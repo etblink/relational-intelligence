@@ -1,0 +1,34 @@
+name: HOST-1 — non-inference isolation screen
+'on':
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: 'Full reviewed main commit SHA (must match selected revision)'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: ri-host-screen
+  cancel-in-progress: false
+jobs:
+  screen:
+    if: github.repository == 'etblink/relational-intelligence' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Verify dispatch revision
+        shell: bash
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ && "$EXPECTED_SHA" == "$GITHUB_SHA" ]]
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Screen disposable worker (no laboratory code)
+        shell: bash
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: python3 -I -S -B research/freeze/hosted/host.py
