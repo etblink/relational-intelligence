@@ -6,9 +6,11 @@ No project imports, network traffic, credentials, model access, or host mutation
 import json
 import os
 import resource
+import selectors
 import stat
 import subprocess
 import sys
+import time
 
 MAX_BYTES = 128 * 1024
 IP = "/usr/sbin/ip"
@@ -112,28 +114,81 @@ def mounts():
     return result
 
 
+def bounded_capture(argv, *, timeout=5, cap=MAX_BYTES):
+    """Collect at most cap bytes per stream, with one shared deadline.
+
+    Only fixed trusted iproute2 commands are used by the probe. A process
+    group is not a containment guarantee; the host must bound/clean the
+    complete container lifecycle. No shell or unbounded communicate().
+    """
+    deadline = time.monotonic() + timeout
+    with subprocess.Popen(argv, stdin=subprocess.DEVNULL,
+                          stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
+                               "LC_ALL": "C"},
+                          cwd="/", close_fds=True) as child:
+        captured = {"stdout": bytearray(), "stderr": bytearray()}
+        try:
+            with selectors.DefaultSelector() as sel:
+                sel.register(child.stdout, selectors.EVENT_READ, "stdout")
+                sel.register(child.stderr, selectors.EVENT_READ, "stderr")
+                while sel.get_map():
+                    remaining = deadline - time.monotonic()
+                    if remaining <= 0:
+                        raise subprocess.TimeoutExpired(argv, timeout)
+                    for key, _ in sel.select(remaining):
+                        data = os.read(key.fd, min(8192, cap + 1 - len(captured[key.data])))
+                        if not data:
+                            sel.unregister(key.fileobj)
+                        else:
+                            captured[key.data].extend(data)
+                            if len(captured[key.data]) > cap:
+                                raise ValueError("child stream exceeds bound")
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise subprocess.TimeoutExpired(argv, timeout)
+            return child.wait(timeout=remaining), bytes(captured["stdout"]), bytes(captured["stderr"])
+        finally:
+            if child.poll() is None:
+                child.kill()
+                # A stuck kernel task could still block this wait; the
+                # independent outer watchdog must enforce cleanup.
+                child.wait(timeout=1)
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("duplicate JSON member")
+        result[key] = value
+    return result
+
+
+def reject_constant(value):
+    raise ValueError("non-finite JSON constant")
+
+
+def parse_observation(raw):
+    value = json.loads(raw.decode("utf-8", errors="strict"),
+                       object_pairs_hook=unique_object,
+                       parse_constant=reject_constant)
+    if not isinstance(value, list) or not all(isinstance(row, dict) for row in value):
+        raise ValueError("unexpected JSON shape")
+    return value
+
+
 def query(args):
     # iproute2 read-only netlink observation; no traffic probes.
     try:
-        completed = subprocess.run([IP, *args], stdin=subprocess.DEVNULL,
-                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                   env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
-                                        "LC_ALL": "C"},
-                                   cwd="/", close_fds=True, timeout=5, check=False)
+        code, stdout, stderr = bounded_capture([IP, *args])
+        if code != 0 or stderr:
+            return {"state": "INDETERMINATE", "exit_code": code,
+                    "stdout_bytes": len(stdout), "stderr_bytes": len(stderr)}
+        value = parse_observation(stdout)
+        return {"state": "OBSERVED", "value": value}
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
         return {"state": "INDETERMINATE", "error_type": type(exc).__name__}
-    if (completed.returncode != 0 or completed.stderr
-            or len(completed.stdout) > MAX_BYTES):
-        return {"state": "INDETERMINATE", "exit_code": completed.returncode,
-                "stdout_bytes": len(completed.stdout),
-                "stderr_bytes": len(completed.stderr)}
-    try:
-        value = json.loads(completed.stdout)
-    except (ValueError, UnicodeError):
-        return {"state": "INDETERMINATE", "error_type": "invalid_json"}
-    if not isinstance(value, list) or not all(isinstance(row, dict) for row in value):
-        return {"state": "INDETERMINATE", "error_type": "unexpected_json_shape"}
-    return {"state": "OBSERVED", "value": value}
 
 
 def main():
@@ -160,7 +215,11 @@ def main():
         "status_after_queries": observe(proc_status),
         "descriptors_after_queries": observe(descriptors),
     }
-    print(json.dumps(receipt, sort_keys=True, ensure_ascii=True, allow_nan=False))
+    print(json.dumps(receipt, sort_keys=True, ensure_ascii=True, allow_nan=False), flush=True)
+    # Bounded observation window for trusted host-side PID/starttime checks.
+    # No stdin, control socket, writable rendezvous file or release of work.
+    # This is an observation-only worker; a missed window is INDETERMINATE.
+    time.sleep(20)
 
 
 if __name__ == "__main__":
