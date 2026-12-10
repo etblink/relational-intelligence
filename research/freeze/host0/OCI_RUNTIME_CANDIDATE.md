@@ -51,6 +51,8 @@ This function does not collect proc data or establish how the task binding was o
 
 **34/34 non-inference test methods passed**, including six new [inert binding tests](test_worker_binding.py). They exercise matching observations, proc stat names containing parentheses, PID reuse and exit, wrong cgroup, unexpected groups/capabilities/namespace sharing and missing or conflicting worker evidence.
 
+The [subsequent observer source](WORKER_ASSEMBLY.md#inventory-and-host-reads) adds the pidfd-backed host reads for integration with this binding check.
+
 ## Select an existing host before screening
 
 1. The owner has prepared a disposable full x86-64 Linux guest and recorded containerd, shim and runc byte identities, the local endpoint, seccomp build support and visible cgroup v2 controllers. Effective proc visibility and cgroup limits remain screening requirements. This design assumes ordinary Linux namespaces inside a guest. It has no nested hypervisor requirement.

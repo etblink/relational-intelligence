@@ -22,6 +22,8 @@ The verified input archive has **47 members**, **50,764,998 bytes**, and SHA-256
 
 ## Remaining preparation
 
+See [offline replay and assembly review](WORKER_ASSEMBLY.md) for the source checks, staging boundary and filesystem inventory.
+
 Review the exact offline installation and containment boundary before materializing on the guest. Twenty-seven of the 32 packages declare maintainer scripts or triggers. Configuration therefore needs its own reviewed setup step. A raw overlay of package data does not establish equivalent package state or filesystem bytes. Materialize only in an owned staging root, verify complete package configuration, hash the resulting runtime-file tree, and bind the reported interpreter, loader, inspection binary and inputs to that tree. Set up the read-only worker root and the separately pinned worker source only after these checks.
 
 No package was installed or configured, and no package or worker program was executed in assembling these inputs. HOST-1 remains undispatched. [Supervisor source checks](OCI_RUNTIME_CANDIDATE.md#source-only-receipt-binding).
