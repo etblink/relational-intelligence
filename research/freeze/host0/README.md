@@ -1,5 +1,7 @@
 # HOST-0 — hosted screening source-preparation checkpoint
 
+**Current follow-up.** [Base image provenance and pre-start source review](PRESTART_REVIEW.md) records the subsequently recovered published image digests, pre-start predicates and synthetic test results. The source-preparation record below preserves the earlier scope and results.
+
 2026-12-09 Pacific. L1-FREEZE / [#32](https://github.com/etblink/relational-intelligence/issues/32). **SOURCE_DRAFT / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED / NOT_QUALIFIED.** Continued preparation only; no dispatch, provisioning, paid compute, L2 execution or operative predicate change. [Original observation draft](https://github.com/etblink/relational-intelligence/blob/f1488a14739d860a3775969d4e233360e7fee159/research/freeze/host0/README.md) remains historical. [Hosted feasibility](../hosted-execution-design.md), [T2 contract](../network-isolation-review-disposition.md) and [BUILD boundary](../../L1_BUILD_BOUNDARY.md) remain controlling. Main baseline f2345cab9bf73d3da8bc57a0e703161693b917a3.
 
 ## 1. Exact source and actual checks

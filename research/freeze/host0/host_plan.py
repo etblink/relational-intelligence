@@ -11,6 +11,14 @@ from pathlib import PurePosixPath
 DIGEST = re.compile(r"sha256:[0-9a-f]{64}")
 HEX64 = re.compile(r"[0-9a-f]{64}")
 NAME = re.compile(r"ri-host0-[0-9a-f]{32}")
+WORKER_USER = "65532:65532"
+MEMORY_MIB = 768
+PID_LIMIT = 32
+CPU_COUNT = 1
+LOADER_ENV = "PATH=/usr/sbin:/usr/bin:/sbin:/bin"
+ENTRYPOINT = "/usr/bin/env"
+WORKER_ARGS = ("-i", LOADER_ENV, "LC_ALL=C",
+               "/usr/bin/python3", "-I", "-S", "-B", "/ri_probe.py")
 REQUIRED = {"base_manifest", "image_config", "probe_sha256",
             "python_sha256", "ip_sha256", "package_inventory_sha256"}
 
@@ -51,13 +59,12 @@ def launch_argv(pins, probe_path, name):
     return [
         "docker", "create", "--name", name, "--platform", "linux/amd64",
         "--pull=never", "--network=none", "--ipc=private",
-        "--cgroupns=private", "--read-only", "--user=65532:65532",
+        "--cgroupns=private", "--read-only", "--user=" + WORKER_USER,
         "--cap-drop=ALL", "--security-opt=no-new-privileges=true",
-        "--restart=no", "--pids-limit=32", "--memory=768m",
-        "--memory-swap=768m", "--cpus=1", "--log-driver=none",
+        "--restart=no", f"--pids-limit={PID_LIMIT}", f"--memory={MEMORY_MIB}m",
+        f"--memory-swap={MEMORY_MIB}m", f"--cpus={CPU_COUNT}", "--log-driver=none",
+        "--init=false", "--no-healthcheck", "--env=" + LOADER_ENV,
         "--workdir=/", "--mount",
         "type=bind,src=" + probe_path + ",dst=/ri_probe.py,readonly",
-        "--entrypoint=/usr/bin/env", p["image_config"],
-        "-i", "PATH=/usr/sbin:/usr/bin:/sbin:/bin", "LC_ALL=C",
-        "/usr/bin/python3", "-I", "-S", "-B", "/ri_probe.py",
+        "--entrypoint=" + ENTRYPOINT, p["image_config"], *WORKER_ARGS,
     ]
