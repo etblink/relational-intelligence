@@ -1,0 +1,176 @@
+The laboratory is not ready for implementation preparation. At `fcb2bf666bee3db2fcfeccb3d2a03cccc2e16fec`, RSR-0 through RSR-5 are a careful closed-world restatement of standard identification, belief update, and automata minimization. The elementary examples I recalculated are arithmetically correct, and the papers do not equate that machinery with subjective awareness. They also do not yet define a laboratory that can answer the question they pose.
+
+## Verdict
+
+RSR-LAB-0, as specified in [RSR_5_INTEGRATED_LABORATORY_PROPOSAL.md](https://github.com/etblink/relational-intelligence/blob/fcb2bf666bee3db2fcfeccb3d2a03cccc2e16fec/research/forward/RSR_5_INTEGRATED_LABORATORY_PROPOSAL.md), is not ready to be turned into fixtures, oracles, or runners. A correct implementation would mostly show that two programs computed the same finite filter. It would not discriminate functional self-modeling from ordinary system identification, and the comparative estimand required for that discrimination is explicitly OPEN.
+
+Functional self-recognition, in the operational sense of RSR-A/B/C/M, is not subjective self-awareness. The corpus keeps that distinction. Human likeness is not used as a success criterion. Neither fact makes the operational program evidence for a new kind of self-recognition.
+
+## What was reviewed
+
+| Item | Pin |
+|---|---|
+| Commit | `fcb2bf666bee3db2fcfeccb3d2a03cccc2e16fec` |
+| Parent | `2bd67989dd4dee9fa2e6c7ac49fb0c667751ec60`, as RSR-5 states |
+| Corpus blobs | RSR-0 `050ee58…`, RSR-1 `489715b…`, RSR-2 `5c17e4e…`, RSR-3 `b14c6f1…`, RSR-4 `bd8356f…`, matching RSR-5 §2 |
+| Main baseline specs | F5 blob `9cae862…` and F2 blob `bbb21a9…` at `6c38bb7…` match the branch copies used for the citations below |
+
+RSR-0 at cited parent `cbf4eed…` is the same blob as the review pin. I did not re-hash every intermediate parent of RSR-1 through RSR-3.
+
+I recalculated the named finite examples under the stated assumptions: the N3 answer table; singleton lower bound `n-1`; N8 partition `{a,c,x}|{b}|{d}|{y}` and separator `step,step`; N5/RSR-5 parity for `S={0,3}` versus `{1,2}` under probes `{2,3}` and `{1,3}`; B04 outputs `{1},{0},{1},{0,1}`; C04 pairs `{(A,A),(B,A)}`; counts `4·16·16=1024`, `1024·24=24576`, and `14·4=56`. Those local calculations hold. P1's biconditional is the same statement as F5-P3 and F2-P3.
+
+## Findings
+
+Severity follows the requested scale: blocking, scope, editorial, no issue.
+
+### RSR-RV-01 — The lab does not test the research question
+
+- **Source:** RSR-0 §1, research question; RSR-0 §6, open question on what distinguishes self-modeling from system identification; RSR-5 §1 and §6.
+- **Severity:** blocking.
+- **Reasoning:** RSR-0 asks whether a system can acquire a justified model of its own causal role without being handed the answer. RSR-5 gives the candidate the model class, the observation law (`1` iff `s∈S`), the target definition, and a four-element hidden index. Under P1, the only missing variable is that index. Any correct solver is a version-space filter. RSR-1 negative control 4 already says this demonstration does not separate generic identification from self-model use. RSR-5 never adds a contrast that would.
+- **Evidence:** Package A is literally group testing on `V={0,1,2,3}`. Package B, after A01, is evaluation of a supplied map `c` at a recovered point. Agreement with the oracle is entailed by the specification once the code is correct.
+- **Alternative:** The candidate recovered a hidden parameter of a disclosed experiment. The actuator defines the referent the experimenter called "self."
+- **Correction:** Rewrite the estimand before any fixture work. Either narrow the claim to "exact regression of these finite semantics," with that title, or add a preregistered contrast against matched system-identification and transcript-replay baselines on tasks where storing an explicit role representation is not already the definition of the decoder. Until that estimand exists, do not prepare an integrated laboratory under the self-recognition name.
+
+### RSR-RV-02 — Comparative benefit is unfalsifiable, while exactness is tautological
+
+- **Source:** RSR-2 §5, last two paragraphs; RSR-5 §4.B, B04; RSR-5 §6, "currently OPEN."
+- **Severity:** blocking.
+- **Reasoning:** The papers correctly say a stipulated decoder changes when its input changes, and that this is nearly tautological. B04 then makes that substitution a laboratory control: for `c={0,3}`, representations `{0}`, `{1}`, `{0}`, `{0,1}` yield `{1}`, `{0}`, `{1}`, `{0,1}` because those are the values of `c` on those sets. Passing B04 shows the implementation applied `c`. It does not show that a system acquired, maintained, or causally used a self-model. The only non-tautological claim, practical advantage over simpler methods, has no estimand, budget, or threshold.
+- **Counterexample:** A function `predict(rep, c) = {c(v): v in rep}` passes B04 and fails no self-model test, because no such test is specified. Sham and irrelevant-variable interventions are named but not given variables, metrics, or pass rules.
+- **Correction:** Split contracts. Keep B04, if at all, as a unit test of a pure function, barred from any self-model disposition. Do not start implementation of a "functional use" package until the OPEN comparative estimand is a formula: population, matched budget, baseline family, and decision rule.
+
+### RSR-RV-03 — The oracle is not uniquely defined
+
+- **Source:** RSR-5 §3, output vocabulary; §4.A, adaptive-depth oracle; §4.M, M03 and M05; §6, zero-mismatch rule.
+- **Severity:** blocking.
+- **Reasoning:** §6 requires zero mismatches on status distinctions, but the proposal leaves the distinctions unfrozen. Two faithful coders can disagree without either misreading the mathematics.
+- **Counterexamples:**
+  1. M03 says the second withdrawal is "invalid or inapplicable (freeze exact reason)" and also requires a nonterminal rejection receipt. Those are different machines. M05 admits this and does not choose.
+  2. A05 requires INCOMPATIBLE plus a "declared mismatch class" that is never defined.
+  3. §4.A allows the adaptive-depth oracle to be either full decision-tree enumeration or "recursion on strictly shrinking nonempty sets." P2 only proves that some policy uses at most `min(|Q|,|H|-1)` queries. The shrinking recursion, if implemented as "pick any cross-target pair and any separator," is not minimax. For four hypotheses and a family that contains both a balanced bipartition and a singleton split, that recursion can certify worst-case depth 3 when depth 2 is achievable. A candidate matching the better policy would then "fail" a bad oracle, or a naive policy would match a naive oracle and look optimal.
+- **Correction:** Freeze one status algebra, one serialization of IDENTIFIED versus a singleton set, and one minimax definition. Publish the oracle as an algorithm, not a disjunction. Do not treat timeout as impossibility; that part of §4.C is right and should be preserved.
+
+### RSR-RV-04 — Several mandatory fixtures are still stories
+
+- **Source:** RSR-5 §3 versus §4.A07, B05, C05, C06, M03.
+- **Severity:** blocking for an integrated runner; the fully tabulated cores are not the whole lab.
+- **Reasoning:** §3 defines one interface: subset detectors on four roles. A07 and B05 are different structural causal models (`y=a` versus `y=b`; `y=x` versus `y=a`). C05 says "distinguish declared role correspondence with a separating target" without the path maps, observations, or output. M03 asserts that re-admission differs from duplicate admission and does not specify the ledger.
+- **Correction:** Either drop non-schema cases from the mandatory set or give each an explicit carrier, transition relation, input, and expected typed output. A07/B05 should not be scored by the subset-detector oracle.
+
+### RSR-RV-05 — The symmetry break is supplied by the experimenter
+
+- **Source:** RSR-0 §4; RSR-N1; RSR-1 §1 and N3; RSR-5 §3.
+- **Severity:** scope.
+- **Reasoning:** N1 is correct: if two role assignments have the same transcripts, no estimator identifies both individuals. The positive experiments then avoid N1 by wiring a pulse to one hidden role and letting the candidate query sets. That wiring is an indexical sensor. Identification succeeds because the intervention set is centered on the target, not because relational participation discovered a self that was not already the actuator's referent.
+- **Alternative:** Call the hidden variable `θ` and delete the word "self." The theorems and fixtures do not change. That is the test of whether the self-vocabulary is doing mathematical work. It is not.
+- **Correction:** State in the lab contract that the interface stipulates the referent. Do not describe a pass as recognition "for the first time through relationships." If the research question requires discovery without a privileged actuator, N1 says the current design cannot succeed, and the design must change.
+
+### RSR-RV-06 — P1–P11 are standard lemmas, counted again under new names
+
+- **Source:** RSR-P1 through RSR-P11; F5-P3; F2-P2 and F2-P3. The memos disclose "elementary," "not novel," and abstract-only intake. The program title and the eleven numbered propositions still package them as an RSR theory.
+- **Severity:** scope.
+- **Reasoning:** Restating a lemma in a new notation is not independent evidence. Qualifying P1 would also qualify F5-P3 and F2-P3, which are the same factorization. I am not claiming any of these classical results is false.
+- **Equivalents:**
+
+| RSR claim | Already standard as |
+|---|---|
+| P1, version space `H_z`, P5 monotonicity | Deterministic identifiability; Mitchell version spaces; F2-P3 / F5-P3 |
+| P2, `⌈log2 m⌉`, set cover, N3 | Query learning (Angluin), generalized binary search, nonadaptive group testing / binary codes |
+| N2, P3, B05 | Intervention versus observation in structural causal models (Pearl and the subsequent identification literature): chain `y=x=a` versus direct `y=a` |
+| N1 | Self-locating or de se symmetry (Perry's essential indexical; Lewis's de se attitudes), specialized to two deterministic descriptions |
+| P4 | A map factors through a representation iff the representation refines the kernel of the prediction profile |
+| P6–P7, N6 | Belief-space sure reachability; FSM homing or synchronizing experiments versus initial-state distinguishing (Lee and Yannakakis, whom RSR-3 cites only from abstracts). N6 is a homing action that destroys the initial state |
+| P8, N5, N7 | Lossy projection: marginals or endpoint signatures do not determine joints. N7 is not holonomy |
+| P9–P11, N8 | Myhill–Nerode / Moore-machine minimization and Hopcroft-style refinement. The bound "distinguishing word length ≤ `N-p`" is the right order; the N8 hand partition is correct |
+| N9 | Why a belief set is the wrong object for contraction. Belief bases (Hansson) and truth-maintenance systems (Doyle) exist for this reason. F2-P2 and F2's withdrawal rows already state the local special case |
+
+- **Correction:** Replace the proposition list with a dependency table: "P1 = F5-P3; P9 = Moore equivalence on this alphabet; no new theorem claimed." Do not cite later RSR documents as corroboration of earlier ones. A full-text pass over Lee and Yannakakis, belief-base contraction, and group testing is still missing; the memos say so, and that concession should govern the abstract.
+
+### RSR-RV-07 — Impossibility results are relative to a strong action semantics
+
+- **Source:** RSR-P6, admissibility; RSR-P7; RSR-N6; RSR-5 C01–C02.
+- **Severity:** scope.
+- **Reasoning:** P6–P7 are a coherent sure-win game: an action may be taken only if it is defined on every state in the current belief, and every transition allowed by `K` can be chosen by an adversary. Under that rule, C01 and C02 are correct. They are not facts about inquiry in general.
+- **Counterexample:** Keep N6's states, but let `inspect` be attemptable at `A` and `B`, return the role, and leave the state fixed. Historical identification then succeeds in one query. The impossibility was the ban on that action, not a discovery that inquiry destroys self-knowledge. Likewise, a policy that fails on one adversarial branch can still identify the origin on the branch `q1=1` in C02. "No sure policy" is not "no path succeeds."
+- **Correction:** Label C01–C02 as impossibility inside this action model. Add the observable non-destructive failure model as a control so a later summary cannot promote the toy ban into a principle.
+
+### RSR-RV-08 — Misspecification is admitted, then almost untested
+
+- **Source:** RSR-P1, final sentence; F5-P3, final sentence; RSR-5 §6.
+- **Severity:** scope.
+- **Reasoning:** P1 says that if reality is outside `H`, the estimator can be wrong. The lab's oracle is inside `H`. The only negative case, A05, is an inconsistent transcript, which a filter correctly marks INCOMPATIBLE. A wrong but internally consistent class is scored as success whenever it matches the oracle's class.
+- **Counterexample:** True role `0`, disclosed class still `{0,1,2,3}`, but the real detector is noisy or uses a different subset than the one named in the query. A candidate that applies the disclosed Boolean semantics can return IDENTIFIED and be marked correct against the lab oracle while being wrong of the generator that actually produced the bit. Nothing in §6 catches this.
+- **Correction:** If "justified" is part of the claim, add a sealed misspecified generator and require the disposition to separate "consistent with the disclosed class" from "true of the process." Otherwise delete "justified" from the laboratory aim.
+
+### RSR-RV-09 — Public answers and dependent permutations cannot support generalization
+
+- **Source:** RSR-5 §4.A, counts; §5.
+- **Severity:** scope.
+- **Reasoning:** The named cases include the expected answers. The `24576` presentations are `1024` transcripts pushed through `S4`, with stabilizers and repeated response patterns. §5 correctly says this cannot establish out-of-sample learning, and that no sealed holdout exists. §6's zero-mismatch rule, read alone, still looks like an empirical acceptance test. Hardcoding A01–M06 passes the public suite.
+- **Correction:** Call the public file a debug suite. Do not attach a scientific disposition to it. Independence requires a separate implementation, a frozen candidate, and a sealed generator seed committed before evaluation. "Different model" is not that procedure; RSR-5 already says so.
+
+### RSR-RV-10 — P7's rank claim inside P9 is only a sketch
+
+- **Source:** RSR-4 §2, paragraph beginning "For RSR-3, query applicability…"
+- **Severity:** scope.
+- **Reasoning:** Rank invariance across Myhill–Nerode classes is plausible if the alphabet is exactly the query-response events and `k` includes admissibility, possible responses, and the singleton-target bit. The text states those side conditions and also says not to infer a policy when they are absent. It does not prove the induction. An implementation that quotients by target output alone can merge beliefs with different legal actions and different ranks.
+- **Correction:** Do not make rank transfer a tested proposition until the alphabet and `k` are fixed and the induction is written. M01 does not need it.
+
+### RSR-RV-11 — P4's uniqueness sentence is the wrong reason
+
+- **Source:** RSR-2 §2, proof of P4, clause 2 implies 3.
+- **Severity:** editorial.
+- **Reasoning:** The equivalence itself holds. If `M(h)=M(h')` implies `h∼_C h'`, there is exactly one `d` with `d(M(h))=[h]_C`, because that equation defines it. Surjectivity of `d` onto the quotient follows; it is not what makes `d` unique. The phrase "surjectivity onto the image `M(H)` forces its uniqueness" should be deleted so a later formalization does not "prove" the wrong implication.
+- **Correction:** Write: well-definedness is condition 2; uniqueness is extensionality of the equation; bijectivity holds at minimum cardinality.
+
+### RSR-RV-12 — Hopf language is a disclaimer next to a temptation
+
+- **Source:** RSR-3 §6; RSR-4 §7; RSR-5 §7, item R6.
+- **Severity:** editorial.
+- **Reasoning:** N7 shows two bijections can agree on an unordered endpoint signature and differ as maps. That is true and does not use bundles, curvature, or a Hopf fibration. The text says no such structure is supplied. The section title "Potential relation to Hopf Persistence Conjecture" still places a physical conjecture in the inference path of a two-element permutation example.
+- **Correction:** Delete the Hopf paragraph from the mathematical record, or move it to a note that it is not a hypothesis of this laboratory. Do not let a later citation treat N7 as evidence for that conjecture.
+
+### RSR-RV-13 — Subjective awareness is not smuggled into the theorems
+
+- **Source:** RSR-0 §2, layer RSR-D; RSR-5 §1 and §6.
+- **Severity:** no issue.
+- **Reasoning:** I looked for a step where success on A–C was treated as experience, personal identity, or continuity with an assistant. The propositions do not contain that step. §6 says a toy pass is not learned self-recognition and that RSR-D is neither passed nor refuted. Preserve that. RV-01 is about an operational overclaim, not a phenomenological one.
+
+### RSR-RV-14 — The small exact examples I checked are not the defect
+
+- **Source:** RSR-N3, N4, N5, N6, N8, N9; RSR-5 A01–A04, B01, B02, B04, C01, C02, C04, M01, M02.
+- **Severity:** no issue, under the stated assumptions.
+- **Reasoning:** I tried to break these with direct calculation and did not. N8's refinement really stabilizes at four classes. The parity example really is a joint fact invisible to the pair of marginals. C04's marginals really match while the equality predicate differs. These should be retained as regression examples after the contract is frozen. They are not, by themselves, a laboratory of self-recognition.
+
+## Experimental confounds
+
+If this design is later described as evidence, the following alternatives remain open:
+
+1. **Disclosed likelihood.** The candidate is told how observations are generated. Success is deduction inside a known class, not induction of a self.
+2. **Stipulated target.** `T` is chosen by the evaluator. The candidate does not decide what would count as itself.
+3. **Privileged probe.** The pulse is routed to one node. Symmetry is broken by construction (RV-05).
+4. **Tautological ablation.** Changing the decoder's input changes the decoder's output (RV-02).
+5. **Log replay mistaken for continuity.** An origin coordinate that the simulator preserves, and a belief update that copies it, recovers a bookkeeping tag. P8's verdict is entailment of a stipulated predicate `C`, not persistence of an entity.
+6. **Lossy compression mistaken for a self-specific memory result.** N8 and N9 show that the wrong statistic fails. Any sufficient statistic succeeds, whether or not anyone calls it a self.
+7. **Homing mistaken for a paradox.** C01 is a synchronizing action. Classical FSM testing already separates "drive to a known current state" from "recover the initial state."
+8. **Public-suite overfitting.** Published expected outputs, duplicated permutations, and a shared specification (RV-09).
+9. **No noise, no other agents, no open model class.** A pass does not transfer to stochastic, partial, or strategic settings. The papers often say this; an integrated "GREEN" label would erase it.
+
+## Readiness
+
+Do not prepare implementation yet. The blocking items are RV-01 through RV-04.
+
+What would have to be true first:
+
+1. One sentence stating the claim the runner can actually falsify, small enough that "both programs implemented the filter" is not a positive scientific result unless that is the whole claim.
+2. A frozen typed schema covering every mandatory case, one status algebra, and one minimax oracle.
+3. A written baseline family and, if any self-model advantage is to be claimable, a preregistered estimand. Otherwise state that advantage will not be claimed.
+4. Public examples demoted to debug tests; scientific adjudication deferred until a sealed holdout and a separate oracle implementation exist.
+5. The proposition list relabeled as a map onto F5-P3, version spaces, belief-space search, and Moore minimization.
+
+Package-level unit tests of N8, N9, and the four-role tables could be written after steps 2 and 5 without harm. That is not preparation of the integrated laboratory, and it should not be reported as a run of RSR-LAB-0.
+
+## Limits of this review
+
+This was a document review, not a laboratory run. There is no code, generator, oracle, or execution receipt in the pinned corpus, so none was executed. Proofs were checked by hand against the stated finite assumptions, not in Lean. Literature comparison uses the standard results named above; it is not a systematic review, and the memos' own abstract-only intake was not replaced by reading those papers in full. F1 was not re-audited line by line. F5-P3 and F2-P2/P3 were checked at main baseline `6c38bb7…` because RSR-P1 and N9 depend on them. No Hopf source outside this repository was reviewed; the finding uses only RSR-3's text. I am not a separate research group, and a same-model reread would not meet RSR-5 §5's independence bar.
