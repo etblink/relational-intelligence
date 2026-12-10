@@ -114,11 +114,14 @@ def mounts():
 
 def query(args):
     # iproute2 read-only netlink observation; no traffic probes.
-    completed = subprocess.run([IP, *args], stdin=subprocess.DEVNULL,
-                               stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                               env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
-                                    "LC_ALL": "C"},
-                               cwd="/", close_fds=True, timeout=5, check=False)
+    try:
+        completed = subprocess.run([IP, *args], stdin=subprocess.DEVNULL,
+                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                   env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
+                                        "LC_ALL": "C"},
+                                   cwd="/", close_fds=True, timeout=5, check=False)
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        return {"state": "INDETERMINATE", "error_type": type(exc).__name__}
     if (completed.returncode != 0 or completed.stderr
             or len(completed.stdout) > MAX_BYTES):
         return {"state": "INDETERMINATE", "exit_code": completed.returncode,
@@ -153,8 +156,7 @@ def main():
         "mounts": observe(mounts),
         "root_readonly": observe(lambda: bool(os.statvfs("/").f_flag & os.ST_RDONLY)),
         "stdin_type": observe(lambda: stat.S_IFMT(os.fstat(0).st_mode)),
-        "queries": {name: observe(lambda args=args: query(args))
-                    for name, args in QUERIES.items()},
+        "queries": {name: query(args) for name, args in QUERIES.items()},
         "status_after_queries": observe(proc_status),
         "descriptors_after_queries": observe(descriptors),
     }
