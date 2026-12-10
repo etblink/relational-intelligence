@@ -1,0 +1,38 @@
+== 1. RSR-11 s3.4 Hoeffding arithmetic ==
+half-width 0.04244 | min observed Delta needed for 'support' = 0.09244
+N needed for half-width 0.025: 11805
+paired-difference sd=0.1: CLT half-width=0.0031; Hoeffding is 13.9x wider
+paired-difference sd=0.2: CLT half-width=0.0061; Hoeffding is 6.9x wider
+paired-difference sd=0.3: CLT half-width=0.0092; Hoeffding is 4.6x wider
+paired-difference sd=0.4: CLT half-width=0.0123; Hoeffding is 3.5x wider
+loss support: [0, 0.05, 0.5, 0.95, 1.0] ; max |paired diff| reachable: 1.0
+
+== 2. Fano plane claims (RSR-7 s4) ==
+lines: 7
+type-preserving automorphisms: 168
+|stab(point)| 24 point-orbit sizes [1, 6]
+|stab(line)| 24 point-orbit sizes [3, 4]
+|stab(flag)| 8 point-orbit sizes [1, 2, 4]
+Levi (Heawood) automorphisms: 336
+
+== 3. Lexicographic product claims (RSR-8 P14) ==
+P3 block-quotient==H: True | fiber==G1: True | G2 vertex-transitive: False
+C5 block-quotient==H: True | fiber==G1: True | G2 vertex-transitive: True
+C5,k=3 random wreath map preserves all edges and is bijective: True
+
+== 4. Small counterexamples RSR-8..10 ==
+P15 NC: coarse images after F of (0,0),(0,1): 0 1
+P17 coarsest interface classes for F=x^a^b: 2 ; for target (F,a): 4
+N13 A knows Q@0: True B knows Q@0: True component of 0: [0, 1, 2] common knowledge: False
+N14 distinct-token probe: identity/no-flip (0, 1) | swap/flip (0, 1) | swap/no-flip (1, 0)
+P22: A/B chosen contrasts agree for gamma=0 vs 1: True | d_B gamma=0: False gamma=1: True
+
+== 5. RSR-11 s3.2: is the 4-class role label sufficient for the decision? ==
+role-class x (b,t) cells with >1 distinct optimal-action set: 16 of 16
+examples: [(((0, 0), 0, 0), [('a0',), ('def',)]), (((0, 0), 0, 1), [('a0',), ('def',)]), (((0, 0), 1, 0), [('a0',), ('def',)])]
+(function,b) pairs where d_A=1 yet y is insensitive to a at the actual b: 8 of 32
+
+== 6. P2 minimax recurrence vs brute force; Grok RV-03 counterexample ==
+recurrence vs exhaustive tree search, 400 random instances, mismatches: 0
+optimal minimax depth: 2
+naive 'first separating query' depth: 3

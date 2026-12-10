@@ -16,6 +16,8 @@ Weight-space programming is one research track, not the identity of this program
 
 The related [mathematical research](https://github.com/etblink/math) may inform this program through qualified results and explicit provenance. Neither program depends on the success of the other.
 
+[Relational Self-Recognition (RSR)](knowledge_network/RSR_FORWARD.md) preserves the reviewed provisional analytical investigations and negative results. The current forward phase stops at RSR-30; no implementation, qualification or gate activation follows from its integration.
+
 ## Research practice
 
 We seek truth, not confirmation of a preferred theory. Preserve negative results, unresolved obligations, assumptions, baselines and independent evidence. Do not equate a failed method with a refuted proposition. Claims of understanding require behavioral and causal evidence, not fluent explanations alone.

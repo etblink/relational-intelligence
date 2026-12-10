@@ -15,6 +15,7 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 | OPEN | [Open questions](../research/OPEN_QUESTIONS.md) | records unresolved work |
 | Q | [Qualification template](../qualification/TEMPLATE.md) | evidence schema |
 | MATH | [etblink/math](https://github.com/etblink/math) | related_to F0, geometry and information track; no pinned proof dependency yet |
+| RSR | [RSR forward research navigation](RSR_FORWARD.md) | related_to F0,F1,F2,F5,GEO-0,NET-0; scoped analytical boundary, not qualified or a new gate |
 
 Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.
 
