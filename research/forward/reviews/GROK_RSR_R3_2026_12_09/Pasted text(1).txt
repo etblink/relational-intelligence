@@ -1,0 +1,181 @@
+The published trace is arithmetically consistent. The operational reading is not. Under the contract as written, the fragment is ordinary finite elimination on a public wiring problem, and two of its own separation claims are not realizable in its hypothesis family.
+
+**Recommendation: REVISE_SPECIFICATION**
+
+Not ready for reference preparation. Not a clean analytical stop until the mislabeled claims are narrowed. No execution authorization and no scientific qualification.
+
+## Sources
+
+Pinned tree [etblink/relational-intelligence@ddcaf1f](https://github.com/etblink/relational-intelligence/tree/ddcaf1f1dab0187b593c4429c39a8abced9f06aa). Input revision cited by RSR-17 is `38c8b6e`; canonical main baseline cited is `6c38bb7e`.
+
+| Record | Blob | Role in this review |
+|---|---|---|
+| [RSR-17](https://github.com/etblink/relational-intelligence/blob/ddcaf1f1dab0187b593c4429c39a8abced9f06aa/research/forward/RSR_17_OPERATIONAL_RECOGNITION_SPECIFICATION.md) | `abb4420ee84b8ecafc60762bbe8e3649ee1be30b` | Contract under test |
+| RSR-12 | `392f292cc50272d0d5a46e54461dc468935c4513` | SCC transfer |
+| RSR-13 | `fce25170b6c383c79dbbc145f97ba4f20e4e74a2` | LING transfer |
+| RSR-14 | `72b8d6cc0a38fbe29c1edf991e25885164e1eea6` | Character vs binding; N15 |
+| RSR-15 | `47984e9d2d0f77e7e5f0673e432521ea653339b7` | Matching |
+| RSR-16 | `f9ea3a65bafe4935ab7654adaf5086c1be4f4fe8` | Transport |
+| [Joint disposition](https://github.com/etblink/relational-intelligence/blob/ddcaf1f1dab0187b593c4429c39a8abced9f06aa/research/forward/reviews/CLAUDE_RSR_REASSESSMENT_2026_12_09/JOINT_DISPOSITION.md) | `c5833f05c521717154d807cd947162446f1fad9b` | RSR-11 blockers left open |
+| NFC SCC TeX @ `ed3047c2` | `1f340e6c1d191c6ecd2e8b6805fd78078ef26dce` | Spot-checked, not re-proved |
+| NFC LING TeX @ `ed3047c2` | `4d647baecf03dfe7476a208360660b185406e8a6` | Spot-checked, not re-proved |
+
+Donor blob hashes match the pins. SCC is 2287 lines, not 2288. That off-by-one is immaterial.
+
+## Four levels
+
+| Level | Verdict |
+|---|---|
+| Mathematical consistency of the §4 trace | Holds, by independent enumeration below |
+| Executable conformance | Not defined. Status algebra has unchecked branches |
+| Functional capability beyond ordinary finite inference | None is specified. The idle anchor and exhaustive character table leave port-bit and echo-bit identification |
+| Subjective awareness, metaphysical identity, continuity of any assistant | Unsupported. Correctly placed outside the contract. Still not implied by SC–CT |
+
+## Independent derivation
+
+Worlds are `(k,s,d)` with `k ∈ {SENDER, RECIPIENT, FIXED_P0, FIXED_P1}`, `s,d ∈ {0,1}`. Sixteen worlds. No prior. `a_t = u_t`, `a_{-1} = 0`, `b_t = v_t XOR (d AND a_{t-1})`. Log is `(a,b)` if `s=0` and `(b,a)` if `s=1`. Character: sender address, recipient address, or a fixed port. Local SEND context is `(s,1-s)`; RECEIVE is `(1-s,s)`.
+
+Active-set sizes under `h* = (SENDER, s=1, d=1)`:
+
+| Record | Observed | Surviving | What was eliminated |
+|---|---|---|---|
+| C0 context `(P0,P1)` | `P0` | 8 | `k ∈ {SENDER, FIXED_P0}` |
+| C1 context `(P1,P0)` | `P1` | 4 | `k = SENDER`; `s,d` free |
+| E0 `(u,v)=(0,0)` | `(0,0)` | 4 | Nothing. `a=b=0` for every `(s,d)` |
+| E1 `(1,0)` | `(0,1)` | 2 | `s=1`; `d` free because `a_0=0` forces `b=0` |
+| E2 `(0,0)` | `(1,0)` | 1 | `d=1`. Unique `h*` |
+
+E2 alone, with exogenous prefix `(u,v) = ((0,0),(1,0),(0,0))` and without the E0/E1 log equalities, leaves all four characters and forces `(s,d)=(1,1)`. E1’s log is not required after E2. That part of the prose is right.
+
+Checked predictions:
+
+- Fresh SEND denotes `P1`; fresh RECEIVE denotes `P0`.
+- Tick 3 `(u,v)=(1,1)` with `a_2=0` yields `b=1`, log `(1,1)`, for every `(s,d)`. Nondiscriminating.
+- Branch tick 3 `(0,1)` yields log `(1,0)`.
+- Tick 4 `(0,1)` with previous `a=1`: baseline `d=1` gives `b=0`, log `(0,0)`; `d:=0` gives `b=1`, log `(1,0)`.
+- Separate tick 4 `(1,1)`, previous `a=1`, `d=1`: baseline `s=1` log `(0,1)`; `s:=0` log `(1,0)`; fresh SEND moves from `P1` to `P0`.
+- Withdraw C1 only: `{(SENDER,1,1),(FIXED_P0,1,1)}`. SEND is `{P0,P1}`. RECEIVE is `{P0}`.
+- Restore C1, withdraw E2: character and routing fixed, `d` free. Tick 4 `(0,1)` with previous `a=1` is `{(0,0),(1,0)}`.
+- Withdraw E1 and E2: `k=SENDER`, `s` and `d` free. SEND and RECEIVE are both `{P0,P1}`.
+- Tick 0 log `(1,1)`, `(1,0)`, or `(0,1)` is incompatible with all 16 worlds. Only `(0,0)` is possible. The text mentions only `(1,1)`.
+
+Emitter versus echo is correct. At `d=1`, `b_t` depends on `a_{t-1}` and `v_t`, and M is still the emitter. Toggling `d` is a policy-relation change; toggling a stimulus is not.
+
+RSR-12’s two-witness negative control, RSR-14’s three-context elimination and the XOR pair `J_same`/`J_diff`, RSR-15’s two perfect matchings with forced `w→t`, and RSR-16’s swap-composite and quotient counterexamples all recompute as stated. Those memos are tighter than the consolidation.
+
+## Findings
+
+### F1 — High. Character is measured, not acquired
+
+In this two-party faithful model every context is `(0,1)` or `(1,0)`. There are exactly four maps from that domain to a port. The supplied vocabulary is all of them. C0 and C1 evaluate both rows. After C1 the character table is known by direct measurement. There is no held-out context type.
+
+The local SEND context at `s=1` is `(P1,P0)`, the same row as C1, whose measured value is already `P1`. The §4 sentence that this is an acquired convention applied to a different local role, “not merely copying the same port answer,” is not right. The semantic value is the measured row. The only new bit is which row the routing selects.
+
+This is a regression from RSR-14’s E3, which used a third speaker and a prediction at an unseen context. RSR-17 dropped that holdout and then described the remainder as semantic acquisition.
+
+**Correction.** For this fragment, mark C0+C1 as exhaustive measurement. Do not score SA. Local content is lookup of a measured row under inferred `s`, and only given character stability.
+
+### F2 — High. The both-open reference claim is false inside this contract
+
+§2 says a system may correctly predict a reference without uniquely resolving either unknown. That is the strong RSR-14 N15 reading, and §2 points at correlation.
+
+Every calibration likelihood depends only on `k`. Every log likelihood depends only on `(s,d)`. From the full product prior, every active set reachable by admission or recomputed withdrawal is a rectangle `S_k × S_s × S_d`. Exhaustion of one-tick preimages gives no non-rectangular `(s,d)` fiber: when `a=b` both routings survive for the same `d`-set; when `a≠b` routing is fixed.
+
+Over those rectangles, a singleton SEND reference never coexists with both `|S_k|>1` and `|S_s|>1`. Count of such product sets: 0. The same label set does contain 432 correlated subsets with that property, for example `{(SENDER,s=1),(RECIPIENT,s=0)}`, both of which SEND-denote `P1`. No permitted observation produces them.
+
+What the fragment does show is weaker and real: after withdrawing C1, RECEIVE is `{P0}` while `k` is still `{SENDER, FIXED_P0}` and `s` is already unique. One unknown can stay open. Not both.
+
+**Correction.** Replace the §2 sentence with that weaker fact. State that N15 is not representable under this likelihood. Do not claim the operational fragment tests joint storage: independent marginals reproduce every set in §4.
+
+### F3 — High. The indexical anchor does no epistemic work
+
+`a_t = u_t` and the exogenous prefix is part of the observation map. The candidate’s own emission is a public stimulus. Routing is the question of which port displays that public bit. An external observer given `(u,v)` and the log computes the same `S`. Nothing in the update is de se. Lewis/Perry cases need a center difference under the same objective information. This contract never has one.
+
+Supplied, not acquired: the role vocabulary, the hypothesis coordinates, both policies’ functional forms, faithful bijective delivery, tick alignment, send/receive labels, which stream is L, character stability across calibration and local events, and `v_t`. Hidden and actually inferred: one routing bit and one echo bit, after the character table has been measured.
+
+That is third-person system identification in a trusted simulator. It does not answer whether a system acquired a model of its own participation without being handed the association. The association that matters was handed over as `a_t=u_t`, the local label, and the stable-character bridge.
+
+**Correction.** Say this explicitly in §3 and §5. Do not describe the fragment as grounded indexical acquisition. A private action not implied by public `u`, or a symmetric-information center difference, would be a different contract. Do not add either in order to rescue this one.
+
+### F4 — Medium. DU is not a separate test
+
+For a transparent filter, `S` is the representation and the prediction map is defined to read it. Intervening on “the acquired distinction” presupposes a unique locus the specification correctly refuses to privilege. A recomputation from the active ledger, a sufficient statistic, and a stale cache are already distinguished by obligation 1–2. Obligation 3 does not mark a further capability. Changing a register that the predictor reads shows that the predictor reads that register.
+
+**Correction.** For this fragment, drop DU as an acceptance condition. Use is “the reported set is the image of the active set.” Do not require a privileged self variable.
+
+### F5 — Medium. Status algebra is not yet a contract
+
+§4 exercises only identified, underdetermined, and incompatible. It does not exhibit INVALID, BLOCKED, MIXED, NONE, or NOT_APPLICABLE. “Applicability” has no formal precondition. Precedence checks access before compatibility, so a missing field and a contradictory log can be reported as BLOCKED and the contradiction dropped. A partial target that is defined on all of `S` and single-valued has no label. These rules would not yet constrain an oracle.
+
+**Correction.** Either delete the unused statuses from the binding contract or give each a total witness and require co-occurring defects to be reported together. Until then they are non-normative vocabulary.
+
+### F6 — Low. E2 parenthetical is under-specified
+
+“One-hot on tick 2 with known `a=0`” identifies `s` only because the hot bit is not L’s current emission. It identifies `d` only because `a_1=1`, so `b_2=d`. Current `a_2=0` alone does not identify `d`. The table is still right because the prefix is in the contract.
+
+**Correction.** Write: given `u=(0,1,0)` and `v=(0,0,0)`, the tick-2 log `(1,0)` forces `(s,d)=(1,1)`.
+
+### F7 — Low. Character stability is stated once and then used as if settled
+
+§3.2 says the shared character across calibration and local events must not be credited as learned. §4’s pre-reveal bullets do not repeat the condition. A conformance reading will treat “SEND denotes P1” as unconditional. A post-calibration character swap with no notice stays inside a nonempty `S` and is undetectable, which §4 says later and the prediction lines ignore.
+
+**Correction.** Prefix every local reference line with “conditional on character stability.”
+
+## Inheritance and the joint disposition
+
+SCC and LING ceilings used by RSR-12/13 match the frozen text at the cited loci, including: objects are not agents (SCC remark at 372–381); confluent distinctness (prop. 461–482); WeakGlue’s compatibility hypotheses (646–653); conditional CERT-CLOSE and the persistence-selected label (prop. 2132–2156); ICDC’s extra conditions (2061–2085); context-response is not reference (LING 1756–1771); REF-INVIS by internal agreement plus reference reassignment (1928–1946); ledger rows still open for the Book VI bridge, infinite generativity, and truth conditions (2076–2080). No donor theorem is used as a proof dependency. That boundary holds.
+
+Two source cautions should stay visible, and they do:
+
+- LING def. 1899–1911 says probes are “constant on reference fibers” while the rest of the definition and the REF-INVIS proof mean constant on equal internal data. RSR-13’s flag is correct. The proof direction, not the fiber phrase, is the one RSR-17 may use.
+- The LING capsule (68–72) calls recursion closed and cites the two-status remark as current posture, while that remark (813–829) still treats recursion and semantics as open, and the later ledger is mixed. RSR-13’s word “historical” for 811–829 is an RI gloss. The capsule still points at that remark. Preserve the clash; do not upgrade it.
+
+The joint disposition’s blockers are not closed by RSR-17. The crosswalk is accurate on that point. R2-02 is only minimally touched: M’s policy is an independent function of `v` and a delayed bit, but the functional form is supplied and the hidden state is still one bit. Ambiguous pairing, delay, forgery, and unequal role inventories remain outside the model, as §3.2 says. H-R stays suspended. That is the right disposition.
+
+RSR-14’s prior-art limit still stands. Gold and Scassellati remain the closest computational precedent, with preprogrammed correspondence. This fragment does not remove that limitation. It stipulates a larger fraction of the correspondence than it infers.
+
+## What conventional inference already does
+
+A version-space filter, or any exact finite-hypothesis eliminator, does everything this contract can score:
+
+- eliminates `k` by two observed denotations
+- eliminates `s` by matching a known bit to a faithful log
+- eliminates `d` by one informative delayed contrast
+- pushes a known structural equation forward under `do(d)` or `do(s)`
+- recomputes the set after withdrawal
+
+Kaplan’s character/content split, Lewis/Perry centering, Pearl interventions, and Gentner-style matching are the right prior art, and they already cover the operations actually used. No step requires a self-specific update rule. Conventionality is not a defect. Misdescription as a further faculty would be.
+
+## What remains unresolved
+
+Unresolved inside the present claims, not as a request for a larger laboratory:
+
+- inductive recovery of a role rule on a context the calibration did not already measure
+- a likelihood in which reference is fixed while character and binding stay jointly open
+- an indexical update that an external observer with the same public record cannot duplicate
+- event identity under delay, loss, copy, or forgery
+- any causal-use criterion that is not just dependence on the sufficient statistic
+- continuity of a particular history or person, as distinct from ledger recomputation
+- detection of misspecification outside `H`
+
+Executing the public table would reconfirm the enumeration above. It would not discharge any of these.
+
+## Evidence limits of this review
+
+The trace was re-derived from the stated equations and enumerated exhaustively over the 16 worlds and over one-tick `(s,d)` preimages. Donor texts were checked at the cited loci and by blob hash, not re-proved. F5 was not re-audited from the canonical specification; F5-P3 was taken as the image-set criterion the memos themselves use. No candidate was run. There is no holdout, no implementation, and no human formal assurance. Literature was not re-surveyed beyond the sources RSR-14–16 name.
+
+## Required revision
+
+Keep the trace, the emitter/echo distinction, the withdraw-C1 example, the empty-set ban on vacuous applicability, and the refusal to infer awareness. Then:
+
+1. Reclassify C0+C1 as measurement. Remove SA credit for this fragment.
+2. Replace the both-unknown sentence with the one-unknown fact the model actually has.
+3. State that reachable posteriors factor and that N15 is unreachable here.
+4. State that `a_t=u_t` makes the local anchor epistemically idle.
+5. Condition every local reference claim on character stability.
+6. Repair the E2 parenthetical.
+7. Remove DU as a score for this fragment, and remove or fully witness the unused statuses.
+
+Do not add addresses, private actions, or a new benchmark to make the old wording true. After that narrowing, the result is analytical: ordinary elimination identifies a public port bit and an echo bit, and local reference is lookup under a supplied convention. That is the place to stop. It is not a reference-implementation plan.
+
+**REVISE_SPECIFICATION**
