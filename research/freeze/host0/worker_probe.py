@@ -4,6 +4,7 @@ Run only in a separately authorized, reviewed disposable worker container.
 No project imports, network traffic, credentials, model access, or host mutation.
 """
 import json
+import math
 import os
 import resource
 import selectors
@@ -13,6 +14,7 @@ import sys
 import time
 
 MAX_BYTES = 128 * 1024
+MAX_RECEIPT_BYTES = 2 * 1024 * 1024
 IP = "/usr/sbin/ip"
 CAPS = ("CapInh", "CapPrm", "CapEff", "CapBnd", "CapAmb")
 STATUS_KEYS = ("Uid", "Gid", "Groups", *CAPS, "NoNewPrivs", "Seccomp",
@@ -67,8 +69,8 @@ def limit_readback():
     result = {}
     for label, (kind, target) in LIMITS.items():
         before = resource.getrlimit(kind)
-        # Never request a higher hard limit, even if this process could.
-        if before[1] != resource.RLIM_INFINITY and before[1] < target:
+        # Never raise an existing stricter soft or hard limit.
+        if any(value != resource.RLIM_INFINITY and value < target for value in before):
             result[label] = {"before": list(before), "target": target,
                              "state": "INDETERMINATE"}
             continue
@@ -90,7 +92,10 @@ def descriptors():
     entries = {}
     # The enumeration itself may create a transient descriptor. Do not silently
     # count a disappeared descriptor as an inspected, safe open channel.
-    for name in sorted(os.listdir("/proc/self/fd"), key=int):
+    names = os.listdir("/proc/self/fd")
+    if len(names) > 128:
+        raise ValueError("descriptor inventory exceeds bound")
+    for name in sorted(names, key=int):
         try:
             entries[name] = os.readlink("/proc/self/fd/" + name)
         except FileNotFoundError:
@@ -122,38 +127,45 @@ def bounded_capture(argv, *, timeout=5, cap=MAX_BYTES):
     complete container lifecycle. No shell or unbounded communicate().
     """
     deadline = time.monotonic() + timeout
-    with subprocess.Popen(argv, stdin=subprocess.DEVNULL,
-                          stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                          env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
-                               "LC_ALL": "C"},
-                          cwd="/", close_fds=True) as child:
-        captured = {"stdout": bytearray(), "stderr": bytearray()}
+    child = subprocess.Popen(argv, stdin=subprocess.DEVNULL,
+                             stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                             env={"PATH": "/usr/sbin:/usr/bin:/sbin:/bin",
+                                  "LC_ALL": "C"},
+                             cwd="/", close_fds=True)
+    captured = {"stdout": bytearray(), "stderr": bytearray()}
+    try:
+        with selectors.DefaultSelector() as sel:
+            sel.register(child.stdout, selectors.EVENT_READ, "stdout")
+            sel.register(child.stderr, selectors.EVENT_READ, "stderr")
+            while sel.get_map():
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    raise subprocess.TimeoutExpired(argv, timeout)
+                for key, _ in sel.select(remaining):
+                    data = os.read(key.fd, min(8192, cap + 1 - len(captured[key.data])))
+                    if not data:
+                        sel.unregister(key.fileobj)
+                    else:
+                        captured[key.data].extend(data)
+                        if len(captured[key.data]) > cap:
+                            raise ValueError("child stream exceeds bound")
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise subprocess.TimeoutExpired(argv, timeout)
+        return child.wait(timeout=remaining), bytes(captured["stdout"]), bytes(captured["stderr"])
+    finally:
         try:
-            with selectors.DefaultSelector() as sel:
-                sel.register(child.stdout, selectors.EVENT_READ, "stdout")
-                sel.register(child.stderr, selectors.EVENT_READ, "stderr")
-                while sel.get_map():
-                    remaining = deadline - time.monotonic()
-                    if remaining <= 0:
-                        raise subprocess.TimeoutExpired(argv, timeout)
-                    for key, _ in sel.select(remaining):
-                        data = os.read(key.fd, min(8192, cap + 1 - len(captured[key.data])))
-                        if not data:
-                            sel.unregister(key.fileobj)
-                        else:
-                            captured[key.data].extend(data)
-                            if len(captured[key.data]) > cap:
-                                raise ValueError("child stream exceeds bound")
-            remaining = deadline - time.monotonic()
-            if remaining <= 0:
-                raise subprocess.TimeoutExpired(argv, timeout)
-            return child.wait(timeout=remaining), bytes(captured["stdout"]), bytes(captured["stderr"])
-        finally:
             if child.poll() is None:
                 child.kill()
-                # A stuck kernel task could still block this wait; the
-                # independent outer watchdog must enforce cleanup.
-                child.wait(timeout=1)
+                try:
+                    child.wait(timeout=1)
+                except subprocess.TimeoutExpired as exc:
+                    # Abort the worker observation, rather than proceed after
+                    # uncertain cleanup. Host must still enforce its deadline.
+                    raise RuntimeError("child cleanup incomplete") from exc
+        finally:
+            child.stdout.close()
+            child.stderr.close()
 
 
 def unique_object(pairs):
@@ -169,10 +181,17 @@ def reject_constant(value):
     raise ValueError("non-finite JSON constant")
 
 
+def finite_float(value):
+    result = float(value)
+    if not math.isfinite(result):
+        raise ValueError("non-finite JSON number")
+    return result
+
+
 def parse_observation(raw):
     value = json.loads(raw.decode("utf-8", errors="strict"),
                        object_pairs_hook=unique_object,
-                       parse_constant=reject_constant)
+                       parse_constant=reject_constant, parse_float=finite_float)
     if not isinstance(value, list) or not all(isinstance(row, dict) for row in value):
         raise ValueError("unexpected JSON shape")
     return value
@@ -193,6 +212,9 @@ def query(args):
 
 def main():
     # This script deliberately does not decide whether a host or channel is safe.
+    limits = observe(limit_readback)
+    limits_ok = (limits["state"] == "OBSERVED" and
+                 all(row["state"] == "OBSERVED" for row in limits["value"].values()))
     receipt = {
         "schema": "ri.host0.worker-observation.v0-draft",
         "qualification": "NOT_EVALUATED",
@@ -204,18 +226,24 @@ def main():
         "ppid": os.getppid(),
         "cwd": os.getcwd(),
         "environment_keys": sorted(os.environ),
-        "limits": observe(limit_readback),
+        "limits": limits,
         "status": observe(proc_status),
         "namespaces": observe(namespaces),
         "descriptors_before_queries": observe(descriptors),
         "mounts": observe(mounts),
         "root_readonly": observe(lambda: bool(os.statvfs("/").f_flag & os.ST_RDONLY)),
         "stdin_type": observe(lambda: stat.S_IFMT(os.fstat(0).st_mode)),
-        "queries": {name: query(args) for name, args in QUERIES.items()},
+        "queries": {name: (query(args) if limits_ok else
+                           {"state": "INDETERMINATE", "error_type": "limits_unverified"})
+                    for name, args in QUERIES.items()},
         "status_after_queries": observe(proc_status),
         "descriptors_after_queries": observe(descriptors),
     }
-    print(json.dumps(receipt, sort_keys=True, ensure_ascii=True, allow_nan=False), flush=True)
+    encoded = json.dumps(receipt, sort_keys=True, ensure_ascii=True, allow_nan=False)
+    if len(encoded) > MAX_RECEIPT_BYTES:
+        encoded = json.dumps({"schema": receipt["schema"], "qualification": "NOT_EVALUATED",
+                              "state": "INDETERMINATE", "error_type": "receipt_oversized"})
+    print(encoded, flush=True)
     # Bounded observation window for trusted host-side PID/starttime checks.
     # No stdin, control socket, writable rendezvous file or release of work.
     # This is an observation-only worker; a missed window is INDETERMINATE.
