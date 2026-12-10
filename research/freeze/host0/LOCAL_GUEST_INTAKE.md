@@ -19,6 +19,27 @@ Containerd 2.2.1 retains the explicit [WithSpec](https://github.com/containerd/c
 
 The packaging archives matched the SHA-256 entries in their corresponding Ubuntu source descriptors: containerd `bcd4f512b411a75f5815d1aaaa6277b43e1bbe1966071a1d5022801303ceb107`, runc `172dce51723d51c9d08759d8ca8f48f7cb4b1cfac80dc7e17b9f360833f38055`. The containerd patch queue touches other parts of the client options and OCI helpers, and its hunks leave the inspected explicit-spec and wait functions intact. The runc patch queue touches test files only. This check covers the cited upstream functions and published packaging patch scope. It does not authenticate the source descriptors' signatures, replay the distribution build, or identify any installed binaries. [Ubuntu containerd source descriptor](https://archive.ubuntu.com/ubuntu/pool/main/c/containerd-app/containerd-app_2.2.1-0ubuntu1~24.04.4.dsc), [Ubuntu runc source descriptor](https://us.archive.ubuntu.com/ubuntu/pool/main/r/runc-app/runc-app_1.3.4-0ubuntu1~24.04.1.dsc).
 
+## Preview and runtime installation
+
+The owner ran the APT simulation and then installed the two exact packages above inside the guest. The preview and install reported two additions, zero upgrades and zero removals. Post-install inventory reported the exact package versions, `containerd.service` active, and available root cgroup v2 controllers `cpuset cpu io memory hugetlb pids rdma misc`. Runc's feature report showed seccomp enabled. Controller delegation, outcome of process policy enforcement and live observation remain unverified.
+
+The guest reported the following file digests. Comparison with the payloads from the matching Ubuntu packages confirmed all three byte identities.
+
+| Binary | SHA-256 |
+| --- | --- |
+| `/usr/bin/containerd` | `98c9cd5187f7ab79faaaa77b22beb552176ce92c23714c1658f7f2e9e4a3a789` |
+| `/usr/bin/containerd-shim-runc-v2` | `829872308fa6e53307352057df6f8d493e5d0ad8ed44c458c05af7eb91d50243` |
+| `/usr/sbin/runc` | `bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50` |
+
+Verified the signature on the Ubuntu `noble-updates` InRelease dated 2026-12-10 06:06:05 UTC against the separately published [2018 archive-key fingerprint](https://lists.ubuntu.com/archives/foundations-bugs/2020-June/423313.html), `F6ECB3762474EDA9D21B7022871920D1991BC93C`. The InRelease SHA-256 was `64532e02286998b00efd02e824c8a4c90212906649fc3fc48d68c365079d1023`. Its signed SHA-256 table bound the [amd64 main Packages.xz](https://us.archive.ubuntu.com/ubuntu/dists/noble-updates/main/binary-amd64/by-hash/SHA256/9cce6ba8ae7f848cb83daaf2fc181f02ad8ac0d223b44052065ac57f74093bae) to `9cce6ba8ae7f848cb83daaf2fc181f02ad8ac0d223b44052065ac57f74093bae`. The exact version and architecture records gave the following package SHA-256 hashes, independently matched. This authenticates the recorded archive payloads. The mirror retrieval may change as the archive advances.
+
+| Verified Ubuntu archive payload | SHA-256 |
+| --- | --- |
+| [containerd amd64](https://us.archive.ubuntu.com/ubuntu/pool/main/c/containerd-app/containerd_2.2.1-0ubuntu1~24.04.4_amd64.deb) | `213089e5957d1ea6554b312f8e69869229017fc962ef4f6950228d7160fef2e9` |
+| [runc amd64](https://us.archive.ubuntu.com/ubuntu/pool/main/r/runc-app/runc_1.3.4-0ubuntu1~24.04.1_amd64.deb) | `6ddd64ed7ef1693dd95620a2b1148a4187ef4fe0819c3c3049fad9385ecfd5dc` |
+
+The downloaded archive bytes were inspected without executing the payloads. VM-side evidence came from the owner and was compared to the independently authenticated package payloads. The service being active and the build exposing seccomp are host intake evidence.
+
 ## Next boundary
 
-Preview the dependency changes for these exact candidate versions using APT simulation. Before installation, reconcile the preview, current archive policy and package authenticity. After separately authorized setup, record installed package names, versions and exact daemon, shim and runtime hashes and inspect the local service. Confirm live worker requirements only in a separately reviewed and authorized inert screen. Kernel controller support and live observation remain open. The host packages are separate from the prepared worker rootfs and package-snapshot obligation. No runtime package installation, daemon start, host screening or LAB-0 execution is evidenced by this checkpoint.
+Bind the active daemon's systemd invocation, Unix socket ownership and local API version to the candidate host before preparing the adapter. The host runtime packages are separate from the worker rootfs and package-snapshot obligation. Complete the exact worker preparation and supervisor review before requesting authority for the inert screen. HOST-0 remains incomplete, FZ-PRECHECK remains blocked, and HOST-1 is undispatched.
