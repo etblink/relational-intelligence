@@ -1,5 +1,7 @@
 # HOST-0 — base image provenance and pre-start source review
 
+**Subsequent disposition.** [Exact-source review and host feasibility](HOST_FEASIBILITY.md) verifies the raw registry bytes and records review findings against the source pinned below.
+
 2026-12-10 Pacific. L1-FREEZE / [#32](https://github.com/etblink/relational-intelligence/issues/32). **SOURCE_DRAFT / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED.** Baseline [b8dca8d](https://github.com/etblink/relational-intelligence/commit/b8dca8dd6cb488aa3ce85b67df29f95b44fb6955). This checkpoint covers the published base identity and source-only checks on registry and Docker inspect inputs. The [hosted feasibility design](../hosted-execution-design.md) and [T2 contract](../network-isolation-review-disposition.md) control. Screening dispatch requires separate authority.
 
 ## Base image metadata

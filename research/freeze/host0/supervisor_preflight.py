@@ -6,6 +6,7 @@ Preflight findings only. No Docker calls, worker execution, or T2 verdict.
 import hashlib
 import json
 import math
+import re
 
 from host_plan import (
     CPU_COUNT,
@@ -14,6 +15,8 @@ from host_plan import (
     LOADER_ENV,
     MEMORY_MIB,
     PID_LIMIT,
+    PROBE_TARGET,
+    RUNTIME,
     WORKER_ARGS,
     WORKER_USER,
     launch_argv,
@@ -32,6 +35,16 @@ CONFIG_TYPES = (
     "application/vnd.oci.image.config.v1+json",
 )
 MAX_DOCUMENT_BYTES = 2 * 1024 * 1024
+# Docker Engine 28.0.4's OCI defaults. Thermal paths vary by host CPU.
+MASKED_PATHS = {
+    "/proc/asound", "/proc/acpi", "/proc/interrupts", "/proc/kcore", "/proc/keys",
+    "/proc/latency_stats", "/proc/timer_list", "/proc/timer_stats",
+    "/proc/sched_debug", "/proc/scsi", "/sys/firmware", "/sys/devices/virtual/powercap",
+}
+READONLY_PATHS = {
+    "/proc/bus", "/proc/fs", "/proc/irq", "/proc/sys", "/proc/sysrq-trigger",
+}
+THERMAL_PATH = re.compile(r"/sys/devices/system/cpu/cpu[0-9]+/thermal_throttle")
 
 
 def _unique_object(pairs):
@@ -81,6 +94,21 @@ def _expect_empty_fields(obj, fields, section, *, may_omit=()):
             raise ValueError("expected empty field: " + section + "." + key)
 
 
+def _restricted_system_paths(host):
+    for field, defaults in (("MaskedPaths", MASKED_PATHS), ("ReadonlyPaths", READONLY_PATHS)):
+        paths = host.get(field)
+        if type(paths) is not list or any(type(path) is not str for path in paths):
+            raise ValueError("invalid system paths: " + field)
+        actual = set(paths)
+        if len(paths) != len(actual) or not defaults <= actual:
+            raise ValueError("missing or duplicate system paths: " + field)
+        if field == "MaskedPaths" and all(THERMAL_PATH.fullmatch(p)
+                                          for p in actual - defaults):
+            continue
+        if actual != defaults:
+            raise ValueError("unexpected system paths: " + field)
+
+
 def verify_base_documents(index_raw, manifest_raw, config_raw):
     """Verify the published base chain from exact registry response bodies."""
     index = _document(index_raw, BASE_INDEX)
@@ -92,9 +120,15 @@ def verify_base_documents(index_raw, manifest_raw, config_raw):
         raise ValueError("invalid index descriptors")
 
     platform = {"os": "linux", "architecture": "amd64"}
-    matches = [row for row in descriptors if row.get("platform") == platform]
+    matches = [
+        row for row in descriptors
+        if type(row.get("platform")) is dict
+        and all(row["platform"].get(key) == value for key, value in platform.items())
+    ]
     if len(matches) != 1:
         raise ValueError("expected one exact linux/amd64 platform descriptor")
+    if matches[0]["platform"] != platform:
+        raise ValueError("unexpected linux/amd64 platform qualifiers")
     manifest_type = matches[0].get("mediaType")
     if manifest_type not in MANIFEST_TYPES:
         raise ValueError("unsupported platform manifest type")
@@ -154,12 +188,15 @@ def verify_created_container(raw, pins, probe_path, name, container_id):
     }, "config")
     _expect_empty_fields(config, ("Volumes", "ExposedPorts"), "config",
                          may_omit=("ExposedPorts",))
+    if config.get("NetworkDisabled", False) is not False:
+        raise ValueError("unexpected field: config.NetworkDisabled")
 
     host = container.get("HostConfig")
     memory_bytes = MEMORY_MIB * 1024 * 1024
     _expect_fields(host, {
         "NetworkMode": "none", "IpcMode": "private", "CgroupnsMode": "private",
-        "PidMode": "", "UTSMode": "", "ReadonlyRootfs": True,
+        "PidMode": "", "UTSMode": "", "UsernsMode": "", "Runtime": RUNTIME,
+        "CgroupParent": "", "ReadonlyRootfs": True,
         "Privileged": False, "CapDrop": ["ALL"],
         "SecurityOpt": ["no-new-privileges=true"], "AutoRemove": False, "Init": False,
         "LogConfig": {"Type": "none", "Config": {}}, "PublishAllPorts": False,
@@ -171,19 +208,35 @@ def verify_created_container(raw, pins, probe_path, name, container_id):
     _expect_empty_fields(host, (
         "CapAdd", "Devices", "DeviceRequests", "DeviceCgroupRules", "GroupAdd",
         "Binds", "VolumesFrom", "Tmpfs", "PortBindings", "Links", "ExtraHosts",
-        "Sysctls",
-    ), "host", may_omit=("Tmpfs", "Sysctls"))
+        "Sysctls", "DNS", "DNSOptions", "DNSSearch", "Ulimits", "Annotations",
+    ), "host", may_omit=("Tmpfs", "Sysctls", "Annotations"))
+    if "OomKillDisable" not in host or (host["OomKillDisable"] is not None
+                                        and host["OomKillDisable"] is not False):
+        raise ValueError("unexpected field: host.OomKillDisable")
+    _restricted_system_paths(host)
+
+    mount_requests = host.get("Mounts")
+    bind_request = {
+        "Type": "bind", "Source": probe_path, "Target": PROBE_TARGET, "ReadOnly": True,
+    }
+    if type(mount_requests) is not list or len(mount_requests) != 1:
+        raise ValueError("expected exactly one mount request")
+    _expect_fields(mount_requests[0], bind_request, "mount_request")
+    if mount_requests[0].keys() != bind_request.keys():
+        raise ValueError("unexpected mount request options")
 
     mounts = container.get("Mounts")
     if type(mounts) is not list or len(mounts) != 1:
         raise ValueError("expected exactly one inspected bind mount")
     _expect_fields(mounts[0], {
-        "Type": "bind", "Source": probe_path, "Destination": "/ri_probe.py",
+        "Type": "bind", "Source": probe_path, "Destination": PROBE_TARGET,
         "RW": False, "Propagation": "rprivate",
     }, "mount")
 
     network = container.get("NetworkSettings")
-    if type(network) is not dict or "Networks" not in network:
+    _expect_fields(network, {"SandboxID": "", "SandboxKey": ""}, "network")
+    _expect_empty_fields(network, ("Ports",), "network")
+    if "Networks" not in network:
         raise ValueError("missing network settings")
     networks = network["Networks"]
     # Before start the none network may not have an endpoint yet.

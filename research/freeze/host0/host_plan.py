@@ -15,10 +15,12 @@ WORKER_USER = "65532:65532"
 MEMORY_MIB = 768
 PID_LIMIT = 32
 CPU_COUNT = 1
+RUNTIME = "runc"
 LOADER_ENV = "PATH=/usr/sbin:/usr/bin:/sbin:/bin"
 ENTRYPOINT = "/usr/bin/env"
+PROBE_TARGET = "/ri_probe.py"
 WORKER_ARGS = ("-i", LOADER_ENV, "LC_ALL=C",
-               "/usr/bin/python3", "-I", "-S", "-B", "/ri_probe.py")
+               "/usr/bin/python3", "-I", "-S", "-B", PROBE_TARGET)
 REQUIRED = {"base_manifest", "image_config", "probe_sha256",
             "python_sha256", "ip_sha256", "package_inventory_sha256"}
 
@@ -45,8 +47,8 @@ def launch_argv(pins, probe_path, name):
     """Return a candidate argv, not an executed command.
 
     Source path must be a trusted supervisor-owned immutable staging file.
-    Image config ID must already exist locally and have separately verified
-    provenance; the base manifest alone does not identify a derived image.
+    The classic Docker image store must independently verify that the local
+    image config ID resolves to the authorized prepared image.
     """
     p = validate_pins(pins)
     if not isinstance(name, str) or not NAME.fullmatch(name):
@@ -58,13 +60,13 @@ def launch_argv(pins, probe_path, name):
         raise ValueError("invalid source path")
     return [
         "docker", "create", "--name", name, "--platform", "linux/amd64",
-        "--pull=never", "--network=none", "--ipc=private",
+        "--pull=never", "--runtime=" + RUNTIME, "--network=none", "--ipc=private",
         "--cgroupns=private", "--read-only", "--user=" + WORKER_USER,
         "--cap-drop=ALL", "--security-opt=no-new-privileges=true",
         "--restart=no", f"--pids-limit={PID_LIMIT}", f"--memory={MEMORY_MIB}m",
         f"--memory-swap={MEMORY_MIB}m", f"--cpus={CPU_COUNT}", "--log-driver=none",
         "--init=false", "--no-healthcheck", "--env=" + LOADER_ENV,
         "--workdir=/", "--mount",
-        "type=bind,src=" + probe_path + ",dst=/ri_probe.py,readonly",
+        "type=bind,src=" + probe_path + ",dst=" + PROBE_TARGET + ",readonly",
         "--entrypoint=" + ENTRYPOINT, p["image_config"], *WORKER_ARGS,
     ]
