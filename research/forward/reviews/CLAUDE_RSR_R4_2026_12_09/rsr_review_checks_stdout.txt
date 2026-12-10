@@ -1,0 +1,89 @@
+
+=== S1 source Gamma9 (SU2RealGammaProbe.lean) tables and Clifford relations ===
+git blob sha1 of supplied file: b9b8192055c70f0d001d7982669b9823c55562ed
+9 matrices, symmetric: True | square=I: True | pairwise anticommute: True
+
+=== S2 RSR-24 A7/A8: quaternionic identities for all ordered distinct index triples ===
+ordered triples checked: 504 | failures: 0
+H-module decomposition (triple 0,1,2): quaternionic lines = 4 | union orthonormal basis of R^16: True | each line H-invariant: True
+dim of commutant of the H-action in M_16(R) (M_4(H) has 64): 64
+Gamma_i commuting with U,V (i not in {0,1,2}): [3, 4, 5, 6, 7, 8]
+84 unordered triples -> 84 quaternion subalgebras. pairs by (#shared indices, all-commute): {(2, False): 756, (1, False): 1890, (0, True): 840}
+algebra depends only on the unordered triple: True
+generic orthonormal triple in R^9 also gives quaternionic structure: True True True | lies in coordinate H-span: False
+
+=== S3 Q8 -> V4 non-splitting and relator values ===
+lifts of every non-identity V4 element square to -I: True
+commutator U V U^-1 V^-1 == -I: True
+homomorphic sections of Q8->V4 (choose signs of lifts of U,V): 0
+relator values (a^2, b^2, [a,b]) in Z2: Q8 lifts = (1,1,1); <Gamma_a,Gamma_b> (D8 type) = (0,0,1)
+
+=== S4 donor relational Hopf structure (commuting bivectors) vs the 84 quaternionic structures ===
+K13,K25,K46 pairwise commute: True | squares -I: True
+donor projector P: idempotent True | rank 4 | symmetric True
+donor J=K13 P: J^2 = -P: True
+triples whose quaternion algebra commutes with the donor projector P: 1 [(0, 7, 8)]
+triples whose algebra contains K13: 7 (of 84)
+triple (0,7,8): U,V,W commute with P: True | commute with K13,K25,K46: True | commute with donor J: True
+range(P) is a single quaternionic line for H(0,7,8): True | J maps the line to itself and commutes with left H (so J = right multiplication on this H-line)
+
+=== S5 RSR-19 four-world table, SCC3A fixture map, private pairs, joint recovery, TV ===
+ordinary action (q=x=0): {'L0': 0, 'L1': 0, 'I0': 0, 'I1': 0}
+   w0 {'L0': 0, 'L1': 1, 'I0': 0, 'I1': 0}
+   w1 {'L0': 1, 'L1': 0, 'I0': 0, 'I1': 0}
+   wk {'L0': 0, 'L1': 1, 'I0': 0, 'I1': 1}
+table equals toyPredict o phi entrywise (SCC3A consumer fixture): True
+uniform separation by {w0,w1}: True | by {w0}: False | by {w1}: False
+  private pair of w0 : [('L1', 'I0'), ('L1', 'I1')]
+  private pair of w1 : [('L0', 'I0'), ('L0', 'I1')]
+4-world joint recovery: {w0,w1,wk}: True | every 2-subset: [(['w0', 'w1'], False), (['w0', 'wk'], False), (['w1', 'wk'], False)]
+  eta = 0 TV = 1 (1-2eta = 1 )
+  eta = 1/4 TV = 1/2 (1-2eta = 1/2 )
+  eta = 1/2 TV = 0 (1-2eta = 0 )
+
+=== S6 RSR-20 (k,b) example ===
+y at a=0 equals [k==b]: True | a*=k xor b; y determines a*: True
+  pairs for T=b privately separated by y : [((0, 0), (0, 1)), ((1, 0), (1, 1))]
+  pairs for T=b privately separated by r : [((0, 0), (1, 1)), ((1, 0), (0, 1))]
+
+=== S7 RSR-21/23 signed-graph covers, class counts, query bounds, path-law tables, integral lift ===
+300 random connected graphs: balance <=> switching <=> 2 compatible selections <=> cover has 2 components: True
+  graph n=3 m=3 r=1: switching classes 2 (2^r=2)
+  graph n=4 m=5 r=2: switching classes 4 (2^r=4)
+  graph n=4 m=3 r=0: switching classes 1 (2^r=1)
+triangle cover components: trivial 2 | odd 1
+  r=1 exhaustive adaptive minimum worst-case parity queries: zero-vs-nonzero 1, identify 1
+  r=2 exhaustive adaptive minimum worst-case parity queries: zero-vs-nonzero 2, identify 2
+  r=3 exhaustive adaptive minimum worst-case parity queries: zero-vs-nonzero 3, identify 3
+  square table: no cells allowed ['00', '01', '10', '11'] d = 2
+  square table: outer filled allowed ['00', '11'] d = 1
+  square table: tri1 filled allowed ['00', '01'] d = 1
+  square table: tri2 filled allowed ['00', '10'] d = 1
+  square table: both triangles allowed ['00'] d = 0
+  outer-filled family {00,11}: witness set [0] separates True inclusion-minimal True
+  outer-filled family {00,11}: witness set [1] separates True inclusion-minimal True
+  outer-filled family {00,11}: witness set [0, 1] separates True inclusion-minimal False
+  integral lift: RP2 (loop a, cell a^2), h=1 -> Mh=0: True | n: None
+  integral lift: torus [a,b], h=(1,1) -> Mh=0: True | n: (-3, -3)
+  integral lift: cell b^2 on (a,b), h=(0,1) -> Mh=0: True | n: None
+  integral lift: N=[[2,2]], h=(1,1) -> Mh=0: True | n: (-3, 3)
+
+=== S8 RSR-22 homometry in Z12 ===
+autocorrelation A: (4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1)
+autocorrelation B: (4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1)
+equal: True
+orbit sizes (dihedral, 24 elements): 24 24 | B in orbit(A): False
+circular gaps A [1, 2, 3, 6] B [1, 2, 4, 5]
+unit multipliers u with uA in orbit(B): [5, 7] | u with uA in orbit(A): [1, 11]
+max | |F_A|^2 - |F_B|^2 | over k=0..11: 7.105427357601002e-15
+T_A(1,4), T_A(-1,-4), W_A: 1 0 1 | B: 0 0 0 | W constant on orbits: {1} {0}
+homometric dihedral-class groups in Z12 (all sizes): 23 | all pairs of size-4 classes: 1
+groups separated by the single coordinate W=(1,4): 14
+groups separated by the full labeled symmetrized triple function: 23
+
+=== S9 CRYST cautions: stabilizer vs lattice translation; global sign flip; centrosymmetric sign patterns ===
+X={0,1,6,7} in Z12; t=6 is not zero mod the declared lattice Z12, yet X+t == X: True | all F identical (phases unchanged): True | F(k)=0 for odd k: True
+flipping ALL structure factors F -> -F gives rho -> -rho (min value -1), not a reflection; positive density violated: True
+centrosymmetric homometric non-equivalent pair with a NON-global sign pattern (|F| equal, F real, both densities >=0): (8, [1, 2, 6, 7], [0, 1, 4, 7], np.float64(4.0))
+
+DONE
