@@ -11,7 +11,6 @@ from pathlib import PurePosixPath
 DIGEST = re.compile(r"sha256:[0-9a-f]{64}")
 HEX64 = re.compile(r"[0-9a-f]{64}")
 NAME = re.compile(r"ri-host0-[0-9a-f]{32}")
-IMAGE_PREFIX = "docker.io/library/ubuntu@"
 REQUIRED = {"base_manifest", "image_config", "probe_sha256",
             "python_sha256", "ip_sha256", "package_inventory_sha256"}
 
@@ -46,7 +45,7 @@ def launch_argv(pins, probe_path, name):
         raise ValueError("invalid supervisor-generated container name")
     if (not isinstance(probe_path, str) or
             not PurePosixPath(probe_path).is_absolute() or
-            any(ch in probe_path for ch in (",", "\n", "\r", "\x00")) or
+            not re.fullmatch(r"/[A-Za-z0-9_./-]+", probe_path) or
             ".." in PurePosixPath(probe_path).parts):
         raise ValueError("invalid source path")
     return [
