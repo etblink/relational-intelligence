@@ -1,5 +1,7 @@
 # HOST-0 — exact-source review and host feasibility
 
+**Subsequent design.** [Explicit OCI task and host observer candidate](OCI_RUNTIME_CANDIDATE.md) evaluates a prospective runtime path under the existing worker contract.
+
 2026-12-10 Pacific. L1-FREEZE / [#32](https://github.com/etblink/relational-intelligence/issues/32). **SOURCE_DRAFT / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED.** The reviewed baseline is [a341cdb](https://github.com/etblink/relational-intelligence/commit/a341cdb20afc8558e88c816611cd78e4000cab24). The [T2 contract](../network-isolation-review-disposition.md) and [hosted feasibility design](../hosted-execution-design.md) control. The review used a separate AI context with shared tools. The reviewer independently matched the baseline blobs and reproduced its 16 inert tests. Actual host behavior and independent final acceptance remain pending.
 
 ## Hosted Docker decision

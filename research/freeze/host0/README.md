@@ -1,6 +1,6 @@
 # HOST-0 — hosted screening source-preparation checkpoint
 
-**Current follow-up.** [Exact-source review and host feasibility](HOST_FEASIBILITY.md) records verified registry bytes, the Docker compatibility findings and pre-start repairs. [Base image provenance and pre-start source review](PRESTART_REVIEW.md) preserves the preceding checkpoint.
+**Current follow-up.** [Explicit OCI task and host observer candidate](OCI_RUNTIME_CANDIDATE.md) records the prospective containerd/runc route and host requirements. [Exact-source review and host feasibility](HOST_FEASIBILITY.md) preserves the verified registry bytes, Docker compatibility findings and pre-start repairs.
 
 2026-12-09 Pacific. L1-FREEZE / [#32](https://github.com/etblink/relational-intelligence/issues/32). **SOURCE_DRAFT / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED / NOT_QUALIFIED.** Continued preparation only; no dispatch, provisioning, paid compute, L2 execution or operative predicate change. [Original observation draft](https://github.com/etblink/relational-intelligence/blob/f1488a14739d860a3775969d4e233360e7fee159/research/freeze/host0/README.md) remains historical. [Hosted feasibility](../hosted-execution-design.md), [T2 contract](../network-isolation-review-disposition.md) and [BUILD boundary](../../L1_BUILD_BOUNDARY.md) remain controlling. Main baseline f2345cab9bf73d3da8bc57a0e703161693b917a3.
 
