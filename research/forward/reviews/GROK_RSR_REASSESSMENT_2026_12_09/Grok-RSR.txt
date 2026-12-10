@@ -1,0 +1,102 @@
+The revised package does not establish relational self-recognition as a distinct computational capability, and it is not ready for specification preparation. At `1f9266d3f02d0d0a5f78d073b36340f260666a1f`, RSR-11 is an honest design memorandum on top of RSR-6–10. It demotes the old laboratory and writes narrower claims. It does not close the original blocking findings, and the proposed decision task is still ordinary indexical causal identification plus a decision rule.
+
+Commit `1f9266d` adds only [RSR_11_CONSOLIDATED_SCIENTIFIC_PROPOSAL.md](https://github.com/etblink/relational-intelligence/blob/1f9266d3f02d0d0a5f78d073b36340f260666a1f/research/forward/RSR_11_CONSOLIDATED_SCIENTIFIC_PROPOSAL.md) (167 lines). The blob identities in its §2 match the tree. This review used that pin, the original Grok and Claude reviews, and both dispositions. Those earlier reviews were intentional inputs, not a blind reread. They were not treated as binding.
+
+## Readiness
+
+**REVISE_DESIGN.** Not ready for specification preparation, implementation, execution, or scientific qualification. Mathematical consistency of the elementary repairs is not evidence that the hypothesis is real, informative, or identified by this task.
+
+## Original blockers
+
+RSR-11 §5 says every original blocker stays open until a correction is independently reviewed and accepted, and that this package advances design rather than scientific status. That self-assessment is right. “Addressed in prose” is not “resolved.”
+
+| Finding | Status | Why it is not closed |
+|---|---|---|
+| RV-01 / F-01 | Remains blocking | H-A / H-I / H-R are named, and exact conformance is correctly called non-scientific. The primary task is still generic causal decision under a declared command channel. |
+| RV-02 | Remains blocking | There is a symbol Δ_R and a loss, but no named algorithms, compute envelope, intervention-fidelity check, or unconfounded decision rule. |
+| RV-03 | Remains blocking for Path A | The static resettable minimax recurrence is written. Status algebra, rejected-event schema, and an executable oracle are not. This does not unlock Path B. |
+| RV-04 | Remains blocking | Lineage is deferred, which is a real narrowing. The primary world is still not a frozen schema. |
+| F-02 | Remains blocking | Own / other / shared / neither are defined as dependence bits. They are not on the critical path of the primary loss, and the symmetry controls have no generator. |
+| F-03 | Remains blocking | Larger circuits and world-level sampling are proposed. No complete sampling law and no sealed holdout exist. |
+
+RV-05 still states the right ceiling: delete the word “self,” and the mathematics is unchanged. RV-13 and RV-14 should stay as written. No original finding is accepted-and-closed.
+
+## Completed text, proposals, and open obligations
+
+**Written into the record, still not independently accepted.** Path B over Path A. The Bayes bound in §1: under the true prior and the same evidence, no role representation beats a Bayes rule. Tie or loss to a matched generic method is a negative result. Dependence bits are not ownership. P3 is only edge nonidentifiability. P4’s uniqueness wording matches RV-11. P11’s carrier is the ledger, not the belief set. The static minimax recurrence matches the usual adaptive worst-case depth when queries are total, deterministic, and resettable. Hopf is out of the evidence path. The counts 1024 tuples, 80 orbits, and 24576 presentations are preserved. P12–P22 are labeled applications, not new theorems.
+
+**Proposed only.** The circuit family, budgets, loss weights, N=4096, margin 0.05, Hoeffding rule, and baseline-selection sentence. Eight external and eight internal probes. Message schema. Factorial shared-law × topology strata. Every control in §3.5.
+
+**Still open, by the package’s own list and by this review.** Named algorithms and a numeric compute limit. Full parent, type, binding, output, z, epoch, and nondegeneracy law. Sealed seeds. Event and status schema. Representation-intervention fidelity. Noisy worlds, fork/copy/merge, withdrawal/replay. Full-text literature for F-15–F-19. Human or formal-methods review. VIDEO-002 donor pin. Independent adjudication. P12–P22 have not had a prior independent review.
+
+## Findings
+
+### IRR-01 — The primary task does not test a role-centered representation
+
+- **Severity:** Blocking.
+- **Source:** RSR-11 §1 (H-R) and §3.2–3.3, especially the loss at lines 57–60 and baselines at lines 66–69.
+- **Reasoning:** The decision gives b, z, and target bit t, and asks for a∈{0,1} or DEFER. In a deterministic world the optimal action is determined by y(0,b,z) and y(1,b,z). The four-class label is neither necessary nor sufficient for that choice. “Shared dependence” does not say which command hits t. A direct predictor of y given (a,b,z) never builds a self/other object.
+- **Simpler account:** Keep a posterior over command-to-slot binding, tag-to-gate map, and whatever graph family is actually disclosed. Act by expected loss. That is active causal identification plus a Bayes decision. The indexical anchor is the local command record, which RSR-6 §1 already treats as stipulated. Call the hidden variable θ.
+- **Why H-R has no content yet:** Baseline 1 is “generic hierarchical causal inference with the same graph, tag and shared-law hypothesis family.” If it stores that posterior, it already has every reusable role fact the candidate is allowed to have. §3.3 says that if the generic method implements the same computation, a tie counts against an incremental representation claim. Until R is a concrete algorithm whose state is not available to B*, H-R is a bake-off between unnamed programs. A tie is what competence predicts, not a mystery. A win is evidence about those programs, not about a new faculty.
+- **Correction:** Withdraw capability language. Either retitle the work as a benchmark of named causal-decision algorithms, or preregister two specific programs under a tight memory or time bound and state the predicted null as a tie. Do not describe a tie as inconclusive support for relational self-recognition.
+- **Ceiling:** Even a large win would not show unique internal realization, awareness, or a self beyond the declared interface.
+
+### IRR-02 — The loss confounds the claimed effect, and it does not score the role target
+
+- **Severity:** Blocking.
+- **Source:** RSR-11 §3.2, L(a)=0.95·1[y≠t]+0.05·a, L(DEFER)=0.50; margin δ=0.05 in §3.4.
+- **Reasoning:** The action penalty equals the entire confirmation margin. On every world where both commands hit t, choosing a=1 instead of a=0 costs 0.05 with no difference in causal knowledge. That gap alone can manufacture Δ_R=δ.
+- **Second defect:** Against a fair coin for an unknown bit, L(a=0)=0.475 < L(DEFER)=0.50. Blind a=0 beats deferral whenever its success probability is at least 1−0.50/0.95≈0.474. In deterministic worlds, deferral is optimal only when both actions miss t. Uncertainty is not what the loss buys. The four-class forecast and calibration are secondary, and no numeric unsupported-certainty rule is stated.
+- **Degeneracy:** If many circuits ignore the command, or the output is constant, mean loss is dominated by cases every policy handles the same way. §3.4 names this and leaves nondegeneracy unspecified.
+- **Correction:** Score correctness only, or set any action cost orders of magnitude below the margin and randomize which command is called 1. Make deferral optimal under a stated expected-loss calculation, or drop it. Put a prespecified proper scoring rule for the four classes on the primary endpoint only if that endpoint is the claim. Otherwise do not talk as if the decision tested own/other classification.
+- **Ceiling:** A loss comparison, even preregistered, measures the named policies under that utility. It does not define a kind of recognition.
+
+### IRR-03 — No probability law has been specified, so none is approved
+
+- **Severity:** Blocking for any future protocol. The refusal is exactly what §3.4 invites.
+- **Source:** RSR-11 §3.1 and §3.4: parent and type sampling, output selection, binding permutations, task and epoch law, and conditioning are open. z’s width is never stated. Gate counts 8, 12, and 16 are illustrations.
+- **Reasoning:** With a handful of binary inputs, eight resettable contrasts can fill in the relevant truth table and the graph prior is decorative. With free parent choices, the DAG space for 12 gates is astronomical, so “the generic posterior” is not a method. Shared exogenous z, epoch remapping, and who spends the eight shared external calls are likewise unfixed. A public epoch-change notice also gives the change point, which is side information, not something the agent discovered.
+- **Correction:** Freeze one input signature, one graph generator, one binding and epoch law, one nondegeneracy rule, and one probe context that cannot be the scored context. Publish the law. Then compute whether eight probes identify anything. Do not call the current numbers a design that survived review.
+- **Ceiling:** N=4096 does not create a population that has not been defined.
+
+### IRR-04 — The interval arithmetic is right; the decision rule is not a test of a 0.05 benefit
+
+- **Severity:** Scope, blocking for this rule if anyone later treats it as the acceptance test.
+- **Source:** RSR-11 §3.4. Differences are taken to lie in [−1,1]. The half-width √(2 ln 40 / 4096) is 0.04244, matching the stated 0.0424, so the logarithm is natural.
+- **Reasoning:** Support only if the lower bound exceeds 0.05. That requires an observed mean above about 0.092. If the true mean is 0.05, the support probability is at most the Hoeffding tail, about 0.025 in the worst case and essentially negligible. The procedure can certify effects near 0.10, not the margin it calls meaningful. Hoeffding’s width also ignores variance. If paired differences have standard deviation 0.2, a normal interval at this N is roughly six times tighter. Using the loose bound makes “support” artificially rare without adding scientific control.
+- **Other gaps:** World-level pairing is the right unit, and one primary comparison versus B* avoids a free search over baselines. B* is still “best validation loss among unnamed families.” Designer iteration on the role method is not fenced. Stratum averages can show a win that is only better use of internal probes.
+- **Correction:** Separate a test of Δ>0 from a superiority margin. Power it under a stated alternative. Prefer a variance-aware or permutation interval with a valid finite-sample backup. Cross method with information condition so a probe policy is not called a representation effect.
+- **Ceiling:** No data exist. The interval was not estimated from a sample.
+
+### IRR-05 — Own/other, recentering, and recursion do not add a fact beyond the causal model
+
+- **Severity:** Scope.
+- **Source:** RSR-11 §3.1–3.2; RSR-6 §3; RSR-7 P12–P13; RSR-8 P14–P16; RSR-10 P20–P22.
+- **Self/other:** d_A=1 when the command changes y for some b at that z. That is existential dependence of a declared input, not token authorship, not a stable role, and not the action’s effect at the b used in the decision. Recentering swaps (d_A, d_B). A passive observer with the same log has the same information; P1 already says no estimator separates targets the transcripts do not separate. The controls that would show this are named in §3.5 and then explicitly not given generators.
+- **Recursion:** P14 is the lexicographic product. It correctly says a finite graph is not isomorphic to a proper induced subgraph, that a common template is not an address, and that vertex-transitive H yields vertex-transitive G_k. The experiment does not instantiate P14. The inner circuit is a second tagged network the participant probes. A shared type-to-function map is a shared parameter. P16’s XOR versus OR pair already shows the information comes from that parameter, and that a generic estimator with the same restriction gets it. Positive H-I on the shared-law stratum is what hierarchical Bayes predicts. It is a pipeline check, not evidence that an individual is a similar relational whole.
+- **Messages:** N14 is right that equal payloads are not message identity. The ordinary method is an authenticated join, not reciprocal selfhood. P21’s distributed-versus-common knowledge example is the standard finite one and is correctly not a cognition result.
+- **Correction:** Keep the negative results as calibration. Do not let a future H-I number be cited as confirmation of the owner’s zoom-in intuition. State the claim as binding identification and optional parameter sharing under a declared prior.
+- **Ceiling:** Hand-checked finite examples cannot qualify a scientific hypothesis.
+
+### IRR-06 — The mathematical repairs I checked are locally right, and that does not promote them
+
+- **Severity:** No false step found under the written side conditions. Scope remains because they are sketches or standard lemmas, and P12–P22 were not previously reviewed.
+- **Source:** RSR-11 §4; RSR-7 §§3–4; RSR-8 §§3–5; RSR-9 §§3–5; RSR-10 §§2–5.
+- **Checked and not found false:** P12’s singleton-orbit criterion for an equivariant vertex selector, including the binding counterexample. Fano arithmetic: |GL(3,2)|=168, untyped Levi automorphisms 336, marked orbits (1,6), (3,4), and (1,2,4). P14 fiber and quotient claims for the lexicographic product, including the P_3 neighbor counts. P15’s congruence criterion and both negative controls. P16’s shared versus independent parameter. P17 as P4 applied to an interface. P18 on a full product, and N11 where the product restriction destroys unique coordinate minimality. P19 for initialized deterministic synchronous transducers with no side channel. P22’s partial-contrast example with a hidden AND interaction. The P4, P3, P1, and P11 wording repairs. The minimax recurrence, including infinity as non-identifiability rather than timeout.
+- **Not a proof:** The P7/P9 paragraph shows that a winning-set recursion is invariant if equivalence already preserves admissibility, response sets, successors, and the target bit. It does not derive those invariances from Moore equivalence. RV-10 is still a sketch.
+- **Correction:** Do not add a theorem count. If Path A is ever revived, the rank transfer needs a real induction or it stays out. P18 must not be applied to non-rectangular parent sets.
+- **Ceiling:** This was a document check. No Lean, no rerun of `verify_rsr.py`, no enumeration of the 168 collineations in this pass. Small finite agreement is not qualification. Prior-art intake remains abstract-level, as RSR-11 §4 says.
+
+### IRR-07 — What a simpler program would be
+
+- **Severity:** Scope recommendation, not a separate defect.
+- **Sufficient methods, in place of a new capability:** posterior updating over binding and mechanisms; greedy or one-step expected-loss probe selection; a hierarchical model for a shared gate-type parameter; a contingency comparison among “this channel matters,” “the other channel matters,” “both,” and “neither,” which is just four hypotheses; an authenticated message match. Gold and Scassellati-style self/other/noise model comparison is the prior experimental pattern, and RSR-6 already cites it without having used its design.
+- **Correction:** If the scientific question survives, the first specification should be that bake-off and nothing else: one generator, two named policies, one loss that ignores idle action labels, one information-ablation, one misspecified family, one equal-evidence pair with different bindings. No recursive identity, no normative vocabulary, no conformance suite in the same acceptance rule.
+
+## Disposition of the rest
+
+RV-06, F-15–F-19, and F-12 remain open obligations. The dependency table is the right kind of correction and is not a literature review. RV-08 / F-05 are bounded in words: in-model consistency is not generator truth, and undetectable pairs are not candidate failures. No such generator is specified. RV-10 remains a sketch. RV-11, F-09, F-14, F-21, F-23, and F-24 have completed wording repairs in §4, still unreviwed as formal statements. F-22’s negative-control relabeling is done in prose. Normative sentences in §1 do not follow from the mathematics; they are harmless only if no abstract later treats them as results.
+
+## Limits of this review
+
+No experiment, generator, oracle, or candidate was run, because none exists at this pin. Arguments were checked by hand against the stated finite assumptions. I did not re-audit F1–F5 line by line. L1 at this pin authorizes a different specification track and does not authorize this laboratory; RSR-11 does not claim it does. I am an AI reviewer, not a human expert and not a proof assistant. Correlated error with the earlier AI reviews is possible. Nothing here is scientific qualification, and a later implementation of the current sketch would still not be.
