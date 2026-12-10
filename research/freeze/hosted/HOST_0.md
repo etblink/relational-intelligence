@@ -30,3 +30,7 @@ Host captures and checks ready/result, exact probe hash, exit code, observed sta
 ## Review and dispatch boundary
 
 Open a draft PR for exact separate-context review before integrating/dispatching. Review image pin and mutable provisioning disclosure, manual-only event/revision/permission binding, host configuration and post-exec observations, false-pass/false-reject cases, receipt provenance, deadlines and cleanup. No LAB-0 or full manifest generation. If source accepted, merge to main without triggering anything; only explicit manual owner dispatch of the reviewed main revision is permitted for HOST-1. Do not run automatically or claim that current owner direction ratification was L2 authorization. If review identifies defects, repair and re-review. Preserve failed screening receipts. HOST-2 and HOST-3, FZ-CUSTODY, FZ-MANIFEST, FZ-PIN and FZ-BOUNDARY remain open. Existing runner.py and standalone precheck.py untouched.
+
+## Independent review follow-up
+
+[HOST-0 review disposition](HOST_0_REVIEW_DISPOSITION.md) supersedes operative details of the initial source checkpoint. B2/B3 and associated repairs prepared; B1 host namespace observation still requires explicit owner decision. New source not executed or independently reassessed. PR #51 remains draft; no dispatch or LAB-0.
