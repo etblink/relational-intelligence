@@ -1,0 +1,100 @@
+**Disposition:** `ACCEPT_SCOPED_ANALYTICAL_RESULTS_ONLY` for R30-A1–A7; `STOP_AT_ANALYTICAL_BOUNDARY` for this isolated forward phase, including the real-cover route; `RECOMMEND_GATE_ALIGNED_TARGET_RESEARCH` only as a non-executing forward note to return operational priority to L1-FREEZE. Not `REVISE_ANALYTICAL_RECORDS`. No native qualification, no implementation authorization, no geometry verdict. The Hopf conjecture is not established and is not refuted.
+
+Reviewed pin `975f77d8a66e6d8e8f092878294ce699694a5f1f` (parent corpus `cdf61f2c81947f6162f7b323577e89a0f06e6fa8`). Blobs of RSR-26–29 match the RSR-30 register, and every cited source blob in those records is the blob present at that pin. Main `6c38bb7e5f57310e0b0403645bb3bca9757e8e94` is an ancestor; roadmap, L1 activation, open obligations, F0, and F4 match main. Supplement `65e7b1f7` is a child of the pin and is not part of A1–A7.
+
+Severity used below: BLOCKING (false result), MAJOR (scope that would license a stronger claim), MINOR (local wording that does not change the result), NOTE (verified boundary or assurance limit). No BLOCKING or MAJOR defect.
+
+## R30-A1 — RSR-26 §§2–4
+
+**ACCEPT, scoped.** P22 ([RSR-10](https://github.com/etblink/relational-intelligence/blob/975f77d8a66e6d8e8f092878294ce699694a5f1f/research/forward/RSR_10_RECIPROCAL_RELATIONAL_IDENTITY.md) §5) sends center A the report `(d_A,d_B)` and center B `(d_B,d_A)`, and transports a common evidence set by that swap. Typing the carriers as distinct copies `D_A`, `D_B` makes `ρ_AB = c_B ∘ c_A^{-1}: D_A → D_B` and `ρ_BA` mutually inverse, not an endomorphism of one center. Checked on all four reports: `ρ_BA ∘ ρ_AB = id` and `ρ_AB ∘ ρ_BA = id`. Own-only `(1,0)` exchanges with other-only; shared and neither are fixed; out-and-back is the identity. Writing `ρ² = id` on one coordinate set erases the two centers. That is a modeling distinction, not a new geometry.
+
+The category with those two objects, identities, and the two inverse arrows is the pair groupoid: one arrow between each ordered pair, every closed path reduces to an identity. Two encodings both have trivial cohomology:
+
+- Undirected transport graph: one edge, `n=2`, `m=1`. RSR-21’s rank `r = |E|-|V|+1 = 0` (connected tree). A tree is a contractible 1-complex, so `H_1 = 0`, and by the universal-coefficient theorem `H^1(-;ℤ) = H^1(-;ℤ/2) = 0` and `H^2(-;ℤ) = 0`. The Bockstein `H^1(-;ℤ/2) → H^2(-;ℤ)` is the zero map. A swap on a bridge is not monodromy: the only closed walks backtrack.
+- Groupoid nerve: each object is terminal, so the nerve is contractible and the same groups vanish. This is not `BC_2`.
+
+F1 §4 (parallel rules distinguished only by edge identifiers; the swap squares to the identity; no equivariant singleton selector) is a real order-2 automorphism of one record graph. Promoting its classifying space to an interaction base is an extra hypothesis. The free action on the two edges is again the pair groupoid, not the one-object group `C_2`. Fano polarity (RSR-7 §4) exchanges point and line types on the untyped Levi graph and is not thereby a type-preserving F1 map. LING-RI-P1 (lines 13–19) closes a declared family of total one-hole maps under composition and does not assume associativity of `*`; `L_a R_b(x) = a*(x*b)` equals `R_b L_a(x) = (a*x)*b` for all arguments if and only if `*` is associative. No integer relation matrix for a full context monoid is licensed.
+
+NOTE, not a correction: integral `H^1`/`H^2` and the Bockstein are corollaries of `r=0` plus contractibility. RSR-21 states triviality of the binary switching class, not those integral groups by name. The conclusion in A1 is still right. Do not infer that every RI complex is cohomologically trivial, or that the conjecture fails. `BLOCKED_MISSING_SOURCE_LAW` is an audit label, not an F5 status and not a disproof.
+
+## R30-A2 — RSR-27 §§2–3
+
+**ACCEPT, scoped.** P6 already augments state by an origin tag preserved by transitions and sets `U(S,q,o)` to exact compatible successors. If `θ` is constant on each transition, `Θ(U(S,q,o)) ⊆ Θ(S)`. Along a fixed model and an immutable historical tag, possibilities shrink or stay; they are not monotone across withdrawal or model revision. A nonempty belief identifies the historical target exactly when `Θ` is a singleton; empty is incompatibility (P6, F5-P3). N6 is the right negative control: erase sends both A and B to C, so the current role is known and the origin is not. P6 line 27 already says a stored tag is evaluator bookkeeping, not a candidate-visible answer.
+
+P7 defines `W_0 = G` and adds a belief when some admissible action has every nonempty successor already in `W_k`. If `Q_P ⊆ Q_A`, shared actions have the same `K_q`, and extra actions are not hidden truth, then `W^P_k ⊆ W^A_k` by induction on that clause. A strict sure-acquisition gap is a belief in `W^A_*` but not `W^P_*`. That is not “passive paths never succeed,” not a sample-complexity theorem, and not a first-person decoder: the same centered transcript and model yield the same set-valued ceiling. The policy must not read hidden evaluator state. These ceilings are already in RSR-27; A2 does not enlarge them.
+
+## R30-A3 — RSR-27 §§4–5
+
+**ACCEPT, scoped.** The source sentence is the misspecification warning in RSR-10 §5, not an original admitted law. Extending `y = αa XOR βb` by `γ(a AND b)` is explicitly an analytical family. Over all 8 coefficient assignments:
+
+- `D_A(b) = y(0,b) XOR y(1,b) = α XOR γb`
+- `D_B(a) = β XOR γa`
+- Inputs `(0,0)`, `(1,0)`, `(0,1)` do not depend on `γ`.
+
+For `(α,β)=(1,0)`:
+
+| γ | y00 | y10 | y01 | y11 | D_A(1) | D_B(1) |
+|---|-----|-----|-----|-----|--------|--------|
+| 0 | 0 | 1 | 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 0 | 0 | 1 |
+
+At `γ=1`, `y = a AND NOT b`. Existential dependence in the RSR-6 sense is both: `D_A(0)=1` and `D_B(1)=1`. Not B-only. The joint input `(1,1)` separates the two worlds; repeating the first three inputs does not. If `b` may remain 0 on every round, those worlds stay indistinguishable on every all-outcomes branch, so P7 does not give guaranteed finite identification. One realized `(1,1)` still separates. No control, fairness, or reset is implied. The source does not specify B’s policy.
+
+Withdrawal inside `H={0,1}^3` with `y01=0`, `y11=0`, and `y10` removed leaves exactly `{(α,β,γ) = (0,0,0), (1,0,1)}`. `D_A(1)=0` on both; `D_B(1)=γ` is unresolved. With `y10=1` kept, only `(1,0,1)` survives. `H_0 = {γ=0}` plus `y11=0` at `(α,β)=(1,0)` is empty: incompatibility, not a deduction that `γ=1`. Static intersection is not a stateful replay theorem (RSR-4 N9, line 70). This is ordinary Boolean identification in a stipulated family.
+
+## R30-A4 — RSR-28 §§2–3
+
+**ACCEPT, scoped.** P4’s signature is the tuple of `F_c`. P16 is the one-target fiber criterion. Exact transfer from joint evidence `(O_s, A)` is fiber constancy of that signature. That is P1/F5-P3 on a paired world, not a new calculus. F2 line 8 admits no cross-context evidence bridge in the initial fragment.
+
+The RSR-15 transducers match the stated laws. `p(u,v)=u XOR v` satisfies `p(u XOR a, v) = p(u,v) XOR a` for all 8 bits, which is P15’s commutation for surjective `p`, with output equal to the pre-update state bit. If `x_0 = p(u_0,v_0)`, trace transfer follows by induction, and P19 then substitutes aligned `M` for `N` inside one fixed interface environment. It does not identify that environment’s policy. Checked formula, empty XOR = 0: for every tested word, output `b_i = x_0 XOR ⊕_{j<i} a_j` and `x_n = x_0 XOR ⊕_{j<n} a_j`.
+
+For `x_0=1`, `p=1`, word `(1,0)`:
+
+| initial N | outputs | endpoint | final p |
+|---|---|---|---|
+| (0,1) | (1,0) | (1,1) | 0 |
+| (1,0) | (1,0) | (0,0) | 0 |
+
+`M` emits `(1,0)` and ends at 0. Fine state stays ambiguous. For `p=0`, both `(0,0)` and `(1,1)` emit `(0,1)`. The source bit can be a direct initial measurement; the transition law is supplied, not learned. From a fixed `(u,v)`, `v` is invariant, so at most two states are reachable. No bridge was acquired.
+
+## R30-A5 — RSR-28 §4
+
+**ACCEPT, scoped.** RSR-8: XOR and OR differ only at `(1,1)`. `H_shared = {(0,0),(1,1)}` transfers that bit; `H_independent = {0,1}^2` does not. A joint `γ` in one relationship is not `γ` for another partner. RSR-18’s convention transfer is conditional on a supplied common rule.
+
+E4 edges `u,v ↦ {r,s}`, `w ↦ {s,t}` have exactly two perfect matchings, both sending `w↦t` and swapping `u,v` on `{r,s}`. Under a separately assumed preservation law `q_target(f(i))=q(i)`, the value at `t` is `{q(w)}`; at `r` and at `s` it is `{q(u),q(v)}`, determinate iff `q(u)=q(v)`. Restoring `(u,t)` produces exactly three matchings; preimages of `t` are `{w,u}`, not `v`, because there is no edge `(v,t)`. The possible set becomes `{q(w),q(u)}`. Bijection is an assumption of that matching family only. Edges do not themselves prove predicate preservation. No general F2 bridge.
+
+NOTE: “v lacks that edge” is slightly loose. The missing edge is `(v,t)`. The set is correct; no revision of the claim.
+
+## R30-A6 — RSR-29 §§2–5
+
+**ACCEPT, scoped.** From the stated definitions `q = m XOR k`, `r = q XOR b`, `t = a XOR r`, `f = t XOR e`,
+
+`f(m,a) = m XOR a XOR k XOR b XOR e`.
+
+The parity equation without `m,a` is only the case `m=a=0`. On `f(0,0)=1` the fiber is the four odd-parity triples, and the table of `r` and `t` matches RSR-29 exactly (B=0, C=1). For every one of those four, the full table on `(m,a) ∈ {0,1}^2` is `(1,0,0,1)` in lexicographic order, i.e. `m XOR a XOR 1`. Any policy whose inputs are only those normal-law responses therefore sees identical transcripts. Weight-1 “single fault” leaves three of the four triples. A single-fault prior is not given.
+
+This normal law is not RSR-18’s fixed-request substitution. RSR-18 §5 holds `q` fixed and sets delivered `m := 1`, which breaks `q = m XOR k`. Under the same error family, fixed true request and chosen action give `f = a XOR q XOR b XOR e`, with no `k` and no `m`. At `q=a=0`, `f` depends only on `b XOR e` and agrees for `k=0` and `k=1`. So that intervention is a different channel, and it still does not identify `k`. RSR-29 does not claim a general impossibility of learning.
+
+On the failure fiber, `t = k XOR b` and `e = 1 XOR t`. The four hypotheses have four distinct `(b,t)` pairs, so `(B,T)` recovers `(k,b,e)` by `k = b XOR t`. Private pairs for target `k`: at `b=0`, `(1,0,0)` and `(0,0,1)` agree on B and differ on T; at `t=1`, `(1,0,0)` and `(0,1,0)` agree on T and differ on B. Inclusion-minimality is only for this witness set (F5-P2’s private-pair criterion). A direct convention observation could replace the pair. Section 5’s four witness outcomes reproduce `k,e` as written: `(b,t)=(0,1)→(k,e)=(1,0)`; `(1,1)→(0,0)`; `(0,0)→(0,1)`; `(1,0)→(1,1)`. Failure of the conjunction does not select which conjunct failed. If every admitted hypothesis excludes the observation, the result is incompatibility. `k=1` is not evidence of a temporal change from a different context. No diagnostic access is established. Conventional finite inference; the laws are stipulated.
+
+## R30-A7 — RSR-27–29 with F2/P9
+
+**ACCEPT, scoped.** The three changes in RSR-29 §2 match the sources: P6 state change does not rewrite the old event; nonempty fibers refine and an empty fiber is incompatibility (F5-P3); withdrawal can widen the set and must be recomputed from current seeds (F2-P2). F2 line 29: cached closure tokens never automatically become seeds; a stale downstream admission is not cured by recalculation. F2 line 27: withdrawal is not a new refutation; unaffected claims remain. P9/N9: equal current predictions can hide different withdrawal consequences. No general stateful replay theorem is stated or follows.
+
+## What these results are
+
+RSR-27–29 do not do more than ordinary inference inside supplied finite families: belief-set filtering, a sure-identification inclusion, Boolean identification, transducer simulation, matching enumeration, and parity compensation. Participation changes which transcripts can occur. It does not change the logical ceiling of an observer who is then given the same transcript. Supplied commutation is not acquisition of a law. Predictive sufficiency is not causal use. A failed prediction is not a named error source. Nothing here is a theorem of relational intelligence, a grounded self-model, or a special architecture. A conventional estimator with the same evidence is an adequate realization. That negative finding should be kept.
+
+## Gate recommendation
+
+The recommendation stays inside F4 and L1. Roadmap: L1 is the only active gate; L2 is not authorized; LAB-0 execution waits for a separate L2 authorization. Open obligations at main: L1-PROOF, SCHEMA, and BUILD have scoped source-review completion with executable checks retained; L1-FREEZE is `IN_PROGRESS`; T2 direction is owner-approved; FZ-PRECHECK is `BLOCKED`. F4 bars a candidate, and this review, from authorizing gates, model access, CI, or a laboratory. RSR-30 does not amend tracker, roadmap, or main. Ending new abstract examples and returning priority to L1-FREEZE, inside the freeze’s existing scope, is the appropriate boundary. The geometry route stays held until a natural carrier, operations, and a separating witness exist.
+
+`RECOMMEND_GATE_ALIGNED_TARGET_RESEARCH` does not select a target. Section 4’s six conditions are unmet: no single interaction contract, no certified pre-interaction insufficiency followed by a new lawful observation, no independently justified source–target law with a genuine structural change, no actual discrepant evidence under independent adjudication, and no candidate-use contrast against same-access conventional inference. No inspected law, including LING-RI-P1, P15/P19, or F2, licenses cross-context transfer for a research-network task. F2’s initial fragment admits none.
+
+## Supplement, contextual only
+
+The FCP-to-math notes are a scientifically meaningful future *question*, not present evidence and not an eighth claim. They record real scoped episodes of predeclaration, negative comparison, apparatus failure versus target failure, and repair without moving the acceptance criterion. Those distinctions match acquisition, application, and revision conceptually, which is why L5/L7 and F0 can motivate the domain later. They do not provide a transferable invariant, an as-of evidence cut, or a controlled candidate policy. Current indexes can leak later answers into earlier uncertainties. Coauthored assistant work is not vendor independence and is not a learning trial. I did not re-parse the operation registry, replay CI, or authenticate the supplement’s donor blobs and counts. Those counts are unused. Nothing in the supplement justifies another abstract example or a delay of L1-FREEZE.
+
+## Assurance limits
+
+This check is same-context mathematics and source reading at the stated pin. It is not a proof assistant, Lean replay, CI rerun, or requalification of SCC1/2/3A/3B0 or Gamma9. Prior art was not re-audited. The 33 earlier R4 corrections were not re-litigated; this pass checked that A1–A7 do not reinstate a cognitive Hopf adapter, a privileged first-person decoder, or an operational RSR-17 result. Human adjudication is still open. No repository was modified.
