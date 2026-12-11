@@ -1,0 +1,21 @@
+# HOST-0 — preparation task source review
+
+2026-12-10 Pacific. L1-FREEZE / [#32](https://github.com/etblink/relational-intelligence/issues/32). **PREPARATION SOURCE DRAFT / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED.** Baseline [c477db4](https://github.com/etblink/relational-intelligence/commit/c477db4470aa00d1cb377c137005d4d1f4abba7a). The [worker assembly checklist](WORKER_ASSEMBLY.md) and [separate worker design](OCI_RUNTIME_CANDIDATE.md) still apply.
+
+## Sources to review
+
+- [prepare_worker_bundle.py](prepare_worker_bundle.py) pins the exact package lock and rechecks the base layer's two OCI hashes, its tar member types and ancestors, the staged dpkg baseline, and every package's size and digest. It writes the OCI config and exact before/after package comparisons. It issues no runtime calls. Before using it on `RI-HOST0`, verify that the base was extracted into a fresh, exclusive staging directory, including ownership, links and all other filesystem content. A dpkg-status match alone is insufficient.
+- [prepare_worker_inside.sh](prepare_worker_inside.sh) checks the baseline and compares an offline APT preview to all 32 locked changes. A preview phase uses a read-only root and exits after comparison. A separately reviewed configuration phase uses a writable staging root, preseeds `iproute2/setcaps=false`, and runs only the explicit local files once the comparison succeeds. It requires a clean dpkg audit and a complete 112-entry installed-package match before success. Empty APT source and index inputs and `--no-download` apply to both phases.
+- The rootful preparation process is separate from the unprivileged, read-only worker. Its draft config uses fresh private namespaces, private minimal proc, dev, and run mounts, and nonrecursive read-only binds under temporary `/run`. The root capability list covers a candidate set for package configuration and excludes `CAP_SYS_ADMIN`, `CAP_SYS_PTRACE` and `CAP_SETFCAP`. Review the exact device and seccomp behavior alongside the capability list. This draft supplies no separate preparation seccomp profile. Guest filesystem and cgroup behavior remain live checks. [OCI configuration](https://specs.opencontainers.org/runtime-spec/config/), [Linux configuration](https://specs.opencontainers.org/runtime-spec/config-linux/).
+
+## Evidence from this checkpoint
+
+The real base archive passed the audit with **3,442 members**. Both OCI phases were generated against the complete package inputs and the verified baseline status file in a disposable source-check fixture. The shell entrypoint's exact APT parser replayed all **32 changes** from the offline preview and the generator produced **112 expected installed records**. Changing the proposed iproute2 version changed the comparison result. Injecting a removal made the parser fail. This replay used the captured scratch APT preview. Actual base APT and maintainer scripts remain unchecked.
+
+All **46 tests passed**, including four new preparation tests. The tests check tar escape, duplicate path, non-directory ancestor, special-file and hard-link rejection, both OCI phases, and shell syntax. The Python sources compiled and parsed under the 3.10 grammar. The fixture generated configuration only. It never invoked runc, APT installation, a maintainer script, or a worker.
+
+## Execution boundary
+
+The next review must bind the complete extracted base, exact OCI config, entrypoint, lock and package bytes to the launched preparation task. Use the pinned guest runc with a fresh private state directory and a task-specific cgroup. The launch supervisor needs clean inherited descriptors and environment, bounded output and timeout, and owned-task termination and cgroup reconciliation before removal or evidence sealing. After an authorized preview, review its receipt before using the configuration phase. The new files provide neither a runtime launcher nor live containment evidence. [Pinned runc run semantics](https://github.com/opencontainers/runc/blob/d6d73eb8c60246978da649ffe75ce5c8bca8f856/man/runc-run.8.md).
+
+The assembled worker rootfs still needs configuration, inventory and sealing. Native worker launch, cross-UID observation, descriptor and topology adjudication, and cleanup remain separate obligations. HOST-1 has not been dispatched.
