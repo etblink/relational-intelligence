@@ -87,8 +87,14 @@ def _readonly_bind(source, destination):
     }
 
 
+def preparation_unit_cgroup(task_id):
+    if type(task_id) is not str or not PREP_ID.fullmatch(task_id):
+        raise ValueError("invalid preparation task identity")
+    return f"/system.slice/{task_id}.service"
+
+
 def preparation_spec(task_id, action, package_names, packages, plan, entrypoint):
-    if type(task_id) is not str or not PREP_ID.fullmatch(task_id) or action not in ("preview", "configure"):
+    if action not in ("preview", "configure"):
         raise ValueError("invalid preparation task identity or phase")
     return {
         "ociVersion": "1.2.1",
@@ -119,7 +125,7 @@ def preparation_spec(task_id, action, package_names, packages, plan, entrypoint)
             _readonly_bind(entrypoint, "/run/ri-prepare.sh"),
         ],
         "linux": {
-            "cgroupsPath": "/" + task_id,
+            "cgroupsPath": preparation_unit_cgroup(task_id) + "/task/worker",
             "namespaces": [{"type": name} for name in NAMESPACES],
             "resources": {"memory": {"limit": 805306368, "swap": 805306368},
                           "cpu": {"period": 100000, "quota": 100000}, "pids": {"limit": 64}},
@@ -127,8 +133,8 @@ def preparation_spec(task_id, action, package_names, packages, plan, entrypoint)
     }
 
 
-def prepare_bundle(inputs, bundle, task_id, action):
-    """Write the exact launch configuration and package comparisons. Never launch."""
+def preparation_files(inputs, bundle, task_id, action):
+    """Derive the exact file bytes from the pinned inputs and the staging paths."""
     inputs, bundle = (Path(path).resolve(strict=True) for path in (inputs, bundle))
     root = bundle / "rootfs"
     if not stat.S_ISDIR(root.lstat().st_mode):
@@ -169,16 +175,26 @@ def prepare_bundle(inputs, bundle, task_id, action):
     entrypoint = Path(__file__).resolve().with_name("prepare_worker_inside.sh")
     _hash(entrypoint)
     spec = preparation_spec(task_id, action, names, packages, plan, entrypoint)
+    installed = sorted("\t".join((*key, *value)) for key, value in status.items())
+    return {
+        "config.json": (json.dumps(spec, indent=2) + "\n").encode("utf-8"),
+        "ri-plan/baseline.sha256": (lock["base"]["dpkg_status_sha256"]
+                                     + "  /var/lib/dpkg/status\n").encode("utf-8"),
+        "ri-plan/changes.tsv": ("\n".join(sorted(changes)) + "\n").encode("utf-8"),
+        "ri-plan/installed.tsv": ("\n".join(installed) + "\n").encode("utf-8"),
+    }
+
+
+def prepare_bundle(inputs, bundle, task_id, action):
+    """Write the exact launch configuration and package comparisons. Never launch."""
+    bundle = Path(bundle).resolve(strict=True)
+    files = preparation_files(inputs, bundle, task_id, action)
     if (bundle / "config.json").exists():
         raise ValueError("bundle configuration already exists")
-    plan.mkdir()
-    (plan / "baseline.sha256").write_text(lock["base"]["dpkg_status_sha256"] + "  /var/lib/dpkg/status\n")
-    (plan / "changes.tsv").write_text("\n".join(sorted(changes)) + "\n")
-    (plan / "installed.tsv").write_text("\n".join(sorted("\t".join((*key, *value))
-                                                          for key, value in status.items())) + "\n")
-    with (bundle / "config.json").open("x", encoding="utf-8") as stream:
-        json.dump(spec, stream, indent=2)
-        stream.write("\n")
+    (bundle / "ri-plan").mkdir()
+    for relative, content in files.items():
+        with (bundle / relative).open("xb") as stream:
+            stream.write(content)
 
 
 if __name__ == "__main__":

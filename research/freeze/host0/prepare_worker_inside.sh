@@ -27,7 +27,8 @@ Dir::Cache::srcpkgcache "";
 EOF
 export APT_CONFIG=/run/ri-prepare/apt.conf
 
-/usr/bin/apt-get --simulate --no-download --no-install-recommends --no-remove install "$@" +    > /run/ri-prepare/preview
+/usr/bin/apt-get --simulate --no-download --no-install-recommends --no-remove install "$@" \
+    > /run/ri-prepare/preview
 cat /run/ri-prepare/preview
 awk '
 /^(Remv|Purg) / { bad = 1 }
@@ -56,6 +57,7 @@ printf '%s\n' 'iproute2 iproute2/setcaps boolean false' | /usr/bin/debconf-set-s
 /usr/bin/apt-get --assume-yes --no-download --no-install-recommends --no-remove install "$@"
 /usr/bin/dpkg --audit > /run/ri-prepare/audit.txt
 test ! -s /run/ri-prepare/audit.txt
-/usr/bin/dpkg-query -W -f='${Package}\t${Architecture}\t${Version}\t${db:Status-Status}\n' +    > /run/ri-prepare/installed.unsorted
+/usr/bin/dpkg-query -W -f='${Package}\t${Architecture}\t${Version}\t${db:Status-Status}\n' \
+    > /run/ri-prepare/installed.unsorted
 sort /run/ri-prepare/installed.unsorted > /run/ri-prepare/installed.tsv
 cmp /run/ri-plan/installed.tsv /run/ri-prepare/installed.tsv

@@ -3,6 +3,7 @@
 import gzip
 import hashlib
 import io
+import shlex
 import subprocess
 import tarfile
 import tempfile
@@ -64,6 +65,8 @@ class PreparationTests(unittest.TestCase):
             self.assertIs(spec["root"]["readonly"], phase == "preview")
             self.assertEqual(spec["process"]["args"][-2:], [phase, "/run/ri-inputs/fixture.deb"])
             self.assertIn({"type": "network"}, spec["linux"]["namespaces"])
+            self.assertEqual(spec["linux"]["cgroupsPath"],
+                             "/system.slice/ri-host0-prep-" + "1" * 32 + ".service/task/worker")
             self.assertNotIn("CAP_SYS_ADMIN", spec["process"]["capabilities"]["bounding"])
             self.assertTrue(all("ro" in mount["options"] for mount in spec["mounts"]
                                 if mount["type"] == "bind"))
@@ -74,3 +77,14 @@ class PreparationTests(unittest.TestCase):
     def test_entrypoint_shell_syntax(self):
         script = Path(__file__).with_name("prepare_worker_inside.sh")
         subprocess.run(["/bin/sh", "-n", str(script)], check=True)
+
+    def test_entrypoint_redirections_preserve_package_arguments(self):
+        script = Path(__file__).with_name("prepare_worker_inside.sh")
+        commands = script.read_text().replace("\\\n", "").splitlines()
+        apt = next(line for line in commands if line.startswith("/usr/bin/apt-get --simulate"))
+        query = next(line for line in commands if line.startswith("/usr/bin/dpkg-query"))
+        self.assertEqual(shlex.split(apt)[-4:], ["install", "$@", ">", "/run/ri-prepare/preview"])
+        self.assertEqual(shlex.split(query)[-3:], [
+            "-f=${Package}\\t${Architecture}\\t${Version}\\t${db:Status-Status}\\n",
+            ">", "/run/ri-prepare/installed.unsorted",
+        ])

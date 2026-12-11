@@ -85,7 +85,7 @@ def resolve_guest_file(entries, path):
 
 
 def write_rootfs_inventory(root, output):
-    """Write sorted JSONL records for an exclusively owned, quiescent tree.
+    """Write sorted JSONL records and return the number of inventoried entries.
 
     Use an output outside the staging root. Read-only traversal rejects
     nested mounts, special files and hard links extending beyond the root.
@@ -149,6 +149,7 @@ def write_rootfs_inventory(root, output):
             raise ValueError("hard link points outside staging root")
     _reject_nested_mounts(root)
     emit({"entries": entry_count, "status": "complete"})
+    return entry_count
 
 
 def main():
