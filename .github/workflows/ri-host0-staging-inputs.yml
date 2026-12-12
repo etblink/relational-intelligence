@@ -118,5 +118,5 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: host0-staging-inputs
-          path: ${{ runner.temp }}/layer-reference/
+          path: ${{ runner.temp }}/host0-staging-inputs/
           if-no-files-found: error
