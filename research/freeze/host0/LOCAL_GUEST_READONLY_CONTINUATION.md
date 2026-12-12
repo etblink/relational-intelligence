@@ -38,3 +38,12 @@ Owner supplied one additional terminal screenshot (PNG SHA256 `e2f7e8db88d02def6
 | system.slice/cgroup.subtree_control | cpuset cpu io memory pids |
 
 The installed systemd 255 exposes all three requested delegation property names. Existing containerd service shows a broader controller set and no configured subgroup; it is a reference observation, not the planned preparation service and not a failure of the guest. A future reviewed preparation unit must have exactly cpu, memory, pids and observer subgroup, not inherit containerd's values. Availability/enabled at system.slice corroborates the prerequisites but does not prove per-unit delegation, mount protection, or cleanup. Exact Python package versions now identify the intended package provenance checks; no independently authenticated archive or complete dependency measurement claimed. Next read-only checks: actual isolated interpreter flags and sys.path, local package verification (not independent archive authentication), and reference service watchdog property readback. No preview authorization or guest changes.
+
+## Third read-only intake — isolated interpreter and local package check
+
+Owner supplied terminal screenshot, original PNG SHA256 `08486c42de6e2b92ecadcba3e65b7f101d964b2880ad18e6111dc86f68970700`, locally hashed, not committed. Observations from `python3 -I -S -B -c 'import sys; print(sys.flags); print(sys.path)'`:
+- isolated=1, ignore_environment=1, no_user_site=1, no_site=1, dont_write_bytecode=1, safe_path=True.
+- sys.path in order: /usr/lib/python312.zip, /usr/lib/python3.12, /usr/lib/python3.12/lib-dynload. No repository, current directory or user site reported.
+- `dpkg -V python3.12-minimal libpython3.12-minimal libpython3.12-stdlib` returned to prompt without visible output. No discrepancies reported by this local database check; exit code not recorded. Not independently authenticated package bytes, complete filesystem inventory, or pre-start trust. -B does not prohibit reading existing bytecode. The listed ZIP path must be checked for existence/identity; sys.path alone does not establish that every listed object exists or is trusted.
+
+Next narrow read-only intake: path metadata (including normally absent ZIP), dynamic dependency listing, existing containerd unit watchdog property names/values for reference. Do not start or create a service, install packages or grant privilege. All observations remain owner-relayed, not independent live attestation; preview disabled and FZ-PRECHECK blocked.
