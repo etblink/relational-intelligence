@@ -310,6 +310,29 @@ def reconcile(invoke, group, launcher, directory, runtime, task_id, bundle, reco
     record["complete"] = True
 
 
+def record_post_measurement(report, stage, task_id, approved, directory):
+    """Compare complete snapshots; an unreadable measurement is not agreement."""
+    try:
+        report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after")
+        if report["inputs_after"] != report["inputs"]:
+            raise LayerMismatch("pre/post preparation inputs differ")
+        report["preservation"] = "PASS"
+    except LayerMismatch as error:
+        report["preservation"] = "FAIL"
+        report["errors"].append(f"post-measurement: {error}")
+    except (OSError, ValueError, RuntimeError) as error:
+        report["preservation"] = "INDETERMINATE"
+        report["errors"].append(f"post-measurement: {error}")
+
+
+def preview_passed(report):
+    preview = report["commands"].get("preview")
+    cleanup = report["reconciliation"]
+    return bool(not report["errors"] and report["signal"] is None and preview and _successful(preview)
+                and cleanup.get("complete") and cleanup.get("stopped_task_seen") is True
+                and cleanup.get("forced_kill") is False and report.get("preservation") == "PASS")
+
+
 def launch(stage, task_id, approved):
     if not PREVIEW_SOURCE_READY:
         raise ValueError("P0-R1 source preparation incomplete: guest preview unauthorized")
@@ -407,23 +430,9 @@ def launch(stage, task_id, approved):
                 signal.signal(signum, handler)
 
     if launch_armed:
-        try:
-            report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after")
-            if report["inputs_after"] != report["inputs"]:
-                raise LayerMismatch("pre/post preparation inputs differ")
-            report["preservation"] = "PASS"
-        except LayerMismatch as error:
-            report["preservation"] = "FAIL"
-            report["errors"].append(f"post-measurement: {error}")
-        except (OSError, ValueError, RuntimeError) as error:
-            report["preservation"] = "INDETERMINATE"
-            report["errors"].append(f"post-measurement: {error}")
+        record_post_measurement(report, stage, task_id, approved, directory)
     report["signal"] = received_signal
-    preview = report["commands"].get("preview")
-    cleanup = report["reconciliation"]
-    if (not report["errors"] and received_signal is None and preview and _successful(preview)
-            and cleanup.get("complete") and cleanup["stopped_task_seen"] and not cleanup["forced_kill"]
-            and report.get("preservation") == "PASS"):
+    if preview_passed(report):
         report["status"] = "preview-passed"
     _publish(directory, "receipt.json", report)
     return report["status"] == "preview-passed"
