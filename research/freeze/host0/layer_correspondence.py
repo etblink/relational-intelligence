@@ -93,17 +93,24 @@ def reference_bytes(rows):
                        ensure_ascii=True, sort_keys=True, separators=(",", ":")) + "\n").encode("ascii")
 
 
-def compare_layer(layer, base, root):
+class LayerMismatch(ValueError):
+    """Observed inventory is complete but differs from the layer reference."""
+
+
+def compare_layer(layer, base, root, retain=None):
     expected = reference_rows(layer, base)
     sink = io.BytesIO()
     entries = write_rootfs_inventory(root, sink)
     raw = sink.getvalue()
+    ref = reference_bytes(expected)
+    if retain is not None:
+        retain("layer-reference", ref)
+        retain("rootfs", raw)
     measured = measured_rows(raw)
     if measured != expected:
         for path in sorted(set(measured) | set(expected), key=_order):
             if measured.get(path) != expected.get(path):
-                raise ValueError("layer-to-tree mismatch at " + repr(path))
-    ref = reference_bytes(expected)
+                raise LayerMismatch("layer-to-tree mismatch at " + repr(path))
     return {
         "entries": entries,
         "reference_sha256": hashlib.sha256(ref).hexdigest(),
