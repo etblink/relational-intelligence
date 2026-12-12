@@ -1,0 +1,19 @@
+id	from	relation	to	condition	finding
+T01	P7 belief game	specializes	F1 closure	finite closed domain and total admissible action outcomes	C01
+T02	P7 minimax depth	specializes	Q M1B FirstRank	unit costs and observable responses	C01
+T03	P7 optimal actions	specializes	Q M1C Witness	distinct action IDs and retained outcome maps	C01
+T04	M1C recursive unfolding	limited_by	minimum tree with slack	independent node choices	E12
+T05	C1-only revision	challenged_by	withdrawal collision	graph unavailable	A02
+T06	Q M1D coverage	related_to	SCC3A-1 inclusion_minimal_iff_private	finite Boolean complete cross product	F01
+T07	Partial observation transfer	limited_by	SCC1-1 missing_blocks_agreement	absence is not an answer	F01
+T08	RSR-29 diagnosis	related_to	RSR-23 cycle probes	common affine algebra only	C03
+T09	RSR-29 comparison	qualified_in_scope_by	M RSR-30 joint section 3	common request versus common message	E13
+T10	F2 replay	test_precedent	PCR-FRESH	fixed snapshot vs availability now	F02
+T11	LAB-0 interpretation	limited_by	FCP-3	target-conditioned recovery	F02
+T12	Q T2 R1	followed_by	Q T2 R2	48924347241 failed before 48924468609	E11
+T13	M1A first builds	followed_by	M1A R2	48933256996 and 48933329837 failed before 48933376823	E11
+T14	H hosted screen	distinct_from	S guest preview	different operator and provenance	D04
+T15	Q native compilation	evidenced_by	L run 48939579258	byte identity of executable inputs only	E11
+T16	Geometric RI	limited_by	RSR-26 source-law gap	no natural transport yet	C04
+T17	LAB-0 schedule	limited_by	five-fact counterexample	unseen width	D01
+T18	Q M1D	checked_alongside	Q M1C	no theorem import	B04

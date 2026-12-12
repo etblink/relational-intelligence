@@ -23,3 +23,6 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [E12](E.md) | M,C,E | Earliest families characterize hereditary optimality, not every minimum-height tree. | B01–02, C01, cited Datalog §3.2 |
 | [E13](E.md) | O,R,C | Prior R4 already covers W failure. Common-request control separates k. | C02–04, E09, R3/R4/R30 |
 | [E14](E.md) | O,E,U | Preserve prior repairs and live readiness blocks separately. | D01–04, cited dispositions |
+| [F01](F.md) | M,R,C | Plain option equality can spuriously separate missing observations. Compatibility is not transitive. | E10, SCC1-1, M1D |
+| [F02](F.md) | O,E,D | Prioritize freshness, partial evidence and common-input controls. | E10, donors.tsv |
+| [F03](F.md) | O,R,H | Links broadly reach research. Revisions and claim types need retrieval checks. | E10, proposed-links.tsv |

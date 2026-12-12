@@ -15,3 +15,5 @@ Reviewer is Codex, identified to this session as based on GPT-6. No independentl
 [Conformance, controls, host routes and custody](D.md) · [Static accounting](check_inventory.py)
 
 [Reconciliation and minimum proof distinction](E.md) · [CI custody](runs.tsv) · [External source register](donors.tsv)
+
+[Donor transfer and navigation audit](F.md) · [Proposed typed relationships](proposed-links.tsv) · [Link analysis](links.txt)
