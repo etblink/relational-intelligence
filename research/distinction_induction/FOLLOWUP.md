@@ -1,0 +1,10 @@
+# Which distinctions matter for a decision?
+
+**12 December 2026 · follow-up planned after the [first results](https://github.com/etblink/relational-intelligence/tree/b2c47b8b06d39aa9e87f00d4a4524e709db2034b/research/distinction_induction) and before the deletion test.** Same scope, limits, two teachers and clean test domain as in the [plan](PLAN.md).
+
+The expanded teacher needed six positive and fourteen negative examples to settle every classification. With the promise that the true table is allowed, a definite prediction requires ruling out just the opposite completion. I suspect some of the fourteen exclusions can never be decisive on their own. For example, a three-by-three identity pattern might survive every single entry change as a forbidden pattern. Test both teachers symmetrically.
+
+- Reconstruct the small classes by direct reduction and permutations. Check every signed boundary and the consequences of the examples by direct row and column maps and literal occurrences. Verify the prior controls separately from the learner.
+- For every clean definite decision, collect all minimal forbidden examples present in the wrong completion. Search every subset of those boundary examples for the smallest set preserving every decision. Any larger forbidden query can be replaced by a minimal forbidden image, which excludes at least as many candidates. Preserve ties, private witnesses and omissions.
+- For each omitted constraint check how many full classifications are lost even if no held-out decision is lost. Exhibit two different admissibility policies with identical possible replies **on the original promised test records** if feasible. Do not silently count extra permitted tables as tested.
+- A missed exclusion, a changed answer on a claimed sufficient subset or a smaller sufficient subset refutes the corresponding result. Report a null result if all exclusions are needed. These are retrospective evidence costs under the closure assumption. They give no discovery algorithm access to the evaluator or price for finding those examples unassisted.
