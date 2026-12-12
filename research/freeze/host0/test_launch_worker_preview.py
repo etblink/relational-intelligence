@@ -121,11 +121,18 @@ class ReconciliationTests(unittest.TestCase):
     def test_watchdog_requires_exact_limits_and_main_pid(self):
         stdout = self.root / "systemd.stdout"
         (self.root / "systemd.stderr").touch()
-        rows = "\n".join(f"{key}={value}" for key, value in preview.WATCHDOG.items())
-        reported = rows + f"\nMainPID={os.getpid()}\n"
+        props = {"Id": TASK_ID + ".service", "Slice": "system.slice", "User": "root",
+                 "MainPID": str(os.getpid()), "ControlGroup": "/system.slice/" + TASK_ID + ".service",
+                 "LimitCORE": "0",
+                 "ReadOnlyPaths": "/sys/fs/cgroup/cgroup.subtree_control /sys/fs/cgroup/system.slice/cgroup.subtree_control",
+                 **preview.WATCHDOG, "DelegateControllers": "cpu memory pids",
+                 "DelegateSubgroup": "observer"}
+        reported = "\n".join(f"{key}={value}" for key, value in props.items()) + "\n"
         stdout.write_text(reported)
-        preview._check_watchdog(self.root, SUCCESS)
-        for changed in (reported.replace("2min", "infinity"), rows + "\nMainPID=0\n"):
+        self.assertEqual(preview._check_watchdog(self.root, SUCCESS, TASK_ID)["state"], "PASS")
+        for changed in (reported.replace("2min", "infinity"),
+                        reported.replace(f"MainPID={os.getpid()}", "MainPID=0"),
+                        reported.replace("DelegateControllers=cpu memory pids", "DelegateControllers=cpu io memory pids")):
             stdout.write_text(changed)
-            with self.assertRaisesRegex(ValueError, "watchdog"):
-                preview._check_watchdog(self.root, SUCCESS)
+            with self.assertRaises(ValueError):
+                preview._check_watchdog(self.root, SUCCESS, TASK_ID)
