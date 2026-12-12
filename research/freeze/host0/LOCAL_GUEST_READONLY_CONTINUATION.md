@@ -21,3 +21,20 @@ Screenshot SHA256 identities (original supplied WebP bytes inspected locally; im
 CPU, memory and pids are available and enabled at the hierarchy root. This is not evidence of exact delegation to a dedicated prospective preparation service. Other enabled controllers at the root are not themselves a violation of the exact task delegation contract. Python version matches the targeted CI runtime version, not necessarily the same binary or dependency set. The owner-relayed interpreter digest has not yet been independently checked against the Ubuntu package payload; startup dependency closure, boot identity, actual service properties and runtime attestation remain open.
 
 Next read-only intake: installed Python/systemd package versions, existing service's observable delegation property names/values (containerd.service as a reference, not the prospective service), and system.slice controller availability/readback. Missing/unavailable properties are not inferred. No new unit or workload authorized. FZ-PRECHECK remains BLOCKED.
+
+## Second read-only intake — Python package versions and delegation readback
+
+Owner supplied one additional terminal screenshot (PNG SHA256 `e2f7e8db88d02def6fb2fd237ef637db19112ad95815ad39baf735d901316a95`, locally computed; image not committed).
+
+| Command / field | Owner-relayed observation |
+|---|---|
+| libpython3.12-minimal:amd64 | 3.12.3-1ubuntu0.18 |
+| libpython3.12-stdlib:amd64 | 3.12.3-1ubuntu0.18 |
+| python3.12-minimal | 3.12.3-1ubuntu0.18 |
+| containerd.service Delegate | yes |
+| containerd.service DelegateControllers | cpu cpuset io memory pids |
+| containerd.service DelegateSubgroup | empty value |
+| system.slice/cgroup.controllers | cpuset cpu io memory pids |
+| system.slice/cgroup.subtree_control | cpuset cpu io memory pids |
+
+The installed systemd 255 exposes all three requested delegation property names. Existing containerd service shows a broader controller set and no configured subgroup; it is a reference observation, not the planned preparation service and not a failure of the guest. A future reviewed preparation unit must have exactly cpu, memory, pids and observer subgroup, not inherit containerd's values. Availability/enabled at system.slice corroborates the prerequisites but does not prove per-unit delegation, mount protection, or cleanup. Exact Python package versions now identify the intended package provenance checks; no independently authenticated archive or complete dependency measurement claimed. Next read-only checks: actual isolated interpreter flags and sys.path, local package verification (not independent archive authentication), and reference service watchdog property readback. No preview authorization or guest changes.
