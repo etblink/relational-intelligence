@@ -47,3 +47,22 @@ Owner supplied terminal screenshot, original PNG SHA256 `08486c42de6e2b92ecadcba
 - `dpkg -V python3.12-minimal libpython3.12-minimal libpython3.12-stdlib` returned to prompt without visible output. No discrepancies reported by this local database check; exit code not recorded. Not independently authenticated package bytes, complete filesystem inventory, or pre-start trust. -B does not prohibit reading existing bytecode. The listed ZIP path must be checked for existence/identity; sys.path alone does not establish that every listed object exists or is trusted.
 
 Next narrow read-only intake: path metadata (including normally absent ZIP), dynamic dependency listing, existing containerd unit watchdog property names/values for reference. Do not start or create a service, install packages or grant privilege. All observations remain owner-relayed, not independent live attestation; preview disabled and FZ-PRECHECK blocked.
+
+## Fourth read-only intake — Python library paths, direct dynamic dependencies, watchdog property readback
+
+Owner supplied terminal screenshot, original PNG SHA256 `e3179a7eb75285e89f43f463e9c9b549ff23e13955fa0826458520c847d2a466` (computed from mounted original bytes; image not committed).
+
+- `ls -ld /usr/lib/python312.zip /usr/lib/python3.12 /usr/lib/python3.12/lib-dynload`: ZIP absent; both directories root:root, drwxr-xr-x (0755). This is an endpoint metadata observation, not recursive verification of contents.
+- `ldd /usr/bin/python3.12`: linux-vdso.so.1 (kernel-provided), libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6; libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1; libexpat.so.1 => /lib/x86_64-linux-gnu/libexpat.so.1; libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6; /lib64/ld-linux-x86-64.so.2. No unresolved dependency visible. Addresses omitted as irrelevant. Direct interpreter dependencies only, not a complete dynamic closure of imported extension modules or independently authenticated package provenance.
+- Existing containerd.service observed via systemctl show:
+
+| Property | Observed value |
+|---|---|
+| Type | notify |
+| Restart | always |
+| TimeoutStopUSec | 1min 30s |
+| RuntimeMaxUSec | infinity |
+| KillMode | process |
+| SendSIGKILL | yes |
+
+These values establish the available property names and examples of systemd's formatting in the installed guest; they are reference measurements of containerd only. They do not specify or attest the future preview unit. Retain exact preview constraints from PREVIEW_LAUNCHER_REVIEW.md (Type=exec, Restart=no, KillMode=control-group, SendSIGKILL=yes, 120 s runtime and 15 s stop timeout). No reason to modify containerd. Next last minimal inventory batch: dependency package versions and reference unit identity/core/path property names. Then desk-review actual property parsing and trusted startup requirements; no creation/start of service or task, sudo or LAB-0 implied. Evidence remains owner-relayed, PREVIEW_DISABLED, FZ-PRECHECK_BLOCKED.
