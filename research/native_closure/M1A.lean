@@ -120,7 +120,7 @@ theorem missing_mono {A : Type} (xs : List A) {S T : A → Bool}
   induction xs with
   | nil => exact Nat.le_refl 0
   | cons a xs ih =>
-    cases hs : S a <;> cases ht : T a <;> simp [missing, hs, ht] at *
+    cases hs : S a <;> cases ht : T a <;> simp [missing, hs, ht]
     · exact ih
     · omega
     · have hbad := h a hs
@@ -141,7 +141,7 @@ theorem missing_strict {A : Type} (xs : List A) {S T : A → Bool}
       simp [missing, hs, ht]
       omega
     · have hlt := ih hm
-      cases hbS : S b <;> cases hbT : T b <;> simp [missing, hbS, hbT] at *
+      cases hbS : S b <;> cases hbT : T b <;> simp [missing, hbS, hbT]
       · exact hlt
       · omega
       · have hbad := h b hbS
