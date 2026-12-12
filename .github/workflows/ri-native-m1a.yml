@@ -1,4 +1,4 @@
-name: Native M1A M1B M1C mathematical verification
+name: Native M1A M1B M1C M1D mathematical verification
 
 on:
   push:
@@ -10,6 +10,8 @@ on:
       - 'research/native_depth/check.sh'
       - 'research/native_witness/*.lean'
       - 'research/native_witness/check.sh'
+      - 'research/native_scc/*.lean'
+      - 'research/native_scc/check.sh'
       - '.github/workflows/ri-native-m1a.yml'
   workflow_dispatch:
 
@@ -43,10 +45,12 @@ jobs:
         run: bash research/native_depth/check.sh "$RUNNER_TEMP/native-logs/m1b"
       - name: Check native witness and exact typed contract
         run: bash research/native_witness/check.sh "$RUNNER_TEMP/native-logs/m1c"
+      - name: Check native SCC and exact typed contract
+        run: bash research/native_scc/check.sh "$RUNNER_TEMP/native-logs/m1d"
       - name: Preserve logs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: m1a-m1b-m1c-native-evidence
+          name: m1a-m1b-m1c-m1d-native-evidence
           path: ${{ runner.temp }}/native-logs/
           if-no-files-found: warn
