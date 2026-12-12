@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -26,7 +27,7 @@ DIGEST = "3" * 64
 
 
 def authority():
-    return {"schema": "ri.host0.preview-authorization.v1-draft", "phase": "preview",
+    return {"schema": "ri.host0.preview-authorization.v2-draft", "phase": "preview",
             "task_id": TASK, "boot_id": BOOT, "stage": "/fixture/stage",
             "source_commit": COMMIT, "source_manifest_sha256": DIGEST,
             "unit_sha256": DIGEST, "runtime_manifest_sha256": DIGEST,
@@ -109,6 +110,29 @@ class StartupTests(unittest.TestCase):
                 out = subprocess.run([sys.executable, *flags, "-c", script, source],
                                      capture_output=True, timeout=5)
                 self.assertEqual(out.returncode, expected, out.stderr)
+
+    def test_real_isolated_sibling_import_and_disabled_launch(self):
+        # Copy exact repository source bytes to an exclusive inert fixture.
+        for name in startup.SOURCE_NAMES:
+            shutil.copyfile(Path(startup.__file__).with_name(name), self.root / name)
+            self.manifest["files"][name] = hashlib.sha256((self.root / name).read_bytes()).hexdigest()
+        raw, pin = encoded(self.manifest)
+        manifest = self.root.parent / "source.json"
+        manifest.write_bytes(raw)
+        code = ("import runpy,sys,os; from pathlib import Path; "
+                "root=Path(sys.argv[1]); d=runpy.run_path(str(root/'preview_startup.py')); "
+                "m=d['import_verified_launcher'](root,Path(sys.argv[2]).read_bytes(),sys.argv[3],uid=os.geteuid()); "
+                "assert m.PREVIEW_SOURCE_READY is False; m.launch(Path('/unused'),'unused',{})")
+        command = [sys.executable,"-I","-S","-B","-c",code,str(self.root),str(manifest),pin]
+        out = subprocess.run(command,capture_output=True,timeout=10)
+        self.assertNotEqual(out.returncode,0)
+        self.assertIn(b"source preparation incomplete",out.stderr)
+        self.assertNotIn(b"ModuleNotFoundError",out.stderr)
+        (self.root/"json.py").write_text("raise RuntimeError('shadow executed')")
+        out = subprocess.run(command,capture_output=True,timeout=10)
+        self.assertNotEqual(out.returncode,0)
+        self.assertIn(b"unexpected source set",out.stderr)
+        self.assertNotIn(b"shadow executed",out.stderr)
 
     def test_exact_authority_binding(self):
         a = authority()

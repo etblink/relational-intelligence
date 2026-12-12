@@ -118,6 +118,14 @@ class ReconciliationTests(unittest.TestCase):
         with patch.object(preview.os, "statvfs", side_effect=[readonly, readonly]):
             self.assertEqual(len(preview._protected_ancestors()), 2)
 
+    def test_enable_rejects_extra_controllers_without_write(self):
+        (self.group / "cgroup.controllers").write_text("cpu memory pids io")
+        (self.group / "cgroup.procs").write_text("")
+        (self.group / "cgroup.subtree_control").write_text("")
+        with self.assertRaises(ValueError):
+            preview._enable(self.group)
+        self.assertEqual((self.group/"cgroup.subtree_control").read_text(),"")
+
     def test_watchdog_requires_exact_limits_and_main_pid(self):
         stdout = self.root / "systemd.stdout"
         (self.root / "systemd.stderr").touch()

@@ -10,6 +10,7 @@ import selectors
 import signal
 import stat
 import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -17,6 +18,7 @@ from prepare_worker_bundle import LOCK_SHA256, _hash, preparation_files, prepara
 from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory, _identity, _file_digest, _xattrs
 from layer_correspondence import compare_layer, LayerMismatch
 from preview_evidence import assess_internal, SYSTEMD_PROPERTIES, verify_systemd_readback
+from preview_startup import verify_flags, PIN_NAMES
 
 RUNC = Path("/usr/sbin/runc")
 RUNC_SHA256 = "bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50"
@@ -79,7 +81,13 @@ class _InventoryDigest:
         self.digest.update(data)
 
 
-def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
+def verify_reference_pin(correspondence, approved):
+    """Pin semantic reference; raw observations remain same-attempt evidence."""
+    if correspondence["reference_sha256"] != approved["layer_reference_sha256"]:
+        raise LayerMismatch("layer reference differs from reviewed pin")
+
+
+def verify_inputs(stage, task_id, approved, evidence=None, label="before", measured=None):
     """Recompute the preview plan and verify the reviewed input identities."""
     source = Path(__file__).resolve().parent
     _protected_directory(source)
@@ -100,21 +108,8 @@ def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
     _protected_file(inputs / "registry/base-layer.tar.gz")
     for package in (inputs / "packages").iterdir():
         _protected_file(package)
-    expected = preparation_files(inputs, bundle, task_id, "preview")
     plan = bundle / "ri-plan"
-    if {path.name for path in plan.iterdir()} != {Path(path).name for path in expected if "/" in path}:
-        raise ValueError("unexpected preview plan directory contents")
-    for relative, contents in expected.items():
-        path = bundle / relative
-        _protected_file(path)
-        with path.open("rb") as stream:
-            actual = stream.read(len(contents) + 1)
-        if actual != contents:
-            raise ValueError(f"unexpected preview file {relative}")
-    if hashlib.sha256(expected["config.json"]).hexdigest() != approved["config_sha256"]:
-        raise ValueError("config differs from reviewed bytes")
-
-    snapshots = {}
+    snapshots = {} if measured is None else measured
     def retain(name, raw):
         snapshots[name] = hashlib.sha256(raw).hexdigest()
         if evidence is not None:
@@ -124,11 +119,6 @@ def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
                 os.fsync(stream.fileno())
             _sync_directory(evidence)
 
-    lock = json.loads((inputs / "worker-packages.lock.json").read_bytes())
-    correspondence, _, _ = compare_layer(
-        inputs / "registry/base-layer.tar.gz", lock["base"], bundle / "rootfs", retain)
-    if correspondence["observed_sha256"] != approved["rootfs_sha256"]:
-        raise ValueError("root filesystem differs from reviewed base inventory")
     # Full measured inputs and plan metadata, not just supplied pins. The
     # raw snapshots are retained outside the measured trees.
     for name, tree in (("inputs", inputs), ("plan", plan)):
@@ -143,6 +133,25 @@ def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
         if _identity(path.lstat()) != _identity(info):
             raise ValueError("measured input changed during read")
         retain(name, json.dumps(record, sort_keys=True).encode("ascii") + b"\n")
+    if _hash(inputs / "worker-packages.lock.json") != LOCK_SHA256:
+        raise LayerMismatch("unapproved package lock")
+    lock = json.loads((inputs / "worker-packages.lock.json").read_bytes())
+    correspondence, _, _ = compare_layer(
+        inputs / "registry/base-layer.tar.gz", lock["base"], bundle / "rootfs", retain)
+    verify_reference_pin(correspondence, approved)
+    expected = preparation_files(inputs, bundle, task_id, "preview")
+    if {path.name for path in plan.iterdir()} != {Path(path).name for path in expected if "/" in path}:
+        raise ValueError("unexpected preview plan directory contents")
+    for relative, contents in expected.items():
+        path = bundle / relative
+        _protected_file(path)
+        with path.open("rb") as stream:
+            actual = stream.read(len(contents) + 1)
+        if actual != contents:
+            raise ValueError(f"unexpected preview file {relative}")
+    if hashlib.sha256(expected["config.json"]).hexdigest() != approved["config_sha256"]:
+        raise ValueError("config differs from reviewed bytes")
+
     return {"inventory_entries": correspondence["entries"],
             "observed_rootfs_sha256": correspondence["observed_sha256"],
             "layer_reference_sha256": correspondence["reference_sha256"],
@@ -175,10 +184,10 @@ def _protected_ancestors():
 
 def _enable(parent):
     available = set((parent / "cgroup.controllers").read_text().split())
-    if not CONTROLLERS <= available or (parent / "cgroup.procs").read_text().strip():
+    if CONTROLLERS != available or (parent / "cgroup.procs").read_text().strip():
         raise ValueError("expected an empty parent with cpu, memory and pids controllers")
     (parent / "cgroup.subtree_control").write_text(" ".join("+" + name for name in sorted(CONTROLLERS)))
-    if not CONTROLLERS <= set((parent / "cgroup.subtree_control").read_text().split()):
+    if CONTROLLERS != set((parent / "cgroup.subtree_control").read_text().split()):
         raise ValueError("controller delegation readback mismatch")
 
 
@@ -311,8 +320,9 @@ def reconcile(invoke, group, launcher, directory, runtime, task_id, bundle, reco
 
 def record_post_measurement(report, stage, task_id, approved, directory):
     """Compare complete snapshots; an unreadable measurement is not agreement."""
+    measured = {}
     try:
-        report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after")
+        report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after", measured=measured)
         if report["inputs_after"] != report["inputs"]:
             raise LayerMismatch("pre/post preparation inputs differ")
         report["preservation"] = "PASS"
@@ -320,7 +330,9 @@ def record_post_measurement(report, stage, task_id, approved, directory):
         report["preservation"] = "FAIL"
         report["errors"].append(f"post-measurement: {error}")
     except (OSError, ValueError, RuntimeError) as error:
-        report["preservation"] = "INDETERMINATE"
+        before = report.get("inputs", {}).get("snapshot_sha256", {})
+        different = any(name in before and value != before[name] for name, value in measured.items())
+        report["preservation"] = "FAIL" if different else "INDETERMINATE"
         report["errors"].append(f"post-measurement: {error}")
 
 
@@ -332,15 +344,21 @@ def preview_passed(report):
                 and cleanup.get("forced_kill") is False and report.get("preservation") == "PASS")
 
 
-def launch(stage, task_id, approved):
+def launch(stage, task_id, approved, *, startup_context=None):
     if not PREVIEW_SOURCE_READY:
         raise ValueError("P0-R1 source preparation incomplete: guest preview unauthorized")
+    verify_flags(sys.flags)
+    if (type(startup_context) is not dict or startup_context.get("task_id") != task_id
+            or startup_context.get("stage") != str(stage) or startup_context.get("input_pins") != approved
+            or type(startup_context.get("valid_until")) is not int
+            or int(time.time()) >= startup_context["valid_until"]):
+        raise ValueError("missing or mismatched verified startup context")
     if os.geteuid() != 0:
         raise ValueError("guest preview supervisor requires root")
     _protected_directory(stage)
     if stat.S_IMODE(stage.stat().st_mode) != 0o700:
         raise ValueError("staging directory must be private to root")
-    if any(not SHA256.fullmatch(pin) for pin in approved.values()):
+    if set(approved) != PIN_NAMES or any(not SHA256.fullmatch(pin) for pin in approved.values()):
         raise ValueError("expected full reviewed SHA-256 digests")
     unit = _owned_unit(task_id)
 
@@ -351,7 +369,7 @@ def launch(stage, task_id, approved):
     directory.mkdir(mode=0o700)
     _sync_directory(receipts)
     report = {"schema": "ri.host0.preparation-preview.v1-draft", "task_id": task_id,
-              "approved": approved, "commands": {}, "reconciliation": {}, "errors": [],
+              "approved": approved, "startup_context": startup_context, "commands": {}, "reconciliation": {}, "errors": [],
               "status": "incomplete"}
     _publish(directory, "attempt.json", report)
 
@@ -438,24 +456,5 @@ def launch(stage, task_id, approved):
     return report["status"] == "preview-passed"
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", type=Path)
-    parser.add_argument("task_id")
-    for name in ("config", "entrypoint", "rootfs"):
-        parser.add_argument(f"--{name}-sha256", required=True)
-    args = parser.parse_args()
-    os.umask(0o077)
-    try:
-        passed = launch(args.stage, args.task_id, {
-            "config_sha256": args.config_sha256,
-            "entrypoint_sha256": args.entrypoint_sha256,
-            "rootfs_sha256": args.rootfs_sha256,
-        })
-    except (OSError, ValueError) as error:
-        parser.exit(1, f"{error}\n")
-    raise SystemExit(0 if passed else 1)
-
-
 if __name__ == "__main__":
-    main()
+    raise SystemExit("Use the independently verified isolated preview_startup.py entrypoint")

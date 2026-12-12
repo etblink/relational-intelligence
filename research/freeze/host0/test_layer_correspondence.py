@@ -73,6 +73,17 @@ class LayerTests(unittest.TestCase):
         self.assertEqual(first["reference_sha256"], second["reference_sha256"])
         self.assertNotEqual(first["observed_sha256"], second["observed_sha256"])
 
+    def test_reference_pin_accepts_two_honest_root_times(self):
+        first, _, _ = self.check(self.rows)
+        approved = {"layer_reference_sha256": first["reference_sha256"]}
+        preview.verify_reference_pin(first, approved)
+        self.rows[0]["mtime_ns"] = 22
+        second, _, _ = self.check(self.rows)
+        preview.verify_reference_pin(second, approved)
+        with self.assertRaises(lc.LayerMismatch):
+            preview.verify_reference_pin(second, {"layer_reference_sha256": "0" * 64})
+        self.assertNotEqual(first["observed_sha256"], second["observed_sha256"])
+
     def test_remeasured_substitution_rejected_and_retained(self):
         self.rows[-2]["sha256"] = hashlib.sha256(b"different").hexdigest()
         saved = {}
@@ -131,6 +142,17 @@ class PreservationTests(unittest.TestCase):
     def test_missing_post_evidence_is_indeterminate(self):
         report = self.check(error=OSError("fixture unavailable"))
         self.assertEqual(report["preservation"], "INDETERMINATE")
+        self.assertFalse(preview.preview_passed(report))
+
+    def test_definite_partial_snapshot_difference_is_failure(self):
+        report = self.report()
+        report["inputs"]["snapshot_sha256"] = {"inputs": "old"}
+        def failed(*args, measured=None):
+            measured["inputs"] = "new"
+            raise ValueError("locked package mismatch")
+        with patch.object(preview,"verify_inputs",side_effect=failed):
+            preview.record_post_measurement(report,Path("unused"),"unused",{},Path("unused"))
+        self.assertEqual(report["preservation"],"FAIL")
         self.assertFalse(preview.preview_passed(report))
 
     def test_missing_preservation_never_passes(self):

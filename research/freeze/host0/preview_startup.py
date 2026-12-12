@@ -1,4 +1,4 @@
-"""P0-R1 source-only startup/authorization checks. Never launch a task.
+"""P0-R1 isolated startup candidate; operational launch remains disabled.
 
 Deploy the exact source subset in a dedicated protected directory; the repo
 checkout itself is not that directory. The observer must authenticate this
@@ -19,7 +19,7 @@ SOURCE_NAMES = frozenset((
     "prepare_worker_bundle.py", "prepare_worker_inside.sh",
     "rootfs_inventory.py", "layer_correspondence.py",
 ))
-PIN_NAMES = frozenset(("config_sha256", "entrypoint_sha256", "rootfs_sha256"))
+PIN_NAMES = frozenset(("config_sha256", "entrypoint_sha256", "layer_reference_sha256"))
 HEX64 = re.compile(r"[0-9a-f]{64}")
 TASK = re.compile(r"ri-host0-prep-[0-9a-f]{32}")
 BOOT = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
@@ -78,7 +78,7 @@ def validate_authorization(raw, digest, task_id, boot_id, stage, now):
                    "source_commit", "source_manifest_sha256", "unit_sha256",
                    "runtime_manifest_sha256", "base_trust_record_sha256",
                    "valid_from", "valid_until", "pins"))
-    if record["schema"] != "ri.host0.preview-authorization.v1-draft" or record["phase"] != "preview":
+    if record["schema"] != "ri.host0.preview-authorization.v2-draft" or record["phase"] != "preview":
         raise ValueError("wrong authority scope")
     if (not _hex(task_id, TASK) or not _hex(boot_id, BOOT)
             or record["task_id"] != task_id or record["boot_id"] != boot_id
@@ -352,3 +352,100 @@ def verify_startup_context(authority_raw, authority_digest, task_id, stage,
         raise ValueError("authorization expired during startup corroboration")
     context["live_startup_corroboration"] = live
     return context
+
+
+def import_verified_launcher(root, source_raw, source_digest, *, uid=0):
+    """After independent pre-start authentication, admit only the pinned source set.
+
+    Append, not prepend, so the trusted isolated stdlib keeps precedence.
+    The uid argument permits inert nonroot fixtures; production uses uid=0.
+    """
+    verify_flags(sys.flags)
+    root = canonical_path(str(root))
+    if root.resolve(strict=True) != root or str(root) in sys.path:
+        raise ValueError("invalid isolated source path")
+    verify_source_subset(root, source_raw, source_digest, uid=uid)
+    local_modules = {name[:-3] for name in SOURCE_NAMES if name.endswith(".py")}
+    # preview_startup can be loaded by the test harness; it must be the same file.
+    for name in local_modules:
+        existing = sys.modules.get(name)
+        if existing is not None and Path(getattr(existing, "__file__", "")).resolve() != root / (name + ".py"):
+            raise ValueError("unexpected preloaded local module")
+    sys.path.append(str(root))
+    try:
+        import launch_worker_preview
+        for name in local_modules:
+            module = sys.modules.get(name)
+            if module is None or Path(getattr(module, "__file__", "")).resolve() != root / (name + ".py"):
+                raise ValueError("local module origin mismatch")
+        return launch_worker_preview
+    except BaseException:
+        sys.path.remove(str(root))
+        raise
+
+
+def bootstrap_main():
+    """Candidate invocation. Never establishes its own external authority.
+
+    Authority digest, exact source, trusted OS/runtime inventory and unit
+    must be independently verified before starting this process. The
+    launcher stop stays false until a separately reviewed enabling revision.
+    """
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage")
+    parser.add_argument("task_id")
+    parser.add_argument("--authority", required=True)
+    parser.add_argument("--authority-sha256", required=True)
+    parser.add_argument("--source-manifest", required=True)
+    args = parser.parse_args()
+    try:
+        verify_flags(sys.flags)
+        if os.geteuid() != 0:
+            raise ValueError("expected trusted root supervisor")
+        root = Path(__file__).resolve().parent
+        def external_record(path):
+            path = canonical_path(path)
+            if path.resolve(strict=True) != path or root == path or root in path.parents:
+                raise ValueError("external control record must be outside staged source")
+            for parent in reversed(path.parents):
+                _protected_dir(parent, 0)
+            _hash_file(path, 0)
+            with path.open("rb") as stream:
+                return stream.read(MAX_RECORD_BYTES + 1)
+        authority_raw = external_record(args.authority)
+        source_raw = external_record(args.source_manifest)
+        boot_id = Path("/proc/sys/kernel/random/boot_id").read_text(encoding="ascii").strip()
+        now = int(time.time())
+        a = validate_authorization(authority_raw, args.authority_sha256, args.task_id,
+                                   boot_id, args.stage, now)
+        if list(sys.path) != list(GUEST_PYTHON_PATH) or tuple(sys.version_info[:3]) != (3, 12, 3):
+            raise ValueError("unexpected isolated guest search path/version")
+        try:
+            Path(GUEST_PYTHON_PATH[0]).lstat()
+        except FileNotFoundError:
+            pass
+        else:
+            raise ValueError("unexpected Python startup ZIP")
+        live = verify_startup(root, source_raw, a, GUEST_PYTHON, GUEST_PYTHON_SHA256)
+        launcher = import_verified_launcher(root, source_raw, a["source_manifest_sha256"])
+        if int(time.time()) >= a["valid_until"]:
+            raise ValueError("authorization expired during startup")
+        context = {"authorization_sha256": args.authority_sha256, "task_id": args.task_id,
+                   "boot_id": boot_id, "stage": args.stage, "checked_at": now,
+                   "valid_until": a["valid_until"], "source_commit": a["source_commit"],
+                   "source_manifest_sha256": a["source_manifest_sha256"],
+                   "runtime_manifest_sha256": a["runtime_manifest_sha256"],
+                   "unit_sha256": a["unit_sha256"],
+                   "base_trust_record_sha256": a["base_trust_record_sha256"],
+                   "input_pins": a["pins"], "startup": live,
+                   "external_authentication": "REQUIRED"}
+        os.umask(0o077)
+        passed = launcher.launch(Path(args.stage), args.task_id, a["pins"], startup_context=context)
+    except (OSError, ValueError, ImportError) as error:
+        parser.exit(1, f"{error}\n")
+    raise SystemExit(0 if passed else 1)
+
+
+if __name__ == "__main__":
+    bootstrap_main()
