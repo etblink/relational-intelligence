@@ -147,6 +147,21 @@ def validate_unit_observation(unit_raw, authority, observed, pid):
             "raw_sha256": observed["raw_sha256"], "external_authentication": "REQUIRED"}
 
 
+def validate_unit_with_raw(unit_raw, authority, observed, pid, systemd_raw):
+    """Combine distinct configured readback and normalized observer records.
+
+    Their shared digest must refer to the actual raw bytes. This is coherence,
+    not authentication of the observer or independently verified argv/kernel
+    evidence. A matching record never establishes T2.
+    """
+    raw_check = verify_systemd_readback(systemd_raw, authority["task_id"], pid)
+    normalized = validate_unit_observation(unit_raw, authority, observed, pid)
+    if normalized["raw_sha256"] != raw_check["raw_sha256"]:
+        raise ValueError("normalized unit observation is not bound to raw readback")
+    return {"state": "PASS", "configured_readback": raw_check, "normalized": normalized,
+            "external_authentication": "REQUIRED", "t2_state": "NOT_EVALUATED"}
+
+
 def result(state, reason):
     return {"state": state, "reason": reason}
 
