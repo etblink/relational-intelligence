@@ -1,0 +1,43 @@
+name: Native M1A finite closure
+
+on:
+  push:
+    branches: [research/sophontic-qsd]
+    paths:
+      - 'research/native_closure/**'
+      - '.github/workflows/ri-native-m1a.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/research/sophontic-qsd'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify exact toolchain archive and unpack
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/native-lean" "$RUNNER_TEMP/native-logs"
+          archive="$RUNNER_TEMP/lean-4.32.2-linux.tar.zst"
+          curl --fail --location --retry 2 --output "$archive" https://github.com/leanprover/lean4/releases/download/v4.32.2/lean-4.32.2-linux.tar.zst
+          echo "5f2069e6f5db73780f374ccb49ce8ea649aa20a0cebf0116816744c999ce72aa  $archive" | sha256sum --check
+          sha256sum "$archive" > "$RUNNER_TEMP/native-logs/toolchain-sha256.txt"
+          printf '%s\n' "${ImageOS:-unknown}" "${ImageVersion:-unknown}" > "$RUNNER_TEMP/native-logs/runner-image.txt"
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP/native-lean"
+          echo "$RUNNER_TEMP/native-lean/lean-4.32.2-linux/bin" >> "$GITHUB_PATH"
+      - name: Check native proof and exact typed contract
+        run: bash research/native_closure/check.sh "$RUNNER_TEMP/native-logs"
+      - name: Preserve logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: m1a-native-evidence
+          path: ${{ runner.temp }}/native-logs/
+          if-no-files-found: warn
