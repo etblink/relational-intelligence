@@ -1,0 +1,16 @@
+expanded tables 2872 narrow tables 520
+full evidence robust target 360
+full evidence narrow ceiling 456
+questions.csv target 410 joint 410 robust target 120
+budget 1 maximum joint 0
+budget 2 maximum joint 0
+budget 3 maximum joint 0
+budget 4 maximum joint 80
+budget 5 maximum joint 168
+budget 6 maximum joint 272
+budget 7 maximum joint 358
+budget 8 maximum joint 440
+budget 9 maximum joint 448
+optimal_9.csv target 448 joint 448 robust target 152
+budget 10 maximum joint 456
+optimal_10.csv target 456 joint 456 robust target 132

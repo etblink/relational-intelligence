@@ -1,0 +1,16 @@
+# How much of the gain can we keep?
+
+**Prospective second analysis, 12 December 2026.** The [first run](https://github.com/etblink/relational-intelligence/commit/8e7f67907e147164db15815b30c7bbebcb6c8ca6) gave 410 clean joint resolutions for greedy questioning, 280 for the best fixed schedule and a full-information ceiling of 456. These observations motivated two follow-ups. No change to [the first test](PLAN.md).
+
+1. **Optimal questioning.** With 11 first and 00 withheld, maximize the number of the same 520 distinct tables for which both answers are certain after at most nine clean replies. Search over all deterministic question trees by memoized recursion. Preserve an explicit strategy and replay it. Check the 456 ceiling by full projections. Examine the minimum budget for the full ceiling if tractable. A policy replay alone gives a lower bound on the optimum. If search or checks are incomplete, label it accordingly.
+2. **Sensitivity to a weaker assumption.** Instead of a two-role ceiling on both sides, suppose only that one side has at most two response profiles, without saying which side. Allow any number on the other. Audit the target decision alone on the same public evidence, retaining the original 520 tables as scoring cases. Recheck the greedy and synthesized terminal histories as well as all fifteen clean observations. Enumerate all compatible outsiders. Count an answer as robust only if every completion in the larger family agrees. The first run already showed that allowing a third role on both sides defeats every clean certainty. Predict that some certainties survive the intermediate relaxation. The policies are optimized or chosen under the original assumptions. Do not rank them as optimal for the wider problem.
+
+Keep the original clean budget, no direct measurement, reproducible records and resource limits. The intrinsic and generative methods share authorship. Any answer contradicted by a compatible table or unresolved tie reported as certain defeats the affected claim.
+
+## Additional comparison after the sensitivity check
+
+The [nine-question strategy](https://github.com/etblink/relational-intelligence/commit/1b474a8dba8d16255f3bd8ce30b987e1518bbcd7) obtained 448 narrow joint resolutions but only 152 decisions certain under the weaker assumption. This motivates a final test before interpreting the result. Keep exactly the same question access, unit weights on the original 520 tables and nine-question cap. Keep all 2,872 wider tables as rivals.
+
+Compute both orders of priority. First maximize narrow joint resolutions, breaking ties by the number of robust decisions. Then maximize robust decisions, breaking ties by narrow joint resolutions. Is there an unavoidable tradeoff, or can a change of questions improve both scores over the initial arbitrary tie breaking? Predict improvement of the 152 count. If both optima can be attained together, report that. Otherwise report the loss at each extreme. Never interpret differences between independently chosen trees as the causal cost of asking one extra question.
+
+Cross-check the expanded family by generating row patterns and their transposes. Verify both policies by replay. Same study limits and error criteria. No claim that the original task distribution is representative of a broader population. Stop after this robustness comparison.

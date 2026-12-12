@@ -1,0 +1,7 @@
+tables 520 by form {'all_S': 1, 'one_A': 196, 'reviewer': 14, 'topic': 14, 'checker': 98, 'one_S': 196, 'all_A': 1}
+possible hidden forms after entire table {6: 2, 4: 28, 1: 490}
+full 0 {'both': 456, 'form_only': 24, 'invalid': 32280, 'neither': 8, 'nonconstant_core': 456, 'rule_only': 0, 'three_roles_can_reverse': 456, 'valid': 488, 'xor_correct': 120, 'xor_overconfident': 8, 'xor_reject': 360, 'xor_wrong': 0}
+full 1 {'both': 3960, 'form_only': 504, 'invalid': 27624, 'neither': 224, 'rule_only': 456, 'valid': 5144}
+adaptive {'rule': 410, 'form': 476, 'joint': 410, 'leaves': 196, 'questions': 4004}
+previous layout [348, 324, 228]
+best fixed by metric [368, 360, 280] schedules 3003
