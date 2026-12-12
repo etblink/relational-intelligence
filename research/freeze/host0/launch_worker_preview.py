@@ -16,6 +16,7 @@ from pathlib import Path
 from prepare_worker_bundle import LOCK_SHA256, _hash, preparation_files, preparation_unit_cgroup
 from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory, _identity, _file_digest, _xattrs
 from layer_correspondence import compare_layer, LayerMismatch
+from preview_evidence import assess_internal
 
 RUNC = Path("/usr/sbin/runc")
 RUNC_SHA256 = "bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50"
@@ -432,7 +433,8 @@ def launch(stage, task_id, approved):
     if launch_armed:
         record_post_measurement(report, stage, task_id, approved, directory)
     report["signal"] = received_signal
-    if preview_passed(report):
+    report["assessment"] = assess_internal(report)
+    if preview_passed(report) and report["assessment"]["internal_state"] == "PASS":
         report["status"] = "preview-passed"
     _publish(directory, "receipt.json", report)
     return report["status"] == "preview-passed"
