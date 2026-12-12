@@ -8,6 +8,14 @@ L0 is complete as a design/intake milestone. F0/F4 owner ratified; F1/F2/F3/F5 d
 
 L1 authorizes independent mathematical specification/checking and implementation preparation: explicit finite domains, typed schema and transport, exact ReLU numeric/structural contract, separate reference A, worklist B, circuit C, exact manifest, resource and evaluator/adjudicator plan. Choose minimal tools; selective Lean when it supplies meaningful assurance. No actual LAB-0 suite execution until separately authorized L2. No model downloads/access, weight edits, paid compute, external deployment or changes to other repositories. No new architecture or CI required by this transition.
 
+## Minimum sufficient rigor
+
+12 December 2026. The owner delegated operational judgment to the Project Lead in response to the proposed bounded Python study. Apply that authority prospectively to small, inspectable calculations on synthetic data within L1. The [review-rule study](review_rule/README.md) asks which information survives a correction. It is separate from the formal compiler evaluation.
+
+State the question, alternative explanations and failure criterion first. Use the simplest adequate baseline, reproducible inputs, a separate answer check and bounded execution. Keep the source, actual outcomes, counterexamples and limits. Require independent evidence before qualification. Add an infrastructure check only when a specific risk to the conclusion or to safe execution warrants it.
+
+Pause VM work and HOST-0 at the [preserved staging record](https://github.com/etblink/relational-intelligence/blob/b3f242ae3aa3d058a58547c0ba107560a5aec77f/research/freeze/host0/STAGING_TRANSFER_INTAKE.md). The preview remains disabled and FZ-PRECHECK remains BLOCKED. The [formal freeze queue](L1_BUILD_BOUNDARY.md) is deferred. Its restrictions on LAB-0, including subsets, reference runs and candidate probes, continue. The exploratory work neither satisfies that queue nor changes L1 exit, separate L2 authorization or the RSR stopping boundary.
+
 ## Work queue
 
 | Obligation | Issue | Deliverable | Dependencies |

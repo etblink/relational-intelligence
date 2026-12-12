@@ -41,4 +41,6 @@ The table above records administrative dispositions and retained scientific burd
 | L1-PROOF | [#29](https://github.com/etblink/relational-intelligence/issues/29) | MATHEMATICAL_REVIEW_COMPLETE — scoped disposition; implementation checks remain |
 | L1-SCHEMA | [#30](https://github.com/etblink/relational-intelligence/issues/30) | SCHEMA_REVIEW_COMPLETE — declarative contract and manifest; executable checks remain |
 | L1-BUILD | [#31](https://github.com/etblink/relational-intelligence/issues/31) | BUILD_REVIEW_COMPLETE — scoped source review; execution and freeze checks retained |
-| L1-FREEZE | [#32](https://github.com/etblink/relational-intelligence/issues/32) | IN_PROGRESS — T2 direction owner-approved; hosted isolation screening design pending verification; FZ-PRECHECK BLOCKED |
+| L1-FREEZE | [#32](https://github.com/etblink/relational-intelligence/issues/32) | OPEN — HOST-0 and further infrastructure work paused. FZ-PRECHECK BLOCKED. [Scope update](L1_ACTIVATION.md#minimum-sufficient-rigor) |
+
+[Exploratory review-rule study](review_rule/README.md) records a separate synthetic result. It creates no additional gate requirement.

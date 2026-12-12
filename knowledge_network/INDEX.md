@@ -62,3 +62,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [Network isolation review disposition](../research/freeze/network-isolation-review-disposition.md) — source-preserved external critique of topology vs authority; prospective tiered trusted-code isolation contract, owner decision pending. No executable or host changes.
 
 [Hosted execution feasibility design](../research/freeze/hosted-execution-design.md) — owner-approved T2 direction, candidate comparison, trusted control plane / restricted worker boundary, non-inference screening and persistent custody obligations. No dispatch or host qualification.
+
+[Review-rule study](../research/review_rule/README.md) — related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Exact one-withdrawal predictions under two stipulated rules. [L1 scope update](../research/L1_ACTIVATION.md#minimum-sufficient-rigor) records the HOST-0 pause. No qualification or RSR implementation.
