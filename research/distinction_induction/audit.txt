@@ -1,0 +1,6 @@
+original direct images 520 literal rejections 65016 positive-only forced answers 0
+original exclusions 6 definite 456 minimum 6 minimum sets 1 sufficient sets 1
+omit [] extra tables 0 first - extra visible records 0
+expanded direct images 2536 literal rejections 63000 positive-only forced answers 0
+expanded exclusions 14 definite 1992 minimum 12 minimum sets 1 sufficient sets 4
+omit ['AAS/ASA/SAA', 'ASS/SAS/SSA'] extra tables 432 first m112c extra visible records 432
