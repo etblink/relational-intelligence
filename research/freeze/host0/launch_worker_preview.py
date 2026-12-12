@@ -16,7 +16,7 @@ from pathlib import Path
 from prepare_worker_bundle import LOCK_SHA256, _hash, preparation_files, preparation_unit_cgroup
 from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory, _identity, _file_digest, _xattrs
 from layer_correspondence import compare_layer, LayerMismatch
-from preview_evidence import assess_internal
+from preview_evidence import assess_internal, SYSTEMD_PROPERTIES, verify_systemd_readback
 
 RUNC = Path("/usr/sbin/runc")
 RUNC_SHA256 = "bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50"
@@ -261,13 +261,11 @@ def _successful(command):
     ))
 
 
-def _check_watchdog(directory, command):
+def _check_watchdog(directory, command, task_id):
     if not _successful(command) or (directory / "systemd.stderr").stat().st_size:
         raise ValueError("systemd did not return clean watchdog evidence")
-    expected = {**WATCHDOG, "MainPID": str(os.getpid())}
-    rows = (directory / "systemd.stdout").read_text().splitlines()
-    if sorted(rows) != sorted(f"{key}={value}" for key, value in expected.items()):
-        raise ValueError("systemd unit watchdog or supervisor identity mismatch")
+    return verify_systemd_readback(
+        (directory / "systemd.stdout").read_bytes(), task_id, os.getpid())
 
 
 def _stopped_state(directory, command, label, runtime, task_id, bundle):
@@ -382,11 +380,11 @@ def launch(stage, task_id, approved):
     previous = {signum: signal.signal(signum, interrupt) for signum in signals}
     try:
         report["readonly_ancestor_controls"] = _protected_ancestors()
-        properties = ",".join((*WATCHDOG, "MainPID"))
+        properties = ",".join(SYSTEMD_PROPERTIES)
         service = capture(["/usr/bin/systemctl", "show", "--no-pager", "--property=" + properties, unit.name],
                           directory, "systemd", 4, lambda: received_signal is not None)
         report["commands"]["systemd"] = service
-        _check_watchdog(directory, service)
+        report["configured_unit_readback"] = _check_watchdog(directory, service, task_id)
         report["inputs"] = verify_inputs(stage, task_id, approved, directory, "before")
         _enable(unit)
         group.mkdir()
