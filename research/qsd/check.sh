@@ -49,3 +49,34 @@ assert sum(line.strip().strip('"') == "QSD_T1_R1_CONSUMER_COMPLETE"
            for line in log.splitlines()) == 1, "missing/duplicate sentinel"
 print("QSD_T1_R1_CHECKS_PASSED")
 PY
+
+# QSD-T2: separate independent consumer; retain every T1 check above.
+consumer2="$root/research/qsd_t2/WitnessConsumer.lean"
+sha256sum "$consumer2" >> "$logs/source-sha256.txt"
+lean -DwarningAsError=true "$consumer2" | tee "$logs/witness-consumer.log"
+python3 - "$consumer2" "$logs/witness-consumer.log" <<'PY'
+import pathlib, re, sys
+source, log = (pathlib.Path(p).read_text(encoding="utf-8") for p in sys.argv[1:])
+expected = {
+    "RI.QSDWitness." + n for n in (
+        "reference_sound", "coverage_iff_relative_complete",
+        "coverage_iff_residue_empty", "residue_pair_iff",
+        "deletion_failure_iff_private", "deletion_minimal_iff_private",
+        "target_identification_iff_coverage", "anchor_not_pairwise_control",
+        "empty_and_diagonal_control", "duplicate_witness_control",
+    )
+}
+declared = re.findall(r"(?m)^#print axioms ([A-Za-z0-9_.]+)$", source)
+assert len(declared) == len(expected) and set(declared) == expected, declared
+reports = re.findall(r"'([^']+)' (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])", log)
+assert len(reports) == len(expected), reports
+assert {n for n, _ in reports} == expected, reports
+allowed = {"propext", "Classical.choice", "Quot.sound"}
+for name, body in reports:
+    axioms = {a.strip() for a in body.split(",") if a.strip()}
+    assert axioms <= allowed, (name, axioms - allowed)
+    print(f"AXIOMS_OK {name}: {sorted(axioms)}")
+assert sum(line.strip().strip('"') == "QSD_T2_R1_CONSUMER_COMPLETE"
+           for line in log.splitlines()) == 1, "missing/duplicate sentinel"
+print("QSD_T2_R1_CHECKS_PASSED")
+PY
