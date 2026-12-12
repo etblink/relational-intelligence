@@ -239,5 +239,53 @@ class EvidenceTests(unittest.TestCase):
             preview.launch(Path("unused"),"unused",{})
 
 
+class CustodyTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.a = authority()
+        self.record = {"schema":"ri.host0.preview-custody.v1-draft","task_id":TASK,
+                       "boot_id":BOOT,"authorization_sha256":DIGEST,"unit_sha256":DIGEST,
+                       "terminal_raw_sha256":DIGEST,"terminal_result":"clean-exit",
+                       "runtime_absent":True,"cgroup_absent":True,"files":{}}
+        for name in evidence.REQUIRED_EVIDENCE:
+            raw = ("inert evidence " + name).encode()
+            (self.root/name).write_bytes(raw)
+            self.record["files"][name] = hashlib.sha256(raw).hexdigest()
+
+    def verify(self):
+        raw, pin = encoded(self.record)
+        return evidence.verify_custody_record(self.root,raw,pin,DIGEST,self.a,uid=os.geteuid())
+
+    def test_exact_custody_file_set(self):
+        self.assertEqual(self.verify()["external_authentication"],"REQUIRED")
+
+    def test_missing_and_extra_files_rejected(self):
+        path = self.root/"unexpected"
+        path.touch()
+        with self.assertRaisesRegex(ValueError,"file set mismatch"):
+            self.verify()
+        path.unlink()
+        (self.root/"receipt.json").unlink()
+        with self.assertRaisesRegex(ValueError,"file set mismatch"):
+            self.verify()
+
+    def test_modified_receipt_rejected(self):
+        (self.root/"receipt.json").write_text("altered")
+        with self.assertRaisesRegex(ValueError,"identity mismatch"):
+            self.verify()
+
+    def test_wrong_context_or_unknown_terminal_rejected(self):
+        for key,val in (("task_id",TASK+"0"),("authorization_sha256","4"*64),
+                        ("terminal_result","unknown"),("runtime_absent",None),("cgroup_absent",1)):
+            with self.subTest(key=key):
+                old = self.record[key]
+                self.record[key]=val
+                with self.assertRaises(ValueError):
+                    self.verify()
+                self.record[key]=old
+
+
 if __name__ == "__main__":
     unittest.main()
