@@ -1,0 +1,61 @@
+# L1-FREEZE — route reconciliation and next bounded review
+
+2026-12-11 Pacific. Related to [#32](https://github.com/etblink/relational-intelligence/issues/32). **LOCAL GUEST PREFERRED FOR NEXT PREPARATION REVIEW / PREVIEW NOT AUTHORIZED / HOST-0 INCOMPLETE / FZ-PRECHECK BLOCKED.** Owner directed continuation after RI-AUDIT-0 reconciliation. This record chooses the next *review route*, not a qualified host or an executable launch authorization. No acceptance predicate change, workflow dispatch, guest operation, package installation, privilege change or LAB-0.
+
+## Controlling pins and separation of routes
+
+- Canonical M: [f2345cab9bf73d3da8bc57a0e703161693b917a3](https://github.com/etblink/relational-intelligence/tree/f2345cab9bf73d3da8bc57a0e703161693b917a3), owner-approved prospective T2 in [isolation disposition](../network-isolation-review-disposition.md), [L1 activation](../../L1_ACTIVATION.md), [BUILD boundary](../../L1_BUILD_BOUNDARY.md). T2 direction approved, current operative runner/precheck unchanged.
+- Local S: exact reviewed source-intake head [72e651e9662bb674289e31a359c042ad1842f079](https://github.com/etblink/relational-intelligence/tree/72e651e9662bb674289e31a359c042ad1842f079). Owner-relayed guest observations, authenticated package evidence and separate preparation proposal.
+- Hosted H: [d292a62837f776028a165aececfe165c5a1dbd64](https://github.com/etblink/relational-intelligence/tree/d292a62837f776028a165aececfe165c5a1dbd64), draft [#51](https://github.com/etblink/relational-intelligence/pull/51). B1 observer authority remains unresolved in hosted/HOST_0_REVIEW_DISPOSITION.md. B2/B3 source repairs not runtime evidence. Do not activate hosted screen or authorize elevation by implication.
+- Astra audit [6e90c0ec11f956ad242095220f3e7860978ed7c9](https://github.com/etblink/relational-intelligence/tree/6e90c0ec11f956ad242095220f3e7860978ed7c9), [READINESS.md](https://github.com/etblink/relational-intelligence/blob/6e90c0ec11f956ad242095220f3e7860978ed7c9/research/reviews/RI_AUDIT_0/READINESS.md); Project Lead [44486dd5b484ee465c0a17ac699179a22a8bef38](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/LEAD_RECONCILIATION.md). PR #54 remains draft. All pins match current branch/PR state when reopened; issue #32 open. S ahead 18, behind 0 before this doc. Preserve both routes; no parallel development of two full launch adapters.
+
+## Five mandatory T2 evidence families
+
+The following is a desk-review map, not an adjudication of actual host observations. PRESENT-RECORD denotes a scoped historical record, not PASS. INDETERMINATE is blocking. Missing required independent evidence is not a negative measurement.
+
+| T2 family | Existing S source / evidence | Required independent live corroboration and custody | Present determination |
+|---|---|---|---|
+| 1 Provenance/topology | LOCAL_GUEST_INTAKE: owner-relayed Ubuntu 24.04.5, kernel 6.8.0-155-generic, cgroup v2; authenticated containerd/runc package and reported binary digests. Registry and package lock; rootfs_inventory; worker_probe; pidfd host_process_observer. | Rebind actual guest, runtime and exact sealed tree; trusted runtime task PID, live pidfd and before/after proc identity, namespace ownership and complete topology for both address families, exact reviewed parser semantics and rule evidence. Preserve raw bounded observations keyed by same task/source/interval. No optional sit0 exception assumed. | PRESENT-RECORD for package/input provenance; live staged tree, task and topology INDETERMINATE. |
+| 2 Authority/launch | OCI_RUNTIME_CANDIDATE; worker_binding lines 40–110 checks all UID/GID values, empty groups, zero capability sets, NNP, seccomp indicator/count and namespace identity. launch_worker_preview lines 278–342 is root-only *preparation*, not worker launch. | Owner-approved role/authority map, exact worker OCI spec and runtime binding, live post-exec credentials, namespace ownership/reachable objects, limits and dumpability, independent cross-UID observer. Receipt explicitly NOT_EVALUATED is not T2 PASS. | INDETERMINATE; no final worker launcher or accepted live observation in reviewed record. |
+| 3 Declared channels | PREPARATION_TASK_REVIEW describes private namespaces and read-only preview inputs; worker_probe and host_process_observer descriptor collection. | Actual worker mount, fd, IPC, namespace and input/environment inventory, independent interpretation of completeness and absence of undeclared relays, supervisor-owned sealed evidence. Preparation capability set and mounts are different from worker. | INDETERMINATE; no integrated final channel adjudication. |
+| 4 Lifecycle/observation | PREVIEW_LAUNCHER_REVIEW defines separate 120 s outer service, 45 s preview, bounded streams, owned cgroup cleanup and stopped-task reconciliation. Reported 57 source tests and scratch fixtures. | Observe actual task/deadline, independently verify watchdog, cgroup delegation, read-only ancestors, process-tree cleanup, monitor limitations and no lost mandatory observations. Later final T2 contract must include 1800 s end-to-end, 512 MiB AS and per-file, aggregate store budget. | INDETERMINATE; preview scope does not meet final lifecycle contract. |
+| 5 Custody | Preview launcher writes attempt.json, before-launch.json, captured outputs and atomic receipt.json under root-owned staging receipts/task-id. BUILD boundary retains one-attempt/evidence rules for later evaluation. | Independent operator/adjudicator binds exact task, source and actual authority; retains full output and partial failures; checks outer unit terminal state after preview; independently reopens hashes outside worker write access. Select durable final evidence store and access before screening; no substitute summary/hash-only receipt. | INDETERMINATE; no accepted guest preview receipt, final external seal or finalized custody route. |
+
+Role distinction: existing trusted guest operator may prepare host under separate explicit approval; preparation supervisor is privileged and scoped to staged offline package planning/configuration; final worker is dedicated nonprivileged; independent observer reads actual task state; independent adjudicator reopens evidence and evaluates predicates. The identities and permissions for actual observation and adjudication have not been frozen. Do not treat the worker as its own verifier. No new privilege is granted by this document.
+
+## Smallest next decision: review the exact read-only preparation preview
+
+S is preferred for desk review because the existing disposable VM, pinned runtime packages and verified worker inputs are already available as recorded candidates. This avoids duplicating H and purchasing infrastructure. Availability of the input archive on the guest has not been verified in this pass. The existing preparation design has not yet supplied live guest extraction or execution evidence. Before any preview, verify exact source and review its bounded behavior, independently attest the actual extracted base inventory and all input bytes, and record actual guest service prerequisites and owner authorization. Do not issue a launch command merely because the source exists.
+
+| Source at S (research/freeze/host0/) | Git blob |
+|---|---|
+| prepare_worker_bundle.py | 72968751590d252d077fa016268f1bd4219f3bcc |
+| prepare_worker_inside.sh | e7f6de51a2ef5539c97d1a1e93a7d33a758ad7bd |
+| rootfs_inventory.py | 00084c14e3d6f12885f79d4ec331befd8d2ca929 |
+| launch_worker_preview.py | ce699ae1e51e23c1bd0a88e708e87f4d3f64e0de |
+| test_launch_worker_preview.py | 4b31260fe5adccd3b03f22edcaa637353809edc7 |
+| test_prepare_worker_bundle.py | 1742da443ac0dff613b692c463310331cd50f3b6 |
+| test_rootfs_inventory.py | 0b52097d7e32cd4ae6b22e7f53bb275cd3971701 |
+| worker-packages.lock.json | faed5e2fad35d2b188278b1c61beddeef4119234 |
+| worker_probe.py (later worker, not preview) | 4f2a13258b0a7f2cf95cff5fb79232e140bf8f6e |
+| host_process_observer.py | 10747fac5f57be2b1e0699095a32fc089e97a8c5 |
+| worker_binding.py | bc1da155ab9c249261f2bbe16f5b4c766154663d |
+
+Verified by GitHub blob retrieval; not local execution or independent byte rehash. Read controlling docs and targeted source sections. The launcher verifies runc hash, reviewed entrypoint/config/rootfs digests, derives exact plan files again and checks protected staging. This does not itself authenticate the reviewer-supplied rootfs digest or prove extraction from the genuine base: external attestation is required. Watchdog checks read systemd properties and MainPID and separate cgroup/mount observations; independent review must test omission or misbinding of mandatory properties and false acceptance after incomplete cleanup. Distinguish source paths and actual installed Python/import dependencies, not merely entrypoint identity. Current source has a bounded preview only; no reviewed configuration launcher or final worker screen in S.
+
+### Targeted independent review request (no execution authority)
+
+Review S exact pinned files above plus LOCAL_GUEST_INTAKE, WORKER_INPUTS, WORKER_ASSEMBLY, PREPARATION_TASK_REVIEW, PREVIEW_LAUNCHER_REVIEW and OCI_RUNTIME_CANDIDATE. Challenge:
+1. Input/rootfs provenance, complete tree and link/xattr/owner checks, trusted immutable source/imports and actual staging-root binding; ensure reviewed digest means authenticated extracted base, not caller-chosen acceptance.
+2. Read-only offline preview scope, APT plan exactness and separation from configuration; review privilege/capability/mount/device boundary and all assumptions on host/runtime/kernel. Do not treat rootful preparation as final worker.
+3. Systemd unit/watchdog and cgroup delegation/mount ancestor constraints; actual observed identity versus claimed configuration. Consider unsupported properties and unknown observations fail-closed.
+4. Bounds, interrupted/overflowed streams, stopped-state and cgroup reconciliation, stale/misbound task identity, failure preservation, external unit exit check and source/authority/task receipt association. Test only isolated pure functions or inert fixtures; no runtime launch, host mutation, APT configuration, candidate computation or LAB-0. Report what was actually executed; no claimed live guest access.
+5. Give separate verdicts for source readiness to request preview, evidence needed on guest before launch, preview receipt acceptance, later config prerequisites and final worker prerequisites. Preserve exact findings, severity, counterexamples, source hashes, limitations, proposed smallest repair. No deployment or change to T2 criteria. Reviewer may use the existing report as context; do not claim a blind review.
+
+The current historical runner at M lab0/runner.py blob 40b77e0b843f10fddfc8d0b2cf8fe6164ad9a1ad, lines 159–184, explicitly requires recorded unshare argv, live parent/session and remaining deadline; cap_worker 263–277 requires lo-only. Neither S nor H receipts implement this launch contract. Any final adapter must be prospectively reviewed, reconcile old binding/custody and limits with the chosen T2 route, and preserve original predicates/negative records until approved. No runner edit now.
+
+## Ordered stop boundary
+
+P0 targeted independent source review + independently verified guest staging/authority prerequisites. P1 separately authorized read-only preparation preview and external receipt reconciliation. P2 separately reviewed/authorized offline configuration and sealed worker tree. P3 independent review of actual unprivileged worker supervisor and T2 observation/custody. P4 only then actual separately authorized screening and adjudication; later FREEZE still requires custody/manifest/pin/boundary under #32. These are sequencing labels, not new gates or new mandatory acceptance criteria. Stop at first absent prerequisite. Presently P0 is open and no P1 authorization/receipt exists in reviewed record.
+
+Prospective science: P7/F1 optimal-action connection, revision-complete support and three-valued missingness already preserved in audit PR #54. No new mathematical milestone or RSR example during this route reconciliation. Q/native PR #53 stays frozen pending independent scoped review. Main unchanged; no host commands, CI, model access, LAB-0, L2 authorization or scientific qualification.
