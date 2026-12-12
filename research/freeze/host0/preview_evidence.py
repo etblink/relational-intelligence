@@ -4,6 +4,7 @@ Normalized service observations require independently reviewed raw capture and
 parser for the actual guest systemd version. A self-assessment cannot confer
 external acceptance or HOST-1 qualification.
 """
+import hashlib
 import re
 from pathlib import Path
 
@@ -30,6 +31,71 @@ def _same(a, b):
 def _exact_set(actual, expected):
     return (type(actual) is list and all(type(x) is str for x in actual)
             and len(actual) == len(expected) and set(actual) == set(expected))
+
+
+# Names confirmed by owner-relayed systemd 255.4-1ubuntu8.18 output.
+# The reference service is containerd, not the future preparation service.
+SYSTEMD_PROPERTIES = (
+    "Id", "Slice", "User", "MainPID", "ControlGroup", "LimitCORE", "ReadOnlyPaths",
+    "Type", "Restart", "KillMode", "SendSIGKILL", "RuntimeMaxUSec", "TimeoutStopUSec",
+    "Delegate", "DelegateControllers", "DelegateSubgroup",
+)
+
+
+def _property_rows(raw, names):
+    if type(raw) is not bytes or not 0 < len(raw) <= 65536:
+        raise ValueError("invalid bounded systemd readback")
+    rows = {}
+    for line in raw.decode("ascii").splitlines():
+        key, sep, value = line.partition("=")
+        if not sep or key not in names or key in rows or value != value.strip():
+            raise ValueError("unexpected, duplicate or malformed systemd property")
+        rows[key] = value
+    if set(rows) != set(names):
+        raise ValueError("missing systemd property")
+    return rows
+
+
+def _seconds(value):
+    # Narrow C-locale whole-minute/second format; unknown forms fail closed.
+    match = re.fullmatch(r"(?:(0|[1-9][0-9]{0,5})min(?: (0|[1-9][0-9]?)s)?|(0|[1-9][0-9]{0,5})s)", value)
+    if match is None:
+        raise ValueError("unsupported finite systemd duration")
+    minutes, remainder, seconds = match.groups()
+    if remainder is not None and int(remainder) >= 60:
+        raise ValueError("noncanonical duration remainder")
+    return 60 * int(minutes or 0) + int(remainder or seconds or 0)
+
+
+def verify_systemd_readback(raw, task, pid):
+    """Check the raw configured unit properties, not actual kernel enforcement.
+
+    Require explicit User=root (empty is not a numeric credential observation).
+    Configured ControlGroup is the unit root; observer membership must be
+    separately observed under it. Exact argv/capabilities and raw kernel
+    observations remain separate. No unit is created or started here.
+    """
+    if not _hex(task, TASK) or type(pid) is not int or pid <= 0:
+        raise ValueError("invalid observed task or PID")
+    rows = _property_rows(raw, SYSTEMD_PROPERTIES)
+    expected = {
+        "Id": task + ".service", "Slice": "system.slice", "User": "root",
+        "MainPID": str(pid), "ControlGroup": "/system.slice/" + task + ".service",
+        "LimitCORE": "0", "Type": "exec", "Restart": "no",
+        "KillMode": "control-group", "SendSIGKILL": "yes",
+        "Delegate": "yes", "DelegateSubgroup": "observer",
+    }
+    for key, value in expected.items():
+        if rows[key] != value:
+            raise ValueError("systemd property mismatch: " + key)
+    if (not _exact_set(rows["DelegateControllers"].split(), CONTROLLERS)
+            or not _exact_set(rows["ReadOnlyPaths"].split(), READONLY)):
+        raise ValueError("systemd exact delegation or read-only paths mismatch")
+    if _seconds(rows["RuntimeMaxUSec"]) != 120 or _seconds(rows["TimeoutStopUSec"]) != 15:
+        raise ValueError("systemd watchdog duration mismatch")
+    return {"state": "PASS", "reason": "configured unit readback matches reviewed fixed properties",
+            "raw_sha256": hashlib.sha256(raw).hexdigest(),
+            "external_authentication": "REQUIRED", "kernel_enforcement": "NOT_EVALUATED"}
 
 
 def validate_unit_observation(unit_raw, authority, observed, pid):
