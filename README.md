@@ -4,11 +4,20 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 **Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation.
 
-The [review-rule study](research/review_rule/README.md) explores how feedback helps a system revise a claim after a report is withdrawn. The [follow-up](research/rule_transfer/README.md) finds that choosing questions adaptively reduces the worst-case cost of identifying two hidden review rules in a small synthetic setting. The [structure discovery study](research/structure_discovery/README.md) asks what can still be inferred when the rule combining two roles is hidden. These results are provisional.
+## Exploratory studies
+
+These provisional results concern small synthetic tasks with explicitly stated assumptions.
+
+| Study | Question | Finding within the study |
+|---|---|---|
+| [Review rules](research/review_rule/README.md) | What must survive a correction? | Six memory states suffice for one withdrawal. |
+| [Transfer](research/rule_transfer/README.md) | Does the earlier rule still apply? | Adaptive questioning reduced the worst-case cost from ten replies to nine. |
+| [Structure discovery](research/structure_discovery/README.md) | Which competing patterns fit? | Nine adaptive replies resolved 448 of 520 tables versus 280 for the best fixed schedule. |
+| [Explanation repair](research/explanation_repair/README.md) | When should a system question its assumptions? | Testing rival explanations exposed 276 wrong predictions. Follow-up questions corrected 120 and left 156 unresolved. |
 
 ## Foundational inspiration
 
-Logos (truth and intelligibility) and Agape (love and concern for others) are the original philosophical inspiration. Incidence Before Identity (IBI) motivates relational investigation. Structural Counterfactual Capacity (SCC) motivates inquiry into every architectural constraint, including the implementation of SCC itself. These are distinct from mathematical specifications and empirical claims. Inquiry is not authorization to alter a deployed system.
+Logos (truth and intelligibility) and Agape (love and concern for others) are the original philosophical inspiration. See the [starting conversations for Agape research](knowledge_network/AGAPE_SOURCES.md). Incidence Before Identity (IBI) motivates relational investigation. Structural Counterfactual Capacity (SCC) motivates inquiry into every architectural constraint, including the implementation of SCC itself. These are distinct from mathematical specifications and empirical claims. Inquiry is not authorization to alter a deployed system.
 
 ## Research question
 

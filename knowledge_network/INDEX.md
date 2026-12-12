@@ -21,6 +21,8 @@ Current index is human-maintained. Future machine-readable representation must p
 
 Operational links: [active L1 tracker](https://github.com/etblink/relational-intelligence/issues/28), [historical L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.
 
+[Agape starting sources](AGAPE_SOURCES.md) — motivates F0. Begin further Agape inquiry with the four conversations in the recorded order. Substantive source review remains open.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
@@ -68,3 +70,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [Hidden review rules and adaptive questions](../research/rule_transfer/README.md) — follows the review-rule study, related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Tests a fixed schedule against adaptive inquiry under a stipulated rule family. Preserves the failure of identification with a target-specific exception. Exploratory only.
 
 [Structure discovery](../research/structure_discovery/README.md) — follows the hidden-rule study, tests the limits of its XOR assumption and relates to F1, F2 and F5. Preserves the clean completion criterion, adaptive comparisons and a counterexample when both role bounds are relaxed. Exploratory only.
+
+[Explanation repair](../research/explanation_repair/README.md) — follows structure discovery and tests the limits of waiting for inconsistency. Related to F1, F2 and F5. Preserves the 96 exact collisions, the role-split construction, the error alternative and the cost of withholding judgment. Exploratory only.
