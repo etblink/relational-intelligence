@@ -1,0 +1,82 @@
+name: HOST-0 pinned layer reference replay
+on:
+  push:
+    branches: [research/l1-freeze-host0-screening]
+    paths:
+      - '.github/workflows/ri-host0-layer-reference.yml'
+permissions:
+  contents: read
+jobs:
+  reference-only:
+    if: github.ref == 'refs/heads/research/l1-freeze-host0-screening'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Derive the reference from the exact production layer without extraction
+        working-directory: research/freeze/host0
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/layer-reference"
+          { git rev-parse HEAD; python3 --version; sha256sum layer_correspondence.py prepare_worker_bundle.py rootfs_inventory.py worker-packages.lock.json; } | tee "$RUNNER_TEMP/layer-reference/identity.txt"
+          python3 -B - "$RUNNER_TEMP/layer-reference" <<'PY' | tee "$RUNNER_TEMP/layer-reference/replay.log"
+          import hashlib, json, sys, tempfile, urllib.request
+          from pathlib import Path
+          from collections import Counter
+          from layer_correspondence import reference_rows, reference_bytes
+          from prepare_worker_bundle import LOCK_SHA256
+          out = Path(sys.argv[1])
+          def require(ok, why):
+              if not ok:
+                  raise ValueError(why)
+          def sha(raw):
+              return hashlib.sha256(raw).hexdigest()
+          def get(url, limit, headers=None):
+              with urllib.request.urlopen(urllib.request.Request(url, headers=headers or {}), timeout=60) as r:
+                  raw = r.read(limit+1)
+              require(0 < len(raw) <= limit, "download outside bound")
+              return raw
+          lock_raw = Path("worker-packages.lock.json").read_bytes()
+          require(sha(lock_raw) == LOCK_SHA256, "lock hash mismatch")
+          base = json.loads(lock_raw)["base"]
+          token = json.loads(get("https://auth.docker.io/token?service=registry.docker.io&scope=repository:library/ubuntu:pull", 65536))["token"]
+          headers = {"Authorization": "Bearer "+token}
+          repo = "https://registry-1.docker.io/v2/library/ubuntu"
+          manifest = get(repo+"/manifests/sha256:"+base["manifest_sha256"], 65536,
+                         dict(headers, Accept="application/vnd.oci.image.manifest.v1+json"))
+          require(sha(manifest) == base["manifest_sha256"], "manifest identity mismatch")
+          m = json.loads(manifest)
+          require(m["layers"] == [base["layer"]] and m["config"]["digest"] == "sha256:"+base["config_sha256"], "manifest chain mismatch")
+          config = get(repo+"/blobs/"+m["config"]["digest"], 65536, headers)
+          require(sha(config) == base["config_sha256"] and len(config) == m["config"]["size"], "config identity mismatch")
+          cfg = json.loads(config)
+          require(cfg["os"] == "linux" and cfg["architecture"] == "amd64" and cfg["rootfs"]["diff_ids"] == [base["diff_id"]], "config chain mismatch")
+          print("MANIFEST_OK",sha(manifest),"CONFIG_OK",sha(config),flush=True)
+          (out/"manifest.json").write_bytes(manifest)
+          (out/"config.json").write_bytes(config)
+          layer = get(repo+"/blobs/"+base["layer"]["digest"],base["layer"]["size"],headers)
+          require(len(layer) == base["layer"]["size"] and "sha256:"+sha(layer) == base["layer"]["digest"], "layer identity mismatch")
+          print("LAYER_OK",len(layer),sha(layer),flush=True)
+          with tempfile.TemporaryDirectory() as tmp:
+              path = Path(tmp)/"layer.tar.gz"
+              path.write_bytes(layer)
+              rows = reference_rows(path,base)
+              raw = reference_bytes(rows)
+              require(len(rows)==3443,"unexpected reference entry count")
+              require(reference_bytes(reference_rows(path,base)) == raw,"reference repeat differs")
+              (out/"layer-reference.json").write_bytes(raw)
+              print("REFERENCE_ENTRIES",len(rows),"TYPES",dict(Counter(r["type"] for r in rows.values())),flush=True)
+              print("REFERENCE_SHA256",sha(raw),flush=True)
+          print("PINNED_LAYER_REFERENCE_OK",flush=True)
+          print("NO_EXTRACTION_OR_IMAGE_EXECUTION",flush=True)
+          PY
+      - name: Preserve bounded reference evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: host0-layer-reference
+          path: ${{ runner.temp }}/layer-reference/
+          if-no-files-found: error
