@@ -40,7 +40,8 @@ private theorem all_iff {A : Type} (S : A → Bool) (xs : List A) :
     simp only [List.all_cons, Bool.and_eq_true, ih, List.mem_cons]
     constructor
     · rintro ⟨hx, hxs⟩ y (hy | hy)
-      · exact hy ▸ hx
+      · subst y
+        exact hx
       · exact hxs y hy
     · intro h
       exact ⟨h x (Or.inl rfl), fun y hy => h y (Or.inr hy)⟩
@@ -60,7 +61,9 @@ private theorem any_iff {A : Type} (S : A → Bool) (xs : List A) :
         exact ⟨y, Or.inr hy, hp⟩
     · rintro ⟨y, hy, hp⟩
       cases hy with
-      | inl heq => exact Or.inl (heq ▸ hp)
+      | inl heq =>
+        subst y
+        exact Or.inl hp
       | inr hm => exact Or.inr ⟨y, hm, hp⟩
 
 theorem one_step {A E : Type} [DecidableEq A] (edges : List E)
@@ -119,6 +122,26 @@ theorem unseen_cell_counterexample :
     unseenCellRival (false, true) ≠ QSD.EpochI.truePolSupport (false, true) := by
   decide
 
+-- Small source-level controls, separate from the frozen LAB-0 manifest.
+def fixturePremises (e : Nat) : List Bool := if e = 2 then [false] else []
+def fixtureTarget (e : Nat) : Bool := decide (e = 2)
+def fixtureRules : List (Rule Bool) := encode [0, 1, 2] fixturePremises fixtureTarget
+
+theorem parallel_and_empty_premise_control :
+    QSD.EpochI.iterRuleClosure 1 (fun _ => false) fixtureRules false = true ∧
+    QSD.EpochI.iterRuleClosure 1 (fun _ => false) fixtureRules true = false ∧
+    QSD.EpochI.iterRuleClosure 2 (fun _ => false) fixtureRules true = true := by
+  decide
+
+theorem unsupported_cycle_control :
+    QSD.EpochI.iterRuleClosure 4 (fun _ : Bool => false)
+      [⟨[true], true⟩] true = false := by
+  decide
+
+theorem no_admitted_rules_control :
+    QSD.EpochI.iterRuleClosure 3 (fun _ : Bool => false) [] true = false := by
+  decide
+
 end RI.QSDTransfer
 
 -- Fixed audit roots; this is not an audit of every exported declaration.
@@ -129,11 +152,14 @@ end RI.QSDTransfer
 #print axioms QSD.EpochI.completenessRelativeToClass_iff_unseparated_nil
 #print axioms QSD.EpochI.transfer_separation_witness
 #print axioms QSD.ExtensionCalculus.categoryOfEdges_relation_invariant
-#print axioms QSD.ExtensionCalculus.ExtensionFiber.obstruction_persists
+#print axioms QSD.ExtensionCalculus.obstruction_persists
 #print axioms QSD.ExtensionCalculus.Witnesses.conflict_total_obstructed
 #print axioms QSD.EpochII.cgr_approximate_lumpability_linear_bound
 #print axioms RI.QSDTransfer.one_step
 #print axioms RI.QSDTransfer.all_rounds
 #print axioms RI.QSDTransfer.seed_persists
 #print axioms RI.QSDTransfer.unseen_cell_counterexample
+#print axioms RI.QSDTransfer.parallel_and_empty_premise_control
+#print axioms RI.QSDTransfer.unsupported_cycle_control
+#print axioms RI.QSDTransfer.no_admitted_rules_control
 #eval "QSD_T1_R1_CONSUMER_COMPLETE"
