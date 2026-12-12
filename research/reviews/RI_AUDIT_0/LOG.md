@@ -11,3 +11,7 @@
 2026-12-11 · B4. Operational review 31a118d7ca3eb8d11c02b8c8810d844f14546ffa preceded review reconciliation. E03 archive limit updated by E08. R4 prior overlap noted. Next use retrieved donor pins, audit links, compare methods, deliver priorities and draft PR.
 
 2026-12-11 · C. Reconciliation checkpoint 3bd76e54f48e717c4c7c66b32c37915b0fcc53c7. Inheritance, missingness and network checks complete in this scope. Next issue the independent direction, reproducibility check and draft PR.
+
+2026-12-11 · D. Donor and navigation checkpoint 0865104b1e16a69b2d6fbe439f4d0099c6fdb3ba. Disposition in REPORT.md. All findings remain review proposals. After the draft is opened, reconcile G05, D04, F01, C01 and E12 with the owner and Project Lead. Do not infer adoption or execute a gate. Locate the draft by head research/ri-audit-0 and title RI-AUDIT-0. Source snapshots remain the keys in E01/E07.
+
+2026-12-11 · D follow-through. Added D05 desk comparison before consolidation. Replayed seven audit-only Python checks with byte-identical outputs, checked relative review links, table widths, unique finding IDs and proposed links. No scientific qualification.

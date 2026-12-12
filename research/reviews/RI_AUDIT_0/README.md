@@ -1,10 +1,14 @@
 # RI-AUDIT-0 | Independent investigation
 
-[Mandate](ASSIGNMENT.md) · [Source key and evidence log](EVIDENCE.md) · [Findings](FINDINGS.md) · [Continuation](LOG.md)
+**[Start with the research disposition](REPORT.md)** · [Full register](FINDINGS.md) · [Evidence log](EVIDENCE.md)
+
+The mathematical core can already express optimal first questions for a bounded belief problem. The strongest open scientific test is whether one acquired fact can be carried into a different relationship and corrected selectively. L1 remains open. All outputs here are provisional audit material.
+
+[Mandate](ASSIGNMENT.md) · [Continuation](LOG.md) · [Readiness map](READINESS.md)
 
 Reviewer is Codex, identified to this session as based on GPT-6. No independently established release suffix, build or assurance of different model lineage. Dates below are Pacific unless marked UTC. I am outside the candidate computation. This is one contextual investigation. It has no adjudicative authority. Only additive review work on research/ri-audit-0 is authorized.
 
-## Initial position before reconciliation
+## Reading order
 
 [Independent reading](A.md) is frozen at the first substantive audit commit. Subsequent work appends evidence and corrections. IDs join the register to the corresponding argument. The source key distinguishes the canonical record from open research. No audit finding is a gate transition.
 

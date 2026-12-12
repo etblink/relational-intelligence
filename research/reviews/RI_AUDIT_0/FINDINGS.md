@@ -26,3 +26,9 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [F01](F.md) | M,R,C | Plain option equality can spuriously separate missing observations. Compatibility is not transitive. | E10, SCC1-1, M1D |
 | [F02](F.md) | O,E,D | Prioritize freshness, partial evidence and common-input controls. | E10, donors.tsv |
 | [F03](F.md) | O,R,H | Links broadly reach research. Revisions and claim types need retrieval checks. | E10, proposed-links.tsv |
+| [G01](REPORT.md) | D,U | Keep conformance and evidence of acquired transfer separate. | A03, B01, D, E13 |
+| [G02](REPORT.md) | H,C | Freeze each interpretation and test alternatives including SCC itself. | A01, C02 |
+| [G03](REPORT.md) | H,U | Follow a single acquired quantity through transfer and correction. | C01, E13, F02 |
+| [G04](REPORT.md) | H,C,E | Compare exact, learned, geometric and hybrid rivals on matched access. | E15, SUB-0, C04 |
+| [G05](REPORT.md) | D,U | Current versus prospective obligations and stop rules. | E01, D04, F03 |
+| [D05](READINESS.md) | O,D,U | Five-part T2 map and candidate route for source review. No route demonstrated ready. | D04, E14, M/H/S |
