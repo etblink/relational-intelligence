@@ -1,0 +1,50 @@
+name: QSD-T1 R1 selective Lean check
+
+on:
+  push:
+    branches: [research/sophontic-qsd]
+    paths:
+      - 'research/qsd/**'
+      - '.github/workflows/qsd-t1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/research/sophontic-qsd'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout RI candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Checkout pinned public donor
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: SophonticAI/Quantitative-Symbolic-Dynamics
+          ref: 97bbd423779f41859f4a05fd47658cad5cb86269
+          path: qsd-upstream
+          persist-credentials: false
+      - name: Install exact donor Lean release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/qsd-lean" "$RUNNER_TEMP/qsd-logs"
+          archive="$RUNNER_TEMP/lean-4.32.2-linux.tar.zst"
+          curl --fail --location --retry 2 --output "$archive" https://github.com/leanprover/lean4/releases/download/v4.32.2/lean-4.32.2-linux.tar.zst
+          sha256sum "$archive" | tee "$RUNNER_TEMP/qsd-logs/toolchain-sha256.txt"
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP/qsd-lean"
+          echo "$RUNNER_TEMP/qsd-lean/lean-4.32.2-linux/bin" >> "$GITHUB_PATH"
+      - name: Strict source and consumer checks
+        shell: bash
+        run: bash research/qsd/check.sh "$GITHUB_WORKSPACE/qsd-upstream" "$RUNNER_TEMP/qsd-logs"
+      - name: Preserve logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: qsd-t1-r1-evidence
+          path: ${{ runner.temp }}/qsd-logs/
+          if-no-files-found: warn
