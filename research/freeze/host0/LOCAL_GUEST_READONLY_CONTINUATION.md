@@ -66,3 +66,30 @@ Owner supplied terminal screenshot, original PNG SHA256 `e3179a7eb75285e89f43f46
 | SendSIGKILL | yes |
 
 These values establish the available property names and examples of systemd's formatting in the installed guest; they are reference measurements of containerd only. They do not specify or attest the future preview unit. Retain exact preview constraints from PREVIEW_LAUNCHER_REVIEW.md (Type=exec, Restart=no, KillMode=control-group, SendSIGKILL=yes, 120 s runtime and 15 s stop timeout). No reason to modify containerd. Next last minimal inventory batch: dependency package versions and reference unit identity/core/path property names. Then desk-review actual property parsing and trusted startup requirements; no creation/start of service or task, sudo or LAB-0 implied. Evidence remains owner-relayed, PREVIEW_DISABLED, FZ-PRECHECK_BLOCKED.
+
+## Fifth read-only intake — dependency package versions and service identity properties
+
+Owner supplied terminal screenshot, original PNG SHA256 `ae252d07a535cd6fb1e9740532accbb8e9783f711e1683b32ea07920c26e8ba2`, computed from mounted uploaded bytes. Image not committed.
+
+| Package | Reported installed version |
+|---|---|
+| libc6:amd64 | 2.39-0ubuntu8.13 |
+| libexpat1:amd64 | 2.6.1-2ubuntu0.9 |
+| systemd | 255.4-1ubuntu8.18 |
+| zlib1g:amd64 | 1:1.3.dfsg-3.1ubuntu2.3 |
+
+Existing containerd.service reference observations:
+
+| Property | Observed value |
+|---|---|
+| MainPID | 686 |
+| Slice | system.slice |
+| ControlGroup | /system.slice/containerd.service |
+| LimitCORE | infinity |
+| User | empty |
+| ReadOnlyPaths | empty |
+| Id | containerd.service |
+
+The guest exposes the requested identity, slice, cgroup, core limit and path property names. Empty User is a literal observation, not an observed numeric UID; empty ReadOnlyPaths does not establish the required protected ancestor views. PID 686 is a momentary reference observation only. The prospective preparation unit must satisfy its own contract; do not copy these containerd values or modify that service.
+
+**Initial read-only inventory complete for desk-review purposes.** This is sufficient to resume source preparation, not sufficient for independent runtime authentication or authorization. Next source work: normalize reviewed systemd 255 property output without conflating requested configuration, live kernel readback and terminal evidence; bind exact interpreter and authenticated runtime/source dependencies before startup; preserve explicit absent/indeterminate cases. Package versions identify candidate archive records, not authenticated installed bytes. Full dependency closure and production layer-to-tree attestation remain open, as do exact preparation-unit observation, external custody, owner base-trust decision and independent review. No further routine guest commands requested at this checkpoint; no sudo, service creation, package operations, preview or LAB-0 authorized. FZ-PRECHECK BLOCKED.
