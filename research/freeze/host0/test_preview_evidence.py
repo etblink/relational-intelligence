@@ -300,7 +300,7 @@ class GuestReadbackTests(unittest.TestCase):
 
     def runtime(self):
         return {"schema":"ri.host0.preview-runtime.v1-draft","boot_id":BOOT,
-                "python_path":startup.GUEST_PYTHON,"python_sha256":DIGEST,
+                "python_path":startup.GUEST_PYTHON,"python_sha256":startup.GUEST_PYTHON_SHA256,
                 "python_version":"3.12.3","sys_path":list(startup.GUEST_PYTHON_PATH),
                 "zip_absent":True,"packages":dict(startup.GUEST_PACKAGES),
                 "stdlib_inventory_sha256":DIGEST,"dynamic_inventory_sha256":DIGEST,
@@ -315,12 +315,80 @@ class GuestReadbackTests(unittest.TestCase):
 
     def test_remeasured_wrong_runtime_claims_rejected(self):
         for changes in ({"boot_id":BOOT[:-1]+"2"},{"python_path":"/usr/bin/python3"},
-                        {"python_version":"3.13.0"},{"zip_absent":False},{"zip_absent":1},
+                        {"python_version":"3.13.0"},{"python_sha256":DIGEST},{"zip_absent":False},{"zip_absent":1},
                         {"sys_path":["/tmp",*startup.GUEST_PYTHON_PATH]},
                         {"packages":dict(startup.GUEST_PACKAGES,systemd="256")},
                         {"dynamic_inventory_sha256":None}):
             with self.subTest(changes=changes),self.assertRaises(ValueError):
                 self.check_runtime(dict(self.runtime(),**changes))
+
+
+class StartupBindingTests(unittest.TestCase):
+    def fixture(self):
+        a = authority()
+        source = {"schema":"ri.host0.preview-source.v1-draft", "source_commit":COMMIT,
+                  "files":{name:DIGEST for name in startup.SOURCE_NAMES}}
+        runtime = GuestReadbackTests().runtime()
+        unit, _ = EvidenceTests().unit()
+        external = {name:("inert " + name).encode("ascii")
+                    for name in startup.EXTERNAL_EVIDENCE_NAMES}
+        for name in ("stdlib_inventory","dynamic_inventory","package_authentication"):
+            runtime[name+"_sha256"] = hashlib.sha256(external[name]).hexdigest()
+        a["base_trust_record_sha256"] = hashlib.sha256(external["base_trust_record"]).hexdigest()
+        source_raw,a["source_manifest_sha256"] = encoded(source)
+        runtime_raw,a["runtime_manifest_sha256"] = encoded(runtime)
+        unit_raw,a["unit_sha256"] = encoded(unit)
+        authority_raw,pin = encoded(a)
+        return dict(authority_raw=authority_raw,authority_digest=pin,task_id=TASK,
+                    boot_id=BOOT,stage=a["stage"],now=150,source_raw=source_raw,
+                    runtime_raw=runtime_raw,unit_raw=unit_raw,external=external)
+
+    def test_record_binding_is_not_operational_authority(self):
+        f = self.fixture()
+        ctx = startup.bind_startup_records(**f)
+        self.assertEqual(ctx["record_binding"],"PASS")
+        self.assertEqual(ctx["python_sha256"],startup.GUEST_PYTHON_SHA256)
+        self.assertEqual(ctx["authorization_sha256"],f["authority_digest"])
+        self.assertEqual(ctx["task_id"],TASK)
+        self.assertEqual(ctx["boot_id"],BOOT)
+        self.assertEqual(ctx["external_authentication"],"REQUIRED")
+        self.assertFalse(ctx["launch_authorized_by_this_check"])
+        self.assertEqual(ctx["t2_state"],"NOT_EVALUATED")
+
+    def test_all_bound_record_bytes_and_context_required(self):
+        for name in ("authority_raw","source_raw","runtime_raw","unit_raw"):
+            f = self.fixture()
+            f[name] += b" "
+            with self.subTest(name=name),self.assertRaises(ValueError):
+                startup.bind_startup_records(**f)
+        for name in startup.EXTERNAL_EVIDENCE_NAMES:
+            f = self.fixture()
+            f["external"][name] += b" altered"
+            with self.subTest(name=name),self.assertRaises(ValueError):
+                startup.bind_startup_records(**f)
+        f = self.fixture()
+        f["now"] = 200
+        with self.assertRaises(ValueError):
+            startup.bind_startup_records(**f)
+
+    def test_remeasured_inconsistent_source_and_unit_rejected(self):
+        for field,change in (("source_raw",{"source_commit":"4"*40}),
+                             ("unit_raw",{"task_id":TASK[:-1]+"2"})):
+            f = self.fixture()
+            a = json.loads(f["authority_raw"])
+            record = dict(json.loads(f[field]),**change)
+            f[field],digest = encoded(record)
+            a["source_manifest_sha256" if field=="source_raw" else "unit_sha256"] = digest
+            f["authority_raw"],f["authority_digest"] = encoded(a)
+            with self.subTest(field=field),self.assertRaises(ValueError):
+                startup.bind_startup_records(**f)
+
+    def test_missing_external_record_not_equivalent_to_empty(self):
+        for name in startup.EXTERNAL_EVIDENCE_NAMES:
+            f = self.fixture()
+            del f["external"][name]
+            with self.subTest(name=name),self.assertRaises(ValueError):
+                startup.bind_startup_records(**f)
 
 
 class CustodyTests(unittest.TestCase):
