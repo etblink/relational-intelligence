@@ -1,6 +1,6 @@
 """Nine replies, two possible priority orders, and a common scoring population."""
 import csv
-from functools import lru_cache
+from functools import cache, lru_cache
 from itertools import combinations, product
 from study import axes, bit, CELLS, FIRST, check, generate_reference
 
@@ -14,7 +14,7 @@ rows = {sum(pair[k] << (4*i) for i, k in enumerate(picks))
         for pair in combinations(range(16), 2) for picks in product((0, 1), repeat=4)}
 wide = sorted(rows | {transpose(w) for w in rows})
 narrow, _ = generate_reference()
-check(set(wide) == {w for w in range(65536) if min(map(lambda a: len(set(a)), axes(w))) <= 2},
+check(set(wide) == {w for w in range(65536) if min(len(set(v)) for v in axes(w)) <= 2},
       "wider family mismatch")
 check(rows & {transpose(w) for w in rows} == set(narrow), "original family mismatch")
 
@@ -51,15 +51,18 @@ def evaluate(live, left):
     a, b = leaf(live, original)
     if left == 0:
         return a, b, None, None
-    return explore(live, left, a, b)
+    lookup = upper_cache if left >= 3 else lower_cache
+    return lookup(live, left, a, b)
 
 
-@lru_cache(maxsize=110000)
 def explore(live, left, a, b):
     # Answers obtained even with all fifteen visible entries are upper bounds.
     ceiling = BASE*(live & J_MAX).bit_count() + (live & R_MAX).bit_count()
     first = second = None
-    for q in CELLS:
+    # Immediately after 11, swapping reviewers 2/3, swapping topics 2/3
+    # and transposing the panel preserve both objectives. Use one question
+    # per orbit (01, 02, 12, 22) at that step only.
+    for q in ((1, 2, 6, 10) if left == 8 else CELLS):
         if a == ceiling and b == BASE*(live & R_MAX).bit_count() + (live & J_MAX).bit_count():
             break
         yes = live & ASK[q]
@@ -74,12 +77,23 @@ def explore(live, left, a, b):
     return a, b, first, second
 
 
+upper_cache = cache(explore)
+lower_cache = lru_cache(maxsize=80000)(explore)
+
+
 def record(which, writer):
     covered = set()
     score = [0, 0]
 
     def visit(live, trace):
-        q = FIRST if not trace else evaluate(live, 9 - len(trace))[2 + which]
+        # Complementing every answer preserves membership and permutes
+        # the joint labels. Use the complementary question tree after 11A.
+        mask = sum(1 << i for i, _ in trace)
+        observed = sum(v << i for i, v in trace)
+        state = live
+        if trace and trace[0][1]:
+            state = bits(lambda w: w & mask == (observed ^ mask))
+        q = FIRST if not trace else evaluate(state, 9 - len(trace))[2 + which]
         if q is not None:
             check(q in CELLS and len(trace) < 9 and q not in dict(trace), trace)
             yes = live & ASK[q]
@@ -89,8 +103,6 @@ def record(which, writer):
             return
 
         # Check every public path with direct filtering over the expanded panel.
-        mask = sum(1 << i for i, _ in trace)
-        observed = sum(v << i for i, v in trace)
         actual = [w for w in wide if w & mask == observed]
         check(actual and covered.isdisjoint(actual), trace)
         covered.update(actual)
@@ -114,10 +126,11 @@ def run():
         writer = csv.writer(out, lineterminator="\n")
         writer.writerow(("priority", "replies", "scored_tables", "compatible_tables",
                          "narrow_joint_known", "wider_target_known"))
-        sides = [evaluate(part, 8) for part in (ASK[FIRST], ALL ^ ASK[FIRST])]
+        side = evaluate(ALL ^ ASK[FIRST], 8)
         for i in (0, 1):
-            value = sum(r[i] for r in sides)
-            expected = divmod(value, BASE)[::1 if i == 0 else -1]
+            expected = divmod(2*side[i], BASE)
+            if i == 1:
+                expected = expected[::-1]
             actual = record(i, writer)
             check(expected == actual, (expected, actual))
             check(i != 0 or actual[0] == 448, "previous maximum")
