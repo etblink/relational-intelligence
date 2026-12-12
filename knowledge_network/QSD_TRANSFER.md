@@ -128,3 +128,7 @@ Required roots:
 - duplicate_witness_control: distinct witness IDs with equal behavior need not both be retained for this coverage question.
 
 Accept only exact run head and donor pin, 6 strict builds, 17 T1 + 10 T2 axiom reports, allowed axioms only, both sentinels, artifact, independent review before GREEN_QUALIFIED. Scope: finite declared observations and pairs only; no universal SCC, actual learning or causal identification, deployment authority, or changes to RSR-30. The analytical bridge does not substitute for a frozen candidate evaluation or prove a witness family's adequacy for unenumerated alternatives.
+
+### R1 RED — elaboration failure; R2 repair
+
+Run [48924347241](https://github.com/etblink/relational-intelligence/actions/runs/48924347241) completed failure at exact R1 head. T1 regression sentinel passed. T2 failed at lines 108 and 147 with unknown tactic `by_contra`, leaving goals unsolved. This is a tactic availability/elaboration defect, not a mathematical counterexample. R2 replaces the tactic with explicit `apply Classical.byContradiction; intro ...`, with identical ten root names, theorem statements and controls, and a revision-specific sentinel. Execution head [29ff100e728a94e5cfde8c90758e6aefffbb4e02](https://github.com/etblink/relational-intelligence/commit/29ff100e728a94e5cfde8c90758e6aefffbb4e02). Run [48924468609](https://github.com/etblink/relational-intelligence/actions/runs/48924468609) observed in_progress. No promotion until inspected evidence and independent review.
