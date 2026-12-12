@@ -1,5 +1,5 @@
 /-
-RI QSD-T2 R1: F5 finite pair-coverage bridge.
+RI QSD-T2 R2: F5 finite pair-coverage bridge.
 Donor: Sophontic Inc., Julian D. Michels, QSD 0.13.0,
 97bbd423779f41859f4a05fd47658cad5cb86269 (Lean CC BY 4.0; no patent grant).
 Original recipient-side construction; no model or LAB-0 access.
@@ -105,19 +105,23 @@ theorem deletion_failure_iff_private {B I : Type} {Y : I → Type} [DecidableEq 
   classical
   constructor
   · intro hfail
-    by_contra hprivate
+    apply Classical.byContradiction
+    intro hprivate
     apply hfail
     intro p hp
-    by_contra hnone
+    apply Classical.byContradiction
+    intro hnone
     obtain ⟨j, hj, hsep⟩ := hcover p hp
     have hji : j = i := by
-      by_contra hne
+      apply Classical.byContradiction
+      intro hne
       exact hnone ⟨j, by simp [without, hj, hne], hsep⟩
     subst j
     apply hprivate
     refine ⟨p, hp, hsep, ?_⟩
     intro j hj hne
-    by_contra hdiff
+    apply Classical.byContradiction
+    intro hdiff
     exact hnone ⟨j, by simp [without, hj, hne], hdiff⟩
   · rintro ⟨p, hp, _, hothers⟩ h
     obtain ⟨j, hj, hdiff⟩ := h p hp
@@ -144,14 +148,17 @@ theorem target_identification_iff_coverage {B I T : Type} {Y : I → Type}
   classical
   constructor
   · intro hc b c hsame
-    by_contra hne
+    apply Classical.byContradiction
+    intro hne
     obtain ⟨i, hi, hdiff⟩ := hc (b,c) ((hR b c).mpr hne)
     exact hdiff (hsame i hi)
   · intro h p hp
-    by_contra hnone
+    apply Classical.byContradiction
+    intro hnone
     have hsame : ∀ i ∈ W, observe i p.1 = observe i p.2 := by
       intro i hi
-      by_contra hdiff
+      apply Classical.byContradiction
+      intro hdiff
       exact hnone ⟨i, hi, hdiff⟩
     exact ((hR p.1 p.2).mp hp) (h p.1 p.2 hsame)
 
@@ -195,4 +202,4 @@ end RI.QSDWitness
 #print axioms RI.QSDWitness.anchor_not_pairwise_control
 #print axioms RI.QSDWitness.empty_and_diagonal_control
 #print axioms RI.QSDWitness.duplicate_witness_control
-#eval "QSD_T2_R1_CONSUMER_COMPLETE"
+#eval "QSD_T2_R2_CONSUMER_COMPLETE"
