@@ -1,0 +1,25 @@
+M Markdown 108 relative edges 415 missing 0 reachable Markdown 100
+unreached .github/ISSUE_TEMPLATE/negative_result.md .github/ISSUE_TEMPLATE/research_obligation.md .github/pull_request_template.md AGENTS.md README.md lab0/external/NOTICE.md research/L1_PROOF_REVIEW.md research/reviews/L1_BUILD_GROK_ORIGINAL/PROVENANCE.md
+1 research/L1_BUILD_BOUNDARY.md
+1 research/L1_FREEZE_PRECHECK.md
+2 research/forward/RSR_30_RELATIONAL_LEARNING_CONSOLIDATION_AND_NEXT_BOUNDARY.md
+2 research/forward/reviews/CLAUDE_RSR_30_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/CLAUDE_RSR_REASSESSMENT_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/GROK_RSR_R3_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/GROK_RSR_R4_2026_12_09/JOINT_DISPOSITION.md
+Q Markdown 124 relative edges 468 missing 0 reachable Markdown 116
+unreached .github/ISSUE_TEMPLATE/negative_result.md .github/ISSUE_TEMPLATE/research_obligation.md .github/pull_request_template.md AGENTS.md README.md lab0/external/NOTICE.md research/L1_PROOF_REVIEW.md research/reviews/L1_BUILD_GROK_ORIGINAL/PROVENANCE.md
+1 knowledge_network/QSD_TRANSFER.md
+1 research/L1_BUILD_BOUNDARY.md
+1 research/L1_FREEZE_PRECHECK.md
+2 research/forward/RSR_30_RELATIONAL_LEARNING_CONSOLIDATION_AND_NEXT_BOUNDARY.md
+2 research/forward/reviews/CLAUDE_RSR_30_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/CLAUDE_RSR_REASSESSMENT_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/GROK_RSR_R3_2026_12_09/JOINT_DISPOSITION.md
+2 research/forward/reviews/GROK_RSR_R4_2026_12_09/JOINT_DISPOSITION.md
+2 research/native_closure/README.md
+2 research/native_depth/README.md
+2 research/native_scc/README.md
+2 research/native_witness/README.md
+2 research/reviews/QSD_BOUNDARY/JOINT_DISPOSITION.md
+2 research/reviews/QSD_BOUNDARY/M1D_R1_RECEIPT.md
