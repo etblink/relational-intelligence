@@ -1,0 +1,15 @@
+# HOST-0 — owner J06 decision and bounded nonexecuting staging authorization
+
+2026-12-12 Pacific. **J06_ACCEPTED / NONEXECUTING_STAGING_AUTHORIZED / SOURCE_FROZEN / PREVIEW_DISABLED / FZ-PRECHECK_BLOCKED.**
+
+Owner statement, verbatim from the current conversation:
+
+> I authorize the **acceptance of the pinned Ubuntu base-image trust anchor and bounded, nonexecuting guest staging**.
+
+This is explicit owner-relayed approval of the immediately preceding Lead recommendation, within T2: accept the selected digest-pinned Docker Hub library/ubuntu Linux amd64 base as initial data. The exact manifest is sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486; config sha256:c847a562cd51fccc7a4a756c7afe6fba01e5249a7c8d611e7501137f4bcbb7bd; compressed layer sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71, 29,793,821 bytes; diff ID sha256:2dbe8c98febd7694a110964da523db76d0540c7a6477b38c2f25122d81b5b24a. Layer reference dca88efab951b5c66305c96089826465fc03758872411a55ef2131e1dd5dd64f, 3,443 entries. Package lock SHA256 d6208f824a6a31decdf34b10b994ed4f3816bb3993ad06da00a36af551214c11.
+
+Residual limitations accepted within this scope: exact digest chain does not authenticate Canonical's separate publisher signature or detect a compromised registry before initial pin acquisition; no current-build or freshness claim. This is not acceptance of an arbitrary mutable tag, different layer, changed package lock or future image. Existing authenticated package inputs remain separately required.
+
+Authorize only bounded staging on existing disposable RI-HOST0 guest, after exact input/source verification: acquire/copy pinned inert files, create fresh dedicated root-owned stage, validate exact layer/reference before extraction, extract with reviewed GNU tar into fresh empty root directory, compare all metadata and bytes with the existing comparator, retain raw inventory and staging/mount identity, generate preview-only plan from verified final staged source and measure it. Read-only host/runtime/source observations within existing procedure are permitted. No application or package payload executed, no chroot, package installation/configuration, container task, systemd unit materialization/installation/start, capability grant, service change, or preview attempt. No production readiness flag flip, LAB-0, HOST-1, L2, paid compute or main merge. Explicit unit/one-attempt authority and E1 review are separate later gates. A staging failure consumes no preview attempt and must be preserved; no automatic deletion/reuse of a failed tree.
+
+Frozen executable candidate 8e1b8286e100e709360e172f9b0cbe4e784b0eb7, reviewed [procedure](P0_R1_EXTERNAL_PROCEDURE.md), [final review disposition](P0_R1_FINAL_REVIEW_DISPOSITION.md), [P5 replay](P0_R1_P5_MOUNTPOINT_RECEIPT.md). Branch intake head 8a5cc3ed0e69861016de85f932cd071c5517698d; main f2345cab9bf73d3da8bc57a0e703161693b917a3. No evidence of actual staging completed by this authorization record. Owner approval as relayed in chat; no claim of independent signature or execution.
