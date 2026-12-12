@@ -11,6 +11,7 @@ import os
 import re
 import stat
 import sys
+import time
 from pathlib import Path
 
 SOURCE_NAMES = frozenset((
@@ -195,6 +196,8 @@ def verify_startup(source_root, source_raw, authority, runtime_python, python_sh
 # The exact environment reported by the owner, not an authenticated package
 # manifest. A later guest update requires prospective review of these pins.
 GUEST_PYTHON = "/usr/bin/python3.12"
+# Authenticated historical package member, matched to owner-relayed guest hash.
+GUEST_PYTHON_SHA256 = "6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410"
 GUEST_PYTHON_PATH = (
     "/usr/lib/python312.zip", "/usr/lib/python3.12",
     "/usr/lib/python3.12/lib-dynload",
@@ -226,6 +229,7 @@ def verify_runtime_record(raw, authority):
             or not _hex(authority.get("boot_id"), BOOT)
             or record["boot_id"] != authority["boot_id"]
             or record["python_path"] != GUEST_PYTHON
+            or record["python_sha256"] != GUEST_PYTHON_SHA256
             or record["python_version"] != "3.12.3"
             or record["sys_path"] != list(GUEST_PYTHON_PATH)
             or record["zip_absent"] is not True
@@ -269,3 +273,82 @@ def verify_runtime_startup(source_root, source_raw, authority, runtime_raw):
     verified["dynamic_inventory_sha256"] = runtime["dynamic_inventory_sha256"]
     verified["package_authentication_sha256"] = runtime["package_authentication_sha256"]
     return verified
+
+
+# Raw externally retained evidence can be larger than JSON control records.
+# Bound the input without interpreting an opaque evidence digest as a verdict.
+MAX_EXTERNAL_EVIDENCE_BYTES = 64 * 1024 * 1024
+EXTERNAL_EVIDENCE_NAMES = frozenset(("stdlib_inventory", "dynamic_inventory",
+                                     "package_authentication", "base_trust_record"))
+
+
+def _evidence_identity(raw, digest):
+    if (type(raw) is not bytes or not 0 < len(raw) <= MAX_EXTERNAL_EVIDENCE_BYTES
+            or not _hex(digest) or hashlib.sha256(raw).hexdigest() != digest):
+        raise ValueError("external evidence bytes do not match reviewed identity")
+    return digest
+
+
+def bind_startup_records(authority_raw, authority_digest, task_id, boot_id,
+                         stage, now, source_raw, runtime_raw, unit_raw, external):
+    """Compose existing records without granting operational authority.
+
+    The expected authority digest and evidence authenticity are external
+    prerequisites, never obtained from an untrusted record itself. Unit
+    semantics, publisher trust and inventory completeness are separately
+    adjudicated. A returned context is byte binding only, not a launch token.
+    """
+    a = validate_authorization(authority_raw, authority_digest, task_id,
+                               boot_id, stage, now)
+    runtime = verify_runtime_record(runtime_raw, a)
+    source = read_record(source_raw, a["source_manifest_sha256"])
+    _keys(source, ("schema", "source_commit", "files"))
+    if (source["schema"] != "ri.host0.preview-source.v1-draft"
+            or source["source_commit"] != a["source_commit"]):
+        raise ValueError("source record/authority commit mismatch")
+    _keys(source["files"], SOURCE_NAMES)
+    if (not all(_hex(pin) for pin in source["files"].values())
+            or source["files"]["prepare_worker_inside.sh"] != a["pins"]["entrypoint_sha256"]):
+        raise ValueError("source record/authority entrypoint mismatch")
+    unit = read_record(unit_raw, a["unit_sha256"])
+    if (type(unit) is not dict or unit.get("schema") != "ri.host0.preview-unit.v1-draft"
+            or unit.get("task_id") != task_id):
+        raise ValueError("unit record/authority task mismatch")
+    _keys(external, EXTERNAL_EVIDENCE_NAMES)
+    identities = {name: _evidence_identity(external[name], runtime[name + "_sha256"])
+                  for name in ("stdlib_inventory", "dynamic_inventory", "package_authentication")}
+    identities["base_trust_record"] = _evidence_identity(
+        external["base_trust_record"], a["base_trust_record_sha256"])
+    return {"schema": "ri.host0.preview-startup-context.v1-draft",
+            "authorization_sha256": authority_digest, "phase": "preview",
+            "task_id": task_id, "boot_id": boot_id, "stage": str(canonical_path(stage)),
+            "checked_at": now, "valid_until": a["valid_until"],
+            "source_commit": a["source_commit"],
+            "source_manifest_sha256": a["source_manifest_sha256"],
+            "runtime_manifest_sha256": a["runtime_manifest_sha256"],
+            "unit_sha256": a["unit_sha256"], "python_sha256": runtime["python_sha256"],
+            "input_pins": a["pins"], "external_evidence_sha256": identities,
+            "record_binding": "PASS", "external_authentication": "REQUIRED",
+            "base_trust_decision": "EXTERNAL_ADJUDICATION_REQUIRED",
+            "launch_authorized_by_this_check": False, "t2_state": "NOT_EVALUATED"}
+
+
+def verify_startup_context(authority_raw, authority_digest, task_id, stage,
+                           source_root, source_raw, runtime_raw, unit_raw, external):
+    """Read-only live corroboration candidate, not an operational bootstrap.
+
+    The interpreter, dependencies and source must have been authenticated
+    independently BEFORE invoking this Python process. No source imports,
+    sys.path edits, writes, service creation or launch. Actual guest use
+    requires a separate reviewed invocation.
+    """
+    boot_id = Path("/proc/sys/kernel/random/boot_id").read_text(encoding="ascii").strip()
+    now = int(time.time())
+    context = bind_startup_records(authority_raw, authority_digest, task_id, boot_id,
+                                   stage, now, source_raw, runtime_raw, unit_raw, external)
+    authority = read_record(authority_raw, authority_digest)
+    live = verify_runtime_startup(source_root, source_raw, authority, runtime_raw)
+    if int(time.time()) >= context["valid_until"]:
+        raise ValueError("authorization expired during startup corroboration")
+    context["live_startup_corroboration"] = live
+    return context
