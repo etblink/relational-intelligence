@@ -14,8 +14,8 @@ import time
 from pathlib import Path
 
 from prepare_worker_bundle import LOCK_SHA256, _hash, preparation_files, preparation_unit_cgroup
-from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory
-from layer_correspondence import compare_layer
+from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory, _identity, _file_digest, _xattrs
+from layer_correspondence import compare_layer, LayerMismatch
 
 RUNC = Path("/usr/sbin/runc")
 RUNC_SHA256 = "bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50"
@@ -23,6 +23,8 @@ CGROUP = Path("/sys/fs/cgroup")
 CONTROLLERS = {"cpu", "memory", "pids"}
 ENVIRONMENT = {"PATH": "/usr/sbin:/usr/bin:/sbin:/bin", "LC_ALL": "C", "HOME": "/root"}
 OUTPUT_LIMIT = 256 * 1024
+# Source work is incomplete. Do not arm any real preview during P0-R1.
+PREVIEW_SOURCE_READY = False
 SHA256 = re.compile(r"[0-9a-f]{64}")
 MOVE_AND_EXEC = 'printf "%s\\n" "$$" > "$1" || exit 125; shift; exec "$@"'
 WATCHDOG = {
@@ -111,33 +113,42 @@ def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
     if hashlib.sha256(expected["config.json"]).hexdigest() != approved["config_sha256"]:
         raise ValueError("config differs from reviewed bytes")
 
-    lock = json.loads((inputs / "worker-packages.lock.json").read_bytes())
-    correspondence, reference, observed = compare_layer(
-        inputs / "registry/base-layer.tar.gz", lock["base"], bundle / "rootfs")
-    if correspondence["observed_sha256"] != approved["rootfs_sha256"]:
-        raise ValueError("root filesystem differs from reviewed base inventory")
-    # Full measured inputs and plan metadata, not just supplied pins. The
-    # raw snapshots are retained outside the measured trees.
-    snapshots = {"rootfs": observed, "layer-reference": reference}
-    for name, tree in (("inputs", inputs), ("plan", plan)):
-        sink = io.BytesIO()
-        write_rootfs_inventory(tree, sink)
-        snapshots[name] = sink.getvalue()
-    if evidence is not None:
-        for name, raw in snapshots.items():
+    snapshots = {}
+    def retain(name, raw):
+        snapshots[name] = hashlib.sha256(raw).hexdigest()
+        if evidence is not None:
             with (evidence / f"{label}-{name}.json").open("xb") as stream:
                 stream.write(raw)
                 stream.flush()
                 os.fsync(stream.fileno())
-        _sync_directory(evidence)
+            _sync_directory(evidence)
+
+    lock = json.loads((inputs / "worker-packages.lock.json").read_bytes())
+    correspondence, _, _ = compare_layer(
+        inputs / "registry/base-layer.tar.gz", lock["base"], bundle / "rootfs", retain)
+    if correspondence["observed_sha256"] != approved["rootfs_sha256"]:
+        raise ValueError("root filesystem differs from reviewed base inventory")
+    # Full measured inputs and plan metadata, not just supplied pins. The
+    # raw snapshots are retained outside the measured trees.
+    for name, tree in (("inputs", inputs), ("plan", plan)):
+        sink = io.BytesIO()
+        write_rootfs_inventory(tree, sink)
+        retain(name, sink.getvalue())
+    for name, path in (("config", bundle / "config.json"), ("entrypoint", script)):
+        info = path.lstat()
+        record = {"mode": stat.S_IMODE(info.st_mode), "uid": info.st_uid, "gid": info.st_gid,
+                  "mtime_ns": info.st_mtime_ns, "size": info.st_size,
+                  "xattrs": _xattrs(path), "sha256": _file_digest(path, info)}
+        if _identity(path.lstat()) != _identity(info):
+            raise ValueError("measured input changed during read")
+        retain(name, json.dumps(record, sort_keys=True).encode("ascii") + b"\n")
     return {"inventory_entries": correspondence["entries"],
             "observed_rootfs_sha256": correspondence["observed_sha256"],
             "layer_reference_sha256": correspondence["reference_sha256"],
             "publisher_authentication": "NOT_ESTABLISHED_BY_THIS_PROCESS",
             "runc_sha256": RUNC_SHA256, "package_lock_sha256": LOCK_SHA256,
             "entrypoint_sha256": _hash(script),
-            "snapshot_sha256": {name: hashlib.sha256(raw).hexdigest()
-                                for name, raw in snapshots.items()},
+            "snapshot_sha256": snapshots,
             "plan_files": {name: hashlib.sha256(data).hexdigest() for name, data in expected.items()}}
 
 
@@ -300,6 +311,8 @@ def reconcile(invoke, group, launcher, directory, runtime, task_id, bundle, reco
 
 
 def launch(stage, task_id, approved):
+    if not PREVIEW_SOURCE_READY:
+        raise ValueError("P0-R1 source preparation incomplete: guest preview unauthorized")
     if os.geteuid() != 0:
         raise ValueError("guest preview supervisor requires root")
     _protected_directory(stage)
@@ -397,8 +410,11 @@ def launch(stage, task_id, approved):
         try:
             report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after")
             if report["inputs_after"] != report["inputs"]:
-                raise ValueError("pre/post preparation inputs differ")
+                raise LayerMismatch("pre/post preparation inputs differ")
             report["preservation"] = "PASS"
+        except LayerMismatch as error:
+            report["preservation"] = "FAIL"
+            report["errors"].append(f"post-measurement: {error}")
         except (OSError, ValueError, RuntimeError) as error:
             report["preservation"] = "INDETERMINATE"
             report["errors"].append(f"post-measurement: {error}")
@@ -420,7 +436,6 @@ def main():
     for name in ("config", "entrypoint", "rootfs"):
         parser.add_argument(f"--{name}-sha256", required=True)
     args = parser.parse_args()
-    parser.exit(1, "P0-R1 source preparation incomplete: guest preview unauthorized\n")
     os.umask(0o077)
     try:
         passed = launch(args.stage, args.task_id, {
