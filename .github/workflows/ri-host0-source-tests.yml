@@ -1,0 +1,36 @@
+name: HOST-0 inert preparation source tests
+
+on:
+  push:
+    branches: [research/l1-freeze-host0-screening]
+    paths:
+      - 'research/freeze/host0/*.py'
+      - '.github/workflows/ri-host0-source-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  source-only:
+    if: github.ref == 'refs/heads/research/l1-freeze-host0-screening'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify inert layer correspondence and preservation controls
+        shell: bash
+        working-directory: research/freeze/host0
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/host0-source"
+          { git rev-parse HEAD; python3 --version; uname -sr; sha256sum *.py; } | tee "$RUNNER_TEMP/host0-source/identity.txt"
+          python3 -B -m unittest -v test_layer_correspondence test_rootfs_inventory test_prepare_worker_bundle test_launch_worker_preview 2>&1 | tee "$RUNNER_TEMP/host0-source/tests.txt"
+      - name: Preserve source-only evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: host0-inert-source-tests
+          path: ${{ runner.temp }}/host0-source/
+          if-no-files-found: error
