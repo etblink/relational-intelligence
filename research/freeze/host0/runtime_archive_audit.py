@@ -77,9 +77,14 @@ def signed_index(pocket, out):
     index = download(prefix + "/main/binary-amd64/by-hash/SHA256/" + digest,
                      out / (pocket + ".Packages.xz"))
     require(len(index) == int(size) and sha(index) == digest, "signed index mismatch")
-    decoder = lzma.LZMADecompressor()
-    plain = decoder.decompress(index, max_length=192 * 1024 * 1024)
-    require(decoder.eof and not decoder.unused_data, "unbounded or trailing index data")
+    # Ubuntu indexes may use concatenated XZ streams and stream padding.
+    # Validate the complete signed compressed file, then read with a cap.
+    index_path = out / (pocket + ".Packages.xz")
+    subprocess.run(["xz", "--test", "--memlimit-decompress=256MiB", str(index_path)],
+                   check=True, timeout=45)
+    with lzma.open(index_path, "rb") as decoder:
+        plain = decoder.read(192 * 1024 * 1024 + 1)
+    require(len(plain) <= 192 * 1024 * 1024, "unbounded index data")
     print("SIGNED_INDEX_OK", pocket, digest, flush=True)
     return plain.decode("utf-8")
 
