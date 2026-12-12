@@ -386,7 +386,7 @@ def import_verified_launcher(root, source_raw, source_digest, *, uid=0):
 
 def read_authority_digest(raw):
     """Exact one-line pin, independently provided/checked by the observer."""
-    if type(raw) is not bytes or re.fullmatch(rb"[0-9a-f]{64}\\n", raw) is None:
+    if type(raw) is not bytes or len(raw) != 65 or raw[-1:] != bytes([10]) or re.fullmatch(rb"[0-9a-f]{64}", raw[:-1]) is None:
         raise ValueError("invalid external authority digest file")
     return raw[:-1].decode("ascii")
 
