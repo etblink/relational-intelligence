@@ -134,6 +134,12 @@ class StartupTests(unittest.TestCase):
         self.assertIn(b"unexpected source set",out.stderr)
         self.assertNotIn(b"shadow executed",out.stderr)
 
+    def test_exact_external_authority_digest(self):
+        self.assertEqual(startup.read_authority_digest((DIGEST+"\n").encode()),DIGEST)
+        for raw in (b"",DIGEST.encode(),(DIGEST+"\n\n").encode(),b" "*64+b"\n",b"0"*63+b"\n"):
+            with self.subTest(raw=raw), self.assertRaises(ValueError):
+                startup.read_authority_digest(raw)
+
     def test_exact_authority_binding(self):
         a = authority()
         raw, pin = encoded(a)

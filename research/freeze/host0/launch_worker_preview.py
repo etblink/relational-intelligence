@@ -414,8 +414,9 @@ def launch(stage, task_id, approved, *, startup_context=None):
         _protected_directory(runtime.parent)
         runtime.mkdir(mode=0o700)
         owned_runtime = True
-        if _populated(group) or received_signal is not None:
-            raise ValueError("launch cancelled or fresh cgroup is populated")
+        if (_populated(group) or received_signal is not None
+                or int(time.time()) >= startup_context["valid_until"]):
+            raise ValueError("launch cancelled, authority expired or fresh cgroup populated")
         _publish(directory, "before-launch.json", report)
         launch_armed = True
         invoke("preview", ["run", "--keep", "--bundle", str(bundle), task_id], 45)

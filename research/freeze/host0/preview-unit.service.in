@@ -1,0 +1,26 @@
+# PROSPECTIVE ONLY. Do not install or start. Substitute TASK and review exact bytes.
+# TASK = ri-host0-prep- followed by 32 lower-case hexadecimal digits.
+# The final unit filename is TASK.service. All paths must be canonical.
+[Unit]
+Description=RI HOST-0 read-only preparation preview (TASK)
+[Service]
+Type=exec
+User=root
+Group=root
+Slice=system.slice
+WorkingDirectory=/
+UMask=0077
+Environment=LC_ALL=C HOME=/root PATH=/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/usr/bin/python3.12 -I -S -B /var/lib/ri-host0/TASK/source/preview_startup.py /var/lib/ri-host0/TASK/stage TASK --authority /var/lib/ri-host0/TASK/control/authorization.json --authority-digest-file /var/lib/ri-host0/TASK/control/authorization.sha256 --source-manifest /var/lib/ri-host0/TASK/control/source.json
+Restart=no
+KillMode=control-group
+SendSIGKILL=yes
+RuntimeMaxSec=120s
+TimeoutStopSec=15s
+LimitCORE=0
+Delegate=cpu memory pids
+DelegateSubgroup=observer
+ReadOnlyPaths=/sys/fs/cgroup/cgroup.subtree_control /sys/fs/cgroup/system.slice/cgroup.subtree_control
+# Existing trusted root supervisor policy: no new capability grant here.
+# Record effective/bounding sets and exact reviewed values before runc;
+# no claim of restricted supervisor capability set from this draft.

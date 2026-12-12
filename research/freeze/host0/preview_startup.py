@@ -384,6 +384,13 @@ def import_verified_launcher(root, source_raw, source_digest, *, uid=0):
         raise
 
 
+def read_authority_digest(raw):
+    """Exact one-line pin, independently provided/checked by the observer."""
+    if type(raw) is not bytes or re.fullmatch(rb"[0-9a-f]{64}\\n", raw) is None:
+        raise ValueError("invalid external authority digest file")
+    return raw[:-1].decode("ascii")
+
+
 def bootstrap_main():
     """Candidate invocation. Never establishes its own external authority.
 
@@ -396,7 +403,7 @@ def bootstrap_main():
     parser.add_argument("stage")
     parser.add_argument("task_id")
     parser.add_argument("--authority", required=True)
-    parser.add_argument("--authority-sha256", required=True)
+    parser.add_argument("--authority-digest-file", required=True)
     parser.add_argument("--source-manifest", required=True)
     args = parser.parse_args()
     try:
@@ -414,10 +421,11 @@ def bootstrap_main():
             with path.open("rb") as stream:
                 return stream.read(MAX_RECORD_BYTES + 1)
         authority_raw = external_record(args.authority)
+        authority_digest = read_authority_digest(external_record(args.authority_digest_file))
         source_raw = external_record(args.source_manifest)
         boot_id = Path("/proc/sys/kernel/random/boot_id").read_text(encoding="ascii").strip()
         now = int(time.time())
-        a = validate_authorization(authority_raw, args.authority_sha256, args.task_id,
+        a = validate_authorization(authority_raw, authority_digest, args.task_id,
                                    boot_id, args.stage, now)
         if list(sys.path) != list(GUEST_PYTHON_PATH) or tuple(sys.version_info[:3]) != (3, 12, 3):
             raise ValueError("unexpected isolated guest search path/version")
@@ -431,7 +439,7 @@ def bootstrap_main():
         launcher = import_verified_launcher(root, source_raw, a["source_manifest_sha256"])
         if int(time.time()) >= a["valid_until"]:
             raise ValueError("authorization expired during startup")
-        context = {"authorization_sha256": args.authority_sha256, "task_id": args.task_id,
+        context = {"authorization_sha256": authority_digest, "task_id": args.task_id,
                    "boot_id": boot_id, "stage": args.stage, "checked_at": now,
                    "valid_until": a["valid_until"], "source_commit": a["source_commit"],
                    "source_manifest_sha256": a["source_manifest_sha256"],
