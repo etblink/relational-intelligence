@@ -5,8 +5,9 @@ parser for the actual guest systemd version. A self-assessment cannot confer
 external acceptance or HOST-1 qualification.
 """
 import re
+from pathlib import Path
 
-from preview_startup import _keys, _hex, read_record, TASK
+from preview_startup import _keys, _hex, _hash_file, _identity, _protected_dir, read_record, TASK, BOOT
 
 CONTROLLERS = ("cpu", "memory", "pids")
 READONLY = ("/sys/fs/cgroup/cgroup.subtree_control",
@@ -159,3 +160,54 @@ def verify_transaction(stdout, expected):
     if sorted(rows) != sorted(planned):
         raise ValueError("raw transaction differs from locked plan")
     return result("PASS", "32 exact transaction rows, no removal or purge")
+
+
+REQUIRED_EVIDENCE = frozenset(("attempt.json", "before-launch.json", "receipt.json",
+    "systemd.stdout", "systemd.stderr", "preview.stdout", "preview.stderr",
+    "list-before-delete.stdout", "list-before-delete.stderr", "delete.stdout", "delete.stderr",
+    "list-after-delete.stdout", "list-after-delete.stderr",
+    *(f"{when}-{name}.json" for when in ("before", "after")
+      for name in ("rootfs", "layer-reference", "inputs", "plan", "config", "entrypoint"))))
+
+
+def verify_custody_record(directory, raw, digest, authority_digest, authority, *, uid=0):
+    """Corroborate a separately authenticated external seal, not its issuer.
+
+    The observer supplies raw terminal capture and a sealed listing from an
+    independent store. This check binds the listing to bytes and the attempt;
+    it does not infer terminal observations from a self-reported receipt.
+    """
+    record = read_record(raw, digest)
+    _keys(record, ("schema", "task_id", "boot_id", "authorization_sha256",
+                   "unit_sha256", "terminal_raw_sha256", "terminal_result",
+                   "runtime_absent", "cgroup_absent", "files"))
+    if (record["schema"] != "ri.host0.preview-custody.v1-draft"
+            or not _hex(authority_digest)
+            or record["authorization_sha256"] != authority_digest
+            or not _hex(authority.get("task_id"), TASK)
+            or not _hex(authority.get("boot_id"), BOOT)
+            or record["task_id"] != authority["task_id"]
+            or record["boot_id"] != authority["boot_id"]
+            or not _hex(authority.get("unit_sha256"))
+            or record["unit_sha256"] != authority["unit_sha256"]
+            or not _hex(record["terminal_raw_sha256"])):
+        raise ValueError("custody record context mismatch")
+    if (record["terminal_result"] != "clean-exit" or record["runtime_absent"] is not True
+            or record["cgroup_absent"] is not True):
+        raise ValueError("terminal or cleanup evidence not established")
+    files = record["files"]
+    if (type(files) is not dict or set(files) != REQUIRED_EVIDENCE
+            or not all(_hex(value) for value in files.values())):
+        raise ValueError("incomplete or unexpected evidence manifest")
+    root = Path(directory)
+    before = _protected_dir(root, uid)
+    if {p.name for p in root.iterdir()} != REQUIRED_EVIDENCE:
+        raise ValueError("evidence file set mismatch")
+    actual = {name: _hash_file(root / name, uid) for name in sorted(REQUIRED_EVIDENCE)}
+    if (actual != files or _identity(root.lstat()) != _identity(before)
+            or {p.name for p in root.iterdir()} != REQUIRED_EVIDENCE):
+        raise ValueError("evidence file identity mismatch")
+    return {"state": "PASS", "reason": "exact sealed file set and context match",
+            "seal_sha256": digest, "external_authentication": "REQUIRED",
+            "terminal_raw_sha256": record["terminal_raw_sha256"],
+            "t2_state": "NOT_EVALUATED"}
