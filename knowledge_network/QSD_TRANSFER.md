@@ -132,3 +132,36 @@ Accept only exact run head and donor pin, 6 strict builds, 17 T1 + 10 T2 axiom r
 ### R1 RED — elaboration failure; R2 repair
 
 Run [48924347241](https://github.com/etblink/relational-intelligence/actions/runs/48924347241) completed failure at exact R1 head. T1 regression sentinel passed. T2 failed at lines 108 and 147 with unknown tactic `by_contra`, leaving goals unsolved. This is a tactic availability/elaboration defect, not a mathematical counterexample. R2 replaces the tactic with explicit `apply Classical.byContradiction; intro ...`, with identical ten root names, theorem statements and controls, and a revision-specific sentinel. Execution head [29ff100e728a94e5cfde8c90758e6aefffbb4e02](https://github.com/etblink/relational-intelligence/commit/29ff100e728a94e5cfde8c90758e6aefffbb4e02). Run [48924468609](https://github.com/etblink/relational-intelligence/actions/runs/48924468609) observed in_progress. No promotion until inspected evidence and independent review.
+
+
+### R2 execution disposition — CI_GREEN / REVIEW_PENDING
+
+[Run 48924468609](https://github.com/etblink/relational-intelligence/actions/runs/48924468609), [job 150471457711](https://github.com/etblink/relational-intelligence/actions/runs/48924468609/job/150471457711): inspected actual job logs, six strict module builds and exact T1 (17) + T2 (10) axiom reports, zero forbidden axioms, both check sentinels, all four T1 and three T2 control roots passed. T2 three control roots axiom-free; other roots use only permitted standard axioms. [Evidence artifact 16594704960](https://github.com/etblink/relational-intelligence/actions/runs/48924468609/artifacts/16594704960), 3186 bytes, metadata SHA256 b1f599f90d4c73727959ea9321e42d8b67271603fb441e5bdad51735f033c4ce, expiry 2027-03-12 UTC. Artifact bytes not independently downloaded/rehashed. Selected logs retained below.
+
+```text
+2026-12-12T03:20:12.3350703Z RI_HEAD=29ff100e728a94e5cfde8c90758e6aefffbb4e02
+2026-12-12T03:20:12.3367503Z QSD_HEAD=97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:20:12.3864708Z Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+2026-12-12T03:20:14.4768011Z BUILD_OK QSD/Carriers
+2026-12-12T03:20:16.4888891Z BUILD_OK QSD/EpochI
+2026-12-12T03:20:20.0092138Z BUILD_OK QSD/EpochII
+2026-12-12T03:20:21.8302940Z BUILD_OK QSD/ExtensionCalculus
+2026-12-12T03:20:22.5353114Z BUILD_OK QSD/Weave
+2026-12-12T03:20:22.8547880Z BUILD_OK QSD
+2026-12-12T03:20:23.2063157Z "QSD_T1_R1_CONSUMER_COMPLETE"
+2026-12-12T03:20:23.2646147Z QSD_T1_R1_CHECKS_PASSED
+2026-12-12T03:20:23.5433418Z "QSD_T2_R2_CONSUMER_COMPLETE"
+2026-12-12T03:20:23.5851520Z AXIOMS_OK RI.QSDWitness.reference_sound: ['Quot.sound', 'propext']
+2026-12-12T03:20:23.5852647Z AXIOMS_OK RI.QSDWitness.coverage_iff_relative_complete: ['Quot.sound', 'propext']
+2026-12-12T03:20:23.5853451Z AXIOMS_OK RI.QSDWitness.coverage_iff_residue_empty: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:20:23.5854143Z AXIOMS_OK RI.QSDWitness.residue_pair_iff: ['Quot.sound', 'propext']
+2026-12-12T03:20:23.5854818Z AXIOMS_OK RI.QSDWitness.deletion_failure_iff_private: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:20:23.5855635Z AXIOMS_OK RI.QSDWitness.deletion_minimal_iff_private: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:20:23.5856491Z AXIOMS_OK RI.QSDWitness.target_identification_iff_coverage: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:20:23.5857174Z AXIOMS_OK RI.QSDWitness.anchor_not_pairwise_control: []
+2026-12-12T03:20:23.5857627Z AXIOMS_OK RI.QSDWitness.empty_and_diagonal_control: []
+2026-12-12T03:20:23.5858101Z AXIOMS_OK RI.QSDWitness.duplicate_witness_control: []
+2026-12-12T03:20:23.5858484Z QSD_T2_R2_CHECKS_PASSED
+```
+
+The bridge is proven under its exact enumerated-pair/typed-witness assumptions. Coverage is equivalent to empty unresolved residue; target identification equivalent to separating every target-disagreeing pair if the list enumerates exactly those pairs. Deletion minimality equivalent to private-pair witnesses under coverage. An anchor-only family can omit a pair of non-anchor alternatives, as proved in the axiom-free control. Empty list and diagonal cases are explicit; equal-behavior distinct witness IDs may be redundant. No behavioral or causal claim beyond the formal model, and no F4 independent reviewer acceptance. Preserve R1 failure and R2 repair. Recommend independent review of both transfers and consideration of whether the donor dependency is worth retaining versus native proofs before admitting any proof dependency or expanding scope. L1-FREEZE unaffected.
