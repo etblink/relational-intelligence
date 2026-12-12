@@ -7,3 +7,7 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [A01](A.md) | D,C | Symmetry can obstruct centering, constant behavior can pass invariance. Test sensitivity too. | E02, F0/F1, RSR-17 |
 | [A02](A.md) | M,C | Earliest support loses information needed after retraction. | E02, P-RANK, P-EPI |
 | [A03](A.md) | O,D,H | C0 tests conformance. Discovery and transfer need distinct controls. | E01–02, F3/F5 |
+| [B01](B.md) | M,C | Closure, rank, transport and separation valid in scope. Document carrier coverage, rank precondition and target-pair obligations. | E02–03, F1–5 |
+| [B02](B.md) | M,R | FIFO plus equal offers recovers full earliest family. | B01, E05, worklist invariant |
+| [B03](B.md) | M,C | Minimal supports characterize deletion response but can be exponential. | A02, B01, E05 |
+| [B04](B.md) | O,E,D,C | Native roots checked in upstream log. Compositions with QSD conditional. Local consistency alone fails. | E03–04, B01 |

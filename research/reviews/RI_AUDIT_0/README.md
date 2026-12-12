@@ -7,3 +7,5 @@ Reviewer is Codex, identified to this session as based on GPT-6. No independentl
 ## Initial position before reconciliation
 
 [Independent reading](A.md) is frozen at the first substantive audit commit. Subsequent work appends evidence and corrections. IDs join the register to the corresponding argument. The source key distinguishes the canonical record from open research. No audit finding is a gate transition.
+
+[Mathematical review and FIFO extension](B.md) · [Independent calculations](check_math.py) · [Native contract evidence](axioms.tsv)
