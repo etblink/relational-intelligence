@@ -99,11 +99,11 @@ def verify_inputs(stage, task_id, approved, evidence=None, label="before", measu
     _reject_nested_mounts(stage)
     _protected_file(RUNC)
     if _hash(RUNC) != RUNC_SHA256:
-        raise ValueError("unexpected guest runc binary")
+        raise LayerMismatch("unexpected guest runc binary")
     script = source / "prepare_worker_inside.sh"
     _protected_file(script)
     if _hash(script) != approved["entrypoint_sha256"]:
-        raise ValueError("entrypoint differs from reviewed bytes")
+        raise LayerMismatch("entrypoint differs from reviewed bytes")
     _protected_file(inputs / "worker-packages.lock.json")
     _protected_file(inputs / "registry/base-layer.tar.gz")
     for package in (inputs / "packages").iterdir():
@@ -184,7 +184,8 @@ def _protected_ancestors():
 
 def _enable(parent):
     available = set((parent / "cgroup.controllers").read_text().split())
-    if CONTROLLERS != available or (parent / "cgroup.procs").read_text().strip():
+    enabled = set((parent / "cgroup.subtree_control").read_text().split())
+    if not CONTROLLERS <= available or not enabled <= CONTROLLERS or (parent / "cgroup.procs").read_text().strip():
         raise ValueError("expected an empty parent with cpu, memory and pids controllers")
     (parent / "cgroup.subtree_control").write_text(" ".join("+" + name for name in sorted(CONTROLLERS)))
     if CONTROLLERS != set((parent / "cgroup.subtree_control").read_text().split()):
@@ -330,6 +331,7 @@ def record_post_measurement(report, stage, task_id, approved, directory):
         report["preservation"] = "FAIL"
         report["errors"].append(f"post-measurement: {error}")
     except (OSError, ValueError, RuntimeError) as error:
+        report["partial_post_snapshot_sha256"] = measured
         before = report.get("inputs", {}).get("snapshot_sha256", {})
         different = any(name in before and value != before[name] for name, value in measured.items())
         report["preservation"] = "FAIL" if different else "INDETERMINATE"

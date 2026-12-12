@@ -118,13 +118,37 @@ class ReconciliationTests(unittest.TestCase):
         with patch.object(preview.os, "statvfs", side_effect=[readonly, readonly]):
             self.assertEqual(len(preview._protected_ancestors()), 2)
 
-    def test_enable_rejects_extra_controllers_without_write(self):
+    def test_enable_rejects_extra_enabled_controllers_without_write(self):
         (self.group / "cgroup.controllers").write_text("cpu memory pids io")
         (self.group / "cgroup.procs").write_text("")
-        (self.group / "cgroup.subtree_control").write_text("")
+        (self.group / "cgroup.subtree_control").write_text("io")
         with self.assertRaises(ValueError):
             preview._enable(self.group)
-        self.assertEqual((self.group/"cgroup.subtree_control").read_text(),"")
+        self.assertEqual((self.group/"cgroup.subtree_control").read_text(),"io")
+
+    def test_enable_checks_exact_kernel_readback(self):
+        # Simulated kernel controller files, not a cgroup operation.
+        available = self.group / "cgroup.controllers"
+        procs = self.group / "cgroup.procs"
+        control = self.group / "cgroup.subtree_control"
+        original = Path.read_text
+        for observed, success in (("cpu memory pids", True), ("cpu memory pids io", False)):
+            samples = iter(("", observed))
+            def read(path, *args, **kwargs):
+                if path == available:
+                    return "cpu memory pids io"
+                if path == procs:
+                    return ""
+                if path == control:
+                    return next(samples)
+                return original(path,*args,**kwargs)
+            with patch.object(Path,"read_text",read), patch.object(Path,"write_text") as write:
+                if success:
+                    preview._enable(self.group)
+                else:
+                    with self.assertRaisesRegex(ValueError,"readback mismatch"):
+                        preview._enable(self.group)
+                write.assert_called_once_with("+cpu +memory +pids")
 
     def test_watchdog_requires_exact_limits_and_main_pid(self):
         stdout = self.root / "systemd.stdout"

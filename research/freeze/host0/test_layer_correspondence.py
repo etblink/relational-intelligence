@@ -3,6 +3,7 @@ import gzip
 import hashlib
 import io
 import json
+import os
 import tarfile
 import tempfile
 import unittest
@@ -154,6 +155,69 @@ class PreservationTests(unittest.TestCase):
             preview.record_post_measurement(report,Path("unused"),"unused",{},Path("unused"))
         self.assertEqual(report["preservation"],"FAIL")
         self.assertFalse(preview.preview_passed(report))
+
+    def test_real_file_snapshot_detects_locked_input_and_plan_mutation(self):
+        # Adapt the reviewers' H7 controls: actual local file inventories,
+        # inert synthetic input bytes, no runtime or launcher invocation.
+        with tempfile.TemporaryDirectory() as tmp:
+            stage = Path(tmp)
+            inputs = stage/"inputs"
+            bundle = stage/"bundle"
+            plan = bundle/"ri-plan"
+            source = stage/"source"
+            evidence = stage/"evidence"
+            for d in (inputs/"registry",inputs/"packages",plan,bundle/"rootfs",source,evidence):
+                d.mkdir(parents=True,exist_ok=True)
+            script = source/"prepare_worker_inside.sh"
+            script.write_bytes(b"inert script")
+            runc = stage/"inert-runc"
+            runc.write_bytes(b"inert")
+            lock = inputs/"worker-packages.lock.json"
+            lock.write_text('{"base":{}}')
+            (inputs/"registry/base-layer.tar.gz").write_bytes(b"inert layer")
+            package = inputs/"packages/a.deb"
+            package.write_bytes(b"package")
+            config = bundle/"config.json"
+            config.write_bytes(b"config")
+            changes = plan/"changes.tsv"
+            changes.write_bytes(b"changes")
+            reference = "a"*64
+            approved = {"config_sha256":hashlib.sha256(b"config").hexdigest(),
+                        "entrypoint_sha256":hashlib.sha256(b"inert script").hexdigest(),
+                        "layer_reference_sha256":reference}
+            def compare(layer,base,root,retain):
+                sink = io.BytesIO()
+                preview.write_rootfs_inventory(root,sink)
+                raw = sink.getvalue()
+                retain("rootfs",raw)
+                retain("layer-reference",b"reference")
+                return {"entries":1,"observed_sha256":hashlib.sha256(raw).hexdigest(),
+                        "reference_sha256":reference},b"reference",raw
+            def planner(*args):
+                if package.read_bytes() != b"package":
+                    raise ValueError("locked package identity mismatch")
+                return {"config.json":b"config","ri-plan/changes.tsv":b"changes"}
+            with patch.object(preview,"__file__",str(source/"launch_worker_preview.py")), \
+                 patch.object(preview,"RUNC",runc), \
+                 patch.object(preview,"RUNC_SHA256",hashlib.sha256(b"inert").hexdigest()), \
+                 patch.object(preview,"LOCK_SHA256",hashlib.sha256(lock.read_bytes()).hexdigest()), \
+                 patch.object(preview,"_protected_directory"), \
+                 patch.object(preview,"_protected_file"), \
+                 patch.object(preview,"compare_layer",side_effect=compare), \
+                 patch.object(preview,"preparation_files",side_effect=planner):
+                for i,(path,before,after) in enumerate(((package,b"package",b"mutated"),
+                                                       (changes,b"changes",b"mutated"),
+                                                       (config,b"config",b"mutated"))):
+                    with self.subTest(path=path):
+                        receipt = evidence/str(i)
+                        receipt.mkdir()
+                        report = self.report()
+                        report["inputs"] = preview.verify_inputs(stage,"inert",approved,receipt,"before")
+                        path.write_bytes(after)
+                        preview.record_post_measurement(report,stage,"inert",approved,receipt)
+                        self.assertEqual(report["preservation"],"FAIL")
+                        self.assertFalse(preview.preview_passed(report))
+                        path.write_bytes(before)
 
     def test_missing_preservation_never_passes(self):
         self.assertFalse(preview.preview_passed(self.report()))
