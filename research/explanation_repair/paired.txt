@@ -1,0 +1,9 @@
+trigger proactive final clean_novel_tables
+open open open 168
+open open right 390
+right open open 60
+right open right 414
+right right right 708
+wrong open open 156
+wrong open right 120
+wrong to right by additional questions [(1, 40), (2, 44), (3, 32), (4, 4)]

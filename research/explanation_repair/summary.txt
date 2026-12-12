@@ -1,0 +1,17 @@
+clean tables [('O', 520), ('R', 1008), ('T', 1008)]
+visible [('both', 1200), ('error_only', 3456), ('fits_old', 488), ('outside', 27048), ('split_only', 576)]
+alarm prediction checks, cause checks, records
+0 0 3726
+0 1 492
+0 2 300
+1 0 306
+1 1 288
+2 2 120
+alarm answers [('after_all_branches_known', 4800), ('after_some_branch_known', 5154), ('before_known', 4440)]
+single-route controls [(('only_error', 'blocked'), 576), (('only_error', 'exact'), 4368), (('only_error', 'overconfident'), 288), (('only_split', 'blocked'), 3456), (('only_split', 'exact'), 1488), (('only_split', 'overconfident'), 288)]
+clean novel worlds: initial, known before, known after, known with 3x3, count
+alarm False False False 288
+alarm False True False 288
+alarm True True False 432
+alarm True True True 912
+wrong False False False 96

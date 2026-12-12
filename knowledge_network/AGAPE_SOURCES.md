@@ -1,0 +1,16 @@
+# Agape · starting sources
+
+**Source order recorded 12 December 2026.** Begin further research on Agape with these four Jordan Peterson and John Vervaeke conversations in the order supplied. The links preserve the original video IDs. This is a starting list. A substantive review of the recordings is still open.
+
+1. [Conversation 1 · fDSn_y7sfgE](https://www.youtube.com/watch?v=fDSn_y7sfgE)
+2. [Conversation 2 · IZ-tHaHfB8A](https://www.youtube.com/watch?v=IZ-tHaHfB8A)
+3. [Conversation 3 · QNu1_wnveyA](https://www.youtube.com/watch?v=QNu1_wnveyA)
+4. [Conversation 4 · xOIzDA99xAg](https://www.youtube.com/watch?v=xOIzDA99xAg)
+
+## Why these conversations come first
+
+The inquiry into what is most fundamental was already underway. Here the question concerns the entire relational structure. These conversations provided a new perspective on that inquiry and brought Logos and Agape into focus.
+
+Begin with the speakers' own arguments and the relationship between Logos and Agape in context. For any passage used, identify the speaker, recording and time range. Distinguish the speaker's account, the philosophical inspiration for this project, and any testable computational interpretation we develop. A score on a reasoning task cannot establish care for another person.
+
+[Foundations](../charter/FOUNDATIONS.md) records the research purpose. [Knowledge index](INDEX.md) links this source list to F0. This entry makes no attribution of a particular claim to any speaker and selects no reward function or architecture.
