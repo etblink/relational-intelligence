@@ -1,0 +1,47 @@
+# E | Reconciliation and strengthened evidence
+
+The initial position at 4f97709796c54b70b19f2dfdea50b2971f3b4213 and raw B/C/D checkpoints predate this reconciliation. The sources below are controlling scope notes in their own tracks. This review neither adopts their verdicts by default nor changes them.
+
+## E11 | Native and donor comparisons
+
+**Evidence update to E03.** The provider digest and log are now corroborated by the downloaded archive, not just metadata. See E08, [run inventory](runs.tsv) and [native check](check_native.py). The nine runs include the negative evidence. T1 succeeded, then T2 failed at lines 108 and 147 with unknown tactics while T1 still passed, then both checks succeeded. Two M1A archives show type mismatch and rewrite errors at 126–127 and 147–148. The later four native archives advance from M1A to A–D. These are elaboration failures on earlier inputs. They are neither mathematical counterexamples nor successes on those inputs.
+
+I agree with the narrow T1/T2 conclusions in Q research/reviews/QSD_BOUNDARY/JOINT_DISPOSITION.md. Native M1A–D cover overlapping semantics at lower dependency cost. In particular the M1B inductive relation offers depth, not an explicit tree extractor. M1C's impossible_singleton is a concrete fixed-point obstruction. Its general implication needs the short argument that any equivariant selection at a fixed input must be fixed by that input's stabilizer. M1D's query_cannot_expand is existential weakening. It cannot guarantee a useful experiment. None of these omissions falsifies the scoped theorem. The native review request's ideal blind derivation sequence was not this audit's sequence. The assigned broad reconstruction included dossier material early.
+
+Two opportunities follow from inspection of Q native checkers and contracts.
+
+1. The reverse direction of M1D covers_iff_empty can avoid classical choice for decidable observations. Given a required pair, scan W. A disagreement returns its index. Otherwise induction yields equality for every member, contradicting empty residue by residue_exact. This is a constructive argument, not a compiled replacement. The general realized factorization has a different problem, since the fiber's witness is a proposition and the decoder returns data.
+2. In each check.sh the Python postprocessor uses assert to enforce expected names, allowed axioms and contract sentinels. Python optimization can remove these statements ([language reference §7.3](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)). The Lean commands still have their own exit checks. There is no evidence here of missing reports in the combined run, and E08 verifies the records independently. For future reuse, prefer unconditional explicit failures and a synthetic missing-root negative control over reliance on an implicit interpreter setting. This is a portability concern, not a finding that the historical run failed.
+
+## E12 | How complete are the witnesses?
+
+There is a precise distinction between **all earliest incoming edges** and **all globally minimum-height proof trees**. This affects the wording of any future C1. It also sharpens C01. Consider seeds a,b and rules
+
+    a → x      a → u      u → x      b → v      v → y      {x,y} → z
+
+Ranks of x,y,z are 1,2,3. The derivation of z via the slower x subtree still has optimal overall height 3, since y already costs 2. Recursively taking only earliest witnesses loses that tree, even though every earliest incoming family is correct. This is independent of A02, which concerns survival after losing a seed.
+
+Under F1's set premises and indexed edge instances, recursively unfolding the family with an independent choice per node occurrence gives exactly the trees whose **every subtree** has minimum height. Forward proof by induction on rank uses the equality in P-RANK. Conversely, at each nonseed node of such a tree its incoming edge realizes the node's minimum and its children do so recursively. Requiring one shared choice per fact can further exclude trees. If all globally minimum trees are wanted, start with the root's minimum budget h and allow every rule whose premises are reachable by h−1, recursing with that residual budget. Allow seed leaves at any nonnegative budget and empty rules at positive budgets. Stop at zero except for seeds. The budget strictly decreases even in a cyclic graph. This tree grammar is exact by induction.
+
+The analogous distinction in C01 is between local optimality at every belief and a globally optimal worst-case policy with slack on a shorter branch. Return optimal first actions alone when that is the declared target. Preserve the budget and successor map for enumerating whole strategies. This is also why earlier work on proof provenance is more pertinent to the next mathematical question than a new substrate.
+
+Literature comparison: Bourgaux, Bourhis, Peterfreund and Thomazo, [Revisiting Semiring Provenance for Datalog](https://arxiv.org/pdf/2202.10766), §3.2, Proposition 10, explicitly distinguishes hereditary minimum depth. I specialize the distinction to RI rule IDs and heights here. I do not import a semiring identity for duplicates, empty rules or a particular evaluator.
+
+## E13 | RSR corrections and convergence
+
+Paths below are under M research/forward/reviews. I used the disposition chain as the map to conflicting interpretations and sampled underlying review materials. Author names are archive labels, not independent authentication.
+
+* CLAUDE_RSR_2026_12_09/DISPOSITION and CLAUDE_RSR_REASSESSMENT_2026_12_09/JOINT_DISPOSITION: retain the separation of capability, mechanism and comparative value. RSR-11's own attraction as a large synthetic protocol does not address the outstanding attribution and access controls.
+* GROK_RSR_R3_2026_12_09/JOINT_DISPOSITION: retain only the finite analytic trace under its supplied policy, address and calibration assumptions. E06's routing claim uses the complete exogenous prefix. With d=0 the channel collision survives. A table lookup is sufficient to explain public conformance.
+* **Correction to the novelty implication of C04.** CLAUDE_RSR_R4_2026_12_09/DISPOSITION R4-09 already reports the broader W limitation. My size-five pair is an independent concrete illustration of an existing negative result. E09 also reproduces 23 ambiguous groups, 14 completely resolved by W and 23 by all symmetrized triples on nonempty proper subsets. This stronger finite observation has no general reconstruction guarantee. GROK_RSR_R4_2026_12_09/JOINT_DISPOSITION preserves the distinction between affine and dihedral equivalence. The old example is related by a unit multiplier and translation but not dihedrally equivalent.
+* CLAUDE_RSR_30_2026_12_09/JOINT_DISPOSITION RV-01–07: treat 27,28,29 as **three separate calibrations**. No one piece of acquired knowledge has survived the three operations. For 27, after withdrawal both global causal indicators reopen, even though a conditional contrast remains fixed. For 29, C03 fixes the ordinary channel. If instead the same true request q is independently fixed across worlds, the response under the stated law is a+q+b+e = a+q+1+k on the failure fiber. This distinguishes k. Holding an original message fixed across worlds fixes only each world's own request during the substitution. At common q=a=0 the four outputs 1,1,0,0 were independently recovered. Access to this new intervention is not established.
+
+No source law in the reviewed records fills the gap from comparison of controlled examples to a justified cross-context relationship. Preserve MB-1–6. Scientific inquiry into SCC itself should include whether a policy that declines an ambiguous question is better justified than one maximizing apparent resolution.
+
+## E14 | L1 and HOST reconciliation
+
+M research/L0_EXTERNAL_REVIEW_DISPOSITION XR-01–05 and L1_PROOF_DISPOSITION N1–6 align with B01/D02. XR-08 is especially consequential for revision. Never reintroduce a dependent cached conclusion as a seed after its support changes. B02 qualifies a possible overreading of N5. An arbitrary pop sequence supplies no synchronous rank, while a FIFO **level label** plus pending-count invariant does.
+
+L1_BUILD_CLAUDE_DISPOSITION B1–2 and L1_BUILD_RUNNER_REVIEW_DISPOSITION BL-1–4 address entry, fixture validation, launch, process lifetime, interpreter and evidence defects. M L1_BUILD_BOUNDARY H-1–4 keeps runtime inventory, conservative attempt consumption, timeout classification and a consolidated protocol on the freeze path. H-3 already has a later source change in L1_FREEZE_PRECHECK. A changed line is not runtime verification. D03 deliberately tests the limits of a schedule check that its authors already distinguish from scientific adjudication.
+
+H research/freeze/hosted/HOST_0_REVIEW_DISPOSITION records B2/B3 source repairs and unresolved observer authority B1. This supersedes the older HOST summary in my prior context. S research/freeze/host0/PREVIEW_LAUNCHER_REVIEW reports 57 source tests, 32 packages and a 3,443-entry scratch inventory with stubs. The older 39-test checkpoint addresses a different validator. Neither count establishes the other route's readiness. S PRESTART_REVIEW and PREPARATION_TASK_REVIEW are additional preparation records. Preserve the explicit distinction between a limited preview and a qualified environment. No independent guest inspection or launch here.

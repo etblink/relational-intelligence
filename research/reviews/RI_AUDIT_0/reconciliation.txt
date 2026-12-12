@@ -1,0 +1,2 @@
+RSR22 homometric groups, resolved by W, full triples 23 14 23
+common known request zero, action zero [1, 1, 0, 0]

@@ -13,3 +13,5 @@ Reviewer is Codex, identified to this session as based on GPT-6. No independentl
 [RSR review, policy specialization and reconstruction counterexample](C.md) · [Reproducer](check_rsr.py)
 
 [Conformance, controls, host routes and custody](D.md) · [Static accounting](check_inventory.py)
+
+[Reconciliation and minimum proof distinction](E.md) · [CI custody](runs.tsv) · [External source register](donors.tsv)

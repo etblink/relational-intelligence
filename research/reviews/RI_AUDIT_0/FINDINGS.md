@@ -19,3 +19,7 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [D02](D.md) | O,D,U | Distinct validation and algorithm paths still share inputs and invalid expansion. Timing endpoints differ. | E07, L1 schema/build |
 | [D03](D.md) | O,C | Schedule completeness does not establish all rejection semantics. | E07, ledger, harness |
 | [D04](D.md) | O,E,U | Two independent host proposals, neither a completed freeze. | E01, E07, M/H/S |
+| [E11](E.md) | O,R,D | Nine archive identities corroborated. Scope of contract checks and portability caveat. | E03→E08 |
+| [E12](E.md) | M,C,E | Earliest families characterize hereditary optimality, not every minimum-height tree. | B01–02, C01, cited Datalog §3.2 |
+| [E13](E.md) | O,R,C | Prior R4 already covers W failure. Common-request control separates k. | C02–04, E09, R3/R4/R30 |
+| [E14](E.md) | O,E,U | Preserve prior repairs and live readiness blocks separately. | D01–04, cited dispositions |
