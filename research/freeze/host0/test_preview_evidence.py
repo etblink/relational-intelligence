@@ -239,6 +239,90 @@ class EvidenceTests(unittest.TestCase):
             preview.launch(Path("unused"),"unused",{})
 
 
+class GuestReadbackTests(unittest.TestCase):
+    def raw_unit(self):
+        rows = {"Id": TASK+".service", "Slice":"system.slice", "User":"root",
+                "MainPID":"123", "ControlGroup":"/system.slice/"+TASK+".service",
+                "LimitCORE":"0","ReadOnlyPaths":" ".join(evidence.READONLY),
+                "Type":"exec","Restart":"no","KillMode":"control-group","SendSIGKILL":"yes",
+                "RuntimeMaxUSec":"2min","TimeoutStopUSec":"15s","Delegate":"yes",
+                "DelegateControllers":"cpu memory pids","DelegateSubgroup":"observer"}
+        return rows
+
+    def raw(self, rows):
+        return ("\n".join(f"{k}={v}" for k,v in rows.items())+"\n").encode("ascii")
+
+    def test_exact_readback_and_time_normalization(self):
+        rows = self.raw_unit()
+        for value in ("2min","120s"):
+            rows["RuntimeMaxUSec"] = value
+            check = evidence.verify_systemd_readback(self.raw(rows),TASK,123)
+            self.assertEqual(check["state"],"PASS")
+            self.assertEqual(check["kernel_enforcement"],"NOT_EVALUATED")
+        self.assertEqual(evidence._seconds("1min 30s"),90)
+
+    def test_reference_containerd_values_do_not_satisfy_preview(self):
+        rows = self.raw_unit()
+        rows.update(Id="containerd.service", User="", MainPID="686",
+                    ControlGroup="/system.slice/containerd.service",
+                    LimitCORE="infinity", ReadOnlyPaths="", Type="notify",
+                    Restart="always", KillMode="process", RuntimeMaxUSec="infinity",
+                    TimeoutStopUSec="1min 30s", DelegateControllers="cpu cpuset io memory pids",
+                    DelegateSubgroup="")
+        with self.assertRaises(ValueError):
+            evidence.verify_systemd_readback(self.raw(rows),TASK,123)
+
+    def test_raw_adverse_and_missing_fields(self):
+        rows = self.raw_unit()
+        for changes in ({"DelegateControllers":"cpu cpuset io memory pids"},
+                        {"DelegateControllers":"cpu memory pids pids"},
+                        {"DelegateSubgroup":""},{"User":""},{"MainPID":"0123"},
+                        {"ControlGroup":rows["ControlGroup"]+"/observer"},
+                        {"RuntimeMaxUSec":"infinity"},{"TimeoutStopUSec":"1min 30s"},
+                        {"RuntimeMaxUSec":"1min 60s"},{"ReadOnlyPaths":""},{"LimitCORE":"infinity"}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                evidence.verify_systemd_readback(self.raw(dict(rows,**changes)),TASK,123)
+        raw = self.raw(rows)
+        for bad in (raw+b"Delegate=yes\n",raw+b"Other=1\n",raw.replace(b"User=root\n",b""),raw+b"\xff"):
+            with self.subTest(bad=bad[-40:]), self.assertRaises(ValueError):
+                evidence.verify_systemd_readback(bad,TASK,123)
+
+    def test_normalized_observation_binds_actual_bytes(self):
+        contract, observed = EvidenceTests().unit()
+        raw, pin = encoded(contract)
+        a = dict(authority(),unit_sha256=pin)
+        systemd = self.raw(self.raw_unit())
+        observed["raw_sha256"] = hashlib.sha256(systemd).hexdigest()
+        self.assertEqual(evidence.validate_unit_with_raw(raw,a,observed,123,systemd)["state"],"PASS")
+        observed["raw_sha256"] = DIGEST
+        with self.assertRaisesRegex(ValueError,"not bound"):
+            evidence.validate_unit_with_raw(raw,a,observed,123,systemd)
+
+    def runtime(self):
+        return {"schema":"ri.host0.preview-runtime.v1-draft","boot_id":BOOT,
+                "python_path":startup.GUEST_PYTHON,"python_sha256":DIGEST,
+                "python_version":"3.12.3","sys_path":list(startup.GUEST_PYTHON_PATH),
+                "zip_absent":True,"packages":dict(startup.GUEST_PACKAGES),
+                "stdlib_inventory_sha256":DIGEST,"dynamic_inventory_sha256":DIGEST,
+                "package_authentication_sha256":DIGEST}
+
+    def check_runtime(self, record):
+        raw,pin = encoded(record)
+        return startup.verify_runtime_record(raw,dict(authority(),runtime_manifest_sha256=pin))
+
+    def test_runtime_record_bound_to_actual_guest_versions(self):
+        self.assertEqual(self.check_runtime(self.runtime()),self.runtime())
+
+    def test_remeasured_wrong_runtime_claims_rejected(self):
+        for changes in ({"boot_id":BOOT[:-1]+"2"},{"python_path":"/usr/bin/python3"},
+                        {"python_version":"3.13.0"},{"zip_absent":False},{"zip_absent":1},
+                        {"sys_path":["/tmp",*startup.GUEST_PYTHON_PATH]},
+                        {"packages":dict(startup.GUEST_PACKAGES,systemd="256")},
+                        {"dynamic_inventory_sha256":None}):
+            with self.subTest(changes=changes),self.assertRaises(ValueError):
+                self.check_runtime(dict(self.runtime(),**changes))
+
+
 class CustodyTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
