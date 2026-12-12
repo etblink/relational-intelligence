@@ -1,0 +1,41 @@
+same lost records 96 surviving old certainties 360
+compatible prefixes 352
+group method correct wrong uncertain incompatible
+novel continued 1632 0 384 0
+novel old 1134 276 90 516
+novel proactive 708 0 1308 0
+novel trigger 1182 276 558 0
+original continued 360 0 160 0
+original old 448 0 72 0
+original proactive 340 0 180 0
+original trigger 448 0 72 0
+worst extra: adaptive, fixed, prefixes
+0 0 202
+1 1 40
+2 2 16
+2 3 24
+3 3 12
+3 4 30
+3 5 8
+4 4 4
+5 5 4
+5 6 6
+6 6 4
+7 7 2
+actual extra: family, questions, tables
+novel 0 722
+novel 1 392
+novel 2 400
+novel 3 314
+novel 4 70
+novel 5 72
+novel 6 36
+novel 7 10
+original 0 346
+original 1 24
+original 2 48
+original 3 74
+original 4 4
+original 5 14
+original 6 8
+original 7 2
