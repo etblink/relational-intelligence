@@ -107,3 +107,24 @@ Run [48923840510](https://github.com/etblink/relational-intelligence/actions/run
 ```
 
 Mathematical result: for any enumerated admitted edges, premise lists, targets and pointwise-equivalent Boolean/propositional seed valuation, the donor Boolean step and RI-side positive existential rule step agree pointwise, and so do their arbitrary finite iterations. Does not prove the representation faithfully encodes a particular RI manifest, its finite stabilization bound, all witnesses, equivariance or compiled circuit behavior. Parallel rule instances are retained in enumeration but cannot be recovered from closure truth values. The outsider Boolean function p.1 && !p.2 passes both donor contrast predicates yet disagrees with xor at (false,true); relative completeness remains valid for the named donor class. No F4 independent reviewer acceptance yet, no imported proof dependency or recipient-wide qualification. Recommended next bounded mathematical target: F5 pairwise separation reduction to donor relative completeness, with explicit domain/family limits and independent review of both bridges before integration. No change to active L1-FREEZE.
+
+
+## QSD-T2 R1 — finite pairwise SCC transfer
+
+2026-12-11 Pacific. Owner authorized continuation. **IN_PROGRESS / NOT_QUALIFIED.** [WitnessConsumer.lean](../research/qsd_t2/WitnessConsumer.lean), source commit [84cd6f89408a11caf047174ceb1a9a638bc61518](https://github.com/etblink/relational-intelligence/commit/84cd6f89408a11caf047174ceb1a9a638bc61518); execution candidate [247773d4eaf3337f06c20265dee96944f9af4432](https://github.com/etblink/relational-intelligence/commit/247773d4eaf3337f06c20265dee96944f9af4432), [run #48924347241](https://github.com/etblink/relational-intelligence/actions/runs/48924347241) queued when inspected. Reuses branch-only workflow (historical T1 workflow name), retains T1 checks, adds exact ten named T2 axiom roots and a separate sentinel. No new CI infrastructure, no model access or LAB-0. No change to L1-FREEZE.
+
+### Mapping and acceptance
+
+Let B be the branch type, I the witness ID type, Y(i) the typed output of witness i, observe(i,b) its total deterministic observation, W an enumerated finite list of witness IDs, R an enumerated list of required branch pairs. Require decidable equality on each output type for the Boolean bridge, and on witness IDs for deletion. R encodes F5 unordered distinct pairs by chosen ordered representatives; coverage is orientation-invariant, while list residue counts may include repeated pairs. No cardinality assertion for a mathematical set follows from list lengths without deduplication. Witness identities remain distinct even when functions coincide. No need for all of B to be finite for these finite enumerated obligations.
+
+Encode a pair as some(b,c) and introduce fresh formal reference none, not an actual branch or true mechanism. Each donor obligation always accepts none and accepts some(b,c) exactly when observe(i,b)=observe(i,c). Donor rivals list is map some R. Thus donor acceptance of an actual pair means UNRESOLVED, not correct candidate behavior. The construction uses the donor generic relative-completeness theorem rather than its particular support-polarity example.
+
+Required roots:
+- reference_sound; coverage_iff_relative_complete; coverage_iff_residue_empty; residue_pair_iff: exact correspondence and explicit unresolved pair membership.
+- deletion_failure_iff_private; deletion_minimal_iff_private: F5-P2, deletion of every occurrence of the given ID, under original coverage. Not minimum cardinality, uniqueness, or storage-deletion authority.
+- target_identification_iff_coverage: F5-P3 when R enumerates exactly all target-disagreeing ordered pairs (both orientations in this statement, stronger enumeration than required in practice); equal observations imply equal targets iff all target-disagreeing pairs are covered. No efficient enumeration or actual mechanism identification claimed.
+- anchor_not_pairwise_control: anchor 0 distinguished from 1 and 2 but (1,2) remains unresolved; fixed-reference separation alone insufficient.
+- empty_and_diagonal_control: empty witness list cannot separate a nonempty pair list; a diagonal pair is never separable; empty pair list vacuously covered. Actual F5 domain excludes diagonals.
+- duplicate_witness_control: distinct witness IDs with equal behavior need not both be retained for this coverage question.
+
+Accept only exact run head and donor pin, 6 strict builds, 17 T1 + 10 T2 axiom reports, allowed axioms only, both sentinels, artifact, independent review before GREEN_QUALIFIED. Scope: finite declared observations and pairs only; no universal SCC, actual learning or causal identification, deployment authority, or changes to RSR-30. The analytical bridge does not substitute for a frozen candidate evaluation or prove a witness family's adequacy for unenumerated alternatives.
