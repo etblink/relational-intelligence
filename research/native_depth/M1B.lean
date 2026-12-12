@@ -193,7 +193,7 @@ theorem unfounded_never_reached (X : A → Prop)
       · have hn := ih a ha
         rw [hp] at hn
         contradiction
-      · obtain ⟨p, hm, hx⟩ := hR e he (ht ▸ ha)
+      · obtain ⟨p, hm, hx⟩ := hR e he (by rw [ht]; exact ha)
         have hn := ih p hx
         rw [hp p hm] at hn
         contradiction
@@ -213,11 +213,9 @@ def emptySeed (_ : Bool) : Bool := false
 
 theorem two_cycle_control :
     ∀ k a, rounds [false,true] cyclePremises cycleTarget emptySeed k a = false := by
-  apply unfounded_never_reached [false,true] cyclePremises cycleTarget emptySeed (fun _ => True)
-  · intro a _
-    rfl
-  · intro e _ _
-    exact ⟨!e, by simp [cyclePremises], trivial⟩
+  intro k a
+  exact unfounded_never_reached [false,true] cyclePremises cycleTarget emptySeed (fun _ => True)
+    (fun _ _ => rfl) (fun e _ _ => ⟨!e, by simp [cyclePremises], trivial⟩) k a trivial
 
 theorem seeded_cycle_control :
     rounds [false,true] cyclePremises cycleTarget (fun a => a) 1 false = true ∧
