@@ -69,3 +69,41 @@ Current execution: local environment has git 2.47.3 but no lean/lake/elan on PAT
 - [check.sh](../research/qsd/check.sh): pin check, strict direct compilation of six module roots, exact set of 17 selected axiom reports, standard-axiom allowlist, unique completion sentinel. Not exhaustive imported-environment axiom enumeration. Source hashes and toolchain version retained. Empty carrier follows vacuously from universal statement; no dedicated empty-carrier executable fixture. Parallel edge identity not recovered by Boolean output.
 - [Branch-only workflow](../.github/workflows/qsd-t1.yml): standard runner, read-only contents permissions, pinned checkout and artifact actions, pinned donor commit, exact versioned Lean release with observed archive hash, no candidate secrets or LAB-0. Archive hash is recorded, not compared to a predeclared trusted digest; package availability and artifact retention are runtime obligations. No Lake hooks invoked. Scope limited to this branch, not an RI-wide CI dependency.
 - Acceptance: exact run head, six strict build successes, 17 expected reports with allowed axioms only, consumer and negative controls, unique sentinel, log artifact. A green CI run alone is not GREEN_QUALIFIED; inspect evidence and arrange independent review. If infrastructure or elaboration fails preserve RED/BLOCKED distinction; do not weaken checks to pass. No F1 finite stabilization, full witness recovery, circuit correctness, causal capacity, architecture selection or RSR reopening follows.
+
+
+### R1 execution disposition — CI_GREEN / REVIEW_PENDING
+
+Run [48923840510](https://github.com/etblink/relational-intelligence/actions/runs/48923840510), job [150469352128](https://github.com/etblink/relational-intelligence/actions/runs/48923840510/job/150469352128), completed successfully. Inspected job steps, raw logs and artifact metadata. Six strict module builds, 17 exact selected axiom reports (10 donor + 7 recipient), zero forbidden axioms in those reports, four concrete controls, consumer and check sentinels; evidence upload succeeded. Lean proof of one_step/all_rounds/seed_persists depends only on propext and Quot.sound; four controls axiom-free. Artifact [16594033486](https://github.com/etblink/relational-intelligence/actions/runs/48923840510/artifacts/16594033486), 2521 bytes, SHA256 48bddd44ea98cc28424ccd054951fbe282f069b555e1503c6060b1ce8272ecf4, expiry 2027-03-12 UTC. Artifact bytes not independently downloaded or rehashed. Preserve selected log lines below against expiry. No Lean warnings reported; runner emitted Node action deprecation warnings, not proof failures.
+
+```text
+2026-12-12T03:13:40.8651737Z 5f2069e6f5db73780f374ccb49ce8ea649aa20a0cebf0116816744c999ce72aa  /home/runner/work/_temp/lean-4.32.2-linux.tar.zst
+2026-12-12T03:13:49.3560206Z RI_HEAD=cde4e154658bad2ec5c0edcb5d7add644c46039f
+2026-12-12T03:13:49.3572347Z QSD_HEAD=97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:49.3922397Z Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+2026-12-12T03:13:51.0495650Z BUILD_OK QSD/Carriers
+2026-12-12T03:13:52.5959148Z BUILD_OK QSD/EpochI
+2026-12-12T03:13:55.0839920Z BUILD_OK QSD/EpochII
+2026-12-12T03:13:56.5007947Z BUILD_OK QSD/ExtensionCalculus
+2026-12-12T03:13:57.1189278Z BUILD_OK QSD/Weave
+2026-12-12T03:13:57.3749064Z BUILD_OK QSD
+2026-12-12T03:13:57.7117908Z AXIOMS_OK QSD.EpochI.applyRulesStep_extensive: ['propext']
+2026-12-12T03:13:57.7118712Z AXIOMS_OK QSD.EpochI.iterRuleClosure_monotone: ['propext']
+2026-12-12T03:13:57.7119534Z AXIOMS_OK QSD.EpochI.iterRuleClosure_fixpoint_idempotent: ['propext']
+2026-12-12T03:13:57.7120233Z AXIOMS_OK QSD.EpochI.groundDerives_iff_exists_depth: ['propext']
+2026-12-12T03:13:57.7121341Z AXIOMS_OK QSD.EpochI.completenessRelativeToClass_iff_unseparated_nil: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:13:57.7122264Z AXIOMS_OK QSD.EpochI.transfer_separation_witness: []
+2026-12-12T03:13:57.7123092Z AXIOMS_OK QSD.ExtensionCalculus.categoryOfEdges_relation_invariant: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7124088Z AXIOMS_OK QSD.ExtensionCalculus.obstruction_persists: []
+2026-12-12T03:13:57.7125311Z AXIOMS_OK QSD.ExtensionCalculus.Witnesses.conflict_total_obstructed: ['propext']
+2026-12-12T03:13:57.7126209Z AXIOMS_OK QSD.EpochII.cgr_approximate_lumpability_linear_bound: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:13:57.7126963Z AXIOMS_OK RI.QSDTransfer.one_step: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7127532Z AXIOMS_OK RI.QSDTransfer.all_rounds: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7128225Z AXIOMS_OK RI.QSDTransfer.seed_persists: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7128808Z AXIOMS_OK RI.QSDTransfer.unseen_cell_counterexample: []
+2026-12-12T03:13:57.7129454Z AXIOMS_OK RI.QSDTransfer.parallel_and_empty_premise_control: []
+2026-12-12T03:13:57.7130199Z AXIOMS_OK RI.QSDTransfer.unsupported_cycle_control: []
+2026-12-12T03:13:57.7130938Z AXIOMS_OK RI.QSDTransfer.no_admitted_rules_control: []
+2026-12-12T03:13:57.7131504Z QSD_T1_R1_CHECKS_PASSED
+```
+
+Mathematical result: for any enumerated admitted edges, premise lists, targets and pointwise-equivalent Boolean/propositional seed valuation, the donor Boolean step and RI-side positive existential rule step agree pointwise, and so do their arbitrary finite iterations. Does not prove the representation faithfully encodes a particular RI manifest, its finite stabilization bound, all witnesses, equivariance or compiled circuit behavior. Parallel rule instances are retained in enumeration but cannot be recovered from closure truth values. The outsider Boolean function p.1 && !p.2 passes both donor contrast predicates yet disagrees with xor at (false,true); relative completeness remains valid for the named donor class. No F4 independent reviewer acceptance yet, no imported proof dependency or recipient-wide qualification. Recommended next bounded mathematical target: F5 pairwise separation reduction to donor relative completeness, with explicit domain/family limits and independent review of both bridges before integration. No change to active L1-FREEZE.
