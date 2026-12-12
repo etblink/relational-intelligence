@@ -20,4 +20,4 @@ L0 administratively complete; L1 is the sole active gate (owner authorized 2026-
 - Substrate comparison: symbolic, graph, dense/other neural, hybrid and custom architectures.
 - Geometry and information (forward): candidate symmetries, all four classical Hopf fibrations, Spin(9), information persistence. Require separately justified computational relevance; no physical hypothesis imported as truth.
 
-First active work: L1-PROOF, followed by schema, implementation preparation and protocol freeze as mapped in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). No actual LAB-0 execution or model modification authorized by this roadmap.
+L1 proof, schema and source reviews are complete within their stated scopes. [Open obligations](OPEN_QUESTIONS.md) retain the blocked formal precheck. HOST-0 is paused. The [review-rule study](review_rule/README.md) asks when feedback justifies a prediction after evidence changes. Its next question is how to detect a change of rule. No LAB-0 execution or model modification follows from this work.

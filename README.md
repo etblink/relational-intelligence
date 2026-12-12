@@ -2,7 +2,7 @@
 
 An independent, evidence-driven investigation into the structure, emergence, and responsible purpose of intelligence.
 
-**Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. No experimental results are claimed.
+**Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. The [review-rule study](research/review_rule/README.md) explores when feedback helps a system revise a claim after a report is withdrawn. This result is provisional.
 
 ## Foundational inspiration
 
@@ -22,7 +22,7 @@ The related [mathematical research](https://github.com/etblink/math) may inform 
 
 We seek truth, not confirmation of a preferred theory. Preserve negative results, unresolved obligations, assumptions, baselines and independent evidence. Do not equate a failed method with a refuted proposition. Claims of understanding require behavioral and causal evidence, not fluent explanations alone.
 
-L1 is the sole active gate. The [transition record](research/L1_ACTIVATION.md) specifies its bounded authority, work packages and exit criteria. The [L0 reconciliation](research/L0_BOUNDARY_REVIEW.md) and [external review disposition](research/L0_EXTERNAL_REVIEW_DISPOSITION.md) preserve the reviewed foundation. LAB-0 suite execution remains reserved for separately authorized L2. No model downloads, weight interventions, paid compute or deployment authorized.
+L1 is the sole active gate. We prioritize small, reproducible studies under [minimum sufficient rigor](research/L1_ACTIVATION.md#minimum-sufficient-rigor). VM and HOST-0 work is paused. The [transition record](research/L1_ACTIVATION.md) specifies its bounded authority, work packages and exit criteria. The [L0 reconciliation](research/L0_BOUNDARY_REVIEW.md) and [external review disposition](research/L0_EXTERNAL_REVIEW_DISPOSITION.md) preserve the reviewed foundation. LAB-0 suite execution remains reserved for separately authorized L2. No model downloads, weight interventions, paid compute or deployment authorized.
 
 ## Participate and track progress
 
