@@ -76,7 +76,7 @@ for name, body in reports:
     axioms = {a.strip() for a in body.split(",") if a.strip()}
     assert axioms <= allowed, (name, axioms - allowed)
     print(f"AXIOMS_OK {name}: {sorted(axioms)}")
-assert sum(line.strip().strip('"') == "QSD_T2_R1_CONSUMER_COMPLETE"
+assert sum(line.strip().strip('"') == "QSD_T2_R2_CONSUMER_COMPLETE"
            for line in log.splitlines()) == 1, "missing/duplicate sentinel"
-print("QSD_T2_R1_CHECKS_PASSED")
+print("QSD_T2_R2_CHECKS_PASSED")
 PY
