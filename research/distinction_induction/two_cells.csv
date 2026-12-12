@@ -1,0 +1,16 @@
+row,column,shape,records,joint_changes,target_definite,target_changes,example_visible,before,after
+0,1,row,1948,24,1632,24,m11c0,AS,AS|SA
+0,2,row,1948,24,1632,24,m11a0,AS,AS|SA
+0,3,row,1948,24,1632,24,m1160,AS,AS|SA
+1,0,column,1948,24,1632,24,m220c,AS,AS|SA
+1,1,separate,1988,4,1712,4,m33cc,SS,AA|SS
+1,2,separate,1988,4,1712,4,m55aa,SS,AA|SS
+1,3,separate,1988,4,1712,4,m6600,SS,AA|SS
+2,0,column,1948,24,1632,24,m202c,AS,AS|SA
+2,1,separate,1988,4,1712,4,m3c3c,SS,AA|SS
+2,2,separate,1988,4,1712,4,m5a5a,SS,AA|SS
+2,3,separate,1988,4,1712,4,m6060,SS,AA|SS
+3,0,column,1948,24,1632,24,m022c,AS,AS|SA
+3,1,separate,1988,4,1712,4,m0cc0,SS,AA|SS
+3,2,separate,1988,4,1712,4,m0aa0,SS,AA|SS
+3,3,separate,1988,4,1712,4,m0660,SS,AA|SS

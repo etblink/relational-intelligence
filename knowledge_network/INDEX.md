@@ -72,3 +72,5 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [Structure discovery](../research/structure_discovery/README.md) — follows the hidden-rule study, tests the limits of its XOR assumption and relates to F1, F2 and F5. Preserves the clean completion criterion, adaptive comparisons and a counterexample when both role bounds are relaxed. Exploratory only.
 
 [Explanation repair](../research/explanation_repair/README.md) — follows structure discovery and tests the limits of waiting for inconsistency. Related to F1, F2 and F5. Preserves the 96 exact collisions, the role-split construction, the error alternative and the cost of withholding judgment. Exploratory only.
+
+[Learning distinctions from examples](../research/distinction_induction/README.md) — follows explanation repair and relates to F1, F2 and F5. Preserves the small examples, the two policies that agree on all original one-entry predictions and the two-entry probes that distinguish them. [Distance argument](../research/distinction_induction/EVIDENCE.md#why-two-hidden-entries-are-necessary-and-sufficient). Exploratory only.

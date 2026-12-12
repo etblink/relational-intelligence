@@ -14,6 +14,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Transfer](research/rule_transfer/README.md) | Does the earlier rule still apply? | Adaptive questioning reduced the worst-case cost from ten replies to nine. |
 | [Structure discovery](research/structure_discovery/README.md) | Which competing patterns fit? | Nine adaptive replies resolved 448 of 520 tables versus 280 for the best fixed schedule. |
 | [Explanation repair](research/explanation_repair/README.md) | When should a system question its assumptions? | Testing rival explanations exposed 276 wrong predictions. Follow-up questions corrected 120 and left 156 unresolved. |
+| [Learning distinctions](research/distinction_induction/README.md) | Can a learner recover the repair from small examples? | Twenty judgments recovered the full policy. Two restrictions became visible in predictions only after a second entry was hidden. |
 
 ## Foundational inspiration
 

@@ -1,0 +1,7 @@
+# Can one more missing entry distinguish the two policies?
+
+**12 December 2026 · planned after [the deletion test code](https://github.com/etblink/relational-intelligence/blob/682a467d2456aff27c4e495ba666302efc891ec1/research/distinction_induction/audit.py) and the first [deletion results](deletions.csv).** The twelve remaining exclusions allow 432 extra tables without changing any single missing answer on clean records from the expanded teacher. Does this equivalence survive losing a second entry?
+
+Freeze both policies from that comparison. Keep the same 2,536 possible true tables, with no noise. By symmetry it suffices to hide the upper left entry plus one more in its row, in its column, or off both. Check all fifteen positions individually. Group by **distinct visible records** within each mask. Compare both the possible pairs of answers and the marginal answers for the original target. Expect at least one originally definite target to become ambiguous when the two restrictions are dropped. Save counts for each mask, examples and any null results.
+
+Cross-check the second policy independently. The two omitted patterns have one A per row and column or one S per row and column. Test whether the extra tables are exactly the images of these patterns with every role represented, against literal detection of the twelve remaining exclusions. Check full tables, not just counts. Any discrepancy invalidates this characterization. No retraining, extra teacher queries or change to earlier scoring. Same L1 scope and resource bounds as the [first plan](PLAN.md).
