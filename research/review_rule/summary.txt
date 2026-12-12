@@ -1,0 +1,7 @@
+contexts 432 memory_states 6 transport_checks 10368
+link probe cases uncertain errors_by_method compact replay ignore_reply force_link stale discard
+linked neutral 216 96 errors 0 0 0 0 120 192
+unbound neutral 216 96 errors 0 0 0 0 120 192
+linked informative 432 0 errors 0 0 192 0 144 288
+unbound informative 432 192 errors 0 0 0 192 240 384
+all all 1296 384 errors 0 0 192 192 624 1056
