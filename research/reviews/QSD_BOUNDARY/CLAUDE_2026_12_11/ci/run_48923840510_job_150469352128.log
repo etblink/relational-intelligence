@@ -1,0 +1,325 @@
+﻿2026-12-12T03:13:36.4403981Z Current runner version: '2.338.2'
+2026-12-12T03:13:36.4425808Z ##[group]Runner Image Provisioner
+2026-12-12T03:13:36.4426529Z Hosted Compute Agent
+2026-12-12T03:13:36.4427038Z Version: 20261111.635
+2026-12-12T03:13:36.4427531Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T03:13:36.4428083Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T03:13:36.4428646Z Worker ID: {6f04f63a-abc7-4ae5-aa7a-425fe9d750ad}
+2026-12-12T03:13:36.4429190Z Region: centralus
+2026-12-12T03:13:36.4429593Z Cloud: Azure
+2026-12-12T03:13:36.4430032Z ##[endgroup]
+2026-12-12T03:13:36.4431511Z ##[group]Operating System
+2026-12-12T03:13:36.4432030Z Ubuntu
+2026-12-12T03:13:36.4432434Z 24.04.5
+2026-12-12T03:13:36.4432834Z LTS
+2026-12-12T03:13:36.4433250Z ##[endgroup]
+2026-12-12T03:13:36.4433658Z ##[group]Runner Image
+2026-12-12T03:13:36.4434486Z Image: ubuntu-24.04
+2026-12-12T03:13:36.4434948Z Version: 20261129.29.1
+2026-12-12T03:13:36.4436024Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-12T03:13:36.4437189Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-12T03:13:36.4437938Z ##[endgroup]
+2026-12-12T03:13:36.4439896Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T03:13:36.4442405Z Contents: read
+2026-12-12T03:13:36.4442869Z Metadata: read
+2026-12-12T03:13:36.4443320Z ##[endgroup]
+2026-12-12T03:13:36.4445245Z Secret source: Actions
+2026-12-12T03:13:36.4445968Z Cache mode: write
+2026-12-12T03:13:36.4446525Z Prepare workflow directory
+2026-12-12T03:13:36.4724270Z Prepare all required actions
+2026-12-12T03:13:36.4782294Z Getting action download info
+2026-12-12T03:13:36.8659493Z Download action repository 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683' (SHA:11bd71901bbe5b1630ceea73d27597364c9af683)
+2026-12-12T03:13:37.0000220Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-12T03:13:37.2176921Z Complete job name: check
+2026-12-12T03:13:37.2918647Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+2026-12-12T03:13:37.2919598Z with:
+2026-12-12T03:13:37.2919993Z   persist-credentials: false
+2026-12-12T03:13:37.2920473Z   repository: etblink/relational-intelligence
+2026-12-12T03:13:37.2923963Z   token: ***
+2026-12-12T03:13:37.2924358Z   ssh-strict: true
+2026-12-12T03:13:37.2924775Z   ssh-user: git
+2026-12-12T03:13:37.2925148Z   clean: true
+2026-12-12T03:13:37.2925543Z   sparse-checkout-cone-mode: true
+2026-12-12T03:13:37.2925992Z   fetch-depth: 1
+2026-12-12T03:13:37.2926383Z   fetch-tags: false
+2026-12-12T03:13:37.2926783Z   show-progress: true
+2026-12-12T03:13:37.2927166Z   lfs: false
+2026-12-12T03:13:37.2927522Z   submodules: false
+2026-12-12T03:13:37.2927967Z   set-safe-directory: true
+2026-12-12T03:13:37.2928542Z ##[endgroup]
+2026-12-12T03:13:37.5402551Z Syncing repository: etblink/relational-intelligence
+2026-12-12T03:13:37.5405042Z ##[group]Getting Git version info
+2026-12-12T03:13:37.5405994Z Working directory is '/home/runner/work/relational-intelligence/relational-intelligence'
+2026-12-12T03:13:37.5407421Z [command]/usr/bin/git version
+2026-12-12T03:13:37.5467159Z git version 2.56.1
+2026-12-12T03:13:37.5485569Z ##[endgroup]
+2026-12-12T03:13:37.5498996Z Temporarily overriding HOME='/home/runner/work/_temp/5919ac0b-65b6-4790-9fbd-ce575bd50d00' before making global git config changes
+2026-12-12T03:13:37.5500421Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T03:13:37.5504878Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/relational-intelligence/relational-intelligence
+2026-12-12T03:13:37.5549564Z Deleting the contents of '/home/runner/work/relational-intelligence/relational-intelligence'
+2026-12-12T03:13:37.5553082Z ##[group]Initializing the repository
+2026-12-12T03:13:37.5557497Z [command]/usr/bin/git init /home/runner/work/relational-intelligence/relational-intelligence
+2026-12-12T03:13:37.5654468Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T03:13:37.5655975Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T03:13:37.5657090Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T03:13:37.5658211Z hint: call:
+2026-12-12T03:13:37.5658896Z hint:
+2026-12-12T03:13:37.5659671Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T03:13:37.5660493Z hint:
+2026-12-12T03:13:37.5661538Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T03:13:37.5662607Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T03:13:37.5663471Z hint:
+2026-12-12T03:13:37.5664168Z hint: 	git branch -m <name>
+2026-12-12T03:13:37.5664900Z hint:
+2026-12-12T03:13:37.5666384Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T03:13:37.5667735Z Initialized empty Git repository in /home/runner/work/relational-intelligence/relational-intelligence/.git/
+2026-12-12T03:13:37.5672142Z [command]/usr/bin/git remote add origin https://github.com/etblink/relational-intelligence
+2026-12-12T03:13:37.5728711Z ##[endgroup]
+2026-12-12T03:13:37.5730511Z ##[group]Disabling automatic garbage collection
+2026-12-12T03:13:37.5732041Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T03:13:37.5759536Z ##[endgroup]
+2026-12-12T03:13:37.5761074Z ##[group]Setting up auth
+2026-12-12T03:13:37.5763438Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:37.5796210Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:37.6124245Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:37.6173783Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:37.6351159Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T03:13:37.6388113Z ##[endgroup]
+2026-12-12T03:13:37.6389004Z ##[group]Fetching the repository
+2026-12-12T03:13:37.6398659Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cde4e154658bad2ec5c0edcb5d7add644c46039f:refs/remotes/origin/research/sophontic-qsd
+2026-12-12T03:13:38.1253511Z From https://github.com/etblink/relational-intelligence
+2026-12-12T03:13:38.1255171Z  * [new ref]         cde4e154658bad2ec5c0edcb5d7add644c46039f -> origin/research/sophontic-qsd
+2026-12-12T03:13:38.1266186Z ##[endgroup]
+2026-12-12T03:13:38.1267353Z ##[group]Determining the checkout info
+2026-12-12T03:13:38.1268249Z ##[endgroup]
+2026-12-12T03:13:38.1268763Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T03:13:38.1328474Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T03:13:38.1360522Z ##[group]Checking out the ref
+2026-12-12T03:13:38.1365692Z [command]/usr/bin/git checkout --progress --force -B research/sophontic-qsd refs/remotes/origin/research/sophontic-qsd
+2026-12-12T03:13:38.1532116Z Switched to a new branch 'research/sophontic-qsd'
+2026-12-12T03:13:38.1534407Z branch 'research/sophontic-qsd' set up to track 'origin/research/sophontic-qsd'.
+2026-12-12T03:13:38.1547385Z ##[endgroup]
+2026-12-12T03:13:38.1584401Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T03:13:38.1617140Z cde4e154658bad2ec5c0edcb5d7add644c46039f
+2026-12-12T03:13:38.1625312Z ##[group]Removing auth
+2026-12-12T03:13:38.1628607Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:38.1656098Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:38.1821485Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:38.1843143Z http.https://github.com/.extraheader
+2026-12-12T03:13:38.1849602Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T03:13:38.1880394Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:38.2037627Z ##[endgroup]
+2026-12-12T03:13:38.2360222Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+2026-12-12T03:13:38.2361701Z with:
+2026-12-12T03:13:38.2362567Z   repository: SophonticAI/Quantitative-Symbolic-Dynamics
+2026-12-12T03:13:38.2363708Z   ref: 97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:38.2364725Z   path: qsd-upstream
+2026-12-12T03:13:38.2365502Z   persist-credentials: false
+2026-12-12T03:13:38.2373119Z   token: ***
+2026-12-12T03:13:38.2373861Z   ssh-strict: true
+2026-12-12T03:13:38.2374593Z   ssh-user: git
+2026-12-12T03:13:38.2375338Z   clean: true
+2026-12-12T03:13:38.2376069Z   sparse-checkout-cone-mode: true
+2026-12-12T03:13:38.2376922Z   fetch-depth: 1
+2026-12-12T03:13:38.2377683Z   fetch-tags: false
+2026-12-12T03:13:38.2378403Z   show-progress: true
+2026-12-12T03:13:38.2379297Z   lfs: false
+2026-12-12T03:13:38.2379975Z   submodules: false
+2026-12-12T03:13:38.2380919Z   set-safe-directory: true
+2026-12-12T03:13:38.2381730Z ##[endgroup]
+2026-12-12T03:13:38.3084656Z Syncing repository: SophonticAI/Quantitative-Symbolic-Dynamics
+2026-12-12T03:13:38.3087825Z ##[group]Getting Git version info
+2026-12-12T03:13:38.3090204Z Working directory is '/home/runner/work/relational-intelligence/relational-intelligence/qsd-upstream'
+2026-12-12T03:13:38.3127354Z [command]/usr/bin/git version
+2026-12-12T03:13:38.3161156Z git version 2.56.1
+2026-12-12T03:13:38.3177264Z ##[endgroup]
+2026-12-12T03:13:38.3188650Z Temporarily overriding HOME='/home/runner/work/_temp/00b94c47-9d1a-4ea8-8b8f-0e502fc8614e' before making global git config changes
+2026-12-12T03:13:38.3192164Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T03:13:38.3195350Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/relational-intelligence/relational-intelligence/qsd-upstream
+2026-12-12T03:13:38.3224440Z ##[group]Initializing the repository
+2026-12-12T03:13:38.3229154Z [command]/usr/bin/git init /home/runner/work/relational-intelligence/relational-intelligence/qsd-upstream
+2026-12-12T03:13:38.3265288Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T03:13:38.3268244Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T03:13:38.3270925Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T03:13:38.3273386Z hint: call:
+2026-12-12T03:13:38.3275640Z hint:
+2026-12-12T03:13:38.3277289Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T03:13:38.3278769Z hint:
+2026-12-12T03:13:38.3281085Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T03:13:38.3283757Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T03:13:38.3285940Z hint:
+2026-12-12T03:13:38.3287663Z hint: 	git branch -m <name>
+2026-12-12T03:13:38.3288937Z hint:
+2026-12-12T03:13:38.3290426Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T03:13:38.3293676Z Initialized empty Git repository in /home/runner/work/relational-intelligence/relational-intelligence/qsd-upstream/.git/
+2026-12-12T03:13:38.3297864Z [command]/usr/bin/git remote add origin https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics
+2026-12-12T03:13:38.3339847Z ##[endgroup]
+2026-12-12T03:13:38.3342146Z ##[group]Disabling automatic garbage collection
+2026-12-12T03:13:38.3343713Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T03:13:38.3371281Z ##[endgroup]
+2026-12-12T03:13:38.3373296Z ##[group]Setting up auth
+2026-12-12T03:13:38.3376055Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:38.3454371Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:38.3675560Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:38.3716829Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:38.3909943Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T03:13:38.3958614Z ##[endgroup]
+2026-12-12T03:13:38.3960136Z ##[group]Fetching the repository
+2026-12-12T03:13:38.3969695Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:38.7247770Z From https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics
+2026-12-12T03:13:38.7249235Z  * branch            97bbd423779f41859f4a05fd47658cad5cb86269 -> FETCH_HEAD
+2026-12-12T03:13:38.7252084Z ##[endgroup]
+2026-12-12T03:13:38.7253183Z ##[group]Determining the checkout info
+2026-12-12T03:13:38.7254539Z ##[endgroup]
+2026-12-12T03:13:38.7259915Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T03:13:38.7403265Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T03:13:38.7436347Z ##[group]Checking out the ref
+2026-12-12T03:13:38.7438855Z [command]/usr/bin/git checkout --progress --force 97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:38.7507302Z Note: switching to '97bbd423779f41859f4a05fd47658cad5cb86269'.
+2026-12-12T03:13:38.7508756Z 
+2026-12-12T03:13:38.7510116Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-12T03:13:38.7512117Z changes and commit them, and you can discard any commits you make in this
+2026-12-12T03:13:38.7513698Z state without impacting any branches by switching back to a branch.
+2026-12-12T03:13:38.7514515Z 
+2026-12-12T03:13:38.7515294Z If you want to create a new branch to retain commits you create, you may
+2026-12-12T03:13:38.7516804Z do so (now or later) by using -c with the switch command. Example:
+2026-12-12T03:13:38.7517643Z 
+2026-12-12T03:13:38.7518274Z   git switch -c <new-branch-name>
+2026-12-12T03:13:38.7518932Z 
+2026-12-12T03:13:38.7519442Z Or undo this operation with:
+2026-12-12T03:13:38.7520056Z 
+2026-12-12T03:13:38.7520485Z   git switch -
+2026-12-12T03:13:38.7521215Z 
+2026-12-12T03:13:38.7521934Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-12T03:13:38.7522724Z 
+2026-12-12T03:13:38.7523494Z HEAD is now at 97bbd42 Add a formal QSD citation and reference Geometric Reasoner v1.0.0
+2026-12-12T03:13:38.7526412Z ##[endgroup]
+2026-12-12T03:13:38.7558736Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T03:13:38.7583020Z 97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:38.7594244Z ##[group]Removing auth
+2026-12-12T03:13:38.7595691Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:38.7621077Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:38.7795072Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:38.7814628Z http.https://github.com/.extraheader
+2026-12-12T03:13:38.7820706Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T03:13:38.7852234Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:38.8018608Z ##[endgroup]
+2026-12-12T03:13:38.8135672Z ##[group]Run set -euo pipefail
+2026-12-12T03:13:38.8136230Z [36;1mset -euo pipefail[0m
+2026-12-12T03:13:38.8136740Z [36;1mmkdir -p "$RUNNER_TEMP/qsd-lean" "$RUNNER_TEMP/qsd-logs"[0m
+2026-12-12T03:13:38.8137272Z [36;1marchive="$RUNNER_TEMP/lean-4.32.2-linux.tar.zst"[0m
+2026-12-12T03:13:38.8138033Z [36;1mcurl --fail --location --retry 2 --output "$archive" https://github.com/leanprover/lean4/releases/download/v4.32.2/lean-4.32.2-linux.tar.zst[0m
+2026-12-12T03:13:38.8138794Z [36;1msha256sum "$archive" | tee "$RUNNER_TEMP/qsd-logs/toolchain-sha256.txt"[0m
+2026-12-12T03:13:38.8139364Z [36;1mtar --zstd -xf "$archive" -C "$RUNNER_TEMP/qsd-lean"[0m
+2026-12-12T03:13:38.8139894Z [36;1mecho "$RUNNER_TEMP/qsd-lean/lean-4.32.2-linux/bin" >> "$GITHUB_PATH"[0m
+2026-12-12T03:13:38.8169496Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T03:13:38.8170046Z ##[endgroup]
+2026-12-12T03:13:38.8303525Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+2026-12-12T03:13:38.8304310Z                                  Dload  Upload   Total   Spent    Left  Speed
+2026-12-12T03:13:38.8304605Z 
+2026-12-12T03:13:39.0067799Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-12-12T03:13:39.0068636Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+2026-12-12T03:13:39.7851809Z 
+2026-12-12T03:13:40.4877240Z  50  537M   50  273M    0     0   285M      0  0:00:01 --:--:--  0:00:01  285M
+2026-12-12T03:13:40.4878202Z 100  537M  100  537M    0     0   324M      0  0:00:01  0:00:01 --:--:--  377M
+2026-12-12T03:13:40.8651737Z 5f2069e6f5db73780f374ccb49ce8ea649aa20a0cebf0116816744c999ce72aa  /home/runner/work/_temp/lean-4.32.2-linux.tar.zst
+2026-12-12T03:13:49.3392690Z ##[group]Run bash research/qsd/check.sh "$GITHUB_WORKSPACE/qsd-upstream" "$RUNNER_TEMP/qsd-logs"
+2026-12-12T03:13:49.3393262Z [36;1mbash research/qsd/check.sh "$GITHUB_WORKSPACE/qsd-upstream" "$RUNNER_TEMP/qsd-logs"[0m
+2026-12-12T03:13:49.3422195Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T03:13:49.3422542Z ##[endgroup]
+2026-12-12T03:13:49.3560206Z RI_HEAD=cde4e154658bad2ec5c0edcb5d7add644c46039f
+2026-12-12T03:13:49.3572347Z QSD_HEAD=97bbd423779f41859f4a05fd47658cad5cb86269
+2026-12-12T03:13:49.3922397Z Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+2026-12-12T03:13:49.3967625Z BUILD_START QSD/Carriers
+2026-12-12T03:13:51.0495650Z BUILD_OK QSD/Carriers
+2026-12-12T03:13:51.0496086Z BUILD_START QSD/EpochI
+2026-12-12T03:13:52.5959148Z BUILD_OK QSD/EpochI
+2026-12-12T03:13:52.5959831Z BUILD_START QSD/EpochII
+2026-12-12T03:13:55.0839920Z BUILD_OK QSD/EpochII
+2026-12-12T03:13:55.0841157Z BUILD_START QSD/ExtensionCalculus
+2026-12-12T03:13:56.5007947Z BUILD_OK QSD/ExtensionCalculus
+2026-12-12T03:13:56.5008668Z BUILD_START QSD/Weave
+2026-12-12T03:13:57.1189278Z BUILD_OK QSD/Weave
+2026-12-12T03:13:57.1189914Z BUILD_START QSD
+2026-12-12T03:13:57.3749064Z BUILD_OK QSD
+2026-12-12T03:13:57.6706005Z 'QSD.EpochI.applyRulesStep_extensive' depends on axioms: [propext]
+2026-12-12T03:13:57.6706677Z 'QSD.EpochI.iterRuleClosure_monotone' depends on axioms: [propext]
+2026-12-12T03:13:57.6707507Z 'QSD.EpochI.iterRuleClosure_fixpoint_idempotent' depends on axioms: [propext]
+2026-12-12T03:13:57.6708212Z 'QSD.EpochI.groundDerives_iff_exists_depth' depends on axioms: [propext]
+2026-12-12T03:13:57.6708966Z 'QSD.EpochI.completenessRelativeToClass_iff_unseparated_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-12T03:13:57.6709844Z 'QSD.EpochI.transfer_separation_witness' does not depend on any axioms
+2026-12-12T03:13:57.6710708Z 'QSD.ExtensionCalculus.categoryOfEdges_relation_invariant' depends on axioms: [propext, Quot.sound]
+2026-12-12T03:13:57.6712155Z 'QSD.ExtensionCalculus.obstruction_persists' does not depend on any axioms
+2026-12-12T03:13:57.6712925Z 'QSD.ExtensionCalculus.Witnesses.conflict_total_obstructed' depends on axioms: [propext]
+2026-12-12T03:13:57.6713708Z 'QSD.EpochII.cgr_approximate_lumpability_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-12T03:13:57.6714442Z 'RI.QSDTransfer.one_step' depends on axioms: [propext, Quot.sound]
+2026-12-12T03:13:57.6715579Z 'RI.QSDTransfer.all_rounds' depends on axioms: [propext, Quot.sound]
+2026-12-12T03:13:57.6716374Z 'RI.QSDTransfer.seed_persists' depends on axioms: [propext, Quot.sound]
+2026-12-12T03:13:57.6717059Z 'RI.QSDTransfer.unseen_cell_counterexample' does not depend on any axioms
+2026-12-12T03:13:57.6717773Z 'RI.QSDTransfer.parallel_and_empty_premise_control' does not depend on any axioms
+2026-12-12T03:13:57.6718472Z 'RI.QSDTransfer.unsupported_cycle_control' does not depend on any axioms
+2026-12-12T03:13:57.6719092Z 'RI.QSDTransfer.no_admitted_rules_control' does not depend on any axioms
+2026-12-12T03:13:57.6719803Z "QSD_T1_R1_CONSUMER_COMPLETE"
+2026-12-12T03:13:57.7117908Z AXIOMS_OK QSD.EpochI.applyRulesStep_extensive: ['propext']
+2026-12-12T03:13:57.7118712Z AXIOMS_OK QSD.EpochI.iterRuleClosure_monotone: ['propext']
+2026-12-12T03:13:57.7119534Z AXIOMS_OK QSD.EpochI.iterRuleClosure_fixpoint_idempotent: ['propext']
+2026-12-12T03:13:57.7120233Z AXIOMS_OK QSD.EpochI.groundDerives_iff_exists_depth: ['propext']
+2026-12-12T03:13:57.7121341Z AXIOMS_OK QSD.EpochI.completenessRelativeToClass_iff_unseparated_nil: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:13:57.7122264Z AXIOMS_OK QSD.EpochI.transfer_separation_witness: []
+2026-12-12T03:13:57.7123092Z AXIOMS_OK QSD.ExtensionCalculus.categoryOfEdges_relation_invariant: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7124088Z AXIOMS_OK QSD.ExtensionCalculus.obstruction_persists: []
+2026-12-12T03:13:57.7125311Z AXIOMS_OK QSD.ExtensionCalculus.Witnesses.conflict_total_obstructed: ['propext']
+2026-12-12T03:13:57.7126209Z AXIOMS_OK QSD.EpochII.cgr_approximate_lumpability_linear_bound: ['Classical.choice', 'Quot.sound', 'propext']
+2026-12-12T03:13:57.7126963Z AXIOMS_OK RI.QSDTransfer.one_step: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7127532Z AXIOMS_OK RI.QSDTransfer.all_rounds: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7128225Z AXIOMS_OK RI.QSDTransfer.seed_persists: ['Quot.sound', 'propext']
+2026-12-12T03:13:57.7128808Z AXIOMS_OK RI.QSDTransfer.unseen_cell_counterexample: []
+2026-12-12T03:13:57.7129454Z AXIOMS_OK RI.QSDTransfer.parallel_and_empty_premise_control: []
+2026-12-12T03:13:57.7130199Z AXIOMS_OK RI.QSDTransfer.unsupported_cycle_control: []
+2026-12-12T03:13:57.7130938Z AXIOMS_OK RI.QSDTransfer.no_admitted_rules_control: []
+2026-12-12T03:13:57.7131504Z QSD_T1_R1_CHECKS_PASSED
+2026-12-12T03:13:57.7244078Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-12T03:13:57.7244450Z with:
+2026-12-12T03:13:57.7244708Z   name: qsd-t1-r1-evidence
+2026-12-12T03:13:57.7244993Z   path: /home/runner/work/_temp/qsd-logs/
+2026-12-12T03:13:57.7245279Z   if-no-files-found: warn
+2026-12-12T03:13:57.7245554Z   compression-level: 6
+2026-12-12T03:13:57.7245788Z   overwrite: false
+2026-12-12T03:13:57.7246019Z   include-hidden-files: false
+2026-12-12T03:13:57.7246281Z ##[endgroup]
+2026-12-12T03:13:57.8590347Z (node:2387) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-12T03:13:57.8591192Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-12T03:13:57.8674424Z With the provided path, there will be 5 files uploaded
+2026-12-12T03:13:57.8675402Z Artifact name is valid!
+2026-12-12T03:13:57.8675838Z Root directory input is valid!
+2026-12-12T03:13:58.1572675Z Beginning upload of artifact content to blob storage
+2026-12-12T03:13:58.1800161Z (node:2387) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-12T03:13:58.3289174Z Uploaded bytes 2521
+2026-12-12T03:13:58.3696469Z Finished uploading artifact content to blob storage!
+2026-12-12T03:13:58.3697105Z SHA256 digest of uploaded artifact zip is 48bddd44ea98cc28424ccd054951fbe282f069b555e1503c6060b1ce8272ecf4
+2026-12-12T03:13:58.3697647Z Finalizing artifact upload
+2026-12-12T03:13:58.6852621Z Artifact qsd-t1-r1-evidence.zip successfully finalized. Artifact ID 16594033486
+2026-12-12T03:13:58.6853640Z Artifact qsd-t1-r1-evidence has been successfully uploaded! Final size is 2521 bytes. Artifact ID is 16594033486
+2026-12-12T03:13:58.6859644Z Artifact download URL: https://github.com/etblink/relational-intelligence/actions/runs/48923840510/artifacts/16594033486
+2026-12-12T03:13:58.7026489Z Post job cleanup.
+2026-12-12T03:13:58.7761231Z [command]/usr/bin/git version
+2026-12-12T03:13:58.7801700Z git version 2.56.1
+2026-12-12T03:13:58.7837991Z Temporarily overriding HOME='/home/runner/work/_temp/cd4e0ed1-8570-4e4b-a14b-5bb267a129d7' before making global git config changes
+2026-12-12T03:13:58.7838943Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T03:13:58.7843847Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/relational-intelligence/relational-intelligence/qsd-upstream
+2026-12-12T03:13:58.7887992Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:58.7912245Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:58.8134270Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:58.8184876Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:58.8601285Z Post job cleanup.
+2026-12-12T03:13:58.9611124Z [command]/usr/bin/git version
+2026-12-12T03:13:58.9682084Z git version 2.56.1
+2026-12-12T03:13:58.9704489Z Temporarily overriding HOME='/home/runner/work/_temp/67d00938-9a1f-4f80-bd88-24827a2715e4' before making global git config changes
+2026-12-12T03:13:58.9705673Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T03:13:58.9710347Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/relational-intelligence/relational-intelligence
+2026-12-12T03:13:58.9757764Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T03:13:58.9804404Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T03:13:59.0171787Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T03:13:59.0215877Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T03:13:59.0574780Z Cleaning up orphan processes
+2026-12-12T03:13:59.0908566Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
