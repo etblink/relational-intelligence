@@ -67,6 +67,13 @@ jobs:
               raw = reference_bytes(rows)
               require(len(rows)==3443,"unexpected reference entry count")
               require(reference_bytes(reference_rows(path,base)) == raw,"reference repeat differs")
+              require(sha(raw) == "dca88efab951b5c66305c96089826465fc03758872411a55ef2131e1dd5dd64f", "reviewed reference digest differs")
+              mount_rows = {name: rows.get(name) for name in ("proc", "dev", "run")}
+              print("MOUNTPOINT_REFERENCE_ROWS",json.dumps(mount_rows,sort_keys=True),flush=True)
+              require(all(row is not None and row["type"] == "directory" for row in mount_rows.values()),
+                      "required rootfs mount point missing or not a directory")
+              (out/"mountpoint-reference.json").write_text(json.dumps(mount_rows,sort_keys=True)+"\n")
+              print("P5_MOUNTPOINTS_OK",flush=True)
               (out/"layer-reference.json").write_bytes(raw)
               print("REFERENCE_ENTRIES",len(rows),"TYPES",dict(Counter(r["type"] for r in rows.values())),flush=True)
               print("REFERENCE_SHA256",sha(raw),flush=True)
