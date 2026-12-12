@@ -190,3 +190,82 @@ def verify_startup(source_root, source_raw, authority, runtime_python, python_sh
             "source_commit": manifest["source_commit"],
             "python_path": str(python), "python_sha256": python_sha256,
             "source_files": manifest["files"], "external_authentication": "REQUIRED"}
+
+
+# The exact environment reported by the owner, not an authenticated package
+# manifest. A later guest update requires prospective review of these pins.
+GUEST_PYTHON = "/usr/bin/python3.12"
+GUEST_PYTHON_PATH = (
+    "/usr/lib/python312.zip", "/usr/lib/python3.12",
+    "/usr/lib/python3.12/lib-dynload",
+)
+GUEST_PACKAGES = {
+    "python3.12-minimal": "3.12.3-1ubuntu0.18",
+    "libpython3.12-minimal:amd64": "3.12.3-1ubuntu0.18",
+    "libpython3.12-stdlib:amd64": "3.12.3-1ubuntu0.18",
+    "libc6:amd64": "2.39-0ubuntu8.13",
+    "libexpat1:amd64": "2.6.1-2ubuntu0.9",
+    "zlib1g:amd64": "1:1.3.dfsg-3.1ubuntu2.3",
+    "systemd": "255.4-1ubuntu8.18",
+}
+
+
+def verify_runtime_record(raw, authority):
+    """Validate a separately pinned external runtime manifest.
+
+    The inventory digests must be independently measured and authenticated.
+    A list of package versions is not byte authentication or complete closure.
+    No package acquisition, install, or startup is performed.
+    """
+    record = read_record(raw, authority["runtime_manifest_sha256"])
+    _keys(record, ("schema", "boot_id", "python_path", "python_sha256",
+                   "python_version", "sys_path", "zip_absent", "packages",
+                   "stdlib_inventory_sha256", "dynamic_inventory_sha256",
+                   "package_authentication_sha256"))
+    if (record["schema"] != "ri.host0.preview-runtime.v1-draft"
+            or not _hex(authority.get("boot_id"), BOOT)
+            or record["boot_id"] != authority["boot_id"]
+            or record["python_path"] != GUEST_PYTHON
+            or record["python_version"] != "3.12.3"
+            or record["sys_path"] != list(GUEST_PYTHON_PATH)
+            or record["zip_absent"] is not True
+            or record["packages"] != GUEST_PACKAGES):
+        raise ValueError("runtime record differs from reviewed guest environment")
+    for name in ("python_sha256", "stdlib_inventory_sha256", "dynamic_inventory_sha256",
+                 "package_authentication_sha256"):
+        if not _hex(record[name]):
+            raise ValueError("missing runtime evidence identity")
+    return record
+
+
+def verify_runtime_startup(source_root, source_raw, authority, runtime_raw):
+    """Read-only corroboration after isolated startup; not pre-start trust.
+
+    Compare the running interpreter to the externally bound runtime record
+    before any local-source path is added. No launch or import-path mutation.
+    """
+    runtime = verify_runtime_record(runtime_raw, authority)
+    verify_flags(sys.flags)
+    if (list(sys.path) != runtime["sys_path"]
+            or tuple(sys.version_info[:3]) != (3, 12, 3)):
+        raise ValueError("running interpreter search path or version differs")
+    zip_path = Path(GUEST_PYTHON_PATH[0])
+    try:
+        zip_path.lstat()
+    except FileNotFoundError:
+        pass
+    else:
+        raise ValueError("unexpected Python startup ZIP path")
+    for directory in GUEST_PYTHON_PATH[1:]:
+        path = Path(directory)
+        if path.resolve(strict=True) != path:
+            raise ValueError("noncanonical Python search directory")
+        for parent in (*reversed(path.parents), path):
+            _protected_dir(parent, 0)
+    verified = verify_startup(source_root, source_raw, authority,
+                              runtime["python_path"], runtime["python_sha256"])
+    verified["runtime_manifest_sha256"] = authority["runtime_manifest_sha256"]
+    verified["stdlib_inventory_sha256"] = runtime["stdlib_inventory_sha256"]
+    verified["dynamic_inventory_sha256"] = runtime["dynamic_inventory_sha256"]
+    verified["package_authentication_sha256"] = runtime["package_authentication_sha256"]
+    return verified
