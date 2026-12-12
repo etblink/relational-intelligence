@@ -1,0 +1,9 @@
+fixture SHA256 81ae7c0e609c34a9817445f5c64c10b5c8f4a768782e98bf381298fafc759883
+named, groups, maps 25 22 1
+max records, facts, edges, admitted, body 4 4 4 4 2
+invalid [('admission', 5), ('graph', 19), ('parse', 4), ('seed', 2), ('transport', 2), ('vector', 10)]
+grid scheduled vs distinct compile and case inputs 9292 66020 8944 63455
+valid, compile groups, calls, events 66045 9314 9340 424470
+sandbox-receipt-v2.json 8eadb20e4198b0067c5b2c00022926b44e1b47f2ef66e0b89035c1669e66426e BLOCKED
+sandbox-receipt.json 363000e586b749f30d5e17f244f239a15f0515ed72f796359ea885eef70455df BLOCKED
+grok-precheck-v2-reported.json 8614646d1c192dc27dc5e0e828843c8747818233d144d1fc131ac44504a4bf04 BLOCKED

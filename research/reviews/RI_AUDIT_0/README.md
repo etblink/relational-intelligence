@@ -11,3 +11,5 @@ Reviewer is Codex, identified to this session as based on GPT-6. No independentl
 [Mathematical review and FIFO extension](B.md) · [Independent calculations](check_math.py) · [Native contract evidence](axioms.tsv)
 
 [RSR review, policy specialization and reconstruction counterexample](C.md) · [Reproducer](check_rsr.py)
+
+[Conformance, controls, host routes and custody](D.md) · [Static accounting](check_inventory.py)

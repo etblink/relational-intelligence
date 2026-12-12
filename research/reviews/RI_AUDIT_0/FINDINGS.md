@@ -15,3 +15,7 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [C02](C.md) | D,C,R | Grounding, acquisition, transfer and revision require separate evidence. | RSR-0–30, E05–06 |
 | [C03](C.md) | M,R,U | Robust separation requires distance, affine information requires span. Probe access unresolved. | RSR-23/29, B01, E05 |
 | [C04](C.md) | C,R,D | Triple witness fails at five sites. No semantic cover established. | RSR-20–26, E06 |
+| [D01](D.md) | R,M,C | Counts agree. The schedule cannot distinguish a width-four cutoff from full support. | E07, LAB_0_PROTOCOL |
+| [D02](D.md) | O,D,U | Distinct validation and algorithm paths still share inputs and invalid expansion. Timing endpoints differ. | E07, L1 schema/build |
+| [D03](D.md) | O,C | Schedule completeness does not establish all rejection semantics. | E07, ledger, harness |
+| [D04](D.md) | O,E,U | Two independent host proposals, neither a completed freeze. | E01, E07, M/H/S |
