@@ -11,3 +11,7 @@ O = directly observed record, M = mathematical argument under stated assumptions
 | [B02](B.md) | M,R | FIFO plus equal offers recovers full earliest family. | B01, E05, worklist invariant |
 | [B03](B.md) | M,C | Minimal supports characterize deletion response but can be exponential. | A02, B01, E05 |
 | [B04](B.md) | O,E,D,C | Native roots checked in upstream log. Compositions with QSD conditional. Local consistency alone fails. | E03–04, B01 |
+| [C01](C.md) | M,R,D | P7 compiles to positive closure. Rank gives minimax unit depth and witnesses give optimal first choices. | B01–02, RSR-3/11, E06 |
+| [C02](C.md) | D,C,R | Grounding, acquisition, transfer and revision require separate evidence. | RSR-0–30, E05–06 |
+| [C03](C.md) | M,R,U | Robust separation requires distance, affine information requires span. Probe access unresolved. | RSR-23/29, B01, E05 |
+| [C04](C.md) | C,R,D | Triple witness fails at five sites. No semantic cover established. | RSR-20–26, E06 |
