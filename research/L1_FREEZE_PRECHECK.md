@@ -58,3 +58,7 @@ Owner proposed screening the local machine. Use the exact revised precheck.py wi
 ## T2 direction accepted — 2026-12-09
 
 Owner approved T2 direction. [Hosted execution feasibility design](freeze/hosted-execution-design.md) prioritizes standard Ubuntu hosted VM plus restricted Docker worker over custom namespace launcher. No workflow dispatched or host qualified; all original blockers, exact pins and resource limits retained. FZ-PRECHECK remains BLOCKED pending actual reviewed host screening.
+
+## Hosted screening source prepared
+
+[HOST-0 record](freeze/hosted/HOST_0.md) documents exact source, manual workflow, 27 local synthetic/static assertions, and independent review obligation. No actual hosted screening or LAB-0. FZ-PRECHECK remains BLOCKED.
