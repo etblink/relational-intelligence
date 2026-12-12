@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from prepare_worker_bundle import LOCK_SHA256, _hash, preparation_files, preparation_unit_cgroup
 from rootfs_inventory import _reject_nested_mounts, write_rootfs_inventory
+from layer_correspondence import compare_layer
 
 RUNC = Path("/usr/sbin/runc")
 RUNC_SHA256 = "bdce4d45b2dd217491db8a98c8484b161e225ce49c15ebc1ba42077fb7c07d50"
@@ -74,7 +76,7 @@ class _InventoryDigest:
         self.digest.update(data)
 
 
-def verify_inputs(stage, task_id, approved):
+def verify_inputs(stage, task_id, approved, evidence=None, label="before"):
     """Recompute the preview plan and verify the reviewed input identities."""
     source = Path(__file__).resolve().parent
     _protected_directory(source)
@@ -109,11 +111,33 @@ def verify_inputs(stage, task_id, approved):
     if hashlib.sha256(expected["config.json"]).hexdigest() != approved["config_sha256"]:
         raise ValueError("config differs from reviewed bytes")
 
-    inventory = _InventoryDigest()
-    entries = write_rootfs_inventory(bundle / "rootfs", inventory)
-    if inventory.digest.hexdigest() != approved["rootfs_sha256"]:
+    lock = json.loads((inputs / "worker-packages.lock.json").read_bytes())
+    correspondence, reference, observed = compare_layer(
+        inputs / "registry/base-layer.tar.gz", lock["base"], bundle / "rootfs")
+    if correspondence["observed_sha256"] != approved["rootfs_sha256"]:
         raise ValueError("root filesystem differs from reviewed base inventory")
-    return {"inventory_entries": entries, "runc_sha256": RUNC_SHA256, "package_lock_sha256": LOCK_SHA256,
+    # Full measured inputs and plan metadata, not just supplied pins. The
+    # raw snapshots are retained outside the measured trees.
+    snapshots = {"rootfs": observed, "layer-reference": reference}
+    for name, tree in (("inputs", inputs), ("plan", plan)):
+        sink = io.BytesIO()
+        write_rootfs_inventory(tree, sink)
+        snapshots[name] = sink.getvalue()
+    if evidence is not None:
+        for name, raw in snapshots.items():
+            with (evidence / f"{label}-{name}.json").open("xb") as stream:
+                stream.write(raw)
+                stream.flush()
+                os.fsync(stream.fileno())
+        _sync_directory(evidence)
+    return {"inventory_entries": correspondence["entries"],
+            "observed_rootfs_sha256": correspondence["observed_sha256"],
+            "layer_reference_sha256": correspondence["reference_sha256"],
+            "publisher_authentication": "NOT_ESTABLISHED_BY_THIS_PROCESS",
+            "runc_sha256": RUNC_SHA256, "package_lock_sha256": LOCK_SHA256,
+            "entrypoint_sha256": _hash(script),
+            "snapshot_sha256": {name: hashlib.sha256(raw).hexdigest()
+                                for name, raw in snapshots.items()},
             "plan_files": {name: hashlib.sha256(data).hexdigest() for name, data in expected.items()}}
 
 
@@ -326,7 +350,7 @@ def launch(stage, task_id, approved):
                           directory, "systemd", 4, lambda: received_signal is not None)
         report["commands"]["systemd"] = service
         _check_watchdog(directory, service)
-        report["inputs"] = verify_inputs(stage, task_id, approved)
+        report["inputs"] = verify_inputs(stage, task_id, approved, directory, "before")
         _enable(unit)
         group.mkdir()
         owned_group = True
@@ -369,11 +393,21 @@ def launch(stage, task_id, approved):
             for signum, handler in previous.items():
                 signal.signal(signum, handler)
 
+    if launch_armed:
+        try:
+            report["inputs_after"] = verify_inputs(stage, task_id, approved, directory, "after")
+            if report["inputs_after"] != report["inputs"]:
+                raise ValueError("pre/post preparation inputs differ")
+            report["preservation"] = "PASS"
+        except (OSError, ValueError, RuntimeError) as error:
+            report["preservation"] = "INDETERMINATE"
+            report["errors"].append(f"post-measurement: {error}")
     report["signal"] = received_signal
     preview = report["commands"].get("preview")
     cleanup = report["reconciliation"]
     if (not report["errors"] and received_signal is None and preview and _successful(preview)
-            and cleanup.get("complete") and cleanup["stopped_task_seen"] and not cleanup["forced_kill"]):
+            and cleanup.get("complete") and cleanup["stopped_task_seen"] and not cleanup["forced_kill"]
+            and report.get("preservation") == "PASS"):
         report["status"] = "preview-passed"
     _publish(directory, "receipt.json", report)
     return report["status"] == "preview-passed"
@@ -386,6 +420,7 @@ def main():
     for name in ("config", "entrypoint", "rootfs"):
         parser.add_argument(f"--{name}-sha256", required=True)
     args = parser.parse_args()
+    parser.exit(1, "P0-R1 source preparation incomplete: guest preview unauthorized\n")
     os.umask(0o077)
     try:
         passed = launch(args.stage, args.task_id, {
