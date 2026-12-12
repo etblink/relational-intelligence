@@ -2,7 +2,9 @@
 
 An independent, evidence-driven investigation into the structure, emergence, and responsible purpose of intelligence.
 
-**Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation. The [review-rule study](research/review_rule/README.md) explores when feedback helps a system revise a claim after a report is withdrawn. This result is provisional.
+**Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation.
+
+The [review-rule study](research/review_rule/README.md) explores how feedback helps a system revise a claim after a report is withdrawn. The [follow-up](research/rule_transfer/README.md) finds that choosing questions adaptively reduces the worst-case cost of identifying two hidden review rules in a small synthetic setting. Both results are provisional.
 
 ## Foundational inspiration
 

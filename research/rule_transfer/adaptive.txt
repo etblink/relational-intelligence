@@ -1,0 +1,11 @@
+budget 1 feasible False
+budget 2 feasible False
+budget 3 feasible False
+budget 4 feasible False
+budget 5 feasible False
+budget 6 feasible False
+budget 7 feasible False
+budget 8 feasible False
+budget 9 feasible True
+hand distinct_leaves 320 world_fault_counts_by_depth {7: 1280, 9: 768}
+synthesized distinct_leaves 320 world_fault_counts_by_depth {7: 1408, 9: 640}
