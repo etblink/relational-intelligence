@@ -1,0 +1,6 @@
+equality 216 inequality 216 extra 432
+minimum distance to allowed family 2 maximum 2
+shape records joint_changes target_definite target_changes
+row 1948 24 1632 24
+column 1948 24 1632 24
+separate 1988 4 1712 4
