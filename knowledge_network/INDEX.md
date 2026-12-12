@@ -23,6 +23,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 ## Cross-project source intake
 
+[QSD-0 Sophontic Lean intake](QSD_TRANSFER.md) — pinned external source, candidate F1 positive-closure and F5 relative witness transfers; related_to IBI/RSR/GEO-0, challenges unrestricted transfer and independent local-to-global composition. Source review only; no qualified proof dependency, no change to L1-FREEZE or RSR-30 boundary.
+
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
 
 [LIT-0 scoped audit](../literature/AUDIT_2026_12_08.md) links literature source IDs to F1/F2/F3/F5 and LAB-0/SUB-0 design controls. External results are methodological precedents, candidate baselines or negative controls, not RI qualification.
