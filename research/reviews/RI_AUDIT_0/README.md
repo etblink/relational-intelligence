@@ -1,0 +1,9 @@
+# RI-AUDIT-0 | Independent investigation
+
+[Mandate](ASSIGNMENT.md) · [Source key and evidence log](EVIDENCE.md) · [Findings](FINDINGS.md) · [Continuation](LOG.md)
+
+Reviewer is Codex, identified to this session as based on GPT-6. No independently established release suffix, build or assurance of different model lineage. Dates below are Pacific unless marked UTC. I am outside the candidate computation. This is one contextual investigation. It has no adjudicative authority. Only additive review work on research/ri-audit-0 is authorized.
+
+## Initial position before reconciliation
+
+[Independent reading](A.md) is frozen at the first substantive audit commit. Subsequent work appends evidence and corrections. IDs join the register to the corresponding argument. The source key distinguishes the canonical record from open research. No audit finding is a gate transition.
