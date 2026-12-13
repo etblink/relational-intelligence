@@ -1,0 +1,2 @@
+guaranteed decision budgets (-1 if above two or unavailable) [(('initial', -1), 481), (('initial', 0), 7704), (('initial', 1), 768), (('initial', 2), 647), (('limited', -1), 288), (('limited', 2), 288), (('reverse', 2), 48)]
+all projected answer sets and common triples agree, branches 660360
