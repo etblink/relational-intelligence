@@ -1,0 +1,3 @@
+projected assignment check complete 4
+projected assignment check complete 5
+All depth distributions agree. Every orientation in the four-bit example occurs.
