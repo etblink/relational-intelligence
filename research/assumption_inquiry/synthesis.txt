@@ -1,0 +1,11 @@
+4 reports, records per relation 127 summaries 77
+4 forced number 505 minimum 6
+4 smallest joint records 0
+5 reports, records per relation 1895 summaries 307
+5 A number 3396 minimum 10
+5 S number 3396 minimum 10
+5 either number 96 minimum 12
+5 forced number 159070 minimum 6
+5 joint number 120 minimum 13
+5 smallest joint records 48
+example (Record(classes='01234', edges=('12', '13', '14', '15', '23', '25', '45'), cost=7, worlds=('01212', '01213', '01223', '01232', '01234'), threshold=3), Record(classes='01234', edges=('13', '14', '25', '34', '35', '45'), cost=6, worlds=('00123', '01120', '01123', '01210', '01213', '01230', '01234'), threshold=3))
