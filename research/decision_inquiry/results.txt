@@ -1,0 +1,10 @@
+history 128 last growth 24 P 2536 Q 2968 extra 432 without closure 47344
+one-entry records 2264 2696 identical on P 2264
+adaptive depth feasible [(7, False), (8, False), (9, False), (10, True)] nodes including leaves 1079
+P inside {'ambiguous': 1984, 'correct': 552}
+P outside {}
+extra inside {}
+extra outside {'correct': 300, 'ambiguous': 132}
+beyond inside {'ambiguous': 23232, 'wrong': 5952, 'correct': 5400}
+beyond outside {'correct': 7956, 'wrong': 8256, 'ambiguous': 11772}
+examples [(('P', 'inside', 'ambiguous'), 'm0000'), (('P', 'inside', 'correct'), 'm002f'), (('beyond', 'inside', 'ambiguous'), 'm0012'), (('beyond', 'inside', 'correct'), 'm003b'), (('beyond', 'inside', 'wrong'), 'm002e'), (('beyond', 'outside', 'ambiguous'), 'm0046'), (('beyond', 'outside', 'correct'), 'm0016'), (('beyond', 'outside', 'wrong'), 'm0017'), (('extra', 'outside', 'ambiguous'), 'm2429'), (('extra', 'outside', 'correct'), 'm112c')]

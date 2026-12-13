@@ -1,0 +1,7 @@
+# When both proposed explanations are incomplete
+
+**12 December 2026 · exploratory repair after [the first follow-up](revision.txt).** Keep the earlier selection costs and misses. On the 27,984 projects beyond Q that the original tree routed outside P, a search restricted to surviving Q examples stopped short on 2,916 projects with a learnable pattern. The other 34,584 projects beyond Q were routed inside and remain outside the scope of this repair.
+
+Leave the initial tree unchanged. Test a simpler continuation using every placement of the two proposed patterns that agrees with the observed entries of that placement. Ignore agreement outside it. Ask the first missing question of the placement requiring the fewest further answers. Keep the same mask and value tie-breaks, prohibition on 00 and requirement to observe all cells before retaining a pattern. Stop if no such placement remains. Compare with taking the first unobserved cell in row-major order under the **same early stopping conditions**. Both strategies retain at most one pattern. Neither knows which full table occurred.
+
+Expect to recover all 2,916 misses without unsafe additions. Report any extra cost, remaining gap against the all-fifteen ceiling, or loss on the 432 cases. Check directly against completions, including every project routed outside P. Give a concrete case where considering a pattern locally changes a decision to keep looking. Same [initial](PLAN.md) and [revision](REVISION_PLAN.md) limits. No retrospective change to the first run.

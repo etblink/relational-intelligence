@@ -1,0 +1,5 @@
+reference 2536 432 neighbors 18192
+observed classes 13 losses on withholding a class [(0, 7), (252, 4), (504, 2)]
+verified tables 65536 leaves by depth [(6, 6), (7, 12), (8, 34), (9, 208), (10, 280)]
+fixed masks 32768 nine-cell masks 5005
+adversary blocks all nine-question strategies

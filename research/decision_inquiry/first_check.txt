@@ -1,0 +1,9 @@
+Source e60a1c305a05fc522c2748ba7a7338ba2df0cc55
+(ulimit -v 262144 && timeout 30s python3 -I -S -B -u check.py) > check.txt
+Exit 124 after 30 seconds. The check stopped during the adaptive lower bound.
+The lower bound remained unverified by this route. No contrary result was returned.
+
+reference 2536 432 neighbors 18192
+observed classes 13 losses on withholding a class [(0, 7), (252, 4), (504, 2)]
+verified tables 65536 leaves by depth [(6, 6), (7, 12), (8, 34), (9, 208), (10, 280)]
+fixed masks 32768 nine-cell masks 5005
