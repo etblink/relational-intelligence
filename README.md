@@ -17,6 +17,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Learning distinctions](research/distinction_induction/README.md) | Can a learner recover the repair from small examples? | Twenty judgments recovered the full policy. Two restrictions became visible in predictions only after a second entry was hidden. |
 | [Inquiry from decisions](research/decision_inquiry/README.md) | Can ordinary decisions guide the next question? | Ten adaptive observations detected every exception in a constructed comparison. A fixed schedule required fifteen. |
 | [Continuing an inquiry](research/continued_inquiry/README.md) | When is there a reason to keep asking? | Testing relationships exposed every detectable conflict in 9.12 questions on average. The minimum was 8.91. |
+| [Checking unreliable reports](research/report_checks/README.md) | Can a learner establish a relationship while its participants remain uncertain? | In 384 panels some pair had to exhibit all four combinations of answers. No particular pair was guaranteed. |
 
 ## Foundational inspiration
 

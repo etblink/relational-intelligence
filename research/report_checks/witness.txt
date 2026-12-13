@@ -1,0 +1,6 @@
+panels 384 fixed pair guaranteed 0
+allowed within-row masks 53 split masks 84
+one-row stress settings with a surviving pair 651264
+conventions none lost on some completion 384 can fit P 228 {'lost': ('m3560', 'm0000', 'm0110', 0, 'm3470'), 'fits': ('m3560', 'm0000', 'm2400', 1, 'm1161')}
+conventions single_or_none lost on some completion 384 can fit P 384 {'lost': ('m3560', 'm0000', 'm0110', 0, 'm3470'), 'fits': ('m3560', 'm0000', 'm2400', 1, 'm1161')}
+conventions any lost on some completion 384 can fit P 384 {'lost': ('m3560', 'm0000', 'm0110', 0, 'm3470'), 'fits': ('m3560', 'm0000', 'm2400', 1, 'm1161')}

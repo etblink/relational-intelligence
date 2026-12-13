@@ -1,0 +1,11 @@
+Source e69131d15c5b107bc8712612a4be553ff41a7a4f
+(ulimit -v 262144 && timeout 30s python3 -I -S -B -u -c 'import sys; sys.path.insert(0, "."); import sensitivity; sensitivity.run()') > sensitivity.txt
+Exit 124 after 30 seconds. Partial stdout follows.
+
+weights 1 1 tuned, uniform, clean-first 2.227399 2.227399 2.239191 extra on clean 1490 max loss m3fee 0.0
+weights 36 135 tuned, uniform, clean-first 2.453841 2.561992 2.454509 extra on clean 0 max loss m03ce 11.675667
+weights 36 1485 tuned, uniform, clean-first 2.475452 2.591536 2.476495 extra on clean 0 max loss m03ce 12.597567
+weights 396 135 tuned, uniform, clean-first 2.444552 2.570981 2.451715 extra on clean 0 max loss m03ce 12.795067
+
+No result was returned for the last scenario. The CSV had not yet been written.
+Separate batches rerun the same scenarios with unchanged inputs and limits.

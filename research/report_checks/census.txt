@@ -1,0 +1,8 @@
+recorded [("('conflict', 'joint_demand')", 14310), ("('conflict', 'unanimous')", 10632), ("('fit', 'joint_demand')", 880), ("('fit', 'unanimous')", 16), ('conflict', 30504), ('fit', 2264)]
+only one channel checked, unresolved worlds [('convention', 1205440), ('copy', 278400)]
+clean-path lower bound 81110
+extra checks forced by interactions 23582
+minimum histogram [(0, 10648), (1, 3636), (2, 6318), (3, 6462), (4, 2678), (5, 432), (6, 288), (8, 90), (9, 54), (10, 126), (11, 318), (12, 218), (13, 288), (14, 534), (15, 264), (16, 144), (17, 108), (18, 126), (19, 36)]
+worlds and errors [('clean', 32768, 0, 0), ('copy', 491520, 25200, 25200), ('convention', 131072, 3564, 3564), ('both', 1966080, 106596, 106596)]
+joint-only example
+m027c [(0, '13'), (0, '31'), (1, '13'), (2, '13'), (3, '13')]

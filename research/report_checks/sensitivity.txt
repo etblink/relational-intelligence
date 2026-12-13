@@ -1,0 +1,5 @@
+weights 1 1 tuned, uniform, clean-first 2.227399 2.227399 2.239191 extra on clean 1490 max loss m3fee 0.0
+weights 36 135 tuned, uniform, clean-first 2.453841 2.561992 2.454509 extra on clean 0 max loss m03ce 11.675667
+weights 36 1485 tuned, uniform, clean-first 2.475452 2.591536 2.476495 extra on clean 0 max loss m03ce 12.597567
+weights 396 135 tuned, uniform, clean-first 2.444552 2.570981 2.451715 extra on clean 0 max loss m03ce 12.795067
+weights 396 1485 tuned, uniform, clean-first 2.473179 2.600666 2.473253 extra on clean 0 max loss m03ce 13.760757

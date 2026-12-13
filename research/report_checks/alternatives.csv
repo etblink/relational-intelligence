@@ -1,0 +1,11 @@
+recorded,copy_alone,convention_alone,both_together,panels,example
+conflict,False,False,False,10632,m0124
+conflict,False,False,True,6876,m027c
+conflict,False,True,True,162,m112c
+conflict,True,False,False,648,m1352
+conflict,True,False,True,10044,m0012
+conflict,True,True,True,2142,m02de
+fit,False,False,False,16,m0000
+fit,False,False,True,14,m1110
+fit,True,False,True,1058,m0002
+fit,True,True,True,1176,m002c

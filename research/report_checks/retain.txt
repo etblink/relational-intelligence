@@ -1,0 +1,5 @@
+templates 14
+conflicts by first sufficient stage [('diagnosed', 96018), ('hidden', 63360), ('initial', 30720), ('more', 2250222)]
+clean conflicts 30504 no shared template 792 strictly more checks 29184
+cost where possible 48132 238236
+examples [('before', ('m3560', 'AASS/ASAS')), ('extra', ('m0024', 4, 10, 'ASS/SAS/SSS', 30, 238)), ('hidden', ('m0002', (0, 4), 5)), ('more', ('m0002', (0, 6), 5)), ('shared', ('m002c', (3, 0), 12, 'AA/AS/SA/SS'))]
