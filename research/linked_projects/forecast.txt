@@ -1,0 +1,6 @@
+observable inputs 12909640 [('A', 2982600), ('S', 3173832), ('ambiguous', 6753208)]
+complete pairs 19662848
+gains [('bridge_from_target', 156420), ('fewer_columns', 383940), ('historical_target', 35208), ('incomparable', 642492), ('smaller', 642492), ('total', 834120)]
+correction [('ambiguous', 215736592), ('preserved', 94121388), ('resolved', 143905284), ('triples', 453763264)]
+example 10 m12ee S bridge, linked, opposite 86 50 6
+compatible source 11 m3541 separate opposite 54 m3d6e
