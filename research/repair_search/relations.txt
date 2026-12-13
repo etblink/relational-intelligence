@@ -1,0 +1,9 @@
+parents and pairs 247 64
+one question Counter({('AS', 'AS'): 18})
+rows 8 0 56
+columns 0 0 64
+joint 987 446 154
+no_repeat 8 1 154
+repeat 979 445 0
+unbounded, joint, S-only A-only both inconsistent
+1295 917 343 1541
