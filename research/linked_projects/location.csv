@@ -1,0 +1,5 @@
+source_errors,guaranteed_pair,answers,possible_A_without_pair,panels
+single,True,A,False,384
+same,True,A,False,288
+same,True,both,False,96
+different,False,A,True,384

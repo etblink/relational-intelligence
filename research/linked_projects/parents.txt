@@ -1,0 +1,5 @@
+m3560 budget 0 reports [0, 10] m012e S individual parents 77 remaining ambiguous 11798
+m3560 budget 1 reports [0, 2, 10, 11] m136e A individual parents 149 remaining ambiguous 15008
+representatives 10
+weighted totals [((0, 'gain1'), 1551553056), ((0, 'gain2'), 3336665472), ((0, 'histories2'), 1249104), ((0, 'neither'), 0), ((0, 'one'), 314436), ((0, 'open2'), 1258428), ((0, 'two_only'), 1258428), ((1, 'gain1'), 4464351216), ((1, 'gain2'), 367409664), ((1, 'histories2'), 408360), ((1, 'neither'), 0), ((1, 'one'), 949476), ((1, 'open2'), 623388), ((1, 'two_only'), 623388)]
+fixed three reports [((0, 1, 'A'), 72), ((0, 1, 'conflict'), 312), ((0, 2, 'ambiguous'), 384), ((1, 1, 'A'), 384), ((1, 2, 'ambiguous'), 384)]

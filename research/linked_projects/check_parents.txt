@@ -1,0 +1,16 @@
+m3560 all twelve covered by 40 73
+example 0 pairs 1300 S, A [325, 0]
+example 1 pairs 3120 S, A [0, 684]
+m3562 all twelve covered by 47 72
+m3566 all twelve covered by 46 79
+m3568 all twelve covered by 47 78
+m356a all twelve covered by 60 141
+batch 0 all rows agree
+fixed example [((0, 1, 'A'), 36), ((0, 1, 'conflict'), 216), ((0, 2, 'ambiguous'), 252), ((1, 1, 'A'), 252), ((1, 2, 'ambiguous'), 252)]
+m356e all twelve covered by 33 73
+m3590 all twelve covered by 35 78
+m3592 all twelve covered by 59 138
+m3596 all twelve covered by 46 79
+m359e all twelve covered by 41 72
+batch 1 all rows agree
+fixed example [((0, 1, 'A'), 36), ((0, 1, 'conflict'), 96), ((0, 2, 'ambiguous'), 132), ((1, 1, 'A'), 132), ((1, 2, 'ambiguous'), 132)]

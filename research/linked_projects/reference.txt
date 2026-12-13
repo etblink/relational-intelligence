@@ -1,0 +1,8 @@
+membership counts for both dimensions agree
+all five policies match
+gains [('bridge_from_target', 156420), ('fewer_columns', 383940), ('historical_target', 35208), ('incomparable', 642492), ('smaller', 642492), ('target_from_bridge', 0), ('total', 834120)]
+correction [('ambiguous', 215736592), ('preserved', 94121388), ('resolved', 143905284), ('triples', 453763264)]
+independent sources [('conflict', 1396152), ('full_pairs', 21893120), ('visible_conflicts', 1115064), ('wrong', 834120)]
+map 11 3 000a ((1, 3, 0), (1, 2, 3))
+map 11 4 12ee ((3, 3, 0, 1), (2, 0, 1, 1))
+map 54 4 12ef ((2, 0, 1, 3), (0, 2, 3, 3))

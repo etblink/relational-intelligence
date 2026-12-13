@@ -1,0 +1,9 @@
+# Does the location of two copying errors change what survives?
+
+**13 December 2026 · follow-up to the [all-parent test](explain.txt).** That test suggests a difference between retaining a positive pattern and maintaining an exclusion. Compare three uncertainty sets on the same [384 reports](../report_checks/README.md), using the same one-possible-reversal limit, unknown entry and one common source. Start with no error or one copied bit. In the two additional comparisons also allow two incorrect visible bits in the same reviewer, or two incorrect visible bits in different reviewers, respectively. Both enlarged sets contain the original.
+
+Measure separately whether every possible source exhibits all four joint answers on some reviewer pair, before seeing the later projects, and which answers are possible on target `m0036` with reports 351, 95 and 143, of which one may be wholly wrong. Verify whether a possible parent without the four-combination pattern can actually explain two of those reports and the A target.
+
+**Prediction.** Concentrated errors preserve the pair guarantee. If the partial row has three identical visible entries it can be completed to a constant. Change two bits of a balanced complete row to make the opposite constant. This should permit S on exactly 96 reports, including by changing `m3560` to `mf560`. Dispersed errors can destroy the pair guarantee but cannot make a previously balanced row constant. They should leave A forced on every report.
+
+Check by enumerating candidate sources with direct row comparisons and by looking up the reduced patterns of the five later project tables. Give labelled maps for concrete counterexamples. Distinguish the unconditional guarantee on source tables from the conditional forecast on jointly feasible observations. Same [baseline and limits](PLAN.md). This test was motivated by the preceding proof and changes none of its assumptions retroactively.

@@ -18,6 +18,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Inquiry from decisions](research/decision_inquiry/README.md) | Can ordinary decisions guide the next question? | Ten adaptive observations detected every exception in a constructed comparison. A fixed schedule required fifteen. |
 | [Continuing an inquiry](research/continued_inquiry/README.md) | When is there a reason to keep asking? | Testing relationships exposed every detectable conflict in 9.12 questions on average. The minimum was 8.91. |
 | [Checking unreliable reports](research/report_checks/README.md) | Can a learner establish a relationship while its participants remain uncertain? | In 384 panels some pair had to exhibit all four combinations of answers. No particular pair was guaranteed. |
+| [Learning across projects](research/linked_projects/README.md) | When can several uncertain reports settle a new decision? | In one example, any two of three reports settled a decision that each alone left open. Allowing a second source restored uncertainty. |
 
 ## Foundational inspiration
 

@@ -1,0 +1,7 @@
+distinct cores 25 159
+archive size3 248 size4 2536
+archive and template size3 248 size4 2704
+guaranteed size3 248 size4 2704
+possible size3 512 size4 42760
+guaranteed additions ['AASS/ASAS']
+one-pair template lacks support in 0 sources
