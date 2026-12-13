@@ -44,7 +44,7 @@ def canonical(vectors):
     return min(order((0, *p)) for p in permutations(range(1, 5)))
 
 
-def optimum(matrix, code_weight=1, copy_weight=1):
+def optimum(matrix, code_weight=1, copy_weight=1, clean_first=False):
     # Keep permanent groups of indistinguishable nondefault columns. A
     # positive test creates an explicit row-only or column-only subproblem.
     groups = Counter(matrix[1:])
@@ -57,7 +57,13 @@ def optimum(matrix, code_weight=1, copy_weight=1):
         values = [col & rows for n, col in zip(counts, cells) if n]
         if not any(values) or all(x == rows for x in values):
             return (0, 0)
-        return min(value[:2] for value in actions(rows, counts, matched))
+        costs = (value[:2] for value in actions(rows, counts, matched))
+        if clean_first:
+            # When a positive result has already occurred, this branch
+            # contributes no clean weight to the original objective.
+            if not matched and rows & 1:
+                return min(costs, key=lambda v: (v[1], v[0]))
+        return min(costs)
 
     def actions(rows, counts, matched):
         # matched is the column group of a specified positive copy check,
@@ -79,7 +85,8 @@ def optimum(matrix, code_weight=1, copy_weight=1):
                     yield size+no[0]+yes[0], 1+no[1], "copy"
 
     cost, clean = dp(31, initial, 0)
-    first = {a[2] for a in actions(31, initial, 0) if a[0] == cost} if cost else {"stop"}
+    first = {a[2] for a in actions(31, initial, 0) if a[0] == cost
+             and (not clean_first or a[1] == clean)} if cost else {"stop"}
     dp.cache_clear()
     return cost, clean, ("either" if len(first) == 2 else first.pop())
 
