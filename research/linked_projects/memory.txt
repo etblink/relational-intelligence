@@ -1,0 +1,6 @@
+initially ambiguous 15368 paired cores 460
+budget 0 examples {'largest': ([4, 5, 6, 7], 'm0020', 'S'), 'joint': ((2, False, False, 18, 5, 1), [0, 2], 'm0012', 'A', 6, 6), 'conflict': [0, 10]}
+total by column [885, 47, 107016, 66222, 32904, 30402]
+budget 1 examples {'largest': ([0, 1, 2, 3, 4, 9], 'm1122', 'S'), 'joint': ((3, False, False, 54, 7, 1), [0, 1, 2], 'm0036', 'A', 15, 6), 'conflict': [0, 4, 9, 10]}
+total by column [2595, 84, 337902, 185886, 64728, 12924]
+reversal [0] replace 0 at 0 by 4 target m013e from A to S
