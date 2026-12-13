@@ -1,0 +1,5 @@
+histories with unavoidable tradeoffs 77
+maximum depth, fixed 4 4
+cases by certificate length [(('dependent', -1), 5376), (('dependent', 1), 16708), (('dependent', 2), 3200), (('forced', 0), 36414), (('open', -1), 576), (('open', 1), 2305), (('open', 2), 317)]
+worlds full attainable settled corrections priority_settled priority_corrections checks priority_checks
+64896 58944 58944 58768 8880 58768 8880 36840 36840
