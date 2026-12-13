@@ -90,5 +90,5 @@ def run():
             check(test(v[::-1],d) == (count,degree), "type order")
             summary.append(("odd" if side else "even",d,len(v),1,count,count,degree))
     write("decode.csv", "family pairs types inputs queries maximum order", summary)
-    print("distinct multiset inputs", sum(r[3] for r in summary))
+    print("multiset tests including parity controls", sum(r[3] for r in summary))
     print("order used", [(r[0],r[2],r[-1]) for r in summary])
