@@ -1,0 +1,5 @@
+initial inputs 834120 distinct observation tasks 109
+distinct tests of H1 84
+full observations 427069440 [('inputs_can_challenge', 734760), ('inputs_can_settle', 51120), ('settled', 480816)]
+settle 84 m012e S C 239
+refute 87 m0122 S C 83

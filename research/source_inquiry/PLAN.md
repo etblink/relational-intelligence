@@ -1,0 +1,27 @@
+# Can the learner investigate a shared-source assumption?
+
+**13 December 2026 · exploratory L1 plan before execution.** [Baseline](https://github.com/etblink/relational-intelligence/tree/e31458ae85c85b040bda9da62407c42d32b75a80/research/linked_projects) · [Scope](../L1_ACTIVATION.md#minimum-sufficient-rigor) · [Issue](https://github.com/etblink/relational-intelligence/issues/28) · [F5](../../specifications/STRUCTURAL_COUNTERFACTUALS.md)
+
+## Problem and intervention
+
+The preceding learner made 834,120 additional definite predictions by requiring a common source. Each has a separately possible opposite. Retain exactly these visible inputs. Can the learner find an observation that undermines its dependence on one source? After doing so, should it keep the old answer, reverse it or suspend judgment? Is the best question for testing the assumption also the best question for deciding the target?
+
+Keep the [historical archive](../decision_inquiry/archive.csv), original report `m3560`, its 160 possible corrected tables and the same row and column maps. A project selects ordered rows and columns independently, allowing repetitions, from one table. Compare two descriptions of the same evidence. H1 allows the archive and one extra parent from those 160. H2 allows the archive and at most two such parents. H1 is nested inside H2. Within H2 the available parents are fixed across all later projects and inquiries. The actual earlier three-by-three project B is accurate. The later four-by-four Y has fifteen accurate decisions with 00 hidden. No learner query can inspect the missing bit or a parent identity.
+
+Generate inputs from B and the **pair of proposed completions** of Y. Include an input exactly when H1 admits one answer and H2 admits both. Check the earlier count. No hidden label selects a question. Treat the H1 answer as a prediction conditional on the old rule. Under H2, require support from every remaining alternative for any definite answer. A contradiction to H1 concerns the explanatory bound, without identifying actual physical origins.
+
+## Questions
+
+A synthetic capability check costs one. The learner proposes any three-by-three pattern. It receives a reliable yes exactly when the pattern is an image of at least one available table. This is stronger than seeing a sample. It can supply a verified no. No mappings, parent counts, identities or target labels are returned. Discover the informative patterns from the archive up to row and column reordering. Compare the proposed list with the [previous catalog](../linked_projects/patterns.csv) on the evaluation side. Hold the visible input and true family fixed across strategies.
+
+For a separate one-sided comparison give every possible positive small example but **never** use absence as a negative. This gives an upper bound on what observing positive examples alone could establish when coverage is unknown. For a single prospective added example, illustrate why an unconstrained sample need not distinguish anything.
+
+## Scoring and hypotheses
+
+Count each distinct labelled visible input and feasible complete vector of small-check replies once. This uniform finite weighting gives no empirical probabilities. A vector may correspond to many parent sets and to both hidden answers. Score an established H1 conflict only when no single parent remains feasible. Score a decision only if all compatible H2 worlds agree. Report support for the old prediction, support for the opposite and abstention separately, including after H1 fails. Show collisions when a complete transcript leaves a target uncertain. Distinguish actual prediction from measuring an answer.
+
+1. Score zero checks, all informative checks and the one-sided upper bound. Predict detectable H1 conflicts and cases that remain undecidable even with complete replies. Test for both retention and reversal after a refutation. Seek an explicit pair of worlds which look alike on all allowed checks yet disagree on the target. Determine whether the previous `m0036` example can ever be forced to reverse using checks of the family alone.
+2. Choose the best first question and the best two questions at equal budgets, both fixed before replies and adaptive. Optimize separately for number of H1 refutations and number of definite target decisions. Break ties by the other objective then by increasing pattern order. Compare the first two informative patterns in that order. Include a comparison of how many visible inputs have no common optimal policy for the two objectives. Predict adaptations can improve at least one count, and expect that sometimes different objectives require different questions. Report nulls. Keep example transcripts.
+3. Recompute memberships and scores separately using labelled maps and a different evaluation route. Check both possible labels of every final signature when compatible. A wrong unconditional answer, a false refutation, an unsupported answer, failure to account for a feasible alternative or a mismatch in claimed optima is a failure of the corresponding claim. Preserve discrepancies and limits.
+
+Use small deterministic synthetic computations, isolated CPython 3.12 and standard library only, 256 MiB address space and 30 seconds per invocation. Split the deterministic checks into batches as needed. Same-author work, no independent qualification. This is a mathematical inquiry under L1. No VM, HOST-0, formal LAB-0, L3 evaluation, model, paid compute, CI dispatch, operational policy change or gate transition.

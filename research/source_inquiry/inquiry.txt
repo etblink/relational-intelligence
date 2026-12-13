@@ -1,0 +1,3 @@
+no common optimum [('1', 569520), ('adaptive', 501336), ('fixed', 729252)]
+strict gain from adapting [('challenge', 230148), ('decide', 111564)]
+example {'rank': (4, True, True, True, 6), 'example': (1, 95, 13164, 1), 'policies': {'order': ((0, 1, 1), (0, 0)), 'challenge_1': ((9,), (34, 0)), 'challenge_fixed': ((9, 10, 10), (50, 29)), 'challenge_adaptive': ((11, 10, 2), (50, 44)), 'decide_1': ((10,), (31, 29)), 'decide_fixed': ((7, 10, 10), (31, 38)), 'decide_adaptive': ((11, 10, 2), (50, 44))}, 'trace': [((0, 0), 10, 'fits', 'keep', 55), ((0, 1), 16, 'refuted', 'open', 1087), ((1, 0), 3, 'refuted', 'reverse', 4026), ((1, 1), 31, 'refuted', 'keep', 2111)]}

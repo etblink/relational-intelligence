@@ -1,0 +1,4 @@
+visible inputs 834120 classes 1124
+all policy and information-limit columns agree
+no common optimum [('1', 569520), ('adaptive', 501336), ('fixed', 729252)]
+strict gain from adapting [('challenge', 230148), ('decide', 111564)]
