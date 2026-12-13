@@ -1,0 +1,2 @@
+14 templates, all visible licenses match
+verified 2440320 conflict worlds and 30504 clean conflict costs
