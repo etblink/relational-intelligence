@@ -1,0 +1,2 @@
+unreduced ternary states 14348907 minimum replies 583792
+inherited optima verified 328

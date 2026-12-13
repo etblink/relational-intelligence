@@ -1,0 +1,5 @@
+tables 65536 P 2536 leaves continued 328
+[(('invisible', 'all'), 1992), (('invisible', 'wrong'), 552), (('observable', 'all'), 32592), (('observable', 'wrong'), 5400)]
+complete policies and controls 9
+tight initial thresholds 328
+weighted runs and transfer 31

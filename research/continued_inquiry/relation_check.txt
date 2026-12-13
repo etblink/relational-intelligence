@@ -1,0 +1,8 @@
+extensions including original stops 88248
+fixed certificates [(1, 13196), (2, 15564), (3, 3160), (4, 672)]
+conditional strategies checked 4
+fresh order replies 729056
+fresh split replies 841200
+fresh consensus replies 661072
+fresh relations6 replies 597536
+fresh relations15 replies 597536

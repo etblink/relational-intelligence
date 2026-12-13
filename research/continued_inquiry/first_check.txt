@@ -1,0 +1,12 @@
+First check at ff8f5cb1a473b961ccfd243a7e821c5a6eebdea7
+(ulimit -v 262144 && timeout 30s python3 -I -S -B -u reference.py) > reference.txt
+Exit 1 in partition(), line 62. ValueError: root
+
+Read mask m02fe with m0000 passes. The four reported fields were
+    primary    256 52 44 AS
+    reference  256 52 44 SA
+
+The reference compared a set of possible answers in numeric order against
+alphabetical order. The two lists encode the same possibilities. Sort the
+reference set before comparing exact strings. No other comparison, planner,
+input or score changed. This attempt did not complete verification.

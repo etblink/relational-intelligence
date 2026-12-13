@@ -1,0 +1,14 @@
+Second check at 8319f6a315928b81afa9f2ff3044984b4f41a37c
+(ulimit -v 262144 && timeout 30s python3 -I -S -B -u reference.py) > reference.txt
+Exit 1 in run(), line 162. ValueError: split
+tables 65536 P 2536 leaves continued 328
+[(('invisible', 'all'), 1992), (('invisible', 'wrong'), 552), (('observable', 'all'), 32592), (('observable', 'wrong'), 5400)]
+
+The reference used the length of a single alternating block instead of the
+length of the complete child when counting visible P records in each branch.
+On m02fe / m0000 this produced impossible negative counts.
+    computed    -47 -46 -44 -34 -26 -10 22
+    direct       16  16  16  22  22  22 22
+The resulting split control used 136,480 replies in this faulty check, against
+164,384 in the primary run. Count nonempty entries in each full child.
+The reference did not finish. The primary calculation remains unchanged.
