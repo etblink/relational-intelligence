@@ -1,0 +1,2 @@
+Projected records agree on certificates, adaptive and fixed depth histograms
+Four-comparison rule checked on all 100 worlds of layout 21435 with initial differences
