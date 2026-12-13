@@ -1,0 +1,17 @@
+scope,max_groups,least_flips
+clean,1,-1
+clean,2,0
+clean,3,0
+clean,4,0
+visible,1,2
+visible,2,0
+visible,3,0
+visible,4,0
+S,1,2
+S,2,1
+S,3,0
+S,4,0
+A,1,-1
+A,2,0
+A,3,0
+A,4,0
