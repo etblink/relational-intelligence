@@ -1,7 +1,7 @@
 """Construct unrestricted worlds and check a sharp size example."""
 from itertools import product
-from enumerate_repairs import bits, read, render, require
-from reference import parents
+from enumerate_repairs import bits, read, require
+from reference import parents, render
 
 B, C, D = 10, 84, 239
 Y = 0x12de
