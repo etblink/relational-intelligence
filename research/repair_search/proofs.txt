@@ -1,0 +1,2 @@
+fixed costs and numbers [(8, 3), (17, 3)]
+adaptive worst on at most one mismatch, then clean cost 15 8
