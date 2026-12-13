@@ -1,0 +1,3 @@
+budget 0 all six columns agree at all sizes
+budget 1 all six columns agree at all sizes
+three-report example, one-bit reversal and cautious abstentions verified
