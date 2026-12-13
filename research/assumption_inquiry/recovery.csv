@@ -1,0 +1,10 @@
+menu,method,records,worlds,settled,corrected,checks
+available,adaptive,288,10080,10080,288,11520
+available,all,288,10080,10080,288,15360
+available,fixed,288,10080,10080,288,11520
+blocked,adaptive,288,10080,8688,0,12432
+blocked,all,288,10080,9408,0,20642
+blocked,fixed,288,10080,8688,0,12432
+full,adaptive,48,1680,1680,48,1920
+full,all,48,1680,1680,48,2880
+full,fixed,48,1680,1680,48,1920
