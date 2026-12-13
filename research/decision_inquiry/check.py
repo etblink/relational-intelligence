@@ -122,9 +122,9 @@ def fixed_and_lower(p, extra):
     best = [-1]*16
     best_mask = [None]*16
     individual, ordered = [0]*16, [0]*16
-    finals = []
-    witnesses = {x >> 1: 0 for x in extra}
-    contains = [0]*15
+    labels = {x >> 1: 1 << i for i, x in enumerate(sorted(extra))}
+    finals = {}
+    contains = [sum(tag for x, tag in labels.items() if x >> j & 1) for j in positions]
 
     def visit(known, mask, start):
         k = mask.bit_count()
@@ -135,15 +135,12 @@ def fixed_and_lower(p, extra):
         if mask == (1 << k)-1:
             ordered[k] = hit.bit_count()
         if k == 9:
-            tag = 1 << len(finals)
-            finals.append(mask)
-            for j in positions:
-                if mask >> j & 1:
-                    contains[j] |= tag
+            exposed = 0
             while hit:
                 b = hit & -hit
-                witnesses[b.bit_length()-1] |= tag
+                exposed |= labels[b.bit_length()-1]
                 hit -= b
+            finals[mask] = exposed
         for i in range(start, 15):
             b = 1 << i
             relaxed = known | ((known & columns[i]) >> b) | ((known & ~columns[i]) << b)
@@ -158,33 +155,36 @@ def fixed_and_lower(p, extra):
 
     # Adversary for depth nine. If one possible extra cannot be witnessed
     # by ANY final mask extending the prefix, replying as that extra wins.
-    @lru_cache(maxsize=50000)
-    def blocks(mask, passed):
-        live = [x for x in witnesses if x & mask == passed]
-        if not live or not any((x >> 1) & mask == passed for x in p):
-            return False
-        available = (1 << len(finals))-1
-        for i in positions:
-            if mask >> i & 1:
-                available &= contains[i]
-        if any(not witnesses[x] & available for x in live):
+    # Enumerate the 512 submasks of each of the 5,005 possible endings.
+    # Store viable extras together, avoiding separate scans at each node.
+    viable = [0]*32768
+    for final, exposed in finals.items():
+        m = final
+        while True:
+            viable[m] |= exposed
+            if not m:
+                break
+            m = (m-1) & final
+
+    @lru_cache(maxsize=100000)
+    def blocks(mask, live):
+        if live & ~viable[mask]:
             return True
-        if mask.bit_count() == 9:
-            raise ValueError("missing terminal obstruction")
+        if not live or mask.bit_count() == 9:
+            return False
         for i in positions:
             b = 1 << i
-            if mask & b:
+            if mask & b or live & ~viable[mask | b]:
                 continue
-            # All answers lie along some consistent branch, possibly different
-            # for each proposed question. Try the more populated branch first.
-            if any(not (witnesses[x] & available & contains[i]) for x in live):
-                continue
-            first = b if 2*sum(bool(x & b) for x in live) >= len(live) else 0
-            if not blocks(mask | b, passed | first) and not blocks(mask | b, passed | (first ^ b)):
+            one = live & contains[i]
+            zero = live ^ one
+            if zero.bit_count() < one.bit_count():
+                zero, one = one, zero
+            if not blocks(mask | b, zero) and not blocks(mask | b, one):
                 return False
         return True
 
-    check(blocks(0, 0), "nine might suffice")
+    check(blocks(0, sum(labels.values())), "nine might suffice")
     print("adversary blocks all nine-question strategies")
 
 
