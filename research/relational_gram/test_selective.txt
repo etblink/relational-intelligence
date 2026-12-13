@@ -1,0 +1,3 @@
+representatives 1420240 600
+weighted 27358364 20292
+both six-report alternatives resolved by one question each
