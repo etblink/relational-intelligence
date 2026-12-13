@@ -1,0 +1,2 @@
+4 reports, explicit Gram projections agree across 14400 cases and 24 relabellings of each full world
+5 reports, explicit Gram projections agree across 2768896 cases and 24 relabellings of each full world
