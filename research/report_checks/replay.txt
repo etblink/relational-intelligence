@@ -1,0 +1,7 @@
+worlds 2621440 checks 5838992 maximum 19
+unresolved [('convention', 1205440), ('copy', 278400)]
+faults worlds checks both_locations_determined
+clean 32768 85360 216
+copy 491520 1118196 13830
+convention 131072 328120 774
+both 1966080 4307316 120780
