@@ -48,6 +48,21 @@ def run():
             if allowed(i, j, 4, 0x12df):
                 recorded.setdefault("ordinary", (i, j, profile))
 
+    # Why the observed reversal follows with two slots, using the labelled
+    # families already built above. Count unordered pairs, allowing repeats.
+    def supports(k):
+        if k < 512:
+            return {i for i in range(160) if allowed(i, i, 3, k)}
+        return {i for i in range(160) if allowed(i, i, 4, k)}
+
+    b0, c0, d0, s0, a0 = map(supports, (10, 84, 239, 0x12de, 0x12df))
+    require(not (c0 & d0 or s0 & c0 or s0 & d0), "pairwise incompatibility")
+    for reports in ([b0], [b0, c0], [b0, c0, d0]):
+        for label, target in (("S", s0), ("A", a0)):
+            one = len(target.intersection(*reports))
+            two = sum(all(i in t or j in t for t in [target, *reports])
+                      for i, j in combinations_with_replacement(range(160), 2))
+            print("reports", len(reports), label, "one", one, "pairs", two)
     for k, v in recorded.items():
         print(k, v)
     require(all(k in recorded for k in ("ordinary", "opposite", "single")), "missing construction")
