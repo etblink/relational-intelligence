@@ -1,0 +1,15 @@
+before any reply 6 ('01', '02', '03', '11', '12', '21') 62 of 64
+width at stops [(1, 214), (2, 98), (3, 14), (4, 2)]
+widest {False: (4, 'm0ffe', 'm0998'), True: (4, 'm02fe', 'm0000')}
+static minimum [(1, 13196), (2, 15564), (3, 3160), (4, 672)]
+limit static_ceiling exposed replies replies_on_P worst
+1 13196 13196 26392 1488 5
+2 28760 30920 95264 10034 8
+3 31920 32208 103264 11786 8
+all 32592 32592 106464 12576 8
+('gain', 2) m02fe m0050 m0150 static minimum 3 [('23', 'S', 'S'), ('31+33', 'SS|AA', 'S'), ('33', 'S', 'S'), ('20+22', 'SS|AS|AA', 'A'), ('22+30', 'AS|SA|AA', 'S'), ('30', 'A', 'S')]
+('gain', 3) m077e m0008 m1008 static minimum 4 [('13+31+32', 'SSS|ASS|AAS|ASA|SAA|AAA', 'S'), ('31+32', 'SS|AA', 'S'), ('32', 'S', 'S'), ('23+30', 'SS|AS|SA', 'S'), ('30+33', 'SS|SA|AA', 'A'), ('33', 'A', 'S')]
+('illustration', 15) m46fe m0298 m0a98 static minimum 2 [('20+23', 'SS|AA', 'S'), ('23', 'S', 'A')]
+('miss', 1) m02fe m0000 m1400 static minimum 4 []
+('miss', 2) m02fe m0000 m1400 static minimum 4 []
+('miss', 3) m02fe m0000 m1400 static minimum 4 []
