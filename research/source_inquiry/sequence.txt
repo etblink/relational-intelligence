@@ -1,0 +1,5 @@
+partial project classes 738 minimum totals {'fixed': 3808640, 'adaptive': 3055648}
+row 3902720 maximum 18
+fixed 3808640 maximum 18
+adaptive 3055648 maximum 18
+status counts [(2, 216), (3, 108264), (7, 153664)]
