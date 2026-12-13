@@ -1,0 +1,12 @@
+matrix shapes 701
+panel m027c no-match path and tests on each match
+copy31 ['code0']
+copy13 ['code0', 'code1', 'code2', 'code3']
+optimal opening [('code', 6802), ('copy', 14526), ('either', 792), ('stop', 10648)]
+extra clean checks under mean objective [(0, 31278), (1, 698), (2, 228), (3, 312), (4, 108), (10, 36), (11, 36), (13, 36), (14, 36)]
+both_locations 29458432 622592
+fixed 13638080 170476
+copy_first 22598208 498648
+code_first 10614232 181472
+better_stage 10489504 183350
+adaptive 5838992 85360
