@@ -1,0 +1,7 @@
+# A rule for more reviewers
+
+**12 December 2026 · follow-up after the [384-panel result](witness.txt).** Keep exactly four binary topics. Extend the number of reviewers and allow arbitrary reversals of entire reviewer rows. The fault budget is now the number of distinct reviewers whose values can be wrong. A damaged row can be changed arbitrarily. Count each damaged reviewer once. The budget is adversarial. Allow any number of partially observed rows, with no further restrictions on their completions.
+
+A fully observed row with two As splits the topics into two pairs. Ignore which side is called A, giving three possible partitions. Let $n$ count such rows and $m$ be the largest partition count, zero for an empty collection. Conjecture that $n-m$ is exactly the minimum number of damaged reviewers needed to remove every pair exhibiting all four possible answer combinations. Check also whether a single entry change per damaged row would suffice. Give an argument for arbitrary finite size. Treat this as a claim about one pattern. Its absence would not imply the whole earlier policy applies.
+
+Implement the count directly and compare with explicit pair enumeration and deletion for all multisets of the eight possible fully observed binary rows up to complement through eight reviewers, including size zero. Check agreement with the earlier four-reviewer recordings and an example at larger size. A discrepancy refutes the corresponding claim. Same local resource and L1 limits as in the [initial plan](PLAN.md). No model or laboratory intervention.
