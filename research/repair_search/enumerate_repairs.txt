@@ -1,0 +1,7 @@
+clean all repairs and witnesses agree 3 [-1, 0, 0, 0]
+visible all repairs and witnesses agree 176 [2, 0, 0, 0]
+S all repairs and witnesses agree 177 [2, 1, 0, 0]
+A all repairs and witnesses agree 59 [-1, 0, 0, 0]
+copy masks with a listed repair 133 including one-parent 81
+one parent fits 153664
+smallest uncovered one-parent mask (3, 1029)

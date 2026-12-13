@@ -1,0 +1,4 @@
+unrestricted, neither S A both [1541, 1295, 917, 343]
+B2 = D0 = Y0 4 6 S AAAASS/AASSAS/ASASSA/ASSSAA
+B2 = D0 = Y0 4 7 A AAAASSA/AASSASA/ASASSAS/ASSSAAA
+A impossible below 28 cells under the double link by row counts

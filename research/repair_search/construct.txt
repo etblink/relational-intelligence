@@ -1,0 +1,13 @@
+AAS/ASA/SAS/SSA 4 3 extensions 1 distinct fits 0
+AAS/ASA/SAS/SSA 4 4 extensions 16 distinct fits 0
+AAS/ASA/SAS/SSA 4 5 extensions 256 distinct fits 0
+AAS/ASA/SAS/SSA 5 3 extensions 8 distinct fits 0
+AAS/ASA/SAS/SSA 5 4 extensions 256 distinct fits 0
+AAS/ASA/SAS/SSA 5 5 extensions 8192 distinct fits 172
+AAA/AAS/ASS/SSA 4 3 extensions 1 distinct fits 0
+AAA/AAS/ASS/SSA 4 4 extensions 16 distinct fits 0
+AAA/AAS/ASS/SSA 4 5 extensions 256 distinct fits 2
+AAA/AAS/ASS/SSA 5 3 extensions 8 distinct fits 0
+AAA/AAS/ASS/SSA 5 4 extensions 256 distinct fits 3
+minimal tables by answer [172, 5]
+catalog pairs by answer [0, 64]

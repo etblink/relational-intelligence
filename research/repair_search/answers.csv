@@ -1,0 +1,5 @@
+rule,size,S_tables,A_tables,only_S,only_A,both,neither
+per_answer,3,242,5,0,0,512,0
+per_answer,4,242,5,27336,0,35656,2544
+all_fits,3,242,212,0,0,512,0
+all_fits,4,242,212,0,0,62992,2544

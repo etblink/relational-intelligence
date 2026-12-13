@@ -1,0 +1,8 @@
+B,Y choices [17, 25] same support 392
+correction masks, fixed proofs and adaptive path certificates agree
+structure row all verdicts and costs agree, fits without a surviving initial mask 153376
+structure proof all verdicts and costs agree, fits without a surviving initial mask 153138
+structure repair all verdicts and costs agree, fits without a surviving initial mask 150056
+both row all verdicts and costs agree, fits without a surviving initial mask 153376
+both proof all verdicts and costs agree, fits without a surviving initial mask 153138
+both repair all verdicts and costs agree, fits without a surviving initial mask 150056

@@ -1,0 +1,11 @@
+# Could the missing alternative be one new source?
+
+**13 December 2026 · follow-up to the [clean repairs](repairs.csv).** Splitting a group allows more of the same 160 source candidates. That catalog comes from a separate uncertain report and a particular error model. Perhaps it is inadequate. Even if the copies are accurate, requiring two catalog parents might give a misleading answer if one previously unlisted table could have produced the projects.
+
+## Construction
+
+Lock the copies of B = 10, C = 84, D = 239 and the visible entries of Y = `m12de`. Keep the archive and the same independent row and column selections with repetition. These particular projects are outside the historical family. Drop the requirement that a single extra parent belongs to the original catalog. Ask the learner to **construct** a smallest common binary table, using only the observed projects, row and column equality, and the ability to introduce an additional profile. It may try each value of the unobserved target separately, without seeing the truth. Minimize dimensions under coordinatewise comparison. Search up to five reviewers and five topics, and state if that limit is insufficient. Give actual maps and count distinct minimal tables up to independent row and column permutations. Check using a different construction or a lower bound together with direct witnesses. Compare the best four-by-four fit for each answer against the catalog. A novel parent may contradict the external report's fault bounds. Never count ignoring that report as a cost-free factual correction.
+
+## Investigation
+
+Compare the smallest fitting single-parent explanations with all compatible two-parent explanations in the original catalog. Treat the original incoming report as fallible beyond its bounds in the new-parent branch. Compare which complete additional three-by-three projects the alternatives can generate. Look for ordinary observations ruling out one family but leaving another possible. Check whether absence of a three-by-three distinction survives a four-by-four observation if needed. If the families are nested or identical on these observations, preserve the indistinguishable alternatives. Distinguish possibility of a counterexample from a guarantee of obtaining one. Keep the solution provisional. Same execution limits as the [plan](PLAN.md).

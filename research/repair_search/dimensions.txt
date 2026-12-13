@@ -1,0 +1,17 @@
+direct 7 3 labelled row sets 3
+direct 6 4 labelled row sets 1120
+direct 5 5 labelled row sets 18300
+transposed 6 4 labelled row sets 504
+S all bounded optima agree
+S 4 6 distinct 25
+S 5 5 distinct 172
+S 6 4 distinct 58
+S 7 3 distinct 1
+direct 7 3 labelled row sets 3
+direct 5 4 labelled row sets 48
+direct 4 5 labelled row sets 120
+transposed 5 4 labelled row sets 24
+A all bounded optima agree
+A 4 5 distinct 2
+A 5 4 distinct 3
+A 7 3 distinct 1

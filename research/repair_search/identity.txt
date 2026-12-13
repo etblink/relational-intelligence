@@ -1,0 +1,9 @@
+labelled maps agree for witnesses, samples, contrasts and minimum checks
+4 6 S, permits both, differs in one row 25 17 0
+5 5 S, permits both, differs in one row 169 146 43
+6 4 S, permits both, differs in one row 48 44 29
+first matched parent (24, 6, 4, 'AAAA/AAAS/AASS/ASSA/SSAS/SSSA', '3154', '0154', '2300')
+per_answer 3 S-only A-only both neither 0 0 512 0
+per_answer 4 S-only A-only both neither 27336 0 35656 2544
+all_fits 3 S-only A-only both neither 0 0 512 0
+all_fits 4 S-only A-only both neither 0 0 62992 2544

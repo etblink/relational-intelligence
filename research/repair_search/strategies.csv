@@ -1,0 +1,7 @@
+task,strategy,checks,worst,clean,single_total,single_worst
+structure,row,3848192,18,9,243,18
+structure,proof,4138880,18,8,216,17
+structure,repair,3558800,18,8,179,17
+both,row,3849214,18,18,288,18
+both,proof,4140926,18,18,271,18
+both,repair,3560846,18,18,234,18

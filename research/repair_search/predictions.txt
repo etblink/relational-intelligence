@@ -1,0 +1,24 @@
+pair parents 34 projects 512 29992
+A20 parents 5 projects 506 29344
+A parents 6 projects 506 30640
+S parents 256 projects 512 63568
+A20_sample parents 5 projects 506 29344
+A_sample parents 5 projects 506 29344
+S_sample parents 242 projects 512 62992
+shared7 parents 1 projects 506 20920
+pair A20 6 9 511 238 6312 857
+A20 pair 0 - - - 5664 303
+pair A 6 9 511 238 5448 857
+A pair 0 - - - 6096 303
+pair S 0 - - - 0 -
+S pair 0 - - - 33576 295
+pair A20_sample 6 9 511 238 6312 857
+A20_sample pair 0 - - - 5664 303
+pair A_sample 6 9 511 238 6312 857
+A_sample pair 0 - - - 5664 303
+pair S_sample 0 - - - 0 -
+S_sample pair 0 - - - 33000 303
+pair shared7 6 9 511 238 11376 53
+shared7 pair 0 - - - 2304 303
+A S 0 - - - 0 -
+S A 6 9 511 238 32928 295
