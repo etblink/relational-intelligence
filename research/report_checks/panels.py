@@ -9,7 +9,7 @@ CONVENTION = (0,) + tuple((15 << (4*i)) & VISIBLE for i in range(4))
 COPY = (0,) + tuple(1 << j for j in range(1, 16))
 
 
-def history():
+def history(full=False):
     tables = set()
     with ARCHIVE.open() as f:
         for record in csv.DictReader(f):
@@ -18,7 +18,7 @@ def history():
                 for cc in product(range(w), repeat=4):
                     tables.add(sum(((decisions >> (i*w+j)) & 1) << k
                                    for k, (i, j) in enumerate(product(rr, cc))))
-    return {x & VISIBLE for x in tables}
+    return tables if full else {x & VISIBLE for x in tables}
 
 
 def code(x):
