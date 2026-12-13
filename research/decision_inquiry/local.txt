@@ -1,0 +1,9 @@
+group method cases forced_at_15 retained additional_replies
+beyond guided 27984 6040 3124 45298
+beyond local 27984 6040 6040 109332
+beyond ordered_stop 27984 6040 6040 136602
+extra guided 432 324 324 1054
+extra local 432 324 324 1196
+extra ordered_stop 432 324 324 1838
+recovered {'beyond': 2916}
+example ('m0a7c', 'm41fe', 'm007c', (0, ['31S'], 25086), (2, ['31S', '21A', '22S', '23A'], 28670))
