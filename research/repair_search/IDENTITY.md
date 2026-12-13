@@ -1,0 +1,7 @@
+# Is the remaining uncertainty about the table or a relation within it?
+
+**13 December 2026 · after [the predictions](predictions.txt).** The seven-by-three table can generate either answer, but fails the new requirement that the disputed source report also be a sample. The retained size minima were computed separately for each answer. That choice itself might make the predictions appear more diagnostic than they are.
+
+Test the same table for both answers once the source report is included. Among the new solutions look for a smallest table by area on which only the assignment of reviewer zero needs to vary. Keep the source sample, B, C, D, the other three target reviewers and all topic assignments identical. If this works, give the actual assignments. Check smaller sizes by the dimension bounds and labelled enumeration where needed. Any future projects unrelated to that assignment could be identical. Compare with what one verified relationship to a previously seen reviewer could establish in the matched example. Distinguish a conditional result for two possibilities from identification in the larger family.
+
+Cross-check [ordinary observations](AMALGAMATION.md) by direct labelled selections. Compare an additional project under the original pairs and all sample-compatible minimal alternatives. Then let a table minimal for one answer give the other answer whenever it fits. Count the conclusions lost. This tests dependence on the rule for retaining alternatives. Keep the [same limits](PLAN.md).
