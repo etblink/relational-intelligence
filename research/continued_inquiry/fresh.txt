@@ -1,0 +1,15 @@
+symmetries 72 representatives 756 states evaluated 452133
+relations6 initial group ('01', '02', '03', '11', '12', '21') excluded ['AASASS', 'SSASAA']
+relations6 next restriction widths [(1, 2234), (2, 1188), (3, 140), (4, 22), (5, 6), (6, 1)]
+relations15 initial group ('01', '02', '03', '11', '12', '21') excluded ['AASASS', 'SSASAA']
+relations15 next restriction widths [(1, 2234), (2, 1188), (3, 140), (4, 22), (5, 6), (6, 1)]
+prior tree alone 568320 replies 28416 exposed
+strategy exposed total on_p max extra extra_cost extra_max
+stop 0 0 0 0 0 0 0
+order 61008 729056 36476 15 432 4848 15
+split 61008 841200 37950 15 432 5420 15
+consensus 61008 661072 35436 15 432 3756 14
+relations6 61008 597536 35092 15 432 4020 15
+relations15 61008 597536 35092 15 432 4020 15
+optimal 61008 583792 33968 15 432 3898 15
+prior_then_optimal 61008 673440 34974 15 432 3816 10
