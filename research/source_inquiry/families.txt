@@ -1,0 +1,5 @@
+labelled inputs 834120 different problems 1124
+distinct one and two profiles 40 292
+inputs by H1 collision, H2 collision, possible reversal [((False, True, False), 489564), ((False, True, True), 252216), ((True, True, False), 69768), ((True, True, True), 22572)]
+full profiles weighted by visible inputs 61738920
+bridge 10 m12ee S H1, H2 keep, reverse, open 7 99 0 13
