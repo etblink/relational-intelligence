@@ -88,7 +88,7 @@ def children(v):
         for j in range(0, n, 2*span):
             lo.extend(v[j:j+span])
             hi.extend(v[j+span:j+2*span])
-        arms.append((min(span-lo.count(0), span-hi.count(0)), tuple(lo), tuple(hi)))
+        arms.append((min(len(lo)-lo.count(0), len(hi)-hi.count(0)), tuple(lo), tuple(hi)))
         span *= 2
     return tuple(arms)
 
