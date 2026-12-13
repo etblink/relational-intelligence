@@ -1,0 +1,7 @@
+# Does the missing comparison matter to the decision?
+
+**13 December 2026 · after [the reconstruction test](test_selective.txt).** Of 1,420,240 representative inputs, 600 require one more count to identify the entire exposed panel. This does not establish the cost of a decision. Test whether the learner can skip some of those questions.
+
+Retain the original joint support rule with four active reports, now requiring the same three reports to differ on each of four unnamed types. Use all four reports at size four. At size five withdraw one, retaining its observed metadata. Test every choice of withdrawal on each ambiguous representative. For totals with report 5 fixed, average the counts over those five choices and multiply by the number of masks represented. Relabelling the reports justifies this weighting. Smaller panels have no ambiguity and lack four active reports.
+
+The target is the exact set of possible support answers given the exposed profiles. It may still be uncertain. Compare a policy that always resolves structural ambiguity with one that asks only if the two alternatives give different sets of answers. A nonconstant target requires the extra information. Check the outcomes against all compatible completions. Count separately any change between definite support and definite loss, or between uncertainty and a definite answer. Preserve zero gains and seek a small example. No new observations on hidden edges. Keep the [original limits](PLAN.md).
