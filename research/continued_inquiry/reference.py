@@ -57,7 +57,7 @@ def partition():
         for x in old:
             check((number(baseline[x]["observed"]), number(baseline[x]["passes"])) ==
                   (m, a), "prior prefix")
-        options = "".join(t for i, t in enumerate("SA") if any(x % 2 == i for x in old))
+        options = "".join(sorted({"SA"[x % 2] for x in old}))
         v = tuple(int(w in old)+int(w+1 in old) for w in pairs)
         check((len(full), len(old), sum(n > 0 for n in v), options) ==
               (int(r["tables"]), int(r["P"]), int(r["visible_P"]), r["target"]), "root")
