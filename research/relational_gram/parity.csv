@@ -1,0 +1,6 @@
+types,reports,equal_through,even_next,odd_next,even_pass,odd_pass
+2,4,1,1,0,1,2
+4,6,2,0,1,4,3
+8,8,3,1,0,7,8
+16,10,4,0,1,16,15
+32,12,5,1,0,31,32
