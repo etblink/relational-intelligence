@@ -71,4 +71,6 @@ All decisions were synthetic and error-free. We chose the diagnostic submissions
 
 The next question is whether the learner can recognize **when to keep investigating even though its current explanation still fits**. The 34,584 overlooked cases give us a concrete test.
 
+**Follow-up.** [Continuing an inquiry](../continued_inquiry/README.md#correcting-the-earlier-count) separates these 34,584 cases into 32,592 detectable conflicts and 1,992 that cannot be distinguished from a P table while 00 stays hidden.
+
 [Evidence, arguments and replay](EVIDENCE.md) · [Original plan](PLAN.md) · [Revision plan](REVISION_PLAN.md) · [Local comparison](LOCAL_PLAN.md). Same-author checks. Provisional, with L1 open.
