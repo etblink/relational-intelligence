@@ -20,6 +20,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Checking unreliable reports](research/report_checks/README.md) | Can a learner establish a relationship while its participants remain uncertain? | In 384 panels some pair had to exhibit all four combinations of answers. No particular pair was guaranteed. |
 | [Learning across projects](research/linked_projects/README.md) | When can several uncertain reports settle a new decision? | In one example, any two of three reports settled a decision that each alone left open. Allowing a second source restored uncertainty. |
 | [Investigating a shared source](research/source_inquiry/README.md) | Does losing an explanation justify reversing a prediction? | In one case the ninth observation ruled out the explanation. The eighteenth ruled out the answer. |
+| [Constructing rival explanations](research/repair_search/README.md) | Can a learner repair its explanation without losing a valid answer? | The same table supported opposite answers when one reviewer assignment changed. Keeping only the smallest explanations hid that ambiguity. |
 
 ## Foundational inspiration
 
