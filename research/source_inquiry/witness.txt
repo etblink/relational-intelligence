@@ -1,0 +1,21 @@
+bridge 95 m336c policy (11, 10, 2)
+collision 95 m0262 old S signature 2890
+reports 1 S one 2 pairs 319
+reports 1 A one 0 pairs 516
+reports 2 S one 0 pairs 104
+reports 2 A one 0 pairs 392
+reports 3 S one 0 pairs 0
+reports 3 A one 0 pairs 64
+((1, 1), 'refuted', 'keep', 'A') (0, 32, 3070)
+((0, 0), 'fits', 'keep', 'A') (63, 63, 55)
+((0, 1), 'refuted', 'open', 'A') (6, 32, 1534)
+((1, 0), 'refuted', 'reverse', 'S') (7, 9, 4027)
+((0, 1), 'refuted', 'open', 'S') (7, 19, 1979)
+ordinary (8, 125, 4079)
+single (74, 74, 2890)
+opposite (74, 78, 2890)
+10 parent 8 map ((2, 3, 0), (1, 2, 3))
+84 parent 125 map ((0, 1, 2), (3, 2, 0))
+239 parent 8 map ((1, 2, 3), (0, 1, 2))
+4831 parent 125 map ((3, 1, 0, 2), (1, 0, 2, 2))
+m0036 S generates A by repeating column 1
