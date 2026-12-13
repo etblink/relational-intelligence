@@ -1,0 +1,8 @@
+group,length,layout,author_bits,source_bits,checks,replies,initial_worlds
+initial,0,14325,00001,00001,-,-,9
+initial,1,12345,10001,00001,A15,0,6
+initial,2,12345,10001,00001,A15 A24,00,6
+limited,1,0,-,-,S15,1,35
+limited,2,0,-,-,A34 S15,11,35
+reverse,1,0,-,-,S12,0,35
+reverse,2,0,-,-,A24 S12,00,35

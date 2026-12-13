@@ -1,0 +1,3 @@
+52 partitions from 3125 labelled maps, 9600 histories checked
+All exclusions, minimal withdrawals and returned witnesses agree in four provenance settings
+Both two-question optima, all decision and effort totals and the maximum coverage agree

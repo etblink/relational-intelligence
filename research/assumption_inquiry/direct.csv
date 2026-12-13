@@ -1,0 +1,10 @@
+group,questions,branches,forced_yes,unnamed
+initial,0,9600,248,48
+initial,1,108480,5128,672
+initial,2,509976,38178,2788
+limited,0,576,0,0
+limited,1,5760,2880,1296
+limited,2,21504,15744,4320
+reverse,0,48,0,0
+reverse,1,672,336,144
+reverse,2,3744,2736,720
