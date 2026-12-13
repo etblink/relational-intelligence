@@ -1,0 +1,4 @@
+distinct outcome rows 4 states 242 optimal totals {'fixed': 3808640, 'adaptive': 3055648}
+row 262144 pairs match
+fixed 262144 pairs match
+adaptive 262144 pairs match
