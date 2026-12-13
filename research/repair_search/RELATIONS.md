@@ -1,0 +1,7 @@
+# Which relation would settle the missing entry?
+
+**13 December 2026 · after [the matched tables](identity.txt).** The smallest example changes the target reviewer from D's second reviewer to D's first. A reliable match to D's first reviewer would distinguish these two assignments. Test whether it also settles the answer when the rest of the mapping is unknown.
+
+Use the [sample-compatible alternatives](IDENTITY.md) with every answer that fits, plus the original pairs. In a pair, rows or columns belonging to different parents have different identities. For each of B, C and D, ask which row, if any, refers to the same parent row as Y's first row. Repeat for the first column. Use every compatible assignment. An answer can be decisive only if all assignments with that information agree. Compare one yes or no, all three row matches, all three column matches and all six matches. Count distinct reply patterns, without weighting them as probabilities. Separate cases that simply repeat a known decision because both coordinates match in a project. Cross-check by giving explicit assignments for conflicting replies and checking directly repeated decisions.
+
+Finally remove the size bound on one source, keeping the sample. Can we construct both answers for every consistent set of replies in which no decision repeats? Look for a dimension-independent reason or a concrete failure. These are synthetic identities of profiles in a table. No claim about recognizing people or about real provenance is at issue. Keep the [original limits](PLAN.md).
