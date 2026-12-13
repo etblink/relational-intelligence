@@ -1,0 +1,21 @@
+P tables 2536 visible P 2264 stops 328
+tables {'P': 2536, 'wrong_P': 0, 'invisible': 1992, 'wrong_invisible': 552, 'observable': 32592, 'wrong_observable': 5400}
+immediate refutation [((False, 'hits4'), 6500), ((False, 'observable'), 13544), ((False, 'started4'), 68), ((False, 'stops'), 114), ((True, 'hits4'), 17280), ((True, 'observable'), 19048), ((True, 'started4'), 214), ((True, 'stops'), 214)]
+thresholds [('114/17', 2), ('13/3', 12), ('130/29', 2), ('160/21', 2), ('166/43', 8), ('174/55', 4), ('18/5', 32), ('182/59', 2), ('2', 214), ('218/39', 6), ('22/5', 4), ('302/71', 6), ('38/11', 10), ('56/9', 4), ('6', 2), ('62/15', 6), ('78/23', 12)]
+strategy exposed wrong_exposed replies replies_on_P max_replies
+stop 0 0 0 0 0
+read_all 32592 5400 223488 15262 8
+order 32592 5400 132288 13844 8
+split 32592 5400 164384 15160 8
+consensus 32592 5400 111392 12660 8
+immediate 13196 3670 26392 1488 5
+ambiguity_only 21792 0 77568 9630 8
+definite_only 10800 5400 27552 2536 6
+complete 32592 5400 105120 12166 8
+1 4 priced 282 23780 63304 5290 63304 31816
+1 4 single 214 13196 26392 1488 26392 26392
+16 4 priced 186 10640 21280 912 34960 7600
+16 4 single 186 10640 21280 912 34960 7600
+128 4 priced 0 0 0 0 0 0
+128 4 single 0 0 0 0 0 0
+128 4 transfer 282 23780 63304 5290 735134 -640014
