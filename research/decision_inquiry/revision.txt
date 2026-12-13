@@ -1,0 +1,7 @@
+templates [((0, 0, 1), (0, 1, 0), (1, 0, 0)), ((0, 1, 1), (1, 0, 1), (1, 1, 0))]
+group method projects forced_before forced_at_15 retained more_replies replies_on_success
+extra guided 432 0 324 324 1054 964
+extra ordered 432 0 324 324 2138 1576
+beyond guided 27984 0 6040 3124 45298 8996
+beyond ordered 27984 0 6040 6040 181830 35948
+examples [(('guided', False, False), ('m112c', 'm52fe', 'm53fe', 0)), (('guided', True, True), ('m12c1', 'm13fe', 'm77fe', 1)), (('ordered', False, False), ('m112c', 'm52fe', 'mfffe', 0)), (('ordered', True, True), ('m12c1', 'm13fe', 'm7ffe', 1))]
