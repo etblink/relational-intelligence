@@ -1,0 +1,4 @@
+reports,answer0,answer1,mask,active,query,panel0,panel1
+4,loss,loss,7,1234,7,0 3 5 6,1 2 4 7
+5,loss,loss,7,1234,7,0 3 5 6,1 2 4 7
+5,open,loss,21,1345,21,0 5 17 20,1 4 16 21

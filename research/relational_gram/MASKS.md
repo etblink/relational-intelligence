@@ -1,0 +1,9 @@
+# Can the learner predict a blind spot from the observation graph?
+
+**13 December 2026 · after [the first collisions](collisions.csv).** The four-type examples raise another question. Can one tell from the observed pairs alone whether two different exposed structures can share every intersection count through order k?
+
+At exactly m = 2^k types we propose this criterion. A collision is possible if and only if one can choose k+1 observed edges forming a forest such that within each of its components every observable edge is already chosen. Observed edges between different components are allowed. This is a worst-case possibility over admissible assignments. A particular record can be identifiable even on a graph allowing collisions. The full panel would then need at least 2(k+1) reports for a collision, while k+2 should suffice with missing comparisons.
+
+The argument to check uses a first unequal intersection. On its k+1 edges the difference must alternate on the full Boolean cube. Transitivity forbids a cycle. An extra observed edge along a tree path gives a lower-order distinguishing moment. Conversely, close the two parity panels along the chosen forest and leave different components unrelated.
+
+Compare this prediction with explicit enumeration on every graph up to five reports for k = 1, 2, grouping isomorphic graphs for cost. Count which masks admit a collision and which can remove it by exposing one more pair and obtaining its comparisons with existing pairs. In the four-report star example, investigate whether a single additional relative comparison on a previously hidden edge can distinguish the two alternatives without supplying any named facts. Test the readout against every compatible completion. A new raw count could be weaker. Keep the [original limits](PLAN.md).

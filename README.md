@@ -22,6 +22,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Investigating a shared source](research/source_inquiry/README.md) | Does losing an explanation justify reversing a prediction? | In one case the ninth observation ruled out the explanation. The eighteenth ruled out the answer. |
 | [Constructing rival explanations](research/repair_search/README.md) | Can a learner repair its explanation without losing a valid answer? | The same table supported opposite answers when one reviewer assignment changed. Keeping only the smallest explanations hid that ambiguity. |
 | [Checking its own assumptions](research/assumption_inquiry/README.md) | Can a program detect when its own preferences supplied the answer? | In a five-report problem, two separate challenges missed a false approval. A joint challenge exposed it and two comparisons settled it. |
+| [When to ask about a relationship](research/relational_gram/README.md) | Does a learner need to resolve every ambiguity in its evidence? | Of 10,130 ambiguous five-report records, only 384 needed a three-way comparison to recover the decision information. |
 
 ## Foundational inspiration
 

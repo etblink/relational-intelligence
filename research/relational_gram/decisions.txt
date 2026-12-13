@@ -1,0 +1,4 @@
+4 signature pairs for fixed active reports [('loss', 'loss', 16), ('loss', 'open', 0), ('loss', 'support', 0), ('open', 'open', 0), ('open', 'support', 0), ('support', 'support', 0)]
+4 representative pairs with all choices of active reports [2, 0, 0, 0, 0, 0]
+5 signature pairs for fixed active reports [('loss', 'loss', 9746), ('loss', 'open', 384), ('loss', 'support', 0), ('open', 'open', 0), ('open', 'support', 0), ('support', 'support', 0)]
+5 representative pairs with all choices of active reports [1450, 40, 0, 0, 0, 0]

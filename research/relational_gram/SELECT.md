@@ -1,0 +1,9 @@
+# Can an anonymous learner request just the missing comparison?
+
+**13 December 2026 · after [the graph check](risks.csv).** The graph predicts whether some record could lose information. A specific record on that graph might still be unambiguous. We want the learner to recognize this distinction before asking for a more expensive statistic.
+
+Conjecture from the parity argument. For m = 2^k, k at least two, a given valid record of intersections through order k permits at most two multisets of exposed profiles. If two remain, one adaptively chosen order k+1 count suffices. Test the argument using the alternating signed differences on two-dimensional faces of a distinguishing cube. Check separately why k = 1 is exceptional.
+
+Implement the four-type case without giving the learner a table of assignments. Try to recover a single type using a row that occurs once or three times. Otherwise use the three possible divisions of four objects into two equal parts. Check any remaining candidates against transitivity on the observed graph before requesting a triple intersection. The learner may read Gram entries on exposed pairs only. Its only additional evidence is a requested intersection of three such pairs.
+
+Replay every multiset of exposed four-type profiles for one representative of every observation graph on two through five reports, in batches if necessary. Require exact recovery up to type permutation, no extra request on a unique input, and exactly one on every ambiguous input. Verify the counts against the independent signature enumeration. Test the complete six-report collision too. Record the number of questions, the weighting of equivalent masks and what is assumed available to answer them. This is an adaptive readout of a fixed representation. It does not learn its own hypothesis class. [Execution limits](PLAN.md) remain unchanged.

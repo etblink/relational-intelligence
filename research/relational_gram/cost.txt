@@ -1,0 +1,22 @@
+4 reports CacheInfo(hits=2007, misses=51, maxsize=16000, currsize=51)
+5 reports CacheInfo(hits=382645, misses=1805, maxsize=16000, currsize=1805)
+5 0 count 0 0 171840 2056784
+5 0 count 1 2 30070 594826
+5 0 count 2 3 3130 97184
+5 0 count 2 4 372 12792
+5 0 count 3 4 73 4102
+5 0 count 3 5 12 504
+5 0 gram 0 0 141850 1507578
+5 0 gram 1 2 52490 941040
+5 0 gram 2 3 10230 285960
+5 0 gram 3 4 915 31110
+5 0 gram 4 5 12 504
+5 0 joint 0 0 191321 2370976
+5 0 joint 1 2 12816 341136
+5 0 joint 2 3 1144 44912
+5 0 joint 2 4 216 9168
+5 1 count 0 0 1260 2572
+5 1 count 1 2 33 132
+5 1 gram 0 0 1208 2364
+5 1 gram 1 2 85 340
+5 1 joint 0 0 1293 2704
