@@ -1,0 +1,2 @@
+verified 701 column types in 181 orbits
+all first choices, mean and clean costs matched
