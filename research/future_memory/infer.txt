@@ -1,0 +1,9 @@
+0 P 012 000
+1 P 012 001
+2 P 012 012
+3 Q 000 012
+4 Q 001 012
+5 Q 012 012
+6 R 012 012
+four-report orbits 33 free bits 7
+cap four 128 cap three [127]
