@@ -1,0 +1,16 @@
+all_named 2704 0 0 0
+anonymous 1378 22200 20 1110
+single_withdrawal 474 34040 20 1702
+unresolved_rules 2069 9560 20 478
+fixed_pair 2069 9560 20 478
+adaptive_worst 1719 13100 20 832
+adaptive_total 1719 13100 20 832
+known_rules 1369 16640 20 832
+viable_axes 1369 16640 20 832
+redesigned 2048 5248 4 264
+fewest replies preserving the optimum 4
+0 replies, fitting transcripts 0 largest pair bound None
+1 replies, fitting transcripts 0 largest pair bound None
+2 replies, fitting transcripts 2 largest pair bound 511
+3 replies, fitting transcripts 10 largest pair bound 511
+4 replies, fitting transcripts 19 largest pair bound 704
