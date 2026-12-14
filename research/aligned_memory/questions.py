@@ -3,7 +3,7 @@
 from collections import defaultdict
 from dataclasses import dataclass
 from itertools import combinations
-from panels import PAIRS, REPORTS, facts
+from panels import PAIRS, REPORTS
 
 REPORT_IDS = tuple(range(REPORTS))
 PAIR_INDEX = {pair: index for index, pair in enumerate(PAIRS)}
@@ -118,12 +118,12 @@ def choose(words, needed, archive):
     return next((fact for fact in archive if split_guarantees(words, needed, fact)), None)
 
 
-def indistinguishable(words, needed, archive):
+def ambiguous_after_archive(words, needed, archive):
     mask = sum(archive)
     by_reply = defaultdict(set)
     for word in words:
         by_reply[word & mask].add(truth(word, needed))
-    return any(len(answers) > 1 for answers in by_reply.values())
+    return sum(len(by_reply[word & mask]) > 1 for word in words)
 
 
 def filter_reply(words, fact, reply):
