@@ -1,12 +1,20 @@
 """Calibrate with two matched examples and run the held-out arrival study."""
 
+import csv
 from collections import Counter, defaultdict
 
-from panels import require, write
+from panels import require
 from questions import arrivals
 
 from inquiry import decisive, inquiry, permanent, union, with_reply
 from views import ANCHORS, MAPS, TRIALS, Population, coverage, members
+
+
+def write(path, header, rows):
+    with open(path, "w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(header.split())
+        writer.writerows(rows)
 
 
 def mapping_name(mapping):
