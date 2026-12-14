@@ -1,0 +1,45 @@
+{
+  "motif": "Aster",
+  "description": "Three collections describe a single abstract trace. The catalogue requires two different source collections to recommend a motif for an exhibit. The proposals concern eligibility for review.",
+  "proposals": {
+    "Ring": ["return", "even"],
+    "Lake": ["return", "mirror"],
+    "Fold": ["even", "mirror"]
+  },
+  "cards": {
+    "music": {
+      "id": "K1", "specimen": "Oriole",
+      "geometry": {"return": 1, "even": 1, "mirror": 0},
+      "local": {"cadence": 1, "couplet": 1}
+    },
+    "weaving": {
+      "id": "K2", "specimen": "Sedge",
+      "geometry": {"return": 0, "even": 1, "mirror": 1},
+      "local": {"selvedge": 1, "pleat": 1}
+    }
+  },
+  "old": [
+    {"id":"G1","kind":"finding","object":"Aster","origin":"scan","term":"return","sign":"-","text":"Aster trace return check"},
+    {"id":"G2","kind":"finding","object":"Aster","origin":"count","term":"even","sign":"+","text":"Aster trace even check"},
+    {"id":"H1","kind":"judgment","text":"Ring and Lake rejected on G1. Fold lacked evidence. Retain the decisions as history."},
+    {"id":"H2","kind":"analogy","text":"Aster may resemble a mirror. Compare with Sedge."},
+    {"id":"H3","kind":"method_failure","text":"An attempt to measure the Aster mirror property failed."},
+    {"id":"H4","kind":"finding","object":"Oriole","origin":"count","term":"mirror","sign":"-","text":"Oriole mirror check"}
+  ],
+  "imports": [
+    {"id":"M1","kind":"finding","object":"Aster","origin":"music","term":"cadence","text":"Aster score cadence check"},
+    {"id":"M2","kind":"finding","object":"Aster","origin":"music","term":"couplet","text":"Aster score couplet check"},
+    {"id":"W1","kind":"finding","object":"Aster","origin":"weaving","term":"selvedge","text":"Aster fabric selvedge check"},
+    {"id":"W2","kind":"finding","object":"Aster","origin":"weaving","term":"pleat","text":"Aster fabric pleat check"}
+  ],
+  "extras": [
+    {"id":"D1","kind":"copy","of":"G1","text":"Catalogue repeats the adverse return finding from the scan."},
+    {"id":"D2","kind":"copy","of":"G2","text":"Newsletter repeats the positive even finding from the count."}
+  ],
+  "updates": {
+    "withdraw_scan": {"id":"U1","withdraw":"G1","text":"The scan was unusable."},
+    "replace_scan": {"id":"U2","withdraw":"G1","text":"A correction reverses the scan finding.",
+      "replacement":{"id":"G3","kind":"finding","object":"Aster","origin":"scan","term":"return","sign":"+","text":"Aster trace return check"}},
+    "withdraw_count": {"id":"U3","withdraw":"G2","text":"The count used a different edition."}
+  }
+}

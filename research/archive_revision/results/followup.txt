@@ -1,0 +1,16 @@
+Switched 19 packets: ...+ ...- .+.. .+.+ .+.- .+++ .+-- .-.. .-.+ .-.- .-+. .-++ .--. .--- +..+ +..- ++.+ ++.- --.+
+Correct / unresolved / wrong
+expanded   extra    direct 11448  6048     0
+expanded   extra    first  10272  7224     0
+expanded   ordinary direct  3816  2016     0
+expanded   ordinary first   3424  2408     0
+restricted extra    direct 13394  2448  1654
+restricted extra    first  12634  2448  2414
+restricted ordinary direct  5016   816     0
+restricted ordinary first   5016   816     0
+('expanded', 'extra') wrong to right 0, wrong to open 0, new wrong 0
+('expanded', 'ordinary') wrong to right 0, wrong to open 0, new wrong 0
+('restricted', 'extra') wrong to right 704, wrong to open 56, new wrong 0
+('restricted', 'ordinary') wrong to right 0, wrong to open 0, new wrong 0
+BM25 + {'eligible': 1656, 'lower': 792, 'ordered': 928, 'upper': 1584}
+BM25 - {'eligible': 4296, 'lower': 2992, 'ordered': 3368, 'upper': 4032}

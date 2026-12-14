@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Aster archive · Relational Intelligence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f35;background:#f4f3ec;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:26px 24px 48px}header{border-top:4px solid #1c4947;padding:16px 0 10px}
+small,.cap{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#326961}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;margin:10px 0}
+h1{font-size:clamp(38px,6vw,62px)}h2{font-size:26px}p{margin:8px 0 14px}header p{max-width:780px;font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px}
+button,select{border:1px solid #97a8a3;border-radius:5px;background:white;color:#193f3d;font:inherit;padding:7px 10px;cursor:pointer}
+button:hover,select:hover{border-color:#1a534b;background:#e8f4ef}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c27219}
+select{width:100%;min-width:0;font-size:15px}label{display:block;font-size:14px;font-weight:600}
+select{display:block;margin:4px 0 12px;font-weight:400}input{accent-color:#1a6354;width:17px;height:17px;vertical-align:middle}
+article{display:grid;grid-template-columns:minmax(260px,325px) minmax(0,1fr);gap:20px;align-items:start}
+section,aside{background:#fffefa;border:1px solid #cdd4cc;border-radius:10px;padding:20px}
+section+section{margin-top:16px}
+.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.note,footer{font-size:14px;color:#516461}hr{border:0;border-top:1px solid #dce0d7;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}td,th{padding:10px 7px;border-bottom:1px solid #dce0d7;vertical-align:top}
+thead th{font-size:12px;color:#48635c}th span{display:block;font-weight:400;font-size:12px}
+.scroll{overflow-x:auto}.pill{display:inline-block;padding:2px 7px;border-radius:4px;font-size:13px;white-space:nowrap;font-weight:600}
+.S{color:#0b5439;background:#d6f1db}.O{color:#862d23;background:#fbe1d9}.C{color:#69410a;background:#faeabc}.G{color:#41555d;background:#e5ebee}.open{color:#494b8f;background:#ebebfa}
+#diff{padding:12px 15px;border-left:4px solid #377267;background:#eaf3ed;margin:15px 0}
+summary{cursor:pointer;color:#245d55;font-weight:600}details{margin-top:14px}
+#records{font-size:14px}#proof td,#proof th{font-size:13px}
+footer{padding:20px 0}noscript{display:block;padding:20px}
+@media(max-width:770px){article{display:block}aside{margin-bottom:16px}section,aside{padding:15px}main{padding:14px}td,th{padding:8px 4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="cap">Relational Intelligence &nbsp; / &nbsp; Synthetic study 17</div>
+<h1>The Aster archive</h1>
+<p>Three groups describe the same pattern in different words. You can check one fact before the archive closes. When a correction arrives, which earlier decisions should change?</p>
+</header>
+<nav aria-label="Example cases">
+<button id="sample1">A reversed finding</button><button id="sample2">Two words for one test</button><button id="sample3">A shared source</button>
+</nav>
+<noscript>Open this file in a browser with JavaScript enabled, or run demo.py in the study folder.</noscript>
+<article>
+<aside>
+<small>01 &nbsp; / &nbsp; Reports</small>
+<h2>Choose the evidence</h2>
+<p class="note">The old scan G1 opposes return. The old count G2 supports even. Add up to four reports.</p>
+<div class="half" id="inputs"></div>
+<label><input id="broad" type="checkbox"> Allow synonyms within each field</label>
+<p class="note">The two music words can mean return or even. The weaving words can mean even or mirror. Choose whether each pair must have distinct meanings.</p>
+<hr>
+<small>02 &nbsp; / &nbsp; Before closure</small>
+<label>Question policy<select id="policy">
+<option value="direct">Plan ahead, ask directly</option>
+<option value="future">Plan ahead, first word</option>
+<option value="present">Prioritize today</option>
+<option value="none">No check</option></select></label>
+<label><span id="query"></span><select id="reply"></select></label>
+<hr>
+<small>03 &nbsp; / &nbsp; After closure</small>
+<label>Change the old record<select id="edit">
+<option value="replace_scan">Reverse G1 with G3</option>
+<option value="withdraw_scan">Withdraw G1 only</option>
+<option value="withdraw_count">Withdraw G2 only</option></select></label>
+<div id="update" class="note"></div>
+</aside>
+<div>
+<section>
+<small>04 &nbsp; / &nbsp; Reconsider the proposals</small>
+<h2>What still holds?</h2>
+<p class="note">Support requires positive findings on both checks from different sources. Any adverse finding on either check gives opposition. Conflict means both apply. A gap means neither applies.</p>
+<div class="scroll"><table>
+<thead><tr><th>Proposal</th><th>Original</th><th>Before edit</th><th>After edit</th></tr></thead>
+<tbody id="decisions"></tbody></table></div>
+<div id="diff" aria-live="polite"></div>
+<p class="note">An open answer means compatible readings disagree. Before and after use the same archive reply. Each edit starts from the same history.</p>
+<details><summary>Why ask that question?</summary>
+<p class="note">These scores count definite answers across eight readings with distinct terms and three proposals. Future scores sum across three possible edits. The direct policy asks about the second word when it is the only surviving report in the selected field. The policy stays fixed when testing synonyms.</p>
+<table><thead><tr><th>Check</th><th>Now / 24</th><th>Later / 72</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="note">Ties favor the other time period, then music, weaving and origin in that order. The program never sees the actual edit when choosing.</p></details>
+</section>
+<section>
+<small>05 &nbsp; / &nbsp; Evidence trail</small>
+<h2>Inspect a conclusion</h2>
+<label>Proposal<select id="focus"><option>Ring</option><option>Lake</option><option>Fold</option></select></label>
+<div id="records"></div>
+<p class="note" id="summary"></p>
+<div class="scroll"><table id="proof"><thead><tr><th>Glossaries</th><th>Origins</th><th>Support</th><th>Opposition</th><th>Result</th></tr></thead><tbody id="proofs"></tbody></table></div>
+<p class="note">Read the four letters as M1, M2, W1 and W2. R means return, E means even, M means mirror. Reports within one field share a source. Music and weaving can share one too. The scan and count each have their own source.</p>
+<details><summary>Where the meanings come from</summary>
+<p>On the Oriole reference, both music words tested positive. Geometry recorded return and even, with mirror absent. On the Sedge reference, both weaving words tested positive. Geometry recorded even and mirror, with return absent.</p>
+<p>These exact matches constrain possible translations. The exercise supplies shared specimen identities and test outcomes. It does not read or interpret natural language.</p></details>
+</section>
+</div>
+</article>
+<footer>Invented records only · 81 report combinations · All calculations stored in this file · Exploratory evidence, December 2026</footer>
+</main>
+<script>
+const data=/*ARCHIVE_DATA*/null;
+const $=id=>document.getElementById(id);
+const questions={music:"What does cadence mean?",music2:"What does couplet mean?",weaving:"What does selvedge mean?",weaving2:"What does pleat mean?",origin:"Do the surveys share a source?"};
+const label={music:"Music M1",weaving:"Weaving W1",origin:"Origin"};
+function badge(s){
+  return s.length===1?'<span class="pill '+s+'">'+data.names[s]+'</span>':
+    '<span class="pill open">open</span><br>'+s.map(c=>data.names[c]).join(" or ");
+}
+function view(packet,policy,broad,reply,edit){
+  const entry=data.cases[packet], q=entry.policy[policy];
+  const worlds=data.worlds.map((w,i)=>({...w,i})).filter(w=>broad||w.ordinary);
+  const answers=q?[...new Set(worlds.map(w=>w[q]))].sort():["unasked"];
+  const answer=answers.includes(reply)?reply:answers[0];
+  const live=worlds.filter(w=>!q||w[q]===answer);
+  const cells=(name,stage)=>live.map(w=>data.proofs[entry.matrix[name][data.stages.indexOf(stage)][w.i]]);
+  const status=(name,stage)=>[...new Set(cells(name,stage).map(v=>v[0]))].sort();
+  return {q,answers,answer,live,cells,status,entry};
+}
+function show(){
+  const packet=data.archive.imports.map(r=>$(r.id).value).join("");
+  const edit=$("edit").value;
+  const x=view(packet,$("policy").value,$("broad").checked,$("reply").value,edit);
+  $("query").textContent=questions[x.q]||"Archive reply";
+  $("reply").innerHTML=x.answers.map(a=>'<option>'+a+'</option>').join("");
+  $("reply").value=x.answer;
+  $("reply").disabled=!x.q;
+  $("update").textContent=data.archive.updates[edit].text;
+  $("scores").innerHTML=Object.entries(x.entry.scores).map(([q,[n,f]])=>'<tr><td>'+label[q]+'</td><td>'+n+'</td><td>'+f+'</td></tr>').join("");
+  const names=Object.keys(data.archive.proposals);
+  $("decisions").innerHTML=names.map(n=>'<tr><th>'+n+'<span>'+data.archive.proposals[n].join(" + ")+'</span></th>'+
+    ["old","now",edit].map(s=>'<td>'+badge(x.status(n,s))+'</td>').join("")+'</tr>').join("");
+  const changed=names.filter(n=>x.status(n,"now").join("")!==x.status(n,edit).join(""));
+  const count=names.filter(n=>x.status(n,edit).length===1).length;
+  $("diff").textContent=x.live.length+" readings remain. "+count+" of 3 answers are definite. "+
+    (changed.length?"The edit changes the possible answers for "+changed.join(", ")+".":"All three sets of answers survive this edit.");
+  const name=$("focus").value, proofs=x.cells(name,edit);
+  const records=edit==="replace_scan"?["G2 +even","G3 +return"]:edit==="withdraw_scan"?["G2 +even"]:["G1 −return"];
+  data.archive.imports.forEach((r,i)=>{if(packet[i]!==".") records.push(r.id+" "+packet[i]+r.term)});
+  $("records").textContent="Live evidence after the edit · "+records.join("   ·   ");
+  $("summary").textContent=name+" needs "+data.archive.proposals[name].join(" and ")+". "+
+    (x.status(name,edit).length===1?"Every remaining reading agrees on the result.":"Compare the rows to see which meanings or sources change the result.");
+  const ids=sets=>sets.map(c=>c.join(" + ")).join(" or ")||"—";
+  $("proofs").innerHTML=x.live.map((w,i)=>'<tr><td>'+w.code.slice(0,4)+'</td><td>'+w.origin+'</td><td>'+ids(proofs[i][1])+'</td><td>'+ids(proofs[i][2])+'</td><td>'+badge([proofs[i][0]])+'</td></tr>').join("");
+}
+if(data){
+  $("inputs").innerHTML=data.archive.imports.map(r=>'<label>'+r.id+" · "+r.term+'<select id="'+r.id+'"><option value=".">Missing</option><option value="+">Positive</option><option value="-">Adverse</option></select></label>').join("");
+  function example(packet,policy,broad,answer,edit,focus){
+    data.archive.imports.forEach((r,i)=>$(r.id).value=packet[i]);
+    $("broad").checked=broad; $("edit").value=edit; $("focus").value=focus; $("policy").value=policy;
+    show(); $("reply").value=answer; show();
+  }
+  $("sample1").onclick=()=>example("+..-","direct",true,"mirror","replace_scan","Ring");
+  $("sample2").onclick=()=>example("..++","none",true,"unasked","withdraw_scan","Fold");
+  $("sample3").onclick=()=>example("++++","future",false,"shared","withdraw_scan","Lake");
+  document.querySelectorAll("select,input").forEach(el=>el.addEventListener("change",show));
+  $("sample1").onclick();
+}else{document.querySelector("article").textContent="This is the template. Run python3 demo.py --html Aster.html to fill it with the study results.";}
+</script>
+</body>
+</html>
