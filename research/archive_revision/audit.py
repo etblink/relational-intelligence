@@ -131,6 +131,7 @@ def reference():
     alt = index("direct.csv", "packet", "stage", "proposal")
     docs = index("retrieval.csv", "packet", "stage", "proposal", "sign")
     totals = defaultdict(Counter)
+    reopen = Counter()
     direct_counts, errors = defaultdict(Counter), Counter()
     for packet in map("".join, product(".+-", repeat=4)):
         policy = qs.pop((packet,))
@@ -167,6 +168,8 @@ def reference():
                     pred[method] = row[method].split("|")[b]
                 for method, value in pred.items():
                     verdict = outcome(value, status[w])
+                    if event != "now" and name in ("Ring", "Lake") and status[w] == "S":
+                        reopen[method] += int(value == "S")
                     totals[event, method][verdict] += 1
                     if event != "now":
                         totals["revised", method][verdict] += 1
@@ -189,7 +192,7 @@ def reference():
                     if w in EXTRA:
                         totals["extra", tag][before] += 1
                         direct_counts[tag][after] += 1
-                        if before == "wrong" or after == "wrong":
+                        if tag == "restricted":
                             errors[before, after] += 1
             for bit, field in enumerate(("support", "opposition")):
                 search = docs.pop((*key, "+-"[bit]))
@@ -212,8 +215,9 @@ def reference():
         assert c == Counter({k: int(row[k]) for k in ("right", "open", "wrong")})
     assert not totals
     print("Checked 81 choices, 972 judgment rows, 729 repair rows and 1458 retrieval rows.")
+    print("Recovered support for an originally opposed proposal", dict(reopen))
     print("Direct checks on extra readings", dict(direct_counts))
-    print("Transitions involving errors", errors)
+    print("Restricted model transitions on extra readings", errors)
 
 
 def invariance():
