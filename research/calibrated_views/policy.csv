@@ -1,0 +1,5 @@
+geometry,family,open,definite_with_two_maps,actual_map_settles,one_fact,one_calibration,either,calibration_then_fact,fact_then_calibration,both_needed,permanent
+overlap,fresh,11712,4344,485,732,48,0,876,876,96,9567
+overlap,linked,58378,7490,2224,4728,120,0,5388,5388,540,45610
+complementary,fresh,6262,2020,543,24,8,0,48,48,16,5719
+complementary,linked,36704,3464,2304,2184,20,0,2430,2430,226,30900

@@ -1,0 +1,17 @@
+geometry,category,family,axis,kept,anchor,left,right,map0,author0,source0,answer0,map1,author1,source1,answer1
+overlap,both_needed,fresh,A,24,,768,3328,13254/swap,01111,01112,0,13254/swap,01122,01112,1
+overlap,both_needed,linked,A,15,3,17,2594,13254/swap,00111,00111,0,13254/swap,00122,00111,1
+overlap,fact_only,fresh,S,24,,783,4080,13254/swap,00000,01111,0,13254/swap,00000,01122,1
+overlap,fact_only,linked,S,15,3,279,1714,13254/swap,00001,00111,0,13254/swap,00001,00122,1
+overlap,match_only,fresh,A,45,,768,3328,13254/swap,01111,01112,0,14253/same,01112,01111,1
+overlap,match_only,linked,A,14,5,768,3328,13254/swap,01111,01112,0,14253/same,01112,01111,1
+overlap,permanent,fresh,S,35,,351,3322,13254/swap,00000,00101,0,13254/swap,00000,00102,1
+overlap,permanent,linked,S,15,3,343,1210,13254/swap,00001,00101,0,13254/swap,00001,00102,1
+complementary,both_needed,fresh,S,24,,768,3328,14253/swap,01111,01112,0,13254/same,01112,01122,1
+complementary,both_needed,linked,A,15,3,17,2594,14253/swap,00111,00111,0,13254/same,00122,00111,1
+complementary,fact_only,fresh,A,24,,768,3840,14253/swap,01111,01111,0,13254/same,01122,01111,1
+complementary,fact_only,linked,S,15,4,279,1714,14253/swap,00001,00111,0,14253/swap,00001,00121,1
+complementary,match_only,fresh,A,45,,768,3328,14253/swap,01111,01112,0,13254/same,01112,01111,1
+complementary,match_only,linked,A,14,5,768,3328,14253/swap,01111,01112,0,13254/same,01112,01111,1
+complementary,permanent,fresh,S,45,,831,3322,14253/swap,00000,00011,0,14253/swap,00000,00012,1
+complementary,permanent,linked,S,15,4,823,1210,14253/swap,00001,00011,0,14253/swap,00001,00012,1
