@@ -1,0 +1,42 @@
+Python 3.12 / synthetic archive
+81 packets, 8 ordinary readings, 24 additional
+Packets with a strict exchange: 4
+Packets with tied best present scores: 36
+Correct / unresolved / wrong
+now      none            1104   840     0
+now      music           1536   408     0
+now      weaving         1408   536     0
+now      origin          1208   736     0
+now      present         1688   256     0
+now      future          1656   288     0
+now      fixed           1508   436     0
+now      retained        1656   288     0
+now      all_checks      1944     0     0
+now      expanded        1248   696     0
+revised  none            3032  2800     0
+revised  music           3992  1840     0
+revised  weaving         4376  1456     0
+revised  origin          3360  2472     0
+revised  present         4920   912     0
+revised  future          5016   816     0
+revised  fixed           4472  1360     0
+revised  retained        3664   864  1304
+revised  all_checks      5832     0     0
+revised  expanded        3424  2408     0
+changed  future          1360   368     0
+changed  retained           0   424  1304
+extra    restricted     12634  2448  2414
+extra    expanded       10272  7224     0
+withdraw_scan gained 32, lost 0 vs present-first
+replace_scan gained 64, lost 0 vs present-first
+withdraw_count gained 0, lost 0 vs present-first
+Actual revised statuses {'C': 972, 'G': 852, 'O': 3324, 'S': 684}
+Now to revised {'CC': 564, 'CO': 288, 'CS': 264, 'GG': 288, 'OC': 408, 'OG': 492, 'OO': 3036, 'OS': 204, 'SG': 72, 'SS': 216}
+Extra settled over fixed witness {'C': 176, 'O': 176, 'S': 192}
+Descriptive follow-up, old opposition to support only
+Ring withdraw_scan recovered 64 of 96
+Ring replace_scan recovered 192 of 192
+Lake withdraw_scan recovered 4 of 36
+Lake replace_scan recovered 112 of 144
+Retrieval + {'exists': 1656, 'bm25': 928, 'no_reply': 1468, 'reply': 1476}
+Retrieval - {'exists': 4296, 'bm25': 3368, 'no_reply': 4296, 'reply': 4296}
