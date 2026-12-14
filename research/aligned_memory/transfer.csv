@@ -1,0 +1,17 @@
+receiving,decoder,anchor_count,heldout,wrong_code,family,cases,correct,wrong,open
+list_first,table_first,2048,656,0,fresh,13120,10496,0,2624
+list_first,table_first,2048,656,0,linked,39360,36224,0,3136
+table_first,list_first,2048,656,0,fresh,13120,10496,0,2624
+table_first,list_first,2048,656,0,linked,39360,36224,0,3136
+list_first,table_second,2048,656,656,fresh,13120,8528,1968,2624
+list_first,table_second,2048,656,656,linked,39360,33712,2320,3328
+table_second,list_first,2048,656,656,fresh,13120,8528,1968,2624
+table_second,list_first,2048,656,656,linked,39360,33712,2512,3136
+list_first,table_both,2048,656,656,fresh,13120,8528,656,3936
+list_first,table_both,2048,656,656,linked,39360,33712,816,4832
+table_both,list_first,2048,656,656,fresh,13120,8528,1968,2624
+table_both,list_first,2048,656,656,linked,39360,33712,2512,3136
+list_both,table_both,2048,656,0,fresh,13120,9184,0,3936
+list_both,table_both,2048,656,0,linked,39360,34528,0,4832
+table_both,list_both,2048,656,0,fresh,13120,9184,0,3936
+table_both,list_both,2048,656,0,linked,39360,34528,0,4832

@@ -1,0 +1,5 @@
+left,right,shared_pairs,cka,decimal,shuffle_mean
+list_first,table_first,656,1,1.000000,2047/2703
+list_first,table_second,0,1719/2047,0.839766,2047/2703
+list_first,table_both,0,1719/2047,0.839766,2047/2703
+list_both,table_both,656,1,1.000000,2047/2703
