@@ -25,6 +25,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [When to ask about a relationship](research/relational_gram/README.md) | Does a learner need to resolve every ambiguity in its evidence? | Of 10,130 ambiguous five-report records, only 384 needed a three-way comparison to recover the decision information. |
 | [Learning what to remember](research/future_memory/README.md) | Can the learner choose what to retain before it knows the rule? | Two extra teaching replies let it encode a five-report panel in 11 bits while 32 rule combinations remained possible. The final rule arrived at recall. |
 | [What aligned memories can miss](research/aligned_memory/README.md) | Can two aligned views recover the same decisions after a new report? | With the same 11-bit budget, one pairing left 5,248 fresh-report cases beyond the restricted archive. Another made every case recoverable. |
+| [Decision transfer with incomplete views](research/calibrated_views/README.md) | Can a learner use two views before their correspondence is known? | One matched example left two possible correspondences on some panels. Their agreement still justified 5,484 decisions in the complementary-view test. |
 
 ## Foundational inspiration
 
