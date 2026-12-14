@@ -1,0 +1,3 @@
+all calibration counts and optimal designs reproduced
+literal identity checks reproduced both view trials and all 190 fixed archives per trial
+all saved ambiguity and question-order witnesses have opposing literal outcomes
