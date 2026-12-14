@@ -1,0 +1,13 @@
+all most_unique 00100 01102 unique 16 of 48 worst 2
+all smallest_worst 00100 01102 unique 16 of 48 worst 2
+all planned_first 00011 00101 unique 0 of 48 worst 2
+overlap most_unique 00001 00011 unique 0 of 16 worst 2
+overlap smallest_worst 00001 00011 unique 0 of 16 worst 2
+overlap planned_first 00011 00101 unique 0 of 16 worst 2
+complementary most_unique 00100 01102 unique 16 of 32 worst 2
+complementary smallest_worst 00100 01102 unique 16 of 32 worst 2
+complementary planned_first 00011 00101 unique 0 of 32 worst 2
+overlap fresh full in respective orders 2716 2716 some pair 52 fixed policies with an advantage 4 largest 13
+overlap linked full in respective orders 6874 6794 some pair 200 fixed policies with an advantage 11 largest 40
+complementary fresh full in respective orders 1040 1040 some pair 24 fixed policies with an advantage 4 largest 8
+complementary linked full in respective orders 2896 2852 some pair 108 fixed policies with an advantage 11 largest 24

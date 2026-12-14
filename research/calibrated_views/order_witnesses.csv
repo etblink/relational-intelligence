@@ -1,0 +1,9 @@
+geometry,family,axis,kept,anchor,left,right,check1,check2,actual_map,branch_map,good,bad,bad_reply,author0,source0,author1,source1
+overlap,fresh,A,25,,578,2328,A24,A45,13254/swap,13254/swap,A24,A45,1,01011,01101,01022,01101
+overlap,fresh,A,25,,578,2328,A24,A45,13254/swap,14253/same,A45,A24,1,01011,01101,01012,01101
+overlap,linked,S,35,4,565,419,A35,S45,13254/swap,13254/swap,A35,S45,0,00101,00012,00102,00012
+overlap,linked,S,35,4,565,419,A35,S45,13254/swap,14253/same,S45,A35,0,00102,00011,00102,00012
+complementary,fresh,A,34,,17,2594,A35,A45,14253/swap,13254/same,A35,A45,1,00111,00111,00122,00111
+complementary,fresh,A,34,,17,2594,A35,A45,14253/swap,14253/swap,A45,A35,1,00111,00111,00121,00111
+complementary,linked,A,13,4,17,2594,A35,A45,14253/swap,13254/same,A35,A45,1,00111,00111,00122,00111
+complementary,linked,A,13,4,17,2594,A35,A45,14253/swap,14253/swap,A45,A35,1,00111,00111,00121,00111

@@ -1,0 +1,5 @@
+geometry,family,full_calibration_first,full_fact_first,some_pair,positive_policies,check1,check2,max_fixed
+overlap,fresh,2716,2716,52,4,A24,A45,13
+overlap,linked,6874,6794,200,11,A35,S45,40
+complementary,fresh,1040,1040,24,4,A35,A45,8
+complementary,linked,2896,2852,108,11,A35,A45,24

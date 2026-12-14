@@ -1,0 +1,10 @@
+geometry,objective,author,source,actual_maps,unique,worst,total_candidates
+all,most_unique,00100,01102,48,16,2,80
+all,smallest_worst,00100,01102,48,16,2,80
+all,planned_first,00011,00101,48,0,2,96
+overlap,most_unique,00001,00011,16,0,2,32
+overlap,smallest_worst,00001,00011,16,0,2,32
+overlap,planned_first,00011,00101,16,0,2,32
+complementary,most_unique,00100,01102,32,16,2,48
+complementary,smallest_worst,00100,01102,32,16,2,48
+complementary,planned_first,00011,00101,32,0,2,64
