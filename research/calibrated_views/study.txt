@@ -1,0 +1,16 @@
+400 left and 625 right observation records
+two designed anchors identify every map using shared comparisons
+spokes unique from one 0 of 129792
+all unique from one 1536 of 129792
+overlap fresh joint open by stage [13216, 11712, 11227]
+first feasible map guesses {'cases': 54040, 'wrong': 0, 'open': 11227}
+guarantees [('open', 11712), ('definite_with_two_maps', 4344), ('actual_map_settles', 485), ('one_fact', 732), ('one_calibration', 48), ('either', 0), ('calibration_then_fact', 876), ('fact_then_calibration', 876), ('both_needed', 96), ('permanent', 9567)]
+overlap linked joint open by stage [65116, 58378, 56154]
+first feasible map guesses {'cases': 162120, 'wrong': 0, 'open': 56154}
+guarantees [('open', 58378), ('definite_with_two_maps', 7490), ('actual_map_settles', 2224), ('one_fact', 4728), ('one_calibration', 120), ('either', 0), ('calibration_then_fact', 5388), ('fact_then_calibration', 5388), ('both_needed', 540), ('permanent', 45610)]
+complementary fresh joint open by stage [11158, 6262, 5719]
+first feasible map guesses {'cases': 54040, 'wrong': 100, 'open': 6049}
+guarantees [('open', 6262), ('definite_with_two_maps', 2020), ('actual_map_settles', 543), ('one_fact', 24), ('one_calibration', 8), ('either', 0), ('calibration_then_fact', 48), ('fact_then_calibration', 48), ('both_needed', 16), ('permanent', 5719)]
+complementary linked joint open by stage [56666, 36704, 34400]
+first feasible map guesses {'cases': 162120, 'wrong': 460, 'open': 35648}
+guarantees [('open', 36704), ('definite_with_two_maps', 3464), ('actual_map_settles', 2304), ('one_fact', 2184), ('one_calibration', 20), ('either', 0), ('calibration_then_fact', 2430), ('fact_then_calibration', 2430), ('both_needed', 226), ('permanent', 30900)]

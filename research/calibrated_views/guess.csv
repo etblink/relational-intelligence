@@ -1,0 +1,5 @@
+geometry,family,cases,wrong,open
+overlap,fresh,54040,0,11227
+overlap,linked,162120,0,56154
+complementary,fresh,54040,100,6049
+complementary,linked,162120,460,35648
