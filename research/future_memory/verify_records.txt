@@ -1,0 +1,4 @@
+11-11-- checked 656 non-singletons across 8 rules 2048 5248 4
+11----- checked 346 non-singletons across 32 rules 2048 5868 7
+subsets.csv 822 representatives checked, minimum 44720
+ranked.csv 12 representatives checked, minimum 9192
