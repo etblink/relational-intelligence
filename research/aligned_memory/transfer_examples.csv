@@ -1,0 +1,9 @@
+receiving,decoder,family,axis,kept,anchor,author_anchor,source_anchor,author_heldout,source_heldout,answer,truth
+list_first,table_second,fresh,S,12,,00000,01000,00000,00000,1,0
+list_first,table_second,linked,S,14,5,00000,00012,01111,00012,0,1
+table_second,list_first,fresh,S,13,,00000,00100,00000,00000,1,0
+table_second,list_first,linked,S,24,5,01000,00012,00000,00012,1,0
+list_first,table_both,fresh,S,23,,00000,01000,00000,00000,1,0
+list_first,table_both,linked,S,23,5,00000,00102,01000,00102,0,1
+table_both,list_first,fresh,S,13,,00000,01100,00000,00000,1,0
+table_both,list_first,linked,S,24,5,00111,00012,00000,00012,1,0

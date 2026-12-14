@@ -1,0 +1,47 @@
+list_first 2048 states across 121680 withdrawal decisions
+table_first 2048 states across 121680 withdrawal decisions
+table_second 2048 states across 121680 withdrawal decisions
+list_both 2048 states across 121680 withdrawal decisions
+table_both 2048 states across 121680 withdrawal decisions
+archived 2048 states across 121680 withdrawal decisions
+withdrawal 1369 states across 121680 withdrawal decisions
+list_first table_first shared pairs 656 CKA 1.000000 shuffle mean 2047/2703
+list_first table_second shared pairs 0 CKA 0.839766 shuffle mean 2047/2703
+list_first table_both shared pairs 0 CKA 0.839766 shuffle mean 2047/2703
+list_both table_both shared pairs 656 CKA 1.000000 shuffle mean 2047/2703
+list_first fresh all before 5248 rechecked 5248 still open 0 open with full archive 0
+list_first fresh retired before 5248 rechecked 0 still open 5248 open with full archive 5248
+list_first linked all before 6272 rechecked 6272 still open 0 open with full archive 0
+list_first linked retired before 6272 rechecked 0 still open 6272 open with full archive 6272
+table_second fresh all before 5248 rechecked 5248 still open 0 open with full archive 0
+table_second fresh retired before 5248 rechecked 0 still open 5248 open with full archive 5248
+table_second linked all before 6656 rechecked 6656 still open 0 open with full archive 0
+table_second linked retired before 6656 rechecked 0 still open 6656 open with full archive 6656
+table_both fresh all before 7872 rechecked 7872 still open 0 open with full archive 0
+table_both fresh retired before 7872 rechecked 7872 still open 0 open with full archive 0
+table_both linked all before 9664 rechecked 9664 still open 0 open with full archive 0
+table_both linked retired before 9664 rechecked 9664 still open 0 open with full archive 0
+archived fresh all before 5248 rechecked 5248 still open 0 open with full archive 0
+archived fresh retired before 5248 rechecked 0 still open 5248 open with full archive 5248
+archived linked all before 6272 rechecked 6272 still open 0 open with full archive 0
+archived linked retired before 6272 rechecked 0 still open 6272 open with full archive 6272
+withdrawal fresh all before 16640 rechecked 16640 still open 0 open with full archive 0
+withdrawal fresh retired before 16640 rechecked 0 still open 16640 open with full archive 16640
+withdrawal linked all before 16320 rechecked 16320 still open 0 open with full archive 0
+withdrawal linked retired before 16320 rechecked 0 still open 16320 open with full archive 16320
+list_first table_first 2048 656 0 fresh 13120 10496 0 2624
+list_first table_first 2048 656 0 linked 39360 36224 0 3136
+table_first list_first 2048 656 0 fresh 13120 10496 0 2624
+table_first list_first 2048 656 0 linked 39360 36224 0 3136
+list_first table_second 2048 656 656 fresh 13120 8528 1968 2624
+list_first table_second 2048 656 656 linked 39360 33712 2320 3328
+table_second list_first 2048 656 656 fresh 13120 8528 1968 2624
+table_second list_first 2048 656 656 linked 39360 33712 2512 3136
+list_first table_both 2048 656 656 fresh 13120 8528 656 3936
+list_first table_both 2048 656 656 linked 39360 33712 816 4832
+table_both list_first 2048 656 656 fresh 13120 8528 1968 2624
+table_both list_first 2048 656 656 linked 39360 33712 2512 3136
+list_both table_both 2048 656 0 fresh 13120 9184 0 3936
+list_both table_both 2048 656 0 linked 39360 34528 0 4832
+table_both list_both 2048 656 0 fresh 13120 9184 0 3936
+table_both list_both 2048 656 0 linked 39360 34528 0 4832
