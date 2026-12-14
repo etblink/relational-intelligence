@@ -1,0 +1,7 @@
+# Which questions buy room in memory?
+
+**13 December 2026 · after the [first selection missed the budget](memory.txt).** The first policy chose a fixed pair by counting branches over budget, then by summing their state counts. Its actual replies still require 2,069 states. Two different pairs can fit on the revealed path. That observation alone does not show a learner can select them without hindsight.
+
+Use the [full transcript table](frontier.csv) to design an adaptive policy. At each node the next question may depend only on earlier replies and public possible rules. Stop as soon as all remaining policies can use an 11-bit message if the complete rule arrives at decoding. Minimize the largest question count over all 128 possible policies. Among ties minimize total depth over those policies, then the probe index. Compare with the best fixed subset that works in every case and the adaptive strategy minimizing total depth first. We use equal weights for this second objective as a comparison, with no real prior asserted.
+
+For every terminal transcript check all compatible policies, all 2,704 panels and all survivor sets. Compare the record with direct answers computed without the message. Include the first failed choice and the first budget that fails by one state if any. An exhaustive strategy check or a separate argument should verify the lower bound. This follow-up was designed after seeing the outputs. It is an exhaustive finite optimization, not an independent prediction of the actual teacher. Keep the [original limits](PLAN.md).

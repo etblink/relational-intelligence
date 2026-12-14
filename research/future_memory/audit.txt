@@ -1,0 +1,4 @@
+2187 counts match explicit vectors across 128 rules
+no adaptive pair or fixed triple suffices in all branches
+worst 33226752 individual answers matched
+total 33226752 individual answers matched

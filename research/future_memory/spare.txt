@@ -1,0 +1,4 @@
+12 fitting transcripts with at most three replies, same partition up to exchange
+class histogram [(1, 1647), (3, 10), (7, 15), (9, 10), (16, 36), (256, 1)]
+message histogram [(1, 1702), (2, 191), (4, 155)]
+states, open, worst per panel, worst per pair 2048 5868 7 832

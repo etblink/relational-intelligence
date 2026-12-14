@@ -1,0 +1,13 @@
+panels 2704 transcripts 2187 pair chosen before reading replies (1, 4)
+selected -1--1-- 2069 fully known 1111111 1369
+replies 0 actual range 2069 2069 fit 0 of 1 other replies included 2069 2069
+fit transcripts []
+replies 1 actual range 2069 2069 fit 0 of 7 other replies included 1810 2069
+fit transcripts []
+replies 2 actual range 1719 2069 fit 2 of 21 other replies included 1431 2069
+fit transcripts ['11-----', '---11--']
+replies 3 actual range 1719 2069 fit 10 of 35 other replies included 1190 2069
+replies 4 actual range 1369 2069 fit 19 of 35 other replies included 949 2069
+replies 5 actual range 1369 2069 fit 17 of 21 other replies included 949 2069
+replies 6 actual range 1369 1719 fit 7 of 7 other replies included 715 2049
+replies 7 actual range 1369 1369 fit 1 of 1 other replies included 474 2029
