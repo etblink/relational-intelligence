@@ -57,6 +57,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-6 — Pneuma and actuality](../research/agape/LAP_6_PNEUMA_AND_ACTUALITY.md) — related_to LAP-0–5, AGAPE-9, F0 and AGAPE_SOURCES. Selected first-conversation transcript intake, philosophical/theological comparisons and distinction between capacity, actual exercise and actuality of relation. Challenges static-only Logos, autonomy-only Agape and motion-only Pneuma; no new definition, architecture or qualification.
 
+[LAP-7 — Intrinsic actuality](../research/agape/LAP_7_INTRINSIC_ACTUALITY.md) — related_to LAP-6, AGAPE-7/9, F0, frozen NFC Books I/II/IV/V and AGAPE_SOURCES. Second-conversation selected transcript intake; distinguishes admissible incidence, exercised process and metaphysical actuality; retains exact response countercontrols and the normative Agape question. No new ontology, architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
