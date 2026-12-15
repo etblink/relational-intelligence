@@ -18,3 +18,5 @@ Begin with the speakers' own arguments and the relationship between Logos and Ag
 ## Partial source intake
 
 [Conversation 1 selected passages and interpretive limits (LAP-6)](../research/agape/LAP_6_PNEUMA_AND_ACTUALITY.md#1-first-original-source-selected-passages) — timestamped transcript review, not full recording verification. Remaining sources and speaker/recording checks open; original order retained.
+
+[Conversation 2 selected passages and interpretive limits (LAP-7)](../research/agape/LAP_7_INTRINSIC_ACTUALITY.md#second-original-conversation) — generative models, spirit and intelligibility; timestamped transcript only. Full recordings and conversations 3–4 remain open.
