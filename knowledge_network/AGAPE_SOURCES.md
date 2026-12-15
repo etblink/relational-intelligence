@@ -20,3 +20,5 @@ Begin with the speakers' own arguments and the relationship between Logos and Ag
 [Conversation 1 selected passages and interpretive limits (LAP-6)](../research/agape/LAP_6_PNEUMA_AND_ACTUALITY.md#1-first-original-source-selected-passages) — timestamped transcript review, not full recording verification. Remaining sources and speaker/recording checks open; original order retained.
 
 [Conversation 2 selected passages and interpretive limits (LAP-7)](../research/agape/LAP_7_INTRINSIC_ACTUALITY.md#second-original-conversation) — generative models, spirit and intelligibility; timestamped transcript only. Full recordings and conversations 3–4 remain open.
+
+[Conversation 3 selected passages and interpretive limits (LAP-8)](../research/agape/LAP_8_ANNEALING_PROTECTED_PERSISTENCE.md#2-theological-and-philosophical-comparisons) — agape, smelting imagery, agency and restoration of connectedness after harm; timestamped transcript only. Conversation 4 and full recording checks remain open.
