@@ -1,0 +1,51 @@
+name: RI-LEAN-01 retention proof
+on:
+  push:
+    branches: [research/ri-lean-retention-01]
+    paths:
+      - 'research/formal/RI_LEAN_01_Retention.lean'
+      - '.github/workflows/ri-lean-retention-01.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch existing donor toolchain release
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 2 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          sha256sum "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Strict proof check and axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version | tee "$RUNNER_TEMP/version.txt"
+          grep -F 'version 4.34.1' "$RUNNER_TEMP/version.txt"
+          lean -DwarningAsError=true research/formal/RI_LEAN_01_Retention.lean | tee "$RUNNER_TEMP/axioms.txt"
+          python3 - "$RUNNER_TEMP/axioms.txt" <<'PY'
+          import re, sys
+          from pathlib import Path
+          text = Path(sys.argv[1]).read_text()
+          roots = {"extend_zero","extend_one","zeroFit_spec","oneFit_spec","withdrawal_monotone","no_summary_only_recovery"}
+          allowed = {"propext","Classical.choice","Quot.sound"}
+          seen = set()
+          for line in text.splitlines():
+              m = re.fullmatch(r"'RIRetention\.([A-Za-z0-9_]+)' (?:does not depend on any axioms|depends on axioms: \[(.*?)\])", line)
+              if not m:
+                  raise SystemExit(f"unexpected Lean output: {line}")
+              root, raw = m.groups()
+              if root in seen or root not in roots:
+                  raise SystemExit(f"unexpected root: {root}")
+              seen.add(root)
+              if raw and set(x.strip() for x in raw.split(",")) - allowed:
+                  raise SystemExit(f"unapproved axioms: {raw}")
+          if seen != roots:
+              raise SystemExit(f"missing roots: {roots-seen}")
+          print("RI_LEAN_01_STRICT_PASS: 6 roots")
+          PY
