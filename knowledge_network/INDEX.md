@@ -65,6 +65,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-10 — Counterfactual witness and reversible renewal](../research/agape/LAP_10_COUNTERFACTUAL_WITNESS.md) — related_to LAP-9, IBI-17, W0C1, AGAPE-1/7/8/9 and F5. Exact spatial-strain response K, rank-three Gram reconstruction and gauge-orbit completion with signed incidence; factorization minimality, reversible intermediate balance and endpoint information loss. Rank and access boundaries retained. Provisional analytical scope, no independent qualification or architecture.
 
+[LAP-11 — Unitary protected renewal](../research/agape/LAP_11_UNITARY_PROTECTED_RENEWAL.md) — related_to LAP-5/9/10, IBI-17, ART-L0B3A/L0CD, AGAPE-6/9 and F5. Exact gauge-equivariant balancing flow, Jacobian unitary lift, preserved neutral response and signed-incidence distributions, singular balanced probability limit and weak-zero vectors. Comparison group not H; autonomous access and independent qualification remain open.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
