@@ -28,6 +28,7 @@ These provisional results concern small synthetic tasks with explicitly stated a
 | [Decision transfer with incomplete views](research/calibrated_views/README.md) | Can a learner use two views before their correspondence is known? | One matched example left two possible correspondences on some panels. Their agreement still justified 5,484 decisions in the complementary-view test. |
 | [The Aster archive](research/archive_revision/README.md) | Which question helps us revisit an old rejection after evidence changes? | In a synthetic archive, the program recognized 372 of 468 cases that now had support alone. Allowing synonyms exposed confident errors in the original rule. |
 | [Two questions before the archive closes](research/aster_meaning/README.md) | Does establishing that two words behave alike settle a proposal? | Allowing pair comparisons resolved 10,880 field relationships against 5,632 with individual checks. The decision totals tied, with 5,920 cases unique to each policy. |
+| [Aster and the missing check](research/aster_context/README.md) | Can a missing distinction be detected before a new answer is justified? | Four cells can refute one shared rule despite one possible error. In the transferable class, using old replies to choose further readings cut the minimum additional historical cells from twelve to six. |
 
 ## Foundational inspiration
 
