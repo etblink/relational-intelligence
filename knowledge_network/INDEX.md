@@ -61,6 +61,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-8 — Agape, annealing and protected persistence](../research/agape/LAP_8_ANNEALING_PROTECTED_PERSISTENCE.md) — motivated_by owner lattice/furnace analogy; related_to LAP-1/7, IBI-17, AGAPE-7/9, NFC Book III and AGAPE_SOURCES. Recovers conceptual provenance, third-conversation transcript passages, fixed-norm rank-one descent countercontrol and exact fixed-signed-triple protected minimum with constructive descent. No physical thermal law, architecture or new qualification.
 
+[LAP-9 — Full signed-incidence protection](../research/agape/LAP_9_FULL_INCIDENCE_PROTECTION.md) — related_to LAP-8, IBI-17, AGAPE-7/8/9 and GEO-0. Full rank-three wedge witness, SL3 fibers, gauge-equivariant monotone balance and unique minimum modulo original gauge; volume-only, Gram-loss, rank and history controls. Fourth-conversation partial transcript intake. No thermal law, independent architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
