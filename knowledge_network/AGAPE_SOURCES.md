@@ -22,3 +22,5 @@ Begin with the speakers' own arguments and the relationship between Logos and Ag
 [Conversation 2 selected passages and interpretive limits (LAP-7)](../research/agape/LAP_7_INTRINSIC_ACTUALITY.md#second-original-conversation) — generative models, spirit and intelligibility; timestamped transcript only. Full recordings and conversations 3–4 remain open.
 
 [Conversation 3 selected passages and interpretive limits (LAP-8)](../research/agape/LAP_8_ANNEALING_PROTECTED_PERSISTENCE.md#2-theological-and-philosophical-comparisons) — agape, smelting imagery, agency and restoration of connectedness after harm; timestamped transcript only. Conversation 4 and full recording checks remain open.
+
+[Conversation 4 selected passages and interpretive limits (LAP-9)](../research/agape/LAP_9_FULL_INCIDENCE_PROTECTION.md#5-fourth-original-philosophical-source--selected-transcript-intake) — transformative understanding, noncoercive participation, self-deception and correction. All four conversations now have selected transcript intake; full recording verification remains open.
