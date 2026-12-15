@@ -67,6 +67,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-11 — Unitary protected renewal](../research/agape/LAP_11_UNITARY_PROTECTED_RENEWAL.md) — related_to LAP-5/9/10, IBI-17, ART-L0B3A/L0CD, AGAPE-6/9 and F5. Exact gauge-equivariant balancing flow, Jacobian unitary lift, preserved neutral response and signed-incidence distributions, singular balanced probability limit and weak-zero vectors. Comparison group not H; autonomous access and independent qualification remain open.
 
+[LAP-12 — Adaptive stability versus rigidity](../research/agape/LAP_12_ADAPTIVE_STABILITY.md) — motivated by owner adaptability hypothesis; related_to LAP-8–11 and F5. Five fixed-incidence shape directions, strict balance minimum with nonzero strain response, invertible finite contraction versus terminal information loss. Stability is not inherently rigidity; autonomous adaptability remains open. Provisional analytical scope, no architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
