@@ -55,6 +55,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-5 — Full physical neutral response](../research/agape/LAP_5_FULL_PHYSICAL_RESPONSE.md) — related_to LAP-3/4, ART-L0B3A/L0CD, ART v0.3, HPC-0A/B/C and GEO-0. Original gauge-invariant bounded multipliers realize neutral response on undressed physical preparations; marked finite family gives exact total squared response 64 and uniform all-time asymptotic channel-exit strength along actual H evolution. Channel not a spectral band; spontaneous dynamics, autonomous acquisition and threefold interpretation open. Provisional analytical scope, no qualification or architecture.
 
+[LAP-6 — Pneuma and actuality](../research/agape/LAP_6_PNEUMA_AND_ACTUALITY.md) — related_to LAP-0–5, AGAPE-9, F0 and AGAPE_SOURCES. Selected first-conversation transcript intake, philosophical/theological comparisons and distinction between capacity, actual exercise and actuality of relation. Challenges static-only Logos, autonomy-only Agape and motion-only Pneuma; no new definition, architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.

@@ -14,3 +14,7 @@ The inquiry into what is most fundamental was already underway. Here the questio
 Begin with the speakers' own arguments and the relationship between Logos and Agape in context. For any passage used, identify the speaker, recording and time range. Distinguish the speaker's account, the philosophical inspiration for this project, and any testable computational interpretation we develop. A score on a reasoning task cannot establish care for another person.
 
 [Foundations](../charter/FOUNDATIONS.md) records the research purpose. [Knowledge index](INDEX.md) links this source list to F0. This entry makes no attribution of a particular claim to any speaker and selects no reward function or architecture.
+
+## Partial source intake
+
+[Conversation 1 selected passages and interpretive limits (LAP-6)](../research/agape/LAP_6_PNEUMA_AND_ACTUALITY.md#1-first-original-source-selected-passages) — timestamped transcript review, not full recording verification. Remaining sources and speaker/recording checks open; original order retained.
