@@ -31,6 +31,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-3 — Central-sign fixed algebra and even witness completion](../research/agape/AGAPE_3_EVEN_SOURCE_ALGEBRA.md) — related_to AGAPE-1/2, CS0, F-02, LB0, W0C1, CT0 and S-08. Source-selected even algebra, two-dimensional bivector-witness kernel, even probe enlargement and gauge/retention stop boundary. Analytical corollaries only; no physical parity identification, cognitive access, architecture or new qualification.
 
+[AGAPE-4 — Original color-contracted even enlargement](../research/agape/AGAPE_4_GAUGE_INVARIANT_ENLARGEMENT.md) — related_to AGAPE-3, ART-L0B3A, LB1P1, CS0, G3A and NET-0. Exact gauge-invariant color sums, strict even subalgebra enlargement, trace witnesses and bounded physical-space preservation; physical compressed nontriviality, independent access and retention open. Provisional analytical corollaries, not qualification or architecture.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
