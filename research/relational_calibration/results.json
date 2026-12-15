@@ -1,0 +1,431 @@
+{
+  "worlds": 16384,
+  "unequal_worlds": 8192,
+  "source_tables": [
+    "2299",
+    "9299",
+    "9b99",
+    "bb99"
+  ],
+  "checks": 1348,
+  "rows": [
+    {
+      "stage": [],
+      "groups": 1,
+      "cap": 0,
+      "reward": 4,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [],
+      "groups": 1,
+      "cap": 0,
+      "reward": 8,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [],
+      "groups": 1,
+      "cap": 1,
+      "reward": 4,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [],
+      "groups": 1,
+      "cap": 1,
+      "reward": 8,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [
+        0,
+        3
+      ],
+      "groups": 16,
+      "cap": 0,
+      "reward": 4,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [
+        0,
+        3
+      ],
+      "groups": 16,
+      "cap": 0,
+      "reward": 8,
+      "optimal": {
+        "hits": 2048,
+        "queries": 8192,
+        "burden": 0,
+        "net": 8192,
+        "first_1": 8192,
+        "positive_groups": 8,
+        "first_-1": 8192
+      },
+      "greedy": {
+        "hits": 2048,
+        "queries": 8192,
+        "burden": 0,
+        "net": 8192,
+        "first_1": 8192,
+        "positive_groups": 8,
+        "first_-1": 8192
+      }
+    },
+    {
+      "stage": [
+        0,
+        3
+      ],
+      "groups": 16,
+      "cap": 1,
+      "reward": 4,
+      "optimal": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      },
+      "greedy": {
+        "hits": 0,
+        "queries": 0,
+        "burden": 0,
+        "net": 0,
+        "first_-1": 16384
+      }
+    },
+    {
+      "stage": [
+        0,
+        3
+      ],
+      "groups": 16,
+      "cap": 1,
+      "reward": 8,
+      "optimal": {
+        "hits": 3584,
+        "queries": 15360,
+        "burden": 8192,
+        "net": 13312,
+        "first_0": 8192,
+        "positive_groups": 12,
+        "first_1": 4096,
+        "first_-1": 4096
+      },
+      "greedy": {
+        "hits": 3584,
+        "queries": 15360,
+        "burden": 8192,
+        "net": 13312,
+        "first_0": 8192,
+        "positive_groups": 12,
+        "first_1": 4096,
+        "first_-1": 4096
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1
+      ],
+      "groups": 64,
+      "cap": 0,
+      "reward": 4,
+      "optimal": {
+        "hits": 1536,
+        "queries": 4096,
+        "burden": 0,
+        "net": 2048,
+        "first_-1": 12288,
+        "first_1": 4096,
+        "positive_groups": 16
+      },
+      "greedy": {
+        "hits": 1536,
+        "queries": 4096,
+        "burden": 0,
+        "net": 2048,
+        "first_-1": 12288,
+        "first_1": 4096,
+        "positive_groups": 16
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1
+      ],
+      "groups": 64,
+      "cap": 0,
+      "reward": 8,
+      "optimal": {
+        "hits": 1536,
+        "queries": 4096,
+        "burden": 0,
+        "net": 8192,
+        "first_-1": 12288,
+        "first_1": 4096,
+        "positive_groups": 16
+      },
+      "greedy": {
+        "hits": 1536,
+        "queries": 4096,
+        "burden": 0,
+        "net": 8192,
+        "first_-1": 12288,
+        "first_1": 4096,
+        "positive_groups": 16
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1
+      ],
+      "groups": 64,
+      "cap": 1,
+      "reward": 4,
+      "optimal": {
+        "hits": 2688,
+        "queries": 7168,
+        "burden": 4096,
+        "net": 3584,
+        "first_-1": 9216,
+        "first_1": 3072,
+        "positive_groups": 28,
+        "first_0": 4096
+      },
+      "greedy": {
+        "hits": 2688,
+        "queries": 7168,
+        "burden": 4096,
+        "net": 3584,
+        "first_-1": 9216,
+        "first_1": 3072,
+        "positive_groups": 28,
+        "first_0": 4096
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1
+      ],
+      "groups": 64,
+      "cap": 1,
+      "reward": 8,
+      "optimal": {
+        "hits": 3456,
+        "queries": 11264,
+        "burden": 6144,
+        "net": 16384,
+        "first_-1": 7168,
+        "first_1": 3072,
+        "positive_groups": 36,
+        "first_0": 6144
+      },
+      "greedy": {
+        "hits": 2688,
+        "queries": 7168,
+        "burden": 4096,
+        "net": 14336,
+        "first_-1": 9216,
+        "first_1": 3072,
+        "positive_groups": 28,
+        "first_0": 4096
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "groups": 256,
+      "cap": 0,
+      "reward": 4,
+      "optimal": {
+        "hits": 1024,
+        "queries": 2048,
+        "burden": 0,
+        "net": 2048,
+        "first_-1": 14336,
+        "first_1": 2048,
+        "positive_groups": 32
+      },
+      "greedy": {
+        "hits": 1024,
+        "queries": 2048,
+        "burden": 0,
+        "net": 2048,
+        "first_-1": 14336,
+        "first_1": 2048,
+        "positive_groups": 32
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "groups": 256,
+      "cap": 0,
+      "reward": 8,
+      "optimal": {
+        "hits": 2048,
+        "queries": 6144,
+        "burden": 0,
+        "net": 10240,
+        "first_-1": 10240,
+        "first_1": 6144,
+        "positive_groups": 96
+      },
+      "greedy": {
+        "hits": 2048,
+        "queries": 6144,
+        "burden": 0,
+        "net": 10240,
+        "first_-1": 10240,
+        "first_1": 6144,
+        "positive_groups": 96
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "groups": 256,
+      "cap": 1,
+      "reward": 4,
+      "optimal": {
+        "hits": 2432,
+        "queries": 5632,
+        "burden": 3072,
+        "net": 4096,
+        "first_-1": 11520,
+        "first_1": 1792,
+        "positive_groups": 76,
+        "first_0": 3072
+      },
+      "greedy": {
+        "hits": 1920,
+        "queries": 3840,
+        "burden": 2048,
+        "net": 3840,
+        "first_-1": 12544,
+        "first_1": 1792,
+        "positive_groups": 60,
+        "first_0": 2048
+      }
+    },
+    {
+      "stage": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "groups": 256,
+      "cap": 1,
+      "reward": 8,
+      "optimal": {
+        "hits": 4608,
+        "queries": 15360,
+        "burden": 8192,
+        "net": 21504,
+        "first_-1": 3328,
+        "first_1": 5376,
+        "positive_groups": 204,
+        "first_0": 7680
+      },
+      "greedy": {
+        "hits": 3584,
+        "queries": 10368,
+        "burden": 5632,
+        "net": 18304,
+        "first_-1": 6400,
+        "first_1": 4352,
+        "positive_groups": 156,
+        "first_0": 5632
+      }
+    }
+  ]
+}
