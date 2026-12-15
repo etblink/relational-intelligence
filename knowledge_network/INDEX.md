@@ -71,6 +71,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [15 December research consolidation and next priorities](../research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
 
+[Aster retained evidence](../research/aster_retained/README.md) — follows Aster context and RI consolidation. Same-budget guided/fixed fresh-decision comparison after one companion invalidation and replacement, stale certainty and third-profile controls. Same-author oracle checks; no source-native access claim or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.

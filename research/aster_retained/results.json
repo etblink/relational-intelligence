@@ -1,0 +1,85 @@
+{
+  "counts": {
+    "development/fixed/no_edit/definite": 4192,
+    "development/fixed/no_edit/open": 288,
+    "development/fixed/replace/changed_bit": 960,
+    "development/fixed/replace/definite": 25248,
+    "development/fixed/replace/open": 1632,
+    "development/fixed/replace/recovered": 3552,
+    "development/fixed/replace/unchanged": 26784,
+    "development/fixed/withdraw/definite": 21696,
+    "development/fixed/withdraw/open": 5184,
+    "development/fixed/withdraw/stale_unwarranted": 3456,
+    "development/fixed/withdraw/unchanged": 23424,
+    "development/guided/no_edit/definite": 4480,
+    "development/guided/replace/changed_bit": 960,
+    "development/guided/replace/definite": 26880,
+    "development/guided/replace/recovered": 2400,
+    "development/guided/replace/unchanged": 26880,
+    "development/guided/withdraw/definite": 24480,
+    "development/guided/withdraw/open": 2400,
+    "development/guided/withdraw/stale_unwarranted": 2400,
+    "development/guided/withdraw/unchanged": 24480,
+    "heldout/fixed/no_edit/definite": 4192,
+    "heldout/fixed/no_edit/open": 288,
+    "heldout/fixed/replace/changed_bit": 960,
+    "heldout/fixed/replace/definite": 25248,
+    "heldout/fixed/replace/open": 1632,
+    "heldout/fixed/replace/recovered": 3552,
+    "heldout/fixed/replace/unchanged": 26784,
+    "heldout/fixed/withdraw/definite": 21696,
+    "heldout/fixed/withdraw/open": 5184,
+    "heldout/fixed/withdraw/stale_unwarranted": 3456,
+    "heldout/fixed/withdraw/unchanged": 23424,
+    "heldout/guided/no_edit/definite": 4480,
+    "heldout/guided/replace/changed_bit": 960,
+    "heldout/guided/replace/definite": 26880,
+    "heldout/guided/replace/recovered": 2400,
+    "heldout/guided/replace/unchanged": 26880,
+    "heldout/guided/withdraw/definite": 24480,
+    "heldout/guided/withdraw/open": 2400,
+    "heldout/guided/withdraw/stale_unwarranted": 2400,
+    "heldout/guided/withdraw/unchanged": 24480
+  },
+  "example": {
+    "retained": [
+      "11??",
+      "01??",
+      "0?0?",
+      "10??",
+      "1?1?",
+      "1?1?"
+    ],
+    "target": "?100",
+    "cell": [
+      4,
+      "X"
+    ],
+    "old_answer": [
+      "0"
+    ],
+    "active_answer": [
+      "0",
+      "1"
+    ],
+    "stage": "withdraw",
+    "actual": "0",
+    "replacement": "0"
+  },
+  "distinct_checked_inputs": 56601,
+  "out_of_model": {
+    "history": [
+      "0000",
+      "0000",
+      "0000",
+      "1111",
+      "1111",
+      "1111"
+    ],
+    "target": "?000",
+    "two_profile": "0",
+    "third_profile": "1000",
+    "actual_Q": "1",
+    "unrestricted": "open"
+  }
+}
