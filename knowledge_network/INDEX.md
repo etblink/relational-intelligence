@@ -59,6 +59,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-7 — Intrinsic actuality](../research/agape/LAP_7_INTRINSIC_ACTUALITY.md) — related_to LAP-6, AGAPE-7/9, F0, frozen NFC Books I/II/IV/V and AGAPE_SOURCES. Second-conversation selected transcript intake; distinguishes admissible incidence, exercised process and metaphysical actuality; retains exact response countercontrols and the normative Agape question. No new ontology, architecture or qualification.
 
+[LAP-8 — Agape, annealing and protected persistence](../research/agape/LAP_8_ANNEALING_PROTECTED_PERSISTENCE.md) — motivated_by owner lattice/furnace analogy; related_to LAP-1/7, IBI-17, AGAPE-7/9, NFC Book III and AGAPE_SOURCES. Recovers conceptual provenance, third-conversation transcript passages, fixed-norm rank-one descent countercontrol and exact fixed-signed-triple protected minimum with constructive descent. No physical thermal law, architecture or new qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
