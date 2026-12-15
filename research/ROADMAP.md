@@ -12,6 +12,8 @@ L0 administratively complete; L1 is the sole active gate (owner authorized 2026-
 | L6 | Scaling and comparison | Cost, accuracy, robustness, safety and interpretability comparisons across justified substrates; no compulsory large model |
 | L7 | Research feedback | Independent qualification of useful research capability; authorized release or documented reasons not to release |
 
+[15 December research consolidation and next priorities](RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
+
 ## Tracks
 
 - RWSP: direct neural weight construction and editing, beginning with known computations and replication.
