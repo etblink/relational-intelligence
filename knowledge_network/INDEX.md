@@ -27,6 +27,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-1 — Native witness completion and transport obstruction](../research/agape/AGAPE_1_NATIVE_WITNESS_COMPLETION.md) — source-grounded analytical continuation of AGAPE-0; related_to W0C1, S-04/S-05, SCC3A, RSR-19/26 and NET-0. Exact original operator witness split and scalar blind spot invariant under Spin(9) transport; recipient-specific access and noninstrumental concern remain open. No cognitive carrier, architecture, physical measurement claim or new qualification.
 
+[AGAPE-2 — Native revelation and retention](../research/agape/AGAPE_2_NATIVE_REVELATION_RETENTION.md) — related_to AGAPE-1, LB0, S-03/S-04, RSR-27/28 and NET-0. Fixed-readout obstruction, exact source Spin(9) orbit-witness criterion and native CAR probe extension; actual recipient access and persistence remain open. No independent architecture, implementation or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
