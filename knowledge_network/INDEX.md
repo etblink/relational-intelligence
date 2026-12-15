@@ -45,6 +45,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-0 — Threefold incidence](../research/agape/LAP_0_THREEFOLD_INCIDENCE.md) — motivated_by the owner's Logos–Agape–Pneuma proposal; related_to F0, IBI-17, AGAPE-9 and GEO-0. Exact source cross-complement and signed triple as relative incidence derivative, with cyclic symmetry and dynamics/semantics countercontrols. Provisional interpretation, no new architecture, charter change or qualification.
 
+[LAP-1 — Incidence potential and charge actualization](../research/agape/LAP_1_POTENTIAL_ACTUALIZATION.md) — related_to LAP-0, IBI-G1B, HARDY-G4/G6, historical H-02 and GEO-0. Exact Gram potential, gradient, pointwise original charge-column strength and phase-insensitive evolution criterion; scalar orientation blindness and state/dynamics boundary retained. Provisional source-native analytical corollaries; no new architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
