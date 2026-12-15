@@ -63,6 +63,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-9 — Full signed-incidence protection](../research/agape/LAP_9_FULL_INCIDENCE_PROTECTION.md) — related_to LAP-8, IBI-17, AGAPE-7/8/9 and GEO-0. Full rank-three wedge witness, SL3 fibers, gauge-equivariant monotone balance and unique minimum modulo original gauge; volume-only, Gram-loss, rank and history controls. Fourth-conversation partial transcript intake. No thermal law, independent architecture or qualification.
 
+[LAP-10 — Counterfactual witness and reversible renewal](../research/agape/LAP_10_COUNTERFACTUAL_WITNESS.md) — related_to LAP-9, IBI-17, W0C1, AGAPE-1/7/8/9 and F5. Exact spatial-strain response K, rank-three Gram reconstruction and gauge-orbit completion with signed incidence; factorization minimality, reversible intermediate balance and endpoint information loss. Rank and access boundaries retained. Provisional analytical scope, no independent qualification or architecture.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
