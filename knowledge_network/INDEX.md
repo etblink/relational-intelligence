@@ -41,6 +41,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-8 — BIO–SCC development and minimal-carrier withdrawal](../research/agape/AGAPE_8_DEVELOPMENTAL_CARRIERS.md) — related_to AGAPE-7, frozen BIO sec:bio-DEV and SCC-MCS/WeakGlue, RSR-27/28. Recovers the existing conditional developmental bridge; derives a compatible minimal-support withdrawal obstruction; separates current role from recipient capacity and provenance. Concrete source-native acquisition/withdrawal remains open. No new architecture or qualification.
 
+[AGAPE-9 — Concrete source audit and transfer boundary](../research/agape/AGAPE_9_CONCRETE_SOURCE_BOUNDARY.md) — related_to AGAPE-7/8, BIO-MULTI-twocell, SCC frontier and Book IV canonical projection. The conditional two-unit target has indispensable coordination channels but does not establish recipient-local acquisition/withdrawal. Further extrapolation held at the concrete access witness; philosophical source intake prioritized. No new theorem, architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
