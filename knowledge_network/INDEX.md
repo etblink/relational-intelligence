@@ -33,6 +33,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-4 — Original color-contracted even enlargement](../research/agape/AGAPE_4_GAUGE_INVARIANT_ENLARGEMENT.md) — related_to AGAPE-3, ART-L0B3A, LB1P1, CS0, G3A and NET-0. Exact gauge-invariant color sums, strict even subalgebra enlargement, trace witnesses and bounded physical-space preservation; physical compressed nontriviality, independent access and retention open. Provisional analytical corollaries, not qualification or architecture.
 
+[AGAPE-5 — Physical-state nontriviality](../research/agape/AGAPE_5_PHYSICAL_NONTRIVIALITY.md) — related_to AGAPE-4, G-03/OP2c, historical G-02, ART-L0B3A, LB1P1 and NET-0. Three-color polynomial inverse and norm lower bound, original gauge-physical radial embedding, normalized state pair indistinguishable by the old algebra but distinguished by the enlarged one. Resolves AGAPE-4 physical nontriviality analytically; actual dynamical access and retention remain open. No new native qualification or architecture.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
