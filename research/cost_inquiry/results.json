@@ -1,0 +1,4901 @@
+{
+  "checks": 96,
+  "rows": [
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 40,
+        "cost_outside": 134,
+        "cost_P": 10,
+        "burden_outside": 60,
+        "burden_P": 4,
+        "max_burden": 1,
+        "net": 16,
+        "expected_net": "1/4",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": 16,
+            "expected_net": "1/4",
+            "first": 8
+          },
+          "4": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": -14,
+            "expected_net": "-7/38",
+            "first": 8
+          },
+          "16": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": -134,
+            "expected_net": "-67/62",
+            "first": 8
+          },
+          "128": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": -1254,
+            "expected_net": "-57/26",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 44,
+        "cost_outside": 140,
+        "cost_P": 12,
+        "burden_outside": 74,
+        "burden_P": 6,
+        "max_burden": 2,
+        "net": 24,
+        "expected_net": "3/8",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 44,
+            "cost_outside": 140,
+            "cost_P": 12,
+            "burden_outside": 74,
+            "burden_P": 6,
+            "max_burden": 2,
+            "net": 24,
+            "expected_net": "3/8",
+            "first": 8
+          },
+          "4": {
+            "hits": 44,
+            "cost_outside": 140,
+            "cost_P": 12,
+            "burden_outside": 74,
+            "burden_P": 6,
+            "max_burden": 2,
+            "net": -12,
+            "expected_net": "-3/19",
+            "first": 8
+          },
+          "16": {
+            "hits": 44,
+            "cost_outside": 140,
+            "cost_P": 12,
+            "burden_outside": 74,
+            "burden_P": 6,
+            "max_burden": 2,
+            "net": -156,
+            "expected_net": "-39/31",
+            "first": 8
+          },
+          "128": {
+            "hits": 44,
+            "cost_outside": 140,
+            "cost_P": 12,
+            "burden_outside": 74,
+            "burden_P": 6,
+            "max_burden": 2,
+            "net": -1500,
+            "expected_net": "-375/143",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 56,
+        "cost_outside": 174,
+        "cost_P": 18,
+        "burden_outside": 102,
+        "burden_P": 10,
+        "max_burden": 3,
+        "net": 32,
+        "expected_net": "1/2",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": 32,
+            "expected_net": "1/2",
+            "first": 8
+          },
+          "4": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": -22,
+            "expected_net": "-11/38",
+            "first": 8
+          },
+          "16": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": -238,
+            "expected_net": "-119/62",
+            "first": 8
+          },
+          "128": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": -2254,
+            "expected_net": "-1127/286",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 4,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 16,
+        "cost_outside": 90,
+        "cost_P": 6,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 32,
+        "expected_net": "1/2",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 16,
+            "cost_outside": 90,
+            "cost_P": 6,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 32,
+            "expected_net": "1/2",
+            "first": 11
+          },
+          "4": {
+            "hits": 16,
+            "cost_outside": 90,
+            "cost_P": 6,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 14,
+            "expected_net": "7/38",
+            "first": 11
+          },
+          "16": {
+            "hits": 16,
+            "cost_outside": 90,
+            "cost_P": 6,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -58,
+            "expected_net": "-29/62",
+            "first": 11
+          },
+          "128": {
+            "hits": 16,
+            "cost_outside": 90,
+            "cost_P": 6,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -730,
+            "expected_net": "-365/286",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 16,
+        "cost_outside": 91,
+        "cost_P": 5,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 17,
+        "expected_net": "17/76",
+        "first": 15
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 40,
+        "cost_outside": 134,
+        "cost_P": 10,
+        "burden_outside": 60,
+        "burden_P": 4,
+        "max_burden": 1,
+        "net": 176,
+        "expected_net": "11/4",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": 176,
+            "expected_net": "11/4",
+            "first": 8
+          },
+          "4": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": 146,
+            "expected_net": "73/38",
+            "first": 8
+          },
+          "16": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": 26,
+            "expected_net": "13/62",
+            "first": 8
+          },
+          "128": {
+            "hits": 40,
+            "cost_outside": 134,
+            "cost_P": 10,
+            "burden_outside": 60,
+            "burden_P": 4,
+            "max_burden": 1,
+            "net": -1094,
+            "expected_net": "-547/286",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 40,
+        "cost_outside": 135,
+        "cost_P": 9,
+        "burden_outside": 60,
+        "burden_P": 4,
+        "max_burden": 1,
+        "net": 149,
+        "expected_net": "149/76",
+        "first": 12
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 40,
+        "cost_outside": 135,
+        "cost_P": 9,
+        "burden_outside": 60,
+        "burden_P": 4,
+        "max_burden": 1,
+        "net": 41,
+        "expected_net": "41/124",
+        "first": 12
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 52,
+        "cost_outside": 168,
+        "cost_P": 16,
+        "burden_outside": 88,
+        "burden_P": 8,
+        "max_burden": 2,
+        "net": 232,
+        "expected_net": "29/8",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 52,
+            "cost_outside": 168,
+            "cost_P": 16,
+            "burden_outside": 88,
+            "burden_P": 8,
+            "max_burden": 2,
+            "net": 232,
+            "expected_net": "29/8",
+            "first": 8
+          },
+          "4": {
+            "hits": 52,
+            "cost_outside": 168,
+            "cost_P": 16,
+            "burden_outside": 88,
+            "burden_P": 8,
+            "max_burden": 2,
+            "net": 184,
+            "expected_net": "46/19",
+            "first": 8
+          },
+          "16": {
+            "hits": 52,
+            "cost_outside": 168,
+            "cost_P": 16,
+            "burden_outside": 88,
+            "burden_P": 8,
+            "max_burden": 2,
+            "net": -8,
+            "expected_net": "-2/31",
+            "first": 8
+          },
+          "128": {
+            "hits": 52,
+            "cost_outside": 168,
+            "cost_P": 16,
+            "burden_outside": 88,
+            "burden_P": 8,
+            "max_burden": 2,
+            "net": -1800,
+            "expected_net": "-450/143",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 52,
+        "cost_outside": 168,
+        "cost_P": 16,
+        "burden_outside": 88,
+        "burden_P": 8,
+        "max_burden": 2,
+        "net": 184,
+        "expected_net": "46/19",
+        "first": 8
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 44,
+        "cost_outside": 142,
+        "cost_P": 10,
+        "burden_outside": 91,
+        "burden_P": 5,
+        "max_burden": 2,
+        "net": 50,
+        "expected_net": "25/62",
+        "first": 12
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 56,
+        "cost_outside": 174,
+        "cost_P": 18,
+        "burden_outside": 102,
+        "burden_P": 10,
+        "max_burden": 3,
+        "net": 256,
+        "expected_net": "4",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": 256,
+            "expected_net": "4",
+            "first": 8
+          },
+          "4": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": 202,
+            "expected_net": "101/38",
+            "first": 8
+          },
+          "16": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": -14,
+            "expected_net": "-7/62",
+            "first": 8
+          },
+          "128": {
+            "hits": 56,
+            "cost_outside": 174,
+            "cost_P": 18,
+            "burden_outside": 102,
+            "burden_P": 10,
+            "max_burden": 3,
+            "net": -2030,
+            "expected_net": "-1015/286",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 56,
+        "cost_outside": 174,
+        "cost_P": 18,
+        "burden_outside": 102,
+        "burden_P": 10,
+        "max_burden": 3,
+        "net": 202,
+        "expected_net": "101/38",
+        "first": 8
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 44,
+        "cost_outside": 142,
+        "cost_P": 10,
+        "burden_outside": 98,
+        "burden_P": 6,
+        "max_burden": 3,
+        "net": 50,
+        "expected_net": "25/62",
+        "first": 12
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "46fe/0298",
+      "reward": 8,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 256,
+            "expected_net": "1",
+            "first": 11
+          },
+          "4": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 220,
+            "expected_net": "55/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 76,
+            "expected_net": "19/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -1268,
+            "expected_net": "-317/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 256,
+            "expected_net": "1",
+            "first": 11
+          },
+          "4": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 220,
+            "expected_net": "55/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 76,
+            "expected_net": "19/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -1268,
+            "expected_net": "-317/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 256,
+            "expected_net": "1",
+            "first": 11
+          },
+          "4": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 220,
+            "expected_net": "55/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 76,
+            "expected_net": "19/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -1268,
+            "expected_net": "-317/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 256,
+            "expected_net": "1",
+            "first": 11
+          },
+          "4": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 220,
+            "expected_net": "55/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 76,
+            "expected_net": "19/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -1268,
+            "expected_net": "-317/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 256,
+        "expected_net": "1",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 220,
+        "expected_net": "55/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 76,
+        "expected_net": "19/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 4,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 768,
+        "expected_net": "3",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 768,
+            "expected_net": "3",
+            "first": 11
+          },
+          "4": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 732,
+            "expected_net": "183/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 588,
+            "expected_net": "147/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 128,
+            "cost_outside": 244,
+            "cost_P": 12,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": -756,
+            "expected_net": "-189/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 768,
+        "expected_net": "3",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 732,
+        "expected_net": "183/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 732,
+        "expected_net": "183/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 192,
+        "cost_outside": 476,
+        "cost_P": 36,
+        "burden_outside": 116,
+        "burden_P": 12,
+        "max_burden": 1,
+        "net": 1024,
+        "expected_net": "4",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 192,
+            "cost_outside": 476,
+            "cost_P": 36,
+            "burden_outside": 116,
+            "burden_P": 12,
+            "max_burden": 1,
+            "net": 1024,
+            "expected_net": "4",
+            "first": 11
+          },
+          "4": {
+            "hits": 192,
+            "cost_outside": 476,
+            "cost_P": 36,
+            "burden_outside": 116,
+            "burden_P": 12,
+            "max_burden": 1,
+            "net": 916,
+            "expected_net": "229/73",
+            "first": 11
+          },
+          "16": {
+            "hits": 192,
+            "cost_outside": 476,
+            "cost_P": 36,
+            "burden_outside": 116,
+            "burden_P": 12,
+            "max_burden": 1,
+            "net": 484,
+            "expected_net": "121/109",
+            "first": 11
+          },
+          "128": {
+            "hits": 192,
+            "cost_outside": 476,
+            "cost_P": 36,
+            "burden_outside": 116,
+            "burden_P": 12,
+            "max_burden": 1,
+            "net": -3548,
+            "expected_net": "-887/445",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 768,
+        "expected_net": "3",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 192,
+        "cost_outside": 476,
+        "cost_P": 36,
+        "burden_outside": 116,
+        "burden_P": 12,
+        "max_burden": 1,
+        "net": 916,
+        "expected_net": "229/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 732,
+        "expected_net": "183/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 220,
+        "cost_outside": 587,
+        "cost_P": 61,
+        "burden_outside": 168,
+        "burden_P": 24,
+        "max_burden": 2,
+        "net": 1112,
+        "expected_net": "139/32",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 220,
+            "cost_outside": 587,
+            "cost_P": 61,
+            "burden_outside": 168,
+            "burden_P": 24,
+            "max_burden": 2,
+            "net": 1112,
+            "expected_net": "139/32",
+            "first": 11
+          },
+          "4": {
+            "hits": 220,
+            "cost_outside": 587,
+            "cost_P": 61,
+            "burden_outside": 168,
+            "burden_P": 24,
+            "max_burden": 2,
+            "net": 929,
+            "expected_net": "929/292",
+            "first": 11
+          },
+          "16": {
+            "hits": 220,
+            "cost_outside": 587,
+            "cost_P": 61,
+            "burden_outside": 168,
+            "burden_P": 24,
+            "max_burden": 2,
+            "net": 197,
+            "expected_net": "197/436",
+            "first": 11
+          },
+          "128": {
+            "hits": 220,
+            "cost_outside": 587,
+            "cost_P": 61,
+            "burden_outside": 168,
+            "burden_P": 24,
+            "max_burden": 2,
+            "net": -6635,
+            "expected_net": "-1327/356",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 768,
+        "expected_net": "3",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 208,
+        "cost_outside": 532,
+        "cost_P": 44,
+        "burden_outside": 144,
+        "burden_P": 16,
+        "max_burden": 2,
+        "net": 956,
+        "expected_net": "239/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 732,
+        "expected_net": "183/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 234,
+        "cost_outside": 626,
+        "cost_P": 74,
+        "burden_outside": 196,
+        "burden_P": 36,
+        "max_burden": 3,
+        "net": 1172,
+        "expected_net": "293/64",
+        "first": 11,
+        "transfer": {
+          "1": {
+            "hits": 234,
+            "cost_outside": 626,
+            "cost_P": 74,
+            "burden_outside": 196,
+            "burden_P": 36,
+            "max_burden": 3,
+            "net": 1172,
+            "expected_net": "293/64",
+            "first": 11
+          },
+          "4": {
+            "hits": 234,
+            "cost_outside": 626,
+            "cost_P": 74,
+            "burden_outside": 196,
+            "burden_P": 36,
+            "max_burden": 3,
+            "net": 950,
+            "expected_net": "475/146",
+            "first": 11
+          },
+          "16": {
+            "hits": 234,
+            "cost_outside": 626,
+            "cost_P": 74,
+            "burden_outside": 196,
+            "burden_P": 36,
+            "max_burden": 3,
+            "net": 62,
+            "expected_net": "31/218",
+            "first": 11
+          },
+          "128": {
+            "hits": 234,
+            "cost_outside": 626,
+            "cost_P": 74,
+            "burden_outside": 196,
+            "burden_P": 36,
+            "max_burden": 3,
+            "net": -8226,
+            "expected_net": "-4113/890",
+            "first": 11
+          }
+        }
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 768,
+        "expected_net": "3",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 216,
+        "cost_outside": 556,
+        "cost_P": 52,
+        "burden_outside": 156,
+        "burden_P": 20,
+        "max_burden": 3,
+        "net": 964,
+        "expected_net": "241/73",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 732,
+        "expected_net": "183/73",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      },
+      "greedy": {
+        "hits": 128,
+        "cost_outside": 244,
+        "cost_P": 12,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 588,
+        "expected_net": "147/109",
+        "first": 11
+      }
+    },
+    {
+      "root": "02fe/0050",
+      "reward": 8,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 4,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 0,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 0,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 0,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 0,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 1,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 1,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 1,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 1,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 2,
+      "weight": 1,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 2,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 2,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 2,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 8,
+      "weight": 1,
+      "optimal": {
+        "hits": 168,
+        "cost_outside": 1016,
+        "cost_P": 264,
+        "burden_outside": 504,
+        "burden_P": 104,
+        "max_burden": 3,
+        "net": 64,
+        "expected_net": "1/4",
+        "first": 8,
+        "transfer": {
+          "1": {
+            "hits": 168,
+            "cost_outside": 1016,
+            "cost_P": 264,
+            "burden_outside": 504,
+            "burden_P": 104,
+            "max_burden": 3,
+            "net": 64,
+            "expected_net": "1/4",
+            "first": 8
+          },
+          "4": {
+            "hits": 168,
+            "cost_outside": 1016,
+            "cost_P": 264,
+            "burden_outside": 504,
+            "burden_P": 104,
+            "max_burden": 3,
+            "net": -728,
+            "expected_net": "-182/103",
+            "first": 8
+          },
+          "16": {
+            "hits": 168,
+            "cost_outside": 1016,
+            "cost_P": 264,
+            "burden_outside": 504,
+            "burden_P": 104,
+            "max_burden": 3,
+            "net": -3896,
+            "expected_net": "-974/259",
+            "first": 8
+          },
+          "128": {
+            "hits": 168,
+            "cost_outside": 1016,
+            "cost_P": 264,
+            "burden_outside": 504,
+            "burden_P": 104,
+            "max_burden": 3,
+            "net": -33464,
+            "expected_net": "-8366/1715",
+            "first": 8
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 8,
+      "weight": 4,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 8,
+      "weight": 16,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    },
+    {
+      "root": "02fe/0000",
+      "reward": 8,
+      "cap": 8,
+      "weight": 128,
+      "optimal": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1,
+        "transfer": {
+          "1": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "4": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "16": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          },
+          "128": {
+            "hits": 0,
+            "cost_outside": 0,
+            "cost_P": 0,
+            "burden_outside": 0,
+            "burden_P": 0,
+            "max_burden": 0,
+            "net": 0,
+            "expected_net": "0",
+            "first": -1
+          }
+        }
+      },
+      "greedy": {
+        "hits": 0,
+        "cost_outside": 0,
+        "cost_P": 0,
+        "burden_outside": 0,
+        "burden_P": 0,
+        "max_burden": 0,
+        "net": 0,
+        "expected_net": "0",
+        "first": -1
+      }
+    }
+  ]
+}
