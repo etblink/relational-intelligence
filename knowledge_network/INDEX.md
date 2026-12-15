@@ -69,6 +69,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-12 — Adaptive stability versus rigidity](../research/agape/LAP_12_ADAPTIVE_STABILITY.md) — motivated by owner adaptability hypothesis; related_to LAP-8–11 and F5. Five fixed-incidence shape directions, strict balance minimum with nonzero strain response, invertible finite contraction versus terminal information loss. Stability is not inherently rigidity; autonomous adaptability remains open. Provisional analytical scope, no architecture or qualification.
 
+[15 December research consolidation and next priorities](../research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
