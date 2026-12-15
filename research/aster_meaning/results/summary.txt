@@ -1,0 +1,15 @@
+Aster mixed specimens
+81 packets, 512 readings, 9 decisions and 2 relations per reading
+policy          decisions     same distinct  unknown
+none                80896        0        0    82944
+one                174848        0     5120    77824
+fixed              247040     1408     9600    71936
+individual         256384        0     5632    77312
+decision           256384      768    10112    72064
+relation           113152    10368    41472    31104
+Projection-only decoder on decision-first transcripts {'correct': 247356, 'wrong': 14916, 'open': 57984, 'inconsistent': 52992}
+Field 1 agreement on 10 in 256 readings, of which 128 differ on 01.
+Field 2 agreement on 10 in 256 readings, of which 128 differ on 01.
+Decision-first vs fixed: 9344 additional decisions on 33 packets.
+Decision-first vs individual: 0 additional decisions on 0 packets.
+Decision-first vs relation: 143232 additional decisions on 79 packets.

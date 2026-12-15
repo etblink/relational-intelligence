@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aster · Two questions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#1d3441;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1130px;margin:auto;padding:27px 24px 44px}header{border-top:4px solid #194c49;padding:16px 0 10px}
+.cap,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.085em;text-transform:uppercase;color:#2b655d}
+h1,h2{font:normal 30px/1.1 Georgia,serif;margin:11px 0}h1{font-size:clamp(36px,5vw,57px)}
+p{margin:6px 0 12px}header p{font-size:18px;max-width:820px}
+section,aside{padding:20px;background:#fffefa;border:1px solid #ccdad3;border-radius:12px}
+article{display:grid;grid-template-columns:minmax(285px,360px) minmax(0,1fr);gap:18px;align-items:start}
+button,select{font:inherit;color:#153e41;background:#fff;border:1px solid #94a9a0;padding:7px 11px;border-radius:6px;cursor:pointer}
+button{font-weight:550}button:hover,select:hover{background:#e4efe9}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b56516}
+select{width:100%;margin:4px 0 10px;font-size:15px;font-weight:400}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:17px}
+nav button[aria-pressed=true],button.answer{background:#17574f;color:white;border-color:#17574f}
+button.answer:hover{background:#0d423d}button[disabled]{opacity:.5;cursor:default}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+label{font-size:14px;font-weight:600;display:block}.note,footer{font-size:14px;color:#4b625f}
+hr{border:0;border-top:1px solid #d9dfda;margin:14px 0}
+#call{margin:8px 0 12px;background:#eaf4ee;padding:12px;border-radius:6px}
+#history{padding-left:20px;font-size:14px}li{margin:.5em 0}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{border-bottom:1px solid #dde4df;padding:11px 6px;vertical-align:top}
+th{font-size:13px}th span{display:block;font-weight:normal}.scroll{overflow:auto}
+.badge{font-size:13px;display:inline-block;border-radius:5px;padding:2px 7px;font-weight:600}
+.S{color:#15533a;background:#daf2e3}.G{color:#354f63;background:#e8eef3}.C{color:#74460f;background:#fbe9c2}
+.O{color:#8e3028;background:#f7ddd6}.open{color:#494883;background:#ebebfb}
+#counts{border-left:4px solid #2c6964;padding:8px 12px;margin:15px 0;background:#eff4ef}
+#pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.card{background:#f1f3ea;padding:11px;border-radius:6px;font-size:14px}.card strong{font-size:16px;display:block}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600;color:#18544d}footer{margin-top:18px}
+@media(max-width:775px){article{display:block}aside{margin-bottom:14px}main,aside,section{padding:13px}td,th{padding:8px 4px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="cap">Relational Intelligence &nbsp; / &nbsp; The Aster archive</div>
+<h1>Two questions before closing</h1>
+<p>Two weaving reports came back positive. Do their words mean the same thing? Can we recommend Fold after a correction? Compare two ways to spend the same two replies.</p></header>
+<nav aria-label="Worked examples">
+<button id="compare">1 · Learn if the words agree</button>
+<button id="decide">2 · Settle the proposal</button>
+<button id="fresh">Try your own replies</button>
+</nav>
+<noscript>Open this offline file with JavaScript enabled, or run demo.py.</noscript>
+<article>
+<aside>
+<small>Evidence before the edit</small>
+<p class="note">An old scan opposes return. A separate count supports even. Choose the other reports.</p>
+<div id="fields"></div>
+<label>Choose a question strategy
+<select id="policy">
+<option value="decision">Settle future decisions first</option>
+<option value="relation">Learn relationships first</option>
+<option value="individual">Read individual words or origins</option>
+<option value="fixed">Choose both questions up front</option>
+</select></label>
+<hr>
+<small id="progress"></small>
+<ol id="history"></ol>
+<div id="call"></div>
+<nav aria-label="Reply controls">
+<button class="answer" id="no">No</button>
+<button class="answer" id="yes">Yes</button>
+<button id="undo">Undo</button>
+<button id="clear">Reset replies</button>
+</nav>
+<p class="note">Replies describe new reference specimens. The positive or adverse reports above concern Aster itself.</p>
+</aside>
+<section aria-live="polite">
+<small>What the replies establish</small>
+<h2>Which words behave alike?</h2>
+<div id="pairs"></div>
+<p id="scope" class="note"></p>
+<details><summary>See the possible tests for each word</summary>
+<p class="note">Each word can require the first check, the second, both, or at least one. The lists show individual possibilities. Some combinations are ruled out by the comparisons.</p>
+<table><tbody id="tests"></tbody></table></details>
+<hr>
+<h2>Which proposals can we decide?</h2>
+<p class="note">Each row of history starts from the same archive. The three edits are alternatives. The program must choose its questions before it knows which edit will happen.</p>
+<div class="scroll"><table>
+<thead><tr><th>Proposal</th><th>Withdraw<br>scan</th><th>Reverse<br>scan</th><th>Withdraw<br>count</th></tr></thead>
+<tbody id="decisions"></tbody>
+</table></div>
+<div id="counts"></div>
+<p id="lesson"></p>
+<details><summary>How the decision works</summary>
+<p>Return, even and mirror name three different checks on an invented pattern. Music words test return and even. Weaving words test even and mirror. The two words in each field pass when both checks pass and fail when both fail. They can agree or differ in either remaining situation.</p>
+<p>A signed report supplies evidence only for checks forced by that outcome. Support requires positive evidence for both requirements from different sources. Each field has one source, and the two fields could share it. The scan and count have their own origins.</p>
+<p>Opposition requires one adverse finding about a required check. Conflict means both support and opposition. A gap means neither is present. Open means the surviving interpretations do not agree on the evidence status.</p>
+</details>
+</section>
+</article>
+<footer>81 synthetic report combinations · 512 initial interpretations each · Two replies · Exploratory study with no private data</footer>
+</main>
+<script>
+const data=/*CASE_DATA*/null;
+const el=id=>document.getElementById(id);
+const words=["Cadence","Couplet","Selvedge","Pleat"];
+const roles=[["return","even"],["even","mirror"]];
+const proposals=["Ring","Lake","Fold"], needs=["return + even","return + mirror","even + mirror"];
+let replies="";
+const packet=()=>words.map((_,i)=>el("r"+i).value).join("");
+function badge(s){
+  if(s.length===1)return '<span class="badge '+s+'">'+data.codes[s]+'</span>';
+  return '<span class="badge open">open</span><br>'+[...s].map(c=>data.codes[c]).join(" or ");
+}
+function render(){
+  const p=packet(), policy=el("policy").value, plan=data.records[p][policy];
+  const [next,pairs,options,status]=plan[replies];
+  const done=next===null, example=p==="..++" && replies==="00";
+  el("compare").setAttribute("aria-pressed",example&&policy==="relation");
+  el("decide").setAttribute("aria-pressed",example&&policy==="decision");
+  el("progress").textContent=replies.length+" of 2 replies used";
+  el("history").innerHTML=[...replies].map((r,i)=>"<li>"+data.questions[plan[replies.slice(0,i)][0]]+" <b>"+(r==="1"?"Yes":"No")+"</b></li>").join("");
+  el("call").textContent=done?"The archive is closed. Both replies are preserved.":data.questions[next];
+  el("no").disabled=el("yes").disabled=done;
+  el("undo").disabled=el("clear").disabled=!replies.length;
+  el("pairs").innerHTML=[...pairs].map((v,i)=>'<div class="card">'+words[2*i]+" & "+words[2*i+1]+"<strong>"+data.relations[v]+"</strong></div>").join("");
+  el("scope").textContent=(512>>replies.length)+" interpretations fit. Equivalent means the two words agree on every input in this four-row test.";
+  el("tests").innerHTML=options.map((str,i)=>{
+    const a=roles[Math.floor(i/2)], names=["both",a[1],a[0],"at least one"];
+    return "<tr><th>"+words[i]+"</th><td>"+[...str].map(x=>names[x]).join(" / ")+"</td></tr>";
+  }).join("");
+  el("decisions").innerHTML=proposals.map((n,j)=>"<tr><th>"+n+"<span>"+needs[j]+"</span></th>"+[0,3,6].map(k=>"<td>"+badge(status[j+k])+"</td>").join("")+"</tr>").join("");
+  el("counts").textContent=status.filter(x=>x.length===1).length+" of 9 decisions are definite. The remaining cells show every feasible answer.";
+  el("lesson").textContent=example&&policy==="relation"?
+    "The weaving words agree on every input. They might both mean even or both mean mirror. Only the second interpretation supplies the missing mirror evidence for Fold after the scan is withdrawn.":
+    example&&policy==="decision"?
+    "Both weaving tests fail when even passes alone. Each positive report therefore implies mirror. The old count supplies even. Fold has support after the scan is withdrawn, although the two words could still differ.":
+    "Change a report or the strategy to begin another inquiry. Undo a reply to see which distinctions depended on it.";
+}
+function start(mode,answers){
+  [..."..++"].forEach((s,i)=>el("r"+i).value=s);
+  el("policy").value=mode;replies=answers;render();
+}
+if(data){
+  el("fields").innerHTML=words.map((name,i)=>'<label>'+name+'<select id="r'+i+'"><option value=".">Missing</option><option value="+">Positive</option><option value="-">Adverse</option></select></label>').join("");
+  el("compare").onclick=()=>start("relation","00");
+  el("decide").onclick=()=>start("decision","00");
+  el("fresh").onclick=()=>start("decision","");
+  el("clear").onclick=()=>{replies="";render()};
+  el("undo").onclick=()=>{replies=replies.slice(0,-1);render()};
+  el("yes").onclick=()=>{if(replies.length<2)replies+="1";render()};
+  el("no").onclick=()=>{if(replies.length<2)replies+="0";render()};
+  document.querySelectorAll("select").forEach(x=>x.addEventListener("change",el("clear").onclick));
+  start("relation","00");
+}else{document.querySelector("article").textContent="Run python3 demo.py --html Aster-questions.html to populate this template."}
+</script>
+</body>
+</html>
