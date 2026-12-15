@@ -23,7 +23,7 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Agape starting sources](AGAPE_SOURCES.md) — motivates F0. Begin further Agape inquiry with the four conversations in the recorded order. Substantive source review remains open.
 
-[AGAPE-0 — Persistence and generativity](../research/agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md) — related_to F0, F1, F5, GEO-0, NET-0; challenges the unconditional persistence-to-generativity implication. Exact finite recurrence criterion and negative controls; source-level rank, autonomous realization, noninstrumental concern and full philosophical intake remain open. Provisional L1 analytical work, not qualification or a gate change.
+[AGAPE-0 — Persistence and generativity](../research/agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md) — related_to F0, F1, F5, GEO-0, NET-0; challenges the unconditional persistence-to-generativity implication. Exact finite recurrence criterion and negative controls; source-level rank, autonomous realization, noninstrumental concern and full philosophical intake remain open. Provisional L1 analytical work, not qualification or a gate change. [Owner-directed continuity disposition](../research/agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md#owner-directed-continuity-disposition): generic result retained as control; further extrapolation held until a qualified mathematical source bridge is identified.
 
 ## Cross-project source intake
 
