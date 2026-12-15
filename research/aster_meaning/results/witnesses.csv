@@ -1,0 +1,5 @@
+before,after,direction,stage,proposal,world,decision,decision_reply,decision_set,individual,individual_reply,individual_set
+....,-...,loss,withdraw_scan,Ring,100000000,Mdiff.10 Mdiff.01 Wdiff.10,10,GO,M1.10 M2.10 M2.10,10,O
+..--,..--,gain,withdraw_scan,Lake,000010010,W1.10 W2.10 Wdiff.01,11,O,W1.10 W2.10 W1.01,10,GO
+..--,..--,loss,withdraw_scan,Lake,000011010,W1.10 W2.10 Wdiff.01,10,GO,W1.10 W2.10 W1.01,11,O
+..--,+.--,gain,withdraw_scan,Lake,000010010,W1.10 W2.10 Wdiff.01,11,O,W1.10 W2.10 W1.01,10,GO

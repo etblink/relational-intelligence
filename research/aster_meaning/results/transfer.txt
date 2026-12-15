@@ -1,0 +1,5 @@
+Gain means decision-first only. Loss means individual only.
+Original {'both': 250464, 'gain': 5920, 'loss': 5920, 'neither': 110944}
+One arrival {'both': 485376, 'gain': 5888, 'loss': 7936, 'neither': 496128}
+individual retained 493312, best at original decision optimum 509312
+decision retained 491264, best at original decision optimum 509312
