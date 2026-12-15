@@ -37,6 +37,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-6 — Reversible revelation and autonomous-retention boundary](../research/agape/AGAPE_6_DYNAMICAL_PERSISTENCE_BOUNDARY.md) — related_to AGAPE-5, H-02, G18HBD64, NFC admissible processes and RSR-26/27/28. Exact original bounded rotation, recurring loss of witness visibility and normalization criterion; no identification with BFSS Hamiltonian dynamics or derived acquisition. Static-to-dynamical access bridge remains open; return to NFC process definitions before further extrapolation. Provisional analytical corollaries only.
 
+[AGAPE-7 — Canonical admissibility, local licensing and withdrawal](../research/agape/AGAPE_7_LICENSED_PROCESS_ACCESS.md) — related_to AGAPE-6, frozen NFC Books I–III/V, SCC/BIO and RSR-27/28. Source-exact local/global distinction, DW/TC/LAR vocabulary correction, withdrawal factorization and stabilized-quotient obstruction. Local witness-family access law and certified source bridge open; no independent architecture or new qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
