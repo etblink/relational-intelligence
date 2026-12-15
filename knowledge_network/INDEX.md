@@ -39,6 +39,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-7 — Canonical admissibility, local licensing and withdrawal](../research/agape/AGAPE_7_LICENSED_PROCESS_ACCESS.md) — related_to AGAPE-6, frozen NFC Books I–III/V, SCC/BIO and RSR-27/28. Source-exact local/global distinction, DW/TC/LAR vocabulary correction, withdrawal factorization and stabilized-quotient obstruction. Local witness-family access law and certified source bridge open; no independent architecture or new qualification.
 
+[AGAPE-8 — BIO–SCC development and minimal-carrier withdrawal](../research/agape/AGAPE_8_DEVELOPMENTAL_CARRIERS.md) — related_to AGAPE-7, frozen BIO sec:bio-DEV and SCC-MCS/WeakGlue, RSR-27/28. Recovers the existing conditional developmental bridge; derives a compatible minimal-support withdrawal obstruction; separates current role from recipient capacity and provenance. Concrete source-native acquisition/withdrawal remains open. No new architecture or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
