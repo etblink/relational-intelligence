@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aster · The missing check</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#1d3539;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:28px 20px}header{border-top:4px solid #20594e;padding:18px 0}
+h1,h2{font:normal 28px/1.13 Georgia,serif;margin:8px 0}h1{font-size:clamp(35px,5vw,56px)}
+small{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#2a675e}
+header p{font-size:18px;max-width:810px}p{margin:6px 0 12px}.note,footer{color:#4b615c;font-size:14px}
+article{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}
+section{background:#fffefa;border:1px solid #ccd8d0;border-radius:12px;padding:20px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+button,select{font:inherit;color:#15493c;border:1px solid #90a69f;background:white;border-radius:6px;cursor:pointer;padding:7px 11px}
+button:hover,select:hover{background:#e0f2eb}button[aria-pressed=true]{color:white;background:#1c564c}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bf7023}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0}select{display:block;width:100%;margin:4px 0;font-weight:400}
+table{width:100%;border-collapse:collapse;margin:6px 0 14px;font-size:14px}
+td,th{text-align:center;border-bottom:1px solid #d9e2db;padding:4px 2px}
+th:first-child{text-align:left}td button{width:42px;font:600 15px ui-monospace,monospace;padding:6px}
+td button.flip{color:#763912;border-color:#c26a21;background:#ffe4c7}
+tr:last-child{background:#eef2ec}#result{padding:12px 14px;border-left:4px solid #256251;background:#e7f2e9;margin:12px 0}
+#result.open{background:#fff1d9;border-color:#b7771e}#verdict{display:block;font:normal 26px Georgia,serif}
+#stats{padding:0;list-style:none}li{margin:7px 0}li b{font-variant-numeric:tabular-nums}
+details{margin:16px 0}summary{cursor:pointer;font-weight:600;color:#1d5b4e}footer{margin:18px 0}
+@media(max-width:780px){article{display:block}section{padding:14px;margin-bottom:13px}main{padding:16px}td button{width:35px}}
+</style>
+</head>
+<body>
+<main>
+<header><small>Relational Intelligence &nbsp; / &nbsp; Aster</small>
+<h1>The missing check</h1>
+<p>Six catalogues use the same words. One recorded answer might be wrong. Can we tell whether the words change meaning, and can we recover a missing answer in a seventh catalogue?</p>
+</header>
+<nav aria-label="Examples">
+<button id="robust">1 · Recover the answer</button>
+<button id="collision">2 · See an ambiguity</button>
+<button id="constant">3 · Test a single rule</button>
+</nav>
+<noscript>Enable JavaScript to explore these examples offline.</noscript>
+<article>
+<section>
+<small>01 &nbsp; / &nbsp; Observations</small>
+<h2>Which replies survive?</h2>
+<label>Choose the historical readings
+<select id="mode"><option value="guided">Use Q to choose 6 extra readings</option><option value="fixed">Choose 12 extra readings up front</option><option value="full">Read all 18 extra cells</option></select></label>
+<p class="note">Click a recorded bit to reverse it. Remove the flip before choosing another cell. A dash marks an unread cell. The target Q stays hidden.</p>
+<table><thead><tr><th>Catalogue</th><th>Q</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody id="records"></tbody></table>
+<button id="clear">Remove the flip</button>
+<p class="note" id="recordInfo"></p>
+</section>
+<section aria-live="polite">
+<small>02 &nbsp; / &nbsp; Inference</small>
+<h2>Does one rule fit?</h2>
+<p id="one"></p><p class="note" id="certificate"></p>
+<ul id="stats"></ul>
+<label>Maximum distinct rules allowed
+<select id="cap"><option value="2">Two across all catalogues</option><option value="3">Allow a third rule for the target</option></select></label>
+<div id="result"><strong id="verdict"></strong><span id="why"></span></div>
+<p id="lesson"></p>
+</section>
+</article>
+<details><summary>What do Q, X, Y and Z measure?</summary>
+<p>The weaving archive uses two words, selvedge and pleat. Both tests pass when even and mirror both hold, and both fail when neither holds. The four remaining binary checks define a catalogue's rule. A 1 means that the test passes.</p>
+<table><thead><tr><th>Reference specimen</th><th>Selvedge</th><th>Pleat</th></tr></thead>
+<tbody><tr><th>Even only</th><td>X</td><td>Q</td></tr><tr><th>Mirror only</th><td>Y</td><td>Z</td></tr></tbody></table>
+<p>Fold requires independent support for even and mirror. A count supports even, and a weaving report says pleat passed. If Q is zero, pleat can only pass when mirror holds. If Q is one, even alone can explain the report. A gap leaves the proposal without sufficient evidence.</p>
+</details>
+<details><summary>How does Aster decide?</summary>
+<p>Each rule is one four-bit profile. The program tests all 136 unordered pairs, including identical profiles. It assigns catalogues to profiles in whichever way best fits their observed cells, allowing one incorrect bit across the entire example. The same profile must explain both words within a catalogue. Aster answers only when all compatible assignments agree.</p>
+<p>The solver never sees the position of a flip. The historical choice uses the recorded Q values before seeing the target. The two reduced schedules are tested for the first example. The other examples use all historical readings.</p>
+</details>
+<footer>Synthetic records · All displayed cases were computed and checked in Python · No network connection required</footer>
+</main>
+<script>
+const cases=/*CASES*/null;
+const el=id=>document.getElementById(id);
+let code="1111",flip=0;
+function show(){
+ const mode=el("mode").value,third=el("cap").value==="3";
+ const v=cases[code+mode][flip], unresolved=third||v.verdict==="open";
+ ["robust","collision","constant"].forEach((id,k)=>el(id).setAttribute("aria-pressed",code===["1111","1110","0000"][k]));
+ el("mode").disabled=code!=="1111";
+ el("records").innerHTML=v.rows.map((row,i)=>{
+  const name=i===6?"Target":"Archive "+(i+1);
+  return "<tr><th>"+name+"</th>"+[...row].map((x,j)=>{
+   const n=i===6?24+j:4*i+j+1;
+   if(x==="?")return "<td>"+(i===6&&j===0?"?":"—")+"</td>";
+   return '<td><button '+(flip&&n!==flip?"disabled ":"")+'data-n="'+n+'" class="'+(n===flip?"flip":"")+'" aria-label="'+name+' '+"QXYZ"[j]+', value '+x+'">'+x+'</button></td>';
+  }).join("")+"</tr>";
+ }).join("");
+ el("recordInfo").textContent=(flip?"One reply is reversed. ":"No reply is reversed. ")+(mode==="guided"?"Q determines which companion readings to keep.":"The schedule is fixed.");
+ el("one").textContent=v.single?"One rule can still explain the history.":"No single rule explains all six histories, even allowing one incorrect reply.";
+ el("certificate").textContent=v.proof.length?v.proof.map(([c,a,b])=>c+" differs in archives "+a+" and "+b+".").join(" ")+" One bad cell can explain only one of these disagreements.":"";
+ el("stats").innerHTML="<li><b>"+v.pairs+"</b> historical fits with at most two rules</li><li><b>"+v.choices[0]+"</b> fits allowing Q = 0</li><li><b>"+v.choices[1]+"</b> fits allowing Q = 1</li>";
+ el("result").className=unresolved?"open":"";
+ el("verdict").textContent=unresolved?"Fold stays open":v.verdict==="support"?"Fold has support":"Fold has an evidence gap";
+ el("why").textContent=third?"A third rule can copy X, Y and Z while changing Q.":unresolved?"Both values of Q fit what Aster can see.":"Every surviving explanation gives Q = "+(v.verdict==="support"?"0.":"1.");
+ el("lesson").textContent=third?"The lower bound on how many rules the history needs stays the same. The new uncertainty concerns the target.":
+ code==="1110"&&flip===25?"The target shows 100. It could have started at 000 with a wrong X or 110 with a wrong Y. These explanations give opposite answers.":
+ code==="0000"?"Even a consistent history can leave room for a previously unseen rule in the target.":
+ "Aster sees the recorded bits. It does not know which bit was changed or how many catalogues use each rule.";
+}
+function start(s,f){code=s;flip=f;el("cap").value="2";el("mode").value=s==="1111"?"guided":"full";show()}
+if(cases){
+ el("robust").onclick=()=>start("1111",0);el("collision").onclick=()=>start("1110",25);el("constant").onclick=()=>start("0000",0);
+ el("clear").onclick=()=>{flip=0;show()};
+ el("records").onclick=e=>{if(e.target.dataset.n){const n=Number(e.target.dataset.n);flip=n===flip?0:n;show()}};
+ el("mode").onchange=()=>{flip=0;show()};el("cap").onchange=show;
+ el("robust").onclick();
+}else{document.querySelector("article").textContent="Run python3 demo.py to generate the reader."}
+</script>
+</body>
+</html>

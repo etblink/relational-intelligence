@@ -1,0 +1,11 @@
+Q,distance,mode,total,historical_split_forced,unique_history,S,G,U
+constant,0,full,448,0,0,0,0,448
+equal,1,full,26880,26880,26880,13440,13440,0
+equal,2,full,26880,26880,26880,13440,13440,0
+equal,3,full,8960,8960,8960,4480,4480,0
+opposite,0,full,8960,8960,8960,0,0,8960
+opposite,1,full,26880,26880,26880,12480,12480,1920
+opposite,2,full,26880,26880,26880,12480,12480,1920
+opposite,3,fixed,8960,8960,4352,4480,4480,0
+opposite,3,full,8960,8960,8960,4480,4480,0
+opposite,3,guided,8960,8960,0,4480,4480,0
