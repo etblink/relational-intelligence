@@ -25,6 +25,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [AGAPE-0 — Persistence and generativity](../research/agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md) — related_to F0, F1, F5, GEO-0, NET-0; challenges the unconditional persistence-to-generativity implication. Exact finite recurrence criterion and negative controls; source-level rank, autonomous realization, noninstrumental concern and full philosophical intake remain open. Provisional L1 analytical work, not qualification or a gate change. [Owner-directed continuity disposition](../research/agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md#owner-directed-continuity-disposition): generic result retained as control; further extrapolation held until a qualified mathematical source bridge is identified.
 
+[AGAPE-1 — Native witness completion and transport obstruction](../research/agape/AGAPE_1_NATIVE_WITNESS_COMPLETION.md) — source-grounded analytical continuation of AGAPE-0; related_to W0C1, S-04/S-05, SCC3A, RSR-19/26 and NET-0. Exact original operator witness split and scalar blind spot invariant under Spin(9) transport; recipient-specific access and noninstrumental concern remain open. No cognitive carrier, architecture, physical measurement claim or new qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
