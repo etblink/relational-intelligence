@@ -4,6 +4,8 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 **Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation.
 
+[15 December research consolidation and next priorities](research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
+
 ## Exploratory studies
 
 These provisional results concern small synthetic tasks with explicitly stated assumptions.
