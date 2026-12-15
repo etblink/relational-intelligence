@@ -47,6 +47,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-1 — Incidence potential and charge actualization](../research/agape/LAP_1_POTENTIAL_ACTUALIZATION.md) — related_to LAP-0, IBI-G1B, HARDY-G4/G6, historical H-02 and GEO-0. Exact Gram potential, gradient, pointwise original charge-column strength and phase-insensitive evolution criterion; scalar orientation blindness and state/dynamics boundary retained. Provisional source-native analytical corollaries; no new architecture or qualification.
 
+[LAP-2 — Actual evolution and Hopf persistence](../research/agape/LAP_2_HOPF_PERSISTENCE_DISTINCTION.md) — related_to LAP-1, CSQ-F2, ART v0.2/v0.3, GEO-0 and AGAPE-9. Fixed finite-family all-time transfer, exact orthogonal prepared-state pair with identical limiting Hopf/angular readouts, all four classical cases retained. Distinguishes topology from complete state identity; internal analytical scope, no architecture or new qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
