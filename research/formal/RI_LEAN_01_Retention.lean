@@ -45,10 +45,10 @@ theorem oneFit_spec (cs : List Nat) :
 
 /-- Replacing a row's mismatch cost by a smaller one cannot exclude a
 previously feasible explanation. A cell withdrawal has this property. -/
-theorem withdrawal_monotone (prefix suffix oldCost newCost : Nat)
+theorem withdrawal_monotone (leftCost rightCost oldCost newCost : Nat)
     (h : newCost ≤ oldCost)
-    (fit : prefix + oldCost + suffix ≤ 1) :
-    prefix + newCost + suffix ≤ 1 := by
+    (fit : leftCost + oldCost + rightCost ≤ 1) :
+    leftCost + newCost + rightCost ≤ 1 := by
   omega
 
 def summary (a b : Nat) : Bool × Bool :=
