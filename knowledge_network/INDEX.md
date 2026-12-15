@@ -73,6 +73,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster retained evidence](../research/aster_retained/README.md) — follows Aster context and RI consolidation. Same-budget guided/fixed fresh-decision comparison after one companion invalidation and replacement, stale certainty and third-profile controls. Same-author oracle checks; no source-native access claim or qualification.
 
+[RI-LEAN-01](../research/formal/RI_LEAN_01_RECEIPT.md) — strict Lean 4.34.1 kernel pass for exact per-pair one-error recurrence and withdrawal countercontrol; six axiom-audited roots. Related_to Aster retained evidence and F5. No Python verification, LAP qualification, new gate or physical access claim.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
