@@ -51,6 +51,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-3 — Weyl-neutral relational persistence](../research/agape/LAP_3_NEUTRAL_RELATIONAL_PERSISTENCE.md) — related_to LAP-2, HPC-0, HPC-1A, ART v0.3, IBI and GEO-0. Extends reconstructed bundle persistence to rank-64 symmetric/skew inter-eigenspace operators over the unoriented base via even orthogonal homotopy transport; inherited nontrivial characteristic classes. Physical spectral-response identification remains open; analytical scope, no qualification or architecture.
 
+[LAP-4 — Frozen relational spectral response](../research/agape/LAP_4_FROZEN_RELATIONAL_RESPONSE.md) — related_to LAP-3, HPC-0A/B/C, HPC-1A, HPC-I1, ART-L0CD and GEO-0. Instantiates existing conditional norm-resolvent proof and derives uniform injective Weyl-neutral response for the source-derived auxiliary frozen family. Unforced-transition and exchange-only controls; full-H response, marked access and Agape/Pneuma interpretation open. Provisional analytical scope, no qualification or architecture.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
