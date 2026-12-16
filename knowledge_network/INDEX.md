@@ -149,6 +149,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Prospective FIXED52-BD inquiry](../research/provenance/RI_PROSPECTIVE_BD_INQUIRY.md) — actual unresolved BD R1 diagnostics, BC/G7K/H5E8Y source pins, direct typed-index correction and conditional generic flow bridge informed by prior RED/GREEN repairs. Pre-outcome recommendation, explicit assessment criteria; outcome unassessed, no donor changes or qualification.
 
+[Prospective BD interim assessment](../research/provenance/RI_PROSPECTIVE_BD_ASSESSMENT.md) — frozen recommendation precedes donor repair commit by 260 seconds; actual R2 implements typed Fin 3 indices and comparable equality composition, bundled without D1-only test. Original recommendation unchanged; run 49746836518 pending at inspection, no causal attribution, diagnostic success or qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
