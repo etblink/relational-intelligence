@@ -1,0 +1,51 @@
+name: RI-LEAN-02 calibration drift proof
+on:
+  push:
+    branches: [research/ri-calibration-drift]
+    paths:
+      - 'research/formal/RI_LEAN_02_CalibrationDrift.lean'
+      - '.github/workflows/ri-lean-calibration-drift-02.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch existing donor toolchain release
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 2 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Strict proof check and axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version | tee "$RUNNER_TEMP/version.txt"
+          grep -F 'version 4.34.1' "$RUNNER_TEMP/version.txt"
+          lean -DwarningAsError=true research/formal/RI_LEAN_02_CalibrationDrift.lean | tee "$RUNNER_TEMP/axioms.txt"
+          python3 - "$RUNNER_TEMP/axioms.txt" <<'PY'
+          import re, sys
+          from pathlib import Path
+          text = Path(sys.argv[1]).read_text()
+          roots = {"minCost_lower","choose_admissible","choose_cost","equal_possible_iff","robust_certificate_iff","minCost_le_one","two_changes_allow_equal","one_change_counterexample"}
+          allowed = {"propext","Classical.choice","Quot.sound"}
+          seen = set()
+          for line in text.splitlines():
+              m = re.fullmatch(r"'RICalibrationDrift\.([A-Za-z0-9_]+)' (?:does not depend on any axioms|depends on axioms: \[(.*?)\])", line)
+              if not m:
+                  raise SystemExit(f"unexpected Lean output: {line}")
+              root, raw = m.groups()
+              if root in seen or root not in roots:
+                  raise SystemExit(f"unexpected root: {root}")
+              seen.add(root)
+              if raw and set(x.strip() for x in raw.split(",")) - allowed:
+                  raise SystemExit(f"unapproved axioms: {raw}")
+          if seen != roots:
+              raise SystemExit(f"missing roots: {roots-seen}")
+          print("RI_LEAN_02_STRICT_PASS: 8 roots")
+          PY
