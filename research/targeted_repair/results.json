@@ -1,0 +1,609 @@
+{
+  "cases": [
+    {
+      "old": 0,
+      "report": 1,
+      "K": 3,
+      "goodCount": 3
+    },
+    {
+      "old": 0,
+      "report": 2,
+      "K": 12,
+      "goodCount": 3
+    },
+    {
+      "old": 0,
+      "report": 3,
+      "K": 0,
+      "goodCount": 5
+    },
+    {
+      "old": 1,
+      "report": 2,
+      "K": 8,
+      "goodCount": 4
+    },
+    {
+      "old": 1,
+      "report": 3,
+      "K": 4,
+      "goodCount": 4
+    },
+    {
+      "old": 2,
+      "report": 2,
+      "K": 4,
+      "goodCount": 4
+    },
+    {
+      "old": 2,
+      "report": 3,
+      "K": 8,
+      "goodCount": 4
+    },
+    {
+      "old": 3,
+      "report": 0,
+      "K": 3,
+      "goodCount": 3
+    },
+    {
+      "old": 3,
+      "report": 2,
+      "K": 0,
+      "goodCount": 5
+    },
+    {
+      "old": 3,
+      "report": 3,
+      "K": 12,
+      "goodCount": 3
+    },
+    {
+      "old": 4,
+      "report": 1,
+      "K": 2,
+      "goodCount": 4
+    },
+    {
+      "old": 4,
+      "report": 3,
+      "K": 1,
+      "goodCount": 4
+    },
+    {
+      "old": 5,
+      "report": 1,
+      "K": 6,
+      "goodCount": 3
+    },
+    {
+      "old": 5,
+      "report": 2,
+      "K": 9,
+      "goodCount": 3
+    },
+    {
+      "old": 6,
+      "report": 0,
+      "K": 6,
+      "goodCount": 3
+    },
+    {
+      "old": 6,
+      "report": 3,
+      "K": 9,
+      "goodCount": 3
+    },
+    {
+      "old": 7,
+      "report": 0,
+      "K": 2,
+      "goodCount": 4
+    },
+    {
+      "old": 7,
+      "report": 2,
+      "K": 1,
+      "goodCount": 4
+    },
+    {
+      "old": 8,
+      "report": 1,
+      "K": 1,
+      "goodCount": 4
+    },
+    {
+      "old": 8,
+      "report": 3,
+      "K": 2,
+      "goodCount": 4
+    },
+    {
+      "old": 9,
+      "report": 0,
+      "K": 9,
+      "goodCount": 3
+    },
+    {
+      "old": 9,
+      "report": 3,
+      "K": 6,
+      "goodCount": 3
+    },
+    {
+      "old": 10,
+      "report": 1,
+      "K": 9,
+      "goodCount": 3
+    },
+    {
+      "old": 10,
+      "report": 2,
+      "K": 6,
+      "goodCount": 3
+    },
+    {
+      "old": 11,
+      "report": 0,
+      "K": 1,
+      "goodCount": 4
+    },
+    {
+      "old": 11,
+      "report": 2,
+      "K": 2,
+      "goodCount": 4
+    },
+    {
+      "old": 12,
+      "report": 0,
+      "K": 12,
+      "goodCount": 3
+    },
+    {
+      "old": 12,
+      "report": 1,
+      "K": 0,
+      "goodCount": 5
+    },
+    {
+      "old": 12,
+      "report": 3,
+      "K": 3,
+      "goodCount": 3
+    },
+    {
+      "old": 13,
+      "report": 0,
+      "K": 8,
+      "goodCount": 4
+    },
+    {
+      "old": 13,
+      "report": 1,
+      "K": 4,
+      "goodCount": 4
+    },
+    {
+      "old": 14,
+      "report": 0,
+      "K": 4,
+      "goodCount": 4
+    },
+    {
+      "old": 14,
+      "report": 1,
+      "K": 8,
+      "goodCount": 4
+    },
+    {
+      "old": 15,
+      "report": 0,
+      "K": 0,
+      "goodCount": 5
+    },
+    {
+      "old": 15,
+      "report": 1,
+      "K": 12,
+      "goodCount": 3
+    },
+    {
+      "old": 15,
+      "report": 2,
+      "K": 3,
+      "goodCount": 3
+    }
+  ],
+  "robust": 4,
+  "subsetChecks": 576,
+  "privateChecks": 48,
+  "exactChecks": 180,
+  "objectiveChecks": 324,
+  "exact": {
+    "cases": 36,
+    "worlds": 180,
+    "fullQueries": 720,
+    "fullBurden": 360,
+    "targetQueries": 224,
+    "targetBurden": 108,
+    "good": 132,
+    "Ksizes": [
+      4,
+      16,
+      16
+    ],
+    "feasible": [
+      16,
+      32,
+      36
+    ]
+  },
+  "nonKexample": {
+    "old": 0,
+    "report": 1,
+    "K": 3,
+    "queriedCell": 2,
+    "changed": 4,
+    "oldGood": true,
+    "currentGood": true
+  },
+  "summary": [
+    {
+      "cap": 0,
+      "reward": 2,
+      "optimal": {
+        "hits": 52,
+        "negative": 8,
+        "open": 120,
+        "queries": 40,
+        "burden": 0,
+        "net": 64
+      },
+      "greedy": {
+        "hits": 52,
+        "negative": 8,
+        "open": 120,
+        "queries": 40,
+        "burden": 0,
+        "net": 64
+      },
+      "bestFixed": {
+        "hits": 52,
+        "negative": 8,
+        "open": 120,
+        "queries": 40,
+        "burden": 0,
+        "net": 64
+      },
+      "Konly": {
+        "hits": 52,
+        "negative": 8,
+        "open": 120,
+        "queries": 40,
+        "burden": 0,
+        "net": 64
+      },
+      "full": {}
+    },
+    {
+      "cap": 0,
+      "reward": 4,
+      "optimal": {
+        "hits": 64,
+        "negative": 16,
+        "open": 100,
+        "queries": 76,
+        "burden": 0,
+        "net": 180
+      },
+      "greedy": {
+        "hits": 52,
+        "negative": 8,
+        "open": 120,
+        "queries": 40,
+        "burden": 0,
+        "net": 168
+      },
+      "bestFixed": {
+        "hits": 64,
+        "negative": 16,
+        "open": 100,
+        "queries": 76,
+        "burden": 0,
+        "net": 180
+      },
+      "Konly": {
+        "hits": 64,
+        "negative": 16,
+        "open": 100,
+        "queries": 76,
+        "burden": 0,
+        "net": 180
+      },
+      "full": {}
+    },
+    {
+      "cap": 0,
+      "reward": 8,
+      "optimal": {
+        "hits": 96,
+        "negative": 16,
+        "open": 68,
+        "queries": 224,
+        "burden": 0,
+        "net": 544
+      },
+      "greedy": {
+        "hits": 84,
+        "negative": 8,
+        "open": 88,
+        "queries": 188,
+        "burden": 0,
+        "net": 484
+      },
+      "bestFixed": {
+        "hits": 96,
+        "negative": 16,
+        "open": 68,
+        "queries": 224,
+        "burden": 0,
+        "net": 544
+      },
+      "Konly": {
+        "hits": 64,
+        "negative": 16,
+        "open": 100,
+        "queries": 76,
+        "burden": 0,
+        "net": 436
+      },
+      "full": {}
+    },
+    {
+      "cap": 1,
+      "reward": 2,
+      "optimal": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "greedy": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "bestFixed": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "Konly": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "full": {}
+    },
+    {
+      "cap": 1,
+      "reward": 4,
+      "optimal": {
+        "hits": 120,
+        "negative": 40,
+        "open": 20,
+        "queries": 188,
+        "burden": 80,
+        "net": 292
+      },
+      "greedy": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 256
+      },
+      "bestFixed": {
+        "hits": 120,
+        "negative": 40,
+        "open": 20,
+        "queries": 188,
+        "burden": 80,
+        "net": 292
+      },
+      "Konly": {
+        "hits": 120,
+        "negative": 40,
+        "open": 20,
+        "queries": 188,
+        "burden": 80,
+        "net": 292
+      },
+      "full": {}
+    },
+    {
+      "cap": 1,
+      "reward": 8,
+      "optimal": {
+        "hits": 128,
+        "negative": 40,
+        "open": 12,
+        "queries": 224,
+        "burden": 80,
+        "net": 800
+      },
+      "greedy": {
+        "hits": 112,
+        "negative": 16,
+        "open": 52,
+        "queries": 208,
+        "burden": 100,
+        "net": 688
+      },
+      "bestFixed": {
+        "hits": 128,
+        "negative": 40,
+        "open": 12,
+        "queries": 224,
+        "burden": 80,
+        "net": 800
+      },
+      "Konly": {
+        "hits": 120,
+        "negative": 40,
+        "open": 20,
+        "queries": 188,
+        "burden": 80,
+        "net": 772
+      },
+      "full": {}
+    },
+    {
+      "cap": 2,
+      "reward": 2,
+      "optimal": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "greedy": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "bestFixed": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "Konly": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 88
+      },
+      "full": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 720,
+        "burden": 360,
+        "net": -456
+      }
+    },
+    {
+      "cap": 2,
+      "reward": 4,
+      "optimal": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 304
+      },
+      "greedy": {
+        "hits": 84,
+        "negative": 16,
+        "open": 80,
+        "queries": 80,
+        "burden": 40,
+        "net": 256
+      },
+      "bestFixed": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 304
+      },
+      "Konly": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 304
+      },
+      "full": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 720,
+        "burden": 360,
+        "net": -192
+      }
+    },
+    {
+      "cap": 2,
+      "reward": 8,
+      "optimal": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 832
+      },
+      "greedy": {
+        "hits": 116,
+        "negative": 16,
+        "open": 48,
+        "queries": 224,
+        "burden": 116,
+        "net": 704
+      },
+      "bestFixed": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 832
+      },
+      "Konly": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 224,
+        "burden": 116,
+        "net": 832
+      },
+      "full": {
+        "hits": 132,
+        "negative": 48,
+        "open": 0,
+        "queries": 720,
+        "burden": 360,
+        "net": 336
+      }
+    }
+  ]
+}
