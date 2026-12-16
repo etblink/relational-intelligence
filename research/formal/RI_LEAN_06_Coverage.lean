@@ -174,10 +174,19 @@ theorem withdrawal_rank_loss [FiniteDimensional K V]
   have hM := LinearMap.finrank_range_add_finrank_ker M
   have hA := LinearMap.finrank_range_add_finrank_ker A
   have hD := LinearMap.finrank_range_add_finrank_ker D
-  have htop : LinearMap.range P = ⊤ := LinearMap.range_eq_top.mpr hP
+  have hi : Function.Injective (LinearMap.range P).subtype := by
+    intro x y h
+    apply Subtype.ext
+    exact h
+  have hs : Function.Surjective (LinearMap.range P).subtype := by
+    intro z
+    obtain ⟨v,hv⟩ := hP z
+    exact ⟨⟨P v, LinearMap.mem_range.mpr ⟨v,rfl⟩⟩,hv⟩
+  have hrange : Module.finrank K (LinearMap.range P) = Module.finrank K Z :=
+    (LinearEquiv.ofBijective (LinearMap.range P).subtype ⟨hi,hs⟩).finrank_eq
   have hp : Module.finrank K Z + Module.finrank K (LinearMap.ker P) = Module.finrank K V := by
     have h := LinearMap.finrank_range_add_finrank_ker P
-    rw [htop, Submodule.finrank_top] at h
+    rw [hrange] at h
     exact h
   change Module.finrank K (LinearMap.range M) - Module.finrank K (LinearMap.range A) =
     Module.finrank K Z - Module.finrank K (LinearMap.range (P.comp L))
