@@ -41,8 +41,8 @@
       "signed_ambiguous": 3,
       "unsigned_signatures": 62,
       "unsigned_ambiguous": 50,
-      "disconnected_witnesses": 64,
-      "connected_cases": 665
+      "connected_cases": 665,
+      "disconnected_witnesses": 64
     },
     {
       "mask": 4,
@@ -61,8 +61,8 @@
       "signed_ambiguous": 3,
       "unsigned_signatures": 62,
       "unsigned_ambiguous": 50,
-      "disconnected_witnesses": 64,
-      "connected_cases": 665
+      "connected_cases": 665,
+      "disconnected_witnesses": 64
     },
     {
       "mask": 6,
@@ -71,8 +71,8 @@
       "signed_ambiguous": 3,
       "unsigned_signatures": 62,
       "unsigned_ambiguous": 50,
-      "disconnected_witnesses": 64,
-      "connected_cases": 665
+      "connected_cases": 665,
+      "disconnected_witnesses": 64
     },
     {
       "mask": 7,
