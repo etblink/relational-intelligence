@@ -31,7 +31,7 @@ jobs:
           printf '%s\n' 'leanprover/lean4:v4.34.1' > lean-toolchain
           lake update
           test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
-          lake exe cache get Mathlib.Data.Real.Basic Mathlib.Tactic
+          lake exe cache get Mathlib.Basic.Real.Basic Mathlib.Tactic
       - name: Strict proof and axiom audit
         shell: bash
         run: |
