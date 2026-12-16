@@ -127,6 +127,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Channel calibration and model audit](../research/quantum_information/RI_CHANNEL_CALIBRATION_RESULTS.md) — depends_on collective-channel relational persistence, witness sufficiency and affine model-family audit; sharp conditional coherence intervals, 693 observation/error tuples, 29106 membership and 3645 truth-inclusion checks. Hidden logical rotation matches ±X calibration but produces wrong input inference; four scalar references identify unrestricted affine readout row. No physical calibration or qualification; channel drift remains open.
 
+[Time-dependent calibration certificates](../research/quantum_information/RI_CHANNEL_DRIFT_RESULTS.md) — depends_on channel calibration/model audit, witness withdrawal and costed diagnostic stopping. Exact bounded-Lipschitz path consistency and gain envelopes; 294 histories, 124 contradictions (82 missed by latest-only), 3740 target tuples, 123420 membership checks, five controls. Task-relative precision expiry and fresh-reference repair; no inference of real drift law, physical experiment or independent qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
