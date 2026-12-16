@@ -77,6 +77,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-LEAN-03](../research/formal/RI_LEAN_03_RECEIPT.md) — LAP-8–10 first scalar spectral formalization: sharp protected minimum/equality, positive ordered response injectivity and rank/product counterexamples. Strict 11-root Lean/Mathlib pass #49685819772; exact source correspondence and R1/R2 REDs preserved. No full source-matrix, physical or scientific qualification.
 
+[RI-LEAN-04](../research/formal/RI_LEAN_04_RECEIPT.md) — LAP-10 exact finite rectangular Gram strain response and positive-determinant 3×3 matrix reconstruction, strict ten-root pass #49688075307; R1/R2 failures preserved. Ambient rank-three support and native binding still open; no scientific qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
