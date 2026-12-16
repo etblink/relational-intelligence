@@ -95,6 +95,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-LEAN-06 candidate](../research/formal/RI_LEAN_06_PLAN.md) — depends_on RI witness sufficiency, incremental coverage and withdrawal; relates_to F5-P3, F2. Ten generic linear-map theorem roots and two compiled-module consumers; complete kernel parameterization explicit. Strict pinned workflow requested; candidate only, no qualification until audited receipt.
 
+[Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
