@@ -44,6 +44,7 @@ theorem emb_injective (R : Matrix n (Fin 3) ℝ) (U : Matrix (Fin 3) n ℝ)
   intro A B he
   simpa only [compress_emb R U h] using congrArg (fun Z => U*Z*R) he
 
+omit [Fintype n] in
 theorem emb_one (R : Matrix n (Fin 3) ℝ) (U : Matrix (Fin 3) n ℝ) :
     emb R U 1=R*U := by simp [emb]
 
@@ -55,6 +56,7 @@ theorem relative_inverse (R : Matrix n (Fin 3) ℝ) (U : Matrix (Fin 3) n ℝ)
     emb R U A⁻¹ * emb R U A = R*U := by
   rw [emb_mul R U h, emb_mul R U h, Matrix.mul_nonsing_inv _ ha,
     Matrix.nonsing_inv_mul _ ha, emb_one]
+  exact ⟨rfl,rfl⟩
 
 theorem same_projector (R Q : Matrix n (Fin 3) ℝ) (U W : Matrix (Fin 3) n ℝ)
     (h : U*R=1) (j : W*Q=1) (A B : Mat3)
@@ -118,7 +120,7 @@ theorem positive_response_det (A : Mat3) (ha : A.PosDef) :
   have hu : U*R=1 := Unitary.star_mul_self_of_mem u.property
   let d : Fin 3 → ℝ := ha.1.eigenvalues
   have he : A=emb R U (diagonal d) := by
-    simpa [emb,R,U,d,u,conjStarAlgAut_apply] using ha.1.spectral_theorem
+    simpa [emb,R,U,d,u,Unitary.conjStarAlgAut_apply] using ha.1.spectral_theorem
   have hd : ∀ i, 0 < d i := ha.eigenvalues_pos
   have hdiag : response (diagonal d)=diagonal (fun i => d i*((∑ j, d j)-d i)) := by
     ext i j
@@ -126,12 +128,18 @@ theorem positive_response_det (A : Mat3) (ha : A.PosDef) :
     · subst j
       simp [response,Matrix.trace_diagonal,Matrix.diagonal_mul_diagonal,smul_eq_mul]
       ring
-    · simp [response,Matrix.trace_diagonal,Matrix.diagonal_mul_diagonal,Matrix.diagonal_apply_ne _ hij,hij]
+    · simp [response,Matrix.trace_diagonal,Matrix.diagonal_mul_diagonal,hij]
   have hpos : ∀ i, 0 < d i*((∑ j, d j)-d i) := by
     intro i
     apply mul_pos (hd i)
-    fin_cases i <;> simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Fin.succ_zero_eq_one] <;>
-      linarith [hd 0,hd 1,hd 2]
+    rw [Fin.sum_univ_three]
+    fin_cases i
+    · change 0 < d 0 + d 1 + d 2 - d 0
+      linarith [hd 1,hd 2]
+    · change 0 < d 0 + d 1 + d 2 - d 1
+      linarith [hd 0,hd 2]
+    · change 0 < d 0 + d 1 + d 2 - d 2
+      linarith [hd 0,hd 1]
   have hdet : IsUnit (response (diagonal d)).det := by
     rw [hdiag, Matrix.det_diagonal]
     exact isUnit_iff_ne_zero.mpr (ne_of_gt (Finset.prod_pos fun i _ => hpos i))
