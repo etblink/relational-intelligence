@@ -109,6 +109,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Bounded complementary acquisition](../research/quantum_information/RI_BUNDLE_LOOKAHEAD_RESULTS.md) — depends_on acquisition tradeoffs and RI-LEAN-06; 80 cases and four controls, pair lookahead matches exact weighted loss in 79/80 with 14.3% fewer subset evaluations, acquisition cost higher; triple gives no aggregate benefit. Explicit arbitrary-depth obstruction in coordinate-parity family and conditional search-cost sensitivity. Not a runtime or cognitive qualification.
 
+[Target-directed inquiry and exact accessible-span quotient](../research/quantum_information/RI_TARGET_DIRECTED_RESULTS.md) — depends_on bounded complementary acquisition, RI-LEAN-06 and target-relative compression. R1 targeted relaxation, 80 cases, directed beats greedy but loses to pair in three; R2 exact full-access-span DP matches exhaustive objective and cost map in all 80 reused cases, scores 739 spans vs 2073 subsets, extra DP work counted separately. Nine controls across revisions, exact source pins; no measured runtime, general scaling or wider qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
