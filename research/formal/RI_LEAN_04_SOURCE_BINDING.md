@@ -21,3 +21,5 @@ Initial workflow revision d13806aa7156931d18b41143ac4cf0fe16b9d7e4; source blob 
 ## Retained execution history
 
 R1 #49687279202, job 153051740631, completed failure. The strict logs report one unused Fintype m instance in gram_update (warning-as-error) and two failed nested matrix-vector rewrites in spatial_response. All nine other root reports use exactly propext, Classical.choice, Quot.sound; spatial_response reported sorryAx from the failed elaboration. No strict pass claimed for any full gate. R2 at 3de44b1fc129222f99e7ce6433578ffaf2b633bf, [run 49687801849](https://github.com/etblink/relational-intelligence/actions/runs/49687801849): omit unnecessary instance and normalize nested products; no change to substantive mathematical claims. Revised source pending actual run evidence.
+
+R3 [49688075307](https://github.com/etblink/relational-intelligence/actions/runs/49688075307), 685bc34eab5c88e25b6a5ed8cd299c5d507344a9, explicitly includes Matrix.mul_assoc in the triple-product simplification. Pushed after inspection of R2 source before its completed result. No change to theorem statements; no strict pass asserted until completed logs checked.
