@@ -1,0 +1,17 @@
+{
+  "scalar": {
+    "cases": 693,
+    "rejected": 372,
+    "full_interval": 29,
+    "strict_sign": 236,
+    "grid_membership_checks": 29106,
+    "endpoint_checks": 642,
+    "truth_checks": 3645
+  },
+  "audit": {
+    "affine_rows": 3,
+    "error_patterns": 243,
+    "hidden_rotation_output": "-2/5",
+    "incorrect_inferred_x": "-2/3"
+  }
+}
