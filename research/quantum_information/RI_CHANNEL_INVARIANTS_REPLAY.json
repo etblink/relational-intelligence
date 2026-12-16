@@ -1,0 +1,102 @@
+{
+  "controls": 7,
+  "error_cone_checks": 988,
+  "rows": [
+    {
+      "domain": "mixed_allowed",
+      "gain": [
+        "1/4",
+        "1"
+      ],
+      "states": 381,
+      "sample_pairs": 1524,
+      "outputs": 1349,
+      "candidate_checks": 36621,
+      "singleton": 1157,
+      "ray_unique": 1349,
+      "linear_xy_ambiguous": 192,
+      "zero_output": 9,
+      "zero_ambiguous": 0
+    },
+    {
+      "domain": "mixed_allowed",
+      "gain": [
+        "0",
+        "1"
+      ],
+      "states": 381,
+      "sample_pairs": 1905,
+      "outputs": 1371,
+      "candidate_checks": 36745,
+      "singleton": 1102,
+      "ray_unique": 1342,
+      "linear_xy_ambiguous": 269,
+      "zero_output": 31,
+      "zero_ambiguous": 29
+    },
+    {
+      "domain": "mixed_allowed",
+      "gain": [
+        "1/2",
+        "1/2"
+      ],
+      "states": 381,
+      "sample_pairs": 381,
+      "outputs": 381,
+      "candidate_checks": 10857,
+      "singleton": 381,
+      "ray_unique": 381,
+      "linear_xy_ambiguous": 0,
+      "zero_output": 9,
+      "zero_ambiguous": 0
+    },
+    {
+      "domain": "pure_only",
+      "gain": [
+        "1/4",
+        "1"
+      ],
+      "states": 86,
+      "sample_pairs": 344,
+      "outputs": 338,
+      "candidate_checks": 2114,
+      "singleton": 338,
+      "ray_unique": 338,
+      "linear_xy_ambiguous": 0,
+      "zero_output": 2,
+      "zero_ambiguous": 0
+    },
+    {
+      "domain": "pure_only",
+      "gain": [
+        "0",
+        "1"
+      ],
+      "states": 86,
+      "sample_pairs": 430,
+      "outputs": 353,
+      "candidate_checks": 2198,
+      "singleton": 338,
+      "ray_unique": 338,
+      "linear_xy_ambiguous": 15,
+      "zero_output": 17,
+      "zero_ambiguous": 15
+    },
+    {
+      "domain": "pure_only",
+      "gain": [
+        "1/2",
+        "1/2"
+      ],
+      "states": 86,
+      "sample_pairs": 86,
+      "outputs": 86,
+      "candidate_checks": 530,
+      "singleton": 86,
+      "ray_unique": 86,
+      "linear_xy_ambiguous": 0,
+      "zero_output": 2,
+      "zero_ambiguous": 0
+    }
+  ]
+}
