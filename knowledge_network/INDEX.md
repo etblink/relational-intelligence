@@ -129,6 +129,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Time-dependent calibration certificates](../research/quantum_information/RI_CHANNEL_DRIFT_RESULTS.md) — depends_on channel calibration/model audit, witness withdrawal and costed diagnostic stopping. Exact bounded-Lipschitz path consistency and gain envelopes; 294 histories, 124 contradictions (82 missed by latest-only), 3740 target tuples, 123420 membership checks, five controls. Task-relative precision expiry and fresh-reference repair; no inference of real drift law, physical experiment or independent qualification.
 
+[Unknown-gain relational invariants](../research/quantum_information/RI_CHANNEL_INVARIANTS_RESULTS.md) — depends_on collective-channel persistence, channel calibration and time-dependent certificates. Exact Bloch-ball fibers, oriented-ray invariance for positive unknown gain, pure-promise recovery, zero-gain/mixed/rotation counterexamples and bounded angular error. 89,065 exact candidate checks, 988 error-cone checks; known channel family, no physical or cognitive qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
