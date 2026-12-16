@@ -39,3 +39,8 @@ The old evidence does not become false; the precision guarantee no longer applie
 ## Decision and scope
 
 A certificate should record the target, its observation time, reference times and bounds, channel family, assumed drift bound and task tolerance. Distinguish contradiction, compatible but too imprecise, and compatible with required precision. Do not label the result as proof of an unknown real drift law or permission to discard original evidence. The current scalar proof is elementary bounded-Lipschitz interval propagation, not a new general theorem of quantum mechanics, consciousness or intelligence. The next genuinely distinct question is whether the target itself can be certified without a trusted gain reference, using invariants or jointly accessible relational observables. The scalar ambiguity shows it is not always possible; avoid repeated calibration scheduling optimization absent a decision-relevant reason. No additional gate or operational change.
+
+
+## Provisional integration review
+
+Reviewed PR #118 at immutable head 8c9c129e1697bbc773ebb8eeab5733a01343af31 against base f19d5adff6102cd28f3bf0b115096b542bba06a0. Exactly five changed paths: protocol, results, executable source, full replay stdout and knowledge-network index. Verified both repository blobs against local pins. Re-executed the local pinned source after the first replay; stdout matched byte for byte (Git blob 520f6766c15e7019e61f74762b6f615172007ee1). Reviewed the continuous-time interval-envelope argument and distinction between inconsistency, task-relative precision expiry and historical truth. No operational or gate changes, no independent scientific qualification. Integrate as provisional L1 evidence; no actual deletion or automatic scheduling authority.
