@@ -1,0 +1,33 @@
+{
+  "controls": 6,
+  "streams": [
+    {
+      "seed": 20270115,
+      "counts": {
+        "cases": 40,
+        "feasible": 23,
+        "individually_pass_joint_fail": 3,
+        "integer_witnesses": 70,
+        "target_checks": 138,
+        "strict_tightening": 78,
+        "point_targets": 86,
+        "tree_width": 244,
+        "full_width": 83
+      }
+    },
+    {
+      "seed": 20270116,
+      "counts": {
+        "cases": 40,
+        "feasible": 26,
+        "individually_pass_joint_fail": 1,
+        "integer_witnesses": 92,
+        "target_checks": 156,
+        "strict_tightening": 77,
+        "point_targets": 94,
+        "tree_width": 272,
+        "full_width": 116
+      }
+    }
+  ]
+}

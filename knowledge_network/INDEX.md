@@ -133,6 +133,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Relative-frame certificates](../research/quantum_information/RI_RELATIVE_FRAME_RESULTS.md) — depends_on unknown-gain invariants, relational Gram and RI-LEAN-05 (different theorem). Signed complex ratios classify labelled planar configurations up to shared positive scale/proper rotation; sparse access requires connected nonzero support. 729 triples, 2187 transform checks, 5832 graph cases, 2816 explicit disconnected witnesses; unsigned reflection ambiguity. Local replay reproducible; archive member-order mismatch resolved, exact blob verified. No physical/cognitive or independent qualification.
 
+[Bounded-error relational cycle audit](../research/quantum_information/RI_CYCLE_AUDIT_RESULTS.md) — depends_on relative-frame certificates, affine model-family audit and diagnostic stopping. Exact nonzero ratio cycle criterion; bounded additive difference constraints require joint feasibility, not independently feasible fundamental cycles. 80 cases, 31 contradictions (4 missed by individual fundamental checks), 294 sharp interval checks, 155 tightened versus tree-only, six controls. Established constraint-network mathematics; no wrapped-phase, physical or independent qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
