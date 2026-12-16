@@ -1,0 +1,150 @@
+{
+  "partitions": 52,
+  "worlds": 406,
+  "visiblePatterns": 32,
+  "totals": {
+    "majority": {
+      "right": 354,
+      "wrong": 52,
+      "open": 0,
+      "queries": 0,
+      "partitionIdentified": 0,
+      "settledWithoutFullPartition": 354,
+      "worstQueries": 0
+    },
+    "none": {
+      "right": 0,
+      "wrong": 0,
+      "open": 406,
+      "queries": 0,
+      "partitionIdentified": 0,
+      "settledWithoutFullPartition": 0,
+      "worstQueries": 0
+    },
+    "fixed": {
+      "right": 342,
+      "wrong": 0,
+      "open": 64,
+      "queries": 702,
+      "partitionIdentified": 116,
+      "settledWithoutFullPartition": 290,
+      "worstQueries": 4
+    },
+    "greedy": {
+      "right": 342,
+      "wrong": 0,
+      "open": 64,
+      "queries": 686,
+      "partitionIdentified": 116,
+      "settledWithoutFullPartition": 290,
+      "worstQueries": 4
+    },
+    "optimal": {
+      "right": 342,
+      "wrong": 0,
+      "open": 64,
+      "queries": 686,
+      "partitionIdentified": 116,
+      "settledWithoutFullPartition": 290,
+      "worstQueries": 4
+    },
+    "full": {
+      "right": 342,
+      "wrong": 0,
+      "open": 64,
+      "queries": 0,
+      "partitionIdentified": 406,
+      "settledWithoutFullPartition": 0,
+      "worstQueries": 0
+    }
+  },
+  "checks": 2886,
+  "truthChecks": 2074,
+  "oracleChecks": 1218,
+  "plannerStates": 422,
+  "examples": {
+    "partial": {
+      "reports": "00000",
+      "partition": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "truth": 0,
+      "optimal": {
+        "a": "0",
+        "asked": [
+          [
+            [
+              0,
+              1
+            ],
+            true
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            true
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            false
+          ]
+        ],
+        "partitions": 3
+      }
+    },
+    "duplicateMajority": {
+      "reports": "11100",
+      "partition": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "truth": 0,
+      "majority": "1",
+      "optimal": {
+        "a": "0",
+        "asked": [
+          [
+            [
+              0,
+              1
+            ],
+            true
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            true
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            false
+          ]
+        ],
+        "partitions": 1
+      }
+    }
+  },
+  "controls": {
+    "incompatible": "",
+    "falseOrigin": "0",
+    "singleOrigin": "01",
+    "unavailable": "01"
+  }
+}
