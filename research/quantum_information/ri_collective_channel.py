@@ -19,6 +19,7 @@ def marginal(A,which):
 
 def pt(A):return s.Matrix(4,4,lambda i,j:A[2*(i//2)+j%2,2*(j//2)+i%2])
 def expect(A,B):return s.trace(A*B)
+
 def density(A):
     assert A==A.H and s.trace(A)==1 and all(v>=0 for v in A.eigenvals())
 
