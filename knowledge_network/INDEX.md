@@ -105,6 +105,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Target-relative compression](../research/quantum_information/RI_TARGET_COMPRESSION_RESULTS.md) — depends_on RI-LEAN-06, information theory provenance, hybrid negative results and future_memory; exact finite binary memory with context-specific side information. 374 subspaces, 120 cases, 70 old-memory defects, 24 extension penalties, 22 same-budget recodes with additional access. Optimal among linear encodings, acquisition cost separate, not a physical cache or a deletion authorization. Established index-coding lineage noted.
 
+[Acquisition, retention and consequential uncertainty](../research/quantum_information/RI_ACQUISITION_TRADEOFF_RESULTS.md) — depends_on target-relative compression and RI-LEAN-06; exact finite Pareto comparison, 80 cases and five controls, hard contexts preserved; complementary acquisitions defeat positive-marginal-gain greedy, separates dictionary-inaccessibility from resource blocking and joint tradeoff. Executed source hash verified. No general optimal policy or cognitive qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
