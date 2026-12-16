@@ -93,7 +93,7 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI witness withdrawal](../research/quantum_information/RI_WITNESS_WITHDRAWAL.md) — depends_on RI incremental coverage and witness sufficiency; related_to F2, F5-P2/P3 and LAP-12. Exact deletion certificate and joint rank-loss criterion, 1440 rational checks and seven controls; distinguishes repair, invalidation and old defects. Repository script hash verified; single local timing comparison, cache cost explicitly retained; not Lean-qualified.
 
-[RI-LEAN-06 candidate](../research/formal/RI_LEAN_06_PLAN.md) — depends_on RI witness sufficiency, incremental coverage and withdrawal; relates_to F5-P3, F2. Ten generic linear-map theorem roots and two compiled-module consumers; complete kernel parameterization explicit. Strict pinned workflow requested; candidate only, no qualification until audited receipt.
+[RI-LEAN-06](../research/formal/RI_LEAN_06_RECEIPT.md) — depends_on RI witness sufficiency, incremental coverage and withdrawal; related_to F5-P3, F2. R3 strict kernel pass #49714491211, ten generic linear-map theorem roots and two compiled-module consumers, no forbidden axioms; complete kernel parameterization explicit. R1/R2 REDs preserved. No verified implementation, physical access or wider scientific qualification.
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
