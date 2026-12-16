@@ -91,6 +91,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI incremental coverage](../research/quantum_information/RI_INCREMENTAL_COVERAGE.md) — depends_on RI witness sufficiency; related_to F5-P3, F2 and LAP-12. Exact domain-extension criterion via retained left-kernel relations; 1440 rational certificate comparisons plus four controls. Distinguishes retained, repaired, invalidated and unresolved targets; counted elimination savings only, no runtime claim. Local replay source upload blocked, hash and results preserved; not Lean-qualified.
 
+[RI witness withdrawal](../research/quantum_information/RI_WITNESS_WITHDRAWAL.md) — depends_on RI incremental coverage and witness sufficiency; related_to F2, F5-P2/P3 and LAP-12. Exact deletion certificate and joint rank-loss criterion, 1440 rational checks and seven controls; distinguishes repair, invalidation and old defects. Repository script hash verified; single local timing comparison, cache cost explicitly retained; not Lean-qualified.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
