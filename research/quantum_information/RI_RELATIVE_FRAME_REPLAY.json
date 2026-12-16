@@ -1,0 +1,87 @@
+{
+  "cases": 729,
+  "transform_checks": 2187,
+  "graph_checks": 5832,
+  "controls": 6,
+  "rows": [
+    {
+      "mask": 0,
+      "edges": 0,
+      "signed_signatures": 20,
+      "signed_ambiguous": 16,
+      "unsigned_signatures": 20,
+      "unsigned_ambiguous": 16,
+      "disconnected_witnesses": 704,
+      "connected_cases": 25
+    },
+    {
+      "mask": 1,
+      "edges": 1,
+      "signed_signatures": 50,
+      "signed_ambiguous": 34,
+      "unsigned_signatures": 34,
+      "unsigned_ambiguous": 28,
+      "disconnected_witnesses": 640,
+      "connected_cases": 89
+    },
+    {
+      "mask": 2,
+      "edges": 1,
+      "signed_signatures": 50,
+      "signed_ambiguous": 34,
+      "unsigned_signatures": 34,
+      "unsigned_ambiguous": 28,
+      "disconnected_witnesses": 640,
+      "connected_cases": 89
+    },
+    {
+      "mask": 3,
+      "edges": 2,
+      "signed_signatures": 143,
+      "signed_ambiguous": 3,
+      "unsigned_signatures": 62,
+      "unsigned_ambiguous": 50,
+      "disconnected_witnesses": 64,
+      "connected_cases": 665
+    },
+    {
+      "mask": 4,
+      "edges": 1,
+      "signed_signatures": 50,
+      "signed_ambiguous": 34,
+      "unsigned_signatures": 34,
+      "unsigned_ambiguous": 28,
+      "disconnected_witnesses": 640,
+      "connected_cases": 89
+    },
+    {
+      "mask": 5,
+      "edges": 2,
+      "signed_signatures": 143,
+      "signed_ambiguous": 3,
+      "unsigned_signatures": 62,
+      "unsigned_ambiguous": 50,
+      "disconnected_witnesses": 64,
+      "connected_cases": 665
+    },
+    {
+      "mask": 6,
+      "edges": 2,
+      "signed_signatures": 143,
+      "signed_ambiguous": 3,
+      "unsigned_signatures": 62,
+      "unsigned_ambiguous": 50,
+      "disconnected_witnesses": 64,
+      "connected_cases": 665
+    },
+    {
+      "mask": 7,
+      "edges": 3,
+      "signed_signatures": 152,
+      "signed_ambiguous": 0,
+      "unsigned_signatures": 83,
+      "unsigned_ambiguous": 69,
+      "connected_cases": 729
+    }
+  ]
+}
