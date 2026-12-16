@@ -1,0 +1,128 @@
+{
+  "selectedLabels": 9,
+  "embeddedLabels": 48,
+  "identities": 8,
+  "monomialChecks": 512,
+  "grade": [
+    {
+      "grade": 0,
+      "checks": 1,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 1,
+      "checks": 9,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 2,
+      "checks": 36,
+      "beforeNonzero": 3,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 3,
+      "checks": 84,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 4,
+      "checks": 126,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 5,
+      "checks": 126,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 6,
+      "checks": 84,
+      "beforeNonzero": 0,
+      "afterNonzero": 3
+    },
+    {
+      "grade": 7,
+      "checks": 36,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 8,
+      "checks": 9,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    },
+    {
+      "grade": 9,
+      "checks": 1,
+      "beforeNonzero": 0,
+      "afterNonzero": 0
+    }
+  ],
+  "originalTerms": [
+    [
+      65,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      130,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      260,
+      [
+        0,
+        1
+      ]
+    ]
+  ],
+  "transformedTerms": [
+    [
+      126,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      189,
+      [
+        0,
+        -1
+      ]
+    ],
+    [
+      315,
+      [
+        0,
+        1
+      ]
+    ]
+  ],
+  "normalizedTraceSquare": 3,
+  "expectationGapBefore": 2,
+  "expectationGapAfter": 2,
+  "traceDistance": "1/2",
+  "jointSpectrum": [
+    -3,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    3
+  ]
+}
