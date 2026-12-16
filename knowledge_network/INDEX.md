@@ -157,6 +157,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Scientific question formulation — external intake](../research/provenance/RI_SCIENTIFIC_QUESTION_FORMULATION_INTAKE.md) — PBS episode, Battleday/Gershman v2, AstroInsight and ASTRA publisher sources; compares F2/F5, bounded rival construction, Aster, family audit and cost-aware stopping. Distinguishes premise validation, representation/target revision and scientific judgment; candidate demonstrator design only, no new architecture, qualification or private archive ingestion.
 
+[Aster verified rule-version inquiry](../research/aster_rule_provenance/README.md) — extends Aster context and scientific question formulation; replaces unverified two-profile cap with stipulated reliable version links. 60,480 synthetic cases; 6,720 old-version decisions recovered, 53,760 fresh open, no wrong cap-free decisions; guided 26,336 vs fixed 36,704 queries. Old cap 7,808 wrong and 36,736 incompatible. Strong oracle/grouping premise, wrong-positive countercontrol, no independent qualification or real archive access.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.

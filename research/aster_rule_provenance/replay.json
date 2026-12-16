@@ -1,0 +1,253 @@
+{
+  "counts": {
+    "cases": 60480,
+    "old": 6720,
+    "fresh": 53760,
+    "freshCopy": 6720,
+    "referenceChecks": 1379,
+    "truthChecks": 171008,
+    "historyChecks": 60480,
+    "pairedCoverageChecks": 60480,
+    "strictQuerySavings": 10368,
+    "oneQueryRescue": 2944
+  },
+  "totals": {
+    "cap": {
+      "right": 13888,
+      "open": 2048,
+      "wrong": 7808,
+      "inconsistent": 36736,
+      "queries": 0,
+      "impossibleYes": 0,
+      "oldRight": 6080,
+      "freshRight": 7808,
+      "freshCopyRight": 6080,
+      "oldOpen": 640,
+      "freshOpen": 1408
+    },
+    "none": {
+      "right": 0,
+      "open": 60480,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 0,
+      "impossibleYes": 0,
+      "oldRight": 0,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 6720,
+      "freshOpen": 53760
+    },
+    "fixed1": {
+      "right": 3360,
+      "open": 57120,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 23744,
+      "impossibleYes": 10368,
+      "oldRight": 3360,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 3360,
+      "freshOpen": 53760
+    },
+    "fixed2": {
+      "right": 6720,
+      "open": 53760,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 36704,
+      "impossibleYes": 10368,
+      "oldRight": 6720,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 0,
+      "freshOpen": 53760
+    },
+    "guided1": {
+      "right": 6304,
+      "open": 54176,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 23744,
+      "impossibleYes": 0,
+      "oldRight": 6304,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 416,
+      "freshOpen": 53760
+    },
+    "guided2": {
+      "right": 6720,
+      "open": 53760,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 26336,
+      "impossibleYes": 0,
+      "oldRight": 6720,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 0,
+      "freshOpen": 53760
+    },
+    "unavailable": {
+      "right": 0,
+      "open": 60480,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 0,
+      "impossibleYes": 0,
+      "oldRight": 0,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 6720,
+      "freshOpen": 53760
+    },
+    "knownVersion": {
+      "right": 6720,
+      "open": 53760,
+      "wrong": 0,
+      "inconsistent": 0,
+      "queries": 0,
+      "impossibleYes": 0,
+      "oldRight": 6720,
+      "freshRight": 0,
+      "freshCopyRight": 0,
+      "oldOpen": 0,
+      "freshOpen": 53760
+    }
+  },
+  "examples": {
+    "skip": {
+      "history": [
+        "1000",
+        "0000",
+        "0000",
+        "0001",
+        "0001",
+        "0001"
+      ],
+      "target": "?001",
+      "version": 1,
+      "truth": 0,
+      "fixed": {
+        "values": [
+          0,
+          1
+        ],
+        "queries": 1,
+        "impossible": 1,
+        "asked": [
+          [
+            0,
+            false
+          ]
+        ]
+      },
+      "guided": {
+        "values": [
+          0
+        ],
+        "queries": 1,
+        "impossible": 0,
+        "asked": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    "freshCopy": {
+      "history": [
+        "0000",
+        "0000",
+        "0000",
+        "0001",
+        "0001",
+        "0001"
+      ],
+      "target": "?000",
+      "truth": 0,
+      "cap": {
+        "values": [
+          0
+        ]
+      },
+      "guided": {
+        "values": [
+          0,
+          1
+        ],
+        "queries": 2,
+        "impossible": 0,
+        "asked": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    "capWrong": {
+      "history": [
+        "0000",
+        "0000",
+        "0000",
+        "0001",
+        "0001",
+        "0001"
+      ],
+      "target": "?000",
+      "version": 2,
+      "truth": 1,
+      "cap": {
+        "values": [
+          0
+        ]
+      },
+      "guided": {
+        "values": [
+          0,
+          1
+        ],
+        "queries": 2,
+        "impossible": 0,
+        "asked": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ]
+        ]
+      }
+    }
+  },
+  "wrongPositive": {
+    "history": [
+      "0000",
+      "0000",
+      "0000",
+      "1000",
+      "1000",
+      "1000"
+    ],
+    "target": "?000",
+    "trueFreshProfile": "1000",
+    "falseReply": [
+      0,
+      true
+    ],
+    "result": [
+      0
+    ],
+    "truth": 1
+  }
+}
