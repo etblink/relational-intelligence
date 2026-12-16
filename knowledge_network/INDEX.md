@@ -121,6 +121,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Affine model-family audit](../research/quantum_information/RI_FAMILY_AUDIT_RESULTS.md) — depends_on bounded-regret revision selection, target-directed inquiry and RI-LEAN-06; exact identification/falsification rank decomposition. 80 cases, all 32 ambient coefficients and 32 target rows tested per policy. Audit-first detects 1644/2080 outside-family instances versus 1388 broad and 0 cost-minimal within-family identification; competing identification and acquisition costs preserved. Supplied ambient linear class, no open-ended discovery or independent qualification.
 
+[Costed diagnostic inquiry and stopping](../research/quantum_information/RI_DIAGNOSTIC_STOP_RESULTS.md) — depends_on affine family audit, EBMM transfer and bounded regret; exact finite Bellman stopping, 80 cases, 15,360 trajectories and four controls. Adaptive reduces combined loss 0.96% versus best fixed plan before planning cost; audit-first beats adaptive under shifted prior but loses under original. Full rational replay preserved. Stop repeated synthetic optimizer comparisons pending a genuinely new decision-relevant question. No new qualification or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
