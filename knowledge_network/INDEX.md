@@ -145,6 +145,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Mathematics RED/GREEN research transfer](../research/provenance/RI_RED_GREEN_RESEARCH_TRANSFER.md) — depends_on declaration dependency intake, selective revalidation and SCC provenance audit. Actual G18HBD64 and FIXED52-AR repair comparisons across four tested runs, source/consumer/workflow pins and provider job boundaries; four additional documentary contrasts. Reuse existing RSKA negative histories for prospective chronological repair retrieval, not automatic causation or qualification. No donor edit or new kernel run.
 
+[Chronological repair retrieval pilot](../research/provenance/RI_CHRONOLOGICAL_REPAIR_RESULTS.md) — depends_on RED/GREEN research transfer; three selected historical target diagnostics, 22 earlier donor file bindings, recency/lexical/typed ranking and shutdown control. Typed AP analogy for AR Boolean mismatch, partial only; AQ direct diagnostic sufficient, 68C recency ties. Hindsight-informed, not blind/independent or whole-corpus evaluation; no new proof or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.

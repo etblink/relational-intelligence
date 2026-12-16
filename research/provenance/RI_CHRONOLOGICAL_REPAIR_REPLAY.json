@@ -1,0 +1,189 @@
+[
+  {
+    "id": "68C",
+    "tags": [
+      "timeout"
+    ],
+    "eligible": [
+      "64",
+      "67B"
+    ],
+    "recency": "67B",
+    "lexical": "67B",
+    "typed": "67B",
+    "lexical_scores": [
+      {
+        "id": "67B",
+        "i": 1,
+        "score": 0.2
+      },
+      {
+        "id": "64",
+        "i": 0,
+        "score": 0
+      }
+    ],
+    "typed_scores": [
+      {
+        "id": "67B",
+        "i": 1,
+        "score": 1
+      },
+      {
+        "id": "64",
+        "i": 0,
+        "score": 0
+      }
+    ],
+    "typed_unmatched": []
+  },
+  {
+    "id": "AQ1",
+    "tags": [
+      "unused-argument"
+    ],
+    "eligible": [
+      "I",
+      "O",
+      "AC",
+      "AP"
+    ],
+    "recency": "AP",
+    "lexical": "AC",
+    "typed": "I",
+    "lexical_scores": [
+      {
+        "id": "AC",
+        "i": 2,
+        "score": 0.07142857142857142
+      },
+      {
+        "id": "I",
+        "i": 0,
+        "score": 0.041666666666666664
+      },
+      {
+        "id": "AP",
+        "i": 3,
+        "score": 0
+      },
+      {
+        "id": "O",
+        "i": 1,
+        "score": 0
+      }
+    ],
+    "typed_scores": [
+      {
+        "id": "I",
+        "i": 0,
+        "score": 1
+      },
+      {
+        "id": "AP",
+        "i": 3,
+        "score": 0
+      },
+      {
+        "id": "AC",
+        "i": 2,
+        "score": 0
+      },
+      {
+        "id": "O",
+        "i": 1,
+        "score": 0
+      }
+    ],
+    "typed_unmatched": []
+  },
+  {
+    "id": "AR",
+    "tags": [
+      "boolean-elaboration",
+      "unsolved"
+    ],
+    "eligible": [
+      "I",
+      "O",
+      "AC",
+      "AP",
+      "AQ"
+    ],
+    "recency": "AQ",
+    "lexical": "I",
+    "typed": "AP",
+    "lexical_scores": [
+      {
+        "id": "I",
+        "i": 0,
+        "score": 0.037037037037037035
+      },
+      {
+        "id": "AQ",
+        "i": 4,
+        "score": 0
+      },
+      {
+        "id": "AP",
+        "i": 3,
+        "score": 0
+      },
+      {
+        "id": "AC",
+        "i": 2,
+        "score": 0
+      },
+      {
+        "id": "O",
+        "i": 1,
+        "score": 0
+      }
+    ],
+    "typed_scores": [
+      {
+        "id": "AP",
+        "i": 3,
+        "score": 1
+      },
+      {
+        "id": "I",
+        "i": 0,
+        "score": 1
+      },
+      {
+        "id": "AQ",
+        "i": 4,
+        "score": 0
+      },
+      {
+        "id": "AC",
+        "i": 2,
+        "score": 0
+      },
+      {
+        "id": "O",
+        "i": 1,
+        "score": 0
+      }
+    ],
+    "typed_unmatched": [
+      "unsolved"
+    ]
+  },
+  {
+    "id": "shutdown-control",
+    "tags": [
+      "infrastructure"
+    ],
+    "eligible": [],
+    "recency": null,
+    "lexical": null,
+    "typed": null,
+    "lexical_scores": [],
+    "typed_scores": [],
+    "typed_unmatched": [
+      "infrastructure"
+    ]
+  }
+]
