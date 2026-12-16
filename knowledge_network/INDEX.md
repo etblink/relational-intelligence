@@ -151,6 +151,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Prospective BD interim assessment](../research/provenance/RI_PROSPECTIVE_BD_ASSESSMENT.md) — frozen recommendation precedes donor repair commit by 260 seconds; actual R2 implements typed Fin 3 indices and comparable equality composition, bundled without D1-only test. Original recommendation unchanged; run 49746836518 pending at inspection, no causal attribution, diagnostic success or qualification.
 
+[Prospective BD final outcome](../research/provenance/RI_PROSPECTIVE_BD_OUTCOME.md) — run 49746836518 strict GREEN, 9299 jobs, five roots, fresh kernel replay. D1 typed indices and D2 comparable equality composition supported in bundled repair; generic helper not executed, individual necessity and retrieval advantage unidentified. Frozen recommendation/interim retained; RI provisional, no donor edits or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
