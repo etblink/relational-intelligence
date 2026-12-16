@@ -99,6 +99,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.
 
+[Information theory provenance](../research/quantum_information/RI_INFORMATION_THEORY_PROVENANCE.md) — recovered 2025–2026 conversation lineage, distinguishes owner questions from assistant conjectures; finite Shannon conditional-entropy bridge to target-relative coverage; no physical entropy claim.
+
+[Hybrid retained-cache R3/R4](../research/quantum_information/RI_HYBRID_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage and RI-LEAN-06; R3 timeout preserved; R4 192/192 targets across 48 events, four methods agree, 900-byte logical retained payload cap; hybrid fails to improve over budgeted rebuild. Verified source hashes, no process-memory guarantee or qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
