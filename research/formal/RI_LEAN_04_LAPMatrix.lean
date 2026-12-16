@@ -71,7 +71,7 @@ theorem spatial_response [DecidableEq n] (X : Matrix m n ℝ) (L : Matrix n n �
       v ⬝ᵥ (((Xᵀ*X)*(Xᵀ*X)) *ᵥ v) := by
     calc
       _ = (X *ᵥ v) ⬝ᵥ (X *ᵥ (Xᵀ *ᵥ (X *ᵥ v))) := by
-        simp only [Matrix.mulVec_mulVec]
+        simp only [Matrix.mulVec_mulVec, Matrix.mul_assoc]
       _ = (Xᵀ *ᵥ (X *ᵥ v)) ⬝ᵥ (Xᵀ *ᵥ (X *ᵥ v)) := by
         rw [dotProduct_mulVec, ← Matrix.mulVec_transpose]
       _ = ((Xᵀ*X) *ᵥ v) ⬝ᵥ ((Xᵀ*X) *ᵥ v) := by rw [Matrix.mulVec_mulVec]
