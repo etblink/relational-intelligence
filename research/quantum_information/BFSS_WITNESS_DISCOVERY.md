@@ -1,0 +1,31 @@
+# BFSS witness discovery — finite hidden-transport family
+
+2026-12-15 Pacific. **L1_SOURCE_NATIVE_ANALYTICAL / EXACT_COEFFICIENT_CHECK / NOT_LEAN_QUALIFIED**. Follow-up to [BFSS witness scrambling](BFSS_WITNESS_SCRAMBLING.md), AGAPE-6/9, LAP-12 and SCC. No changes to donor mathematics, qualification gates, model, architecture or LAB-0.
+
+## Question and declared access
+
+Can an observer identify a replacement witness without being told which transformation occurred? This is a finite promised-hypothesis problem, not autonomous invention of an arbitrary observable. Retain the original 48 normalized Majoranas, the ambient finite Fock trace, and the gauge-invariant color sums from the predecessor. Fix two distinct known spin blocks a,c; there are 14 other blocks b. Set X=sum_j i gamma_aj gamma_cj; Q_b=product_j(i gamma_aj gamma_bj); Y_b=i Q_b X. The unknown hidden b selects the predecessor's U_b=(I+iQ_b)/sqrt(2) and density pair (I±Y_b/3)/D. Include a null hypothesis of zero expectation difference (e.g. both states I/D). The observer is promised this family, knows X and the candidate construction, can obtain signed scalar expectation differences on fresh identically prepared pairs, and is allowed to request normalized candidate observables. It does not know b. This is not access to arbitrary operator-valued commutators, nor a claim that these measurements can actually be implemented in BFSS.
+
+## Analytical result
+
+Each Q_b is the polynomial (A_b^3−7 A_b)/6 of the gauge-invariant contracted bivector A_b, hence Q_b and Y_b are even gauge invariant. Q_b^2=I, Q_b X=−X Q_b. Distinct Q_b,Q_d share exactly the three a labels and both have degree six: CAR gives Q_b Q_d=−Q_d Q_b. Consequently Y_b^2=X^2 and Y_b Y_d=Q_b Q_d X^2=−Y_d Y_b. Each Y_b consists of three degree-six words with distinct support across b. Normalized trace tau(Y_b Y_d)=3 delta_bd by orthogonality. The prior X has zero gap for every transported pair; all scalar moments of degree <=5 likewise vanish in the difference. Trace distance remains 1/2 by the predecessor argument.
+
+For real coefficients w, W=sum_b w_b Y_b has W^2=(sum_b w_b^2) X^2. Since ||X||=3 (commuting involutions and nonzero joint spectral projections in predecessor), ||W||=3||w||_2 exactly. On hidden b*, the gap of W is 2 w_b*. On the null hypothesis the gap is 0.
+
+For nonempty pool S of m candidates define Z_S=(sum_{b in S} Y_b)/(3 sqrt(m)); its operator norm is 1 and its expectation gap is 2/(3 sqrt(m)) if b* in S, otherwise 0. This is a permitted *ideal* pooled observable under the declared access premise; do not equate it with measuring all individual noncommuting observables simultaneously. With exact binary membership readouts, balanced splitting of 15 hypotheses (14 indices and null) gives at most four queries, optimal within binary-outcome protocols since 2^3<15. With additive gap error bounded by eta<1/(3 sqrt(7)) on each query, threshold at half its predicted positive gap makes every branch robust, because the largest balanced pool contains seven candidates. This is an adversarial absolute-error statement, not a sample-complexity bound.
+
+Individual normalized witnesses Y_b/3 instead give gap 2/3 for their selected index, with up to 14 probes when null is included. They tolerate eta<1/3. The balanced tree has worst-case total pool memberships 14, so reducing query count alone does not establish reduced implementation cost. If each query incurs overhead c0 and each included candidate costs c1, serial worst-case cost is 14(c0+c1) and balanced worst-case cost at most 4c0+14c1, before precision, preparation, and joint-observable implementation costs. No universally optimal choice is asserted. Exact unrestricted real-valued readouts with known distinct nonzero weights could identify all indices plus null in one ideal query; precision/resolution then becomes the constraint. Thus the four-query lower bound applies ONLY to binary membership responses, not arbitrary observable measurements.
+
+## Negative controls and interpretation
+
+- An unrestricted transformation or unpromised state pair is not covered; failure to find a witness in a finite dictionary does not imply global equality. Low-degree scalar access cannot distinguish the 14 alternatives or the null.
+- Existence of a distinguishing observable, permission to acquire its expectation, independent discovery of its construction, ability to implement it, and economical recovery are separate claims.
+- Cost and access may justify stopping with an unresolved distinction; do not replace uncertainty with a false conclusion of erasure.
+- No claim of actual BFSS Hamiltonian evolution, physical Gauss-fixed density pairs, black-hole recovery, new cognitive capability, or autonomous architecture. The observer is a specified decision procedure, not a model or trained agent. Gauge invariance and trace scope inherit the exact donor mapping in the predecessor.
+- The user's adaptive-stability and SCC directions motivate a later test with changed dictionaries, unknown transform classes, multiple distinctions, and the null/out-of-family distinction. Do not promote this to a general Protected Persistence theorem.
+
+## Exact check
+
+[Replay source](bfss_witness_discovery_check.py). Python 3 local execution of sparse 48-label Clifford masks and exact small Gaussian integer coefficients (represented by Python complex numbers; all integer components in this run exactly representable). Verified 14 polynomial involutions, adjoints, anti-commutation with X, conjugation, square and grade, 91 distinct pairwise anti-commutation and disjoint-support checks, 42 distinct degree-six words, and the binary tree on all 15 hypotheses. Worst queries 4; largest pool 7; worst total pool memberships 14. Reproduce with python3 research/quantum_information/bfss_witness_discovery_check.py. Same-author check, not independent verification or Lean qualification. The finite tree is checked exactly; real normalization/error bounds are analytical. No physical experiments or model execution.
+
+Next minimal question: when the witness dictionary is itself incomplete, what evidence warrants expanding it rather than stopping or treating the distinction as erased? Preserve the null/out-of-family countercontrol and account for observation cost, uncertainty, and operationally admissible query construction.
