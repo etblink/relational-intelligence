@@ -79,6 +79,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-LEAN-04](../research/formal/RI_LEAN_04_RECEIPT.md) — LAP-10 exact finite rectangular Gram strain response and positive-determinant 3×3 matrix reconstruction, strict ten-root pass #49688075307; R1/R2 failures preserved. Ambient rank-three support and native binding still open; no scientific qualification.
 
+[RI-LEAN-05](../research/formal/RI_LEAN_05_RECEIPT.md) — exact ambient Gram response injectivity on positive-definite 3×n color Grams, split-projector uniqueness, imports RI-LEAN-04. Strict twelve-root pass #49691716486; R1 RED preserved. Source-native scalar-potential, signed orbit and access boundaries remain.
+
+[BFSS witness scrambling](../research/quantum_information/BFSS_WITNESS_SCRAMBLING.md) — related_to AGAPE-1/3/4/5/6, LAP-10/11, W0C1 and black-hole information literature. Gauge-even polynomial unitary on original Fock carrier shifts quadratic moment distinction to degree six while trace distance stays 1/2. Exact coefficient checks and analytical 48-label trace proof, not H dynamics or physical Gauss-fixed density tomography; no new qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
