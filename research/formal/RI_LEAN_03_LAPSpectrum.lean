@@ -89,7 +89,11 @@ theorem protected_minimum (a b c m : ℝ) (ha : 0 < a) (hb : 0 < b)
       _ = m^6 := by rw [← hp]; ring
   have hcube : (3*m^2)^3 ≤ (potential a b c)^3 := by
     unfold potential
-    rw [hprod] at h
+    have hmul : 27*(a*b)*(a*c)*(b*c)=27*m^6 := by
+      calc
+        27*(a*b)*(a*c)*(b*c) = 27*((a*b)*(a*c)*(b*c)) := by ring
+        _ = 27*m^6 := by rw [hprod]
+    rw [hmul] at h
     nlinarith only [h]
   by_contra hn
   have hlt : potential a b c < 3*m^2 := lt_of_not_ge hn
@@ -121,10 +125,10 @@ theorem protected_equality (a b c m : ℝ) (ha : 0 < a) (hb : 0 < b)
     obtain ⟨h1,h2⟩ :=
       (cubic_gap (a*b) (a*c) (b*c) (by positivity) (by positivity) (by positivity)).2.mp hz
     have hbc : b=c := by
-      have hzero : a*(b-c)=0 := by linarith
+      have hzero : a*(b-c)=0 := by nlinarith only [h1]
       exact sub_eq_zero.mp ((mul_eq_zero.mp hzero).resolve_left (ne_of_gt ha))
     have hac : a=c := by
-      have hzero : b*(a-c)=0 := by linarith
+      have hzero : b*(a-c)=0 := by nlinarith only [h2]
       exact sub_eq_zero.mp ((mul_eq_zero.mp hzero).resolve_left (ne_of_gt hb))
     have hcm : c=m := by
       apply cube_injective_nonneg c m hc.le hm.le
@@ -189,8 +193,8 @@ theorem positive_response_injective (a b c x y z : ℝ)
   have ht2 := response_trace x y z
   rw [hr] at ht1
   have hp : potential a b c=potential x y z := by linarith
-  have ⟨h1,h2,h3⟩ := pair_products a b c
-  have ⟨g1,g2,g3⟩ := pair_products x y z
+  obtain ⟨h1,h2,h3⟩ := pair_products a b c
+  obtain ⟨g1,g2,g3⟩ := pair_products x y z
   rw [hp,hr] at h1 h2 h3
   have p1 : b*c=y*z := h1.symm.trans g1
   have p2 : a*c=x*z := h2.symm.trans g2
