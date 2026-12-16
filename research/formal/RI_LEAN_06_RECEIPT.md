@@ -32,3 +32,7 @@ Separate related analytical records: [hierarchy](../quantum_information/BFSS_WIT
 ## Next boundary
 
 57 cumulative primary RI roots from prior 47 + 10; the two consumer roots are tracked separately, not counted in that sum. No new model, architecture, donor change, LAB-0, gate change, actual deletion or physical BFSS claim. Next: specify and test dynamic dependency and solving-basis maintenance with a fair full-recomputation baseline; account for initialization, maintenance, memory, fallback and certificate validation. Prospective handoff not executed, no performance claims beyond recorded one-update synthetic checks.
+
+## Replay availability follow-up — 2026-12-15 Pacific
+
+The expansion replay upload limitation recorded at R3 receipt time was resolved by owner upload through [PR #111](https://github.com/etblink/relational-intelligence/pull/111). [Restored replay](../quantum_information/ri_incremental_coverage_check.py), blob d4b1fc4e0ab80806736e570e01ad825c80fbdbe9, verified exactly against the historical hash. This is a source-availability correction, not a new execution or change to RI-LEAN-06 qualification scope. The original receipt and failure history remain intact.
