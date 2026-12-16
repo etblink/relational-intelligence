@@ -137,6 +137,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Source-group conflict repair](../research/quantum_information/RI_CONFLICT_REPAIR_RESULTS.md) — depends_on bounded-error relational cycle audit, witness withdrawal, review rule and diagnostic stopping. Exact minimal conflict/hitting-set equivalence, conditional union of target projections; 40 cases, 640 source-mask and hitting checks each, 1000 union membership checks, five controls. In 8/40 all cheapest repairs retain the planted bad source; 11 nonconvex target sets. Consistency restoration not source attribution; no real withdrawal or qualification.
 
+[Relational knowledge certificates — consolidation](../research/quantum_information/RI_KNOWLEDGE_CERTIFICATES.md) — synthesizes F2/F5, RI-LEAN-05/06 within scope, adaptive information, channel calibration/expiry, invariants, cycle audit and conflict repair. Research-level common record, not a new schema or foundation; distinguishes applicability, compatibility, determination, precision and disposition. Reuse-first Aster/provenance handoff; stop narrow synthetic expansion pending concrete gap. Documentary only, no new qualification or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
