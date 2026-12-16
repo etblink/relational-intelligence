@@ -83,6 +83,20 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [BFSS witness scrambling](../research/quantum_information/BFSS_WITNESS_SCRAMBLING.md) — related_to AGAPE-1/3/4/5/6, LAP-10/11, W0C1 and black-hole information literature. Gauge-even polynomial unitary on original Fock carrier shifts quadratic moment distinction to degree six while trace distance stays 1/2. Exact coefficient checks and analytical 48-label trace proof, not H dynamics or physical Gauss-fixed density tomography; no new qualification.
 
+[BFSS witness discovery](../research/quantum_information/BFSS_WITNESS_DISCOVERY.md) — depends_on BFSS witness scrambling; related_to SCC, AGAPE-6/9 and LAP-12. Hidden transport among 14 candidate spin blocks plus null, exact anticommuting degree-six dictionary, four binary pooled queries versus 14 individual probes, precision/cost and out-of-family limits. L1 analytical and local coefficient-checked, not Lean-qualified or autonomous/physical access.
+
+[BFSS witness hierarchy](../research/quantum_information/BFSS_WITNESS_HIERARCHY.md) — depends_on BFSS witness discovery and scrambling; related_to SCC, LAP-12 and RI-LEAN-05 (separate domains). 8,192 hidden transports at grades 6–42, exact scalar-access noninjectivity, adaptive precision-budget obstruction and conditional expansion risk criterion. Local coefficient checks; not Lean-qualified, physical dynamics or cognitive implementation.
+
+[RI witness sufficiency](../research/quantum_information/RI_WITNESS_SUFFICIENCY.md) — depends_on BFSS witness hierarchy and discovery; related_to F5-P3, F5-P2, RI-LEAN-05 (different domain), LAP-12. Target-relative binary query minima 1/3/14 on pure/null promise; signed mixture extension has rank 14, nullity 8178 and explicit kernel defects at every coordinate. Row-space coverage and error bounds; local exact replay, not Lean-qualified or physical/cognitive access.
+
+[RI incremental coverage](../research/quantum_information/RI_INCREMENTAL_COVERAGE.md) — depends_on RI witness sufficiency; related_to F5-P3, F2 and LAP-12. Exact domain-extension criterion via retained left-kernel relations; 1440 rational certificate comparisons plus four controls. Distinguishes retained, repaired, invalidated and unresolved targets; counted elimination savings only, no runtime claim. Local replay source upload blocked, hash and results preserved; not Lean-qualified.
+
+[RI witness withdrawal](../research/quantum_information/RI_WITNESS_WITHDRAWAL.md) — depends_on RI incremental coverage and witness sufficiency; related_to F2, F5-P2/P3 and LAP-12. Exact deletion certificate and joint rank-loss criterion, 1440 rational checks and seven controls; distinguishes repair, invalidation and old defects. Repository script hash verified; single local timing comparison, cache cost explicitly retained; not Lean-qualified.
+
+[RI-LEAN-06](../research/formal/RI_LEAN_06_RECEIPT.md) — depends_on RI witness sufficiency, incremental coverage and withdrawal; related_to F5-P3, F2. R3 strict kernel pass #49714491211, ten generic linear-map theorem roots and two compiled-module consumers, no forbidden axioms; complete kernel parameterization explicit. R1/R2 REDs preserved. No verified implementation, physical access or wider scientific qualification.
+
+[Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
