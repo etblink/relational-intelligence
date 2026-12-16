@@ -97,6 +97,18 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
+[Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.
+
+[Information theory provenance](../research/quantum_information/RI_INFORMATION_THEORY_PROVENANCE.md) — recovered 2025–2026 conversation lineage, distinguishes owner questions from assistant conjectures; finite Shannon conditional-entropy bridge to target-relative coverage; no physical entropy claim.
+
+[Hybrid retained-cache R3/R4](../research/quantum_information/RI_HYBRID_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage and RI-LEAN-06; R3 timeout preserved; R4 192/192 targets across 48 events, four methods agree, 900-byte logical retained payload cap; hybrid fails to improve over budgeted rebuild. Verified source hashes, no process-memory guarantee or qualification.
+
+[Target-relative compression](../research/quantum_information/RI_TARGET_COMPRESSION_RESULTS.md) — depends_on RI-LEAN-06, information theory provenance, hybrid negative results and future_memory; exact finite binary memory with context-specific side information. 374 subspaces, 120 cases, 70 old-memory defects, 24 extension penalties, 22 same-budget recodes with additional access. Optimal among linear encodings, acquisition cost separate, not a physical cache or a deletion authorization. Established index-coding lineage noted.
+
+[Acquisition, retention and consequential uncertainty](../research/quantum_information/RI_ACQUISITION_TRADEOFF_RESULTS.md) — depends_on target-relative compression and RI-LEAN-06; exact finite Pareto comparison, 80 cases and five controls, hard contexts preserved; complementary acquisitions defeat positive-marginal-gain greedy, separates dictionary-inaccessibility from resource blocking and joint tradeoff. Executed source hash verified. No general optimal policy or cognitive qualification.
+
+[Bounded complementary acquisition](../research/quantum_information/RI_BUNDLE_LOOKAHEAD_RESULTS.md) — depends_on acquisition tradeoffs and RI-LEAN-06; 80 cases and four controls, pair lookahead matches exact weighted loss in 79/80 with 14.3% fewer subset evaluations, acquisition cost higher; triple gives no aggregate benefit. Explicit arbitrary-depth obstruction in coordinate-parity family and conditional search-cost sensitivity. Not a runtime or cognitive qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
