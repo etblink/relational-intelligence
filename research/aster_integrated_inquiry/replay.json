@@ -1,0 +1,1385 @@
+{
+  "audits": 43,
+  "query_totals": {
+    "Fold": 8,
+    "link": 9,
+    "none": 0
+  },
+  "revision": [
+    {
+      "Fold": [
+        "S"
+      ],
+      "Ring": "O",
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "stage": "now"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "Ring": "O",
+      "replies": [],
+      "stage": "now"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "Ring": "O",
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "stage": "now"
+    },
+    {
+      "Fold": [
+        "G"
+      ],
+      "Ring": "O",
+      "replies": [],
+      "stage": "withdraw_count"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "Ring": "S",
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "stage": "replace_scan"
+    }
+  ],
+  "traces": [
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "verified_old",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "case": "verified_old",
+      "link": [
+        1
+      ],
+      "method": "link",
+      "possible_q": [
+        0
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "case": "verified_old",
+      "link": [
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "false_majority",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11100",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "false_majority",
+      "link": [
+        0
+      ],
+      "method": "link",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          true
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          false
+        ]
+      ],
+      "reports": "11100",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "false_majority",
+      "link": [
+        0,
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          true
+        ]
+      ],
+      "reports": "11100",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "shared_origin",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "shared_origin",
+      "link": [
+        0,
+        1
+      ],
+      "method": "link",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          true
+        ]
+      ],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "shared_origin",
+      "link": [
+        0,
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          true
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          true
+        ]
+      ],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "companion_excludes_old",
+      "link": [
+        0
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "00000",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "001"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "companion_excludes_old",
+      "link": [
+        0
+      ],
+      "method": "link",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "00000",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "001"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "companion_excludes_old",
+      "link": [
+        0
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "00000",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "001"
+    },
+    {
+      "Fold": [
+        "G"
+      ],
+      "case": "count_withdrawn",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "withdraw_count",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G"
+      ],
+      "case": "count_withdrawn",
+      "link": [
+        1
+      ],
+      "method": "link",
+      "possible_q": [
+        0
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "reports": "11111",
+      "stage": "withdraw_count",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G"
+      ],
+      "case": "count_withdrawn",
+      "link": [
+        0,
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "withdraw_count",
+      "truth_status": "G",
+      "witnesses": {
+        "0": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "scan_replaced",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "replace_scan",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G2",
+            "G3",
+            "W2"
+          ],
+          "geometry_only_Ring": "S",
+          "opposition": [],
+          "ring_opposition": [],
+          "ring_support": [
+            [
+              "G2",
+              "G3"
+            ]
+          ],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G2",
+            "G3",
+            "W2"
+          ],
+          "geometry_only_Ring": "S",
+          "opposition": [],
+          "ring_opposition": [],
+          "ring_support": [
+            [
+              "G2",
+              "G3"
+            ]
+          ],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "case": "scan_replaced",
+      "link": [
+        1
+      ],
+      "method": "link",
+      "possible_q": [
+        0
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "reports": "11111",
+      "stage": "replace_scan",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G2",
+            "G3",
+            "W2"
+          ],
+          "geometry_only_Ring": "S",
+          "opposition": [],
+          "ring_opposition": [],
+          "ring_support": [
+            [
+              "G2",
+              "G3"
+            ]
+          ],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "S"
+      ],
+      "case": "scan_replaced",
+      "link": [
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0
+      ],
+      "replies": [
+        [
+          [
+            0,
+            1
+          ],
+          false
+        ]
+      ],
+      "reports": "11111",
+      "stage": "replace_scan",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G2",
+            "G3",
+            "W2"
+          ],
+          "geometry_only_Ring": "S",
+          "opposition": [],
+          "ring_opposition": [],
+          "ring_support": [
+            [
+              "G2",
+              "G3"
+            ]
+          ],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "access_unavailable",
+      "link": [
+        0,
+        1
+      ],
+      "method": "none",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "access_unavailable",
+      "link": [
+        0,
+        1
+      ],
+      "method": "link",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    },
+    {
+      "Fold": [
+        "G",
+        "S"
+      ],
+      "case": "access_unavailable",
+      "link": [
+        0,
+        1
+      ],
+      "method": "Fold",
+      "possible_q": [
+        0,
+        1
+      ],
+      "replies": [],
+      "reports": "11111",
+      "stage": "now",
+      "truth_status": "S",
+      "witnesses": {
+        "0": {
+          "Fold": "S",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": [
+            [
+              "G2",
+              "W2"
+            ]
+          ]
+        },
+        "1": {
+          "Fold": "G",
+          "active": [
+            "G1",
+            "G2",
+            "W2"
+          ],
+          "geometry_only_Ring": "O",
+          "opposition": [],
+          "ring_opposition": [
+            [
+              "G1"
+            ]
+          ],
+          "ring_support": [],
+          "support": []
+        }
+      },
+      "xyz": "000"
+    }
+  ]
+}
