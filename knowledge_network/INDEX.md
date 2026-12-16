@@ -113,6 +113,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Common-side-information quotient](../research/quantum_information/RI_COMMON_SIDE_QUOTIENT_RESULTS.md) — depends_on target-directed inquiry and exact accessible-span quotient, target-relative compression, RI-LEAN-06. Exact projection/lift theorem under guaranteed common decoder-side information; 80 fresh cases, five controls, identical loss/cost/retained dimension, 706→349 scored states and 72241→5688 containment checks. Coverage-only equivalence fails under future acquisitions; side-information withdrawal can invalidate quotient. Provisional L1, no scaling or deletion claim.
 
+[Revision-safe abstraction](../research/quantum_information/RI_REVISION_SAFE_RESULTS.md) — depends_on common-side-information quotient, target-relative compression and RI-LEAN-06. Same-rank lift choice changes withdrawal outcomes; 80 fresh cases/240 alternative scenarios per policy, five controls, exact repair checks. Blocked outcomes 105→57→23 with same initial rank and then up to one extra bit. Costs compared over feasible scenarios only; supplied forecast, no actual erasure or scientific qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
