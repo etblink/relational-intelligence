@@ -107,6 +107,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Acquisition, retention and consequential uncertainty](../research/quantum_information/RI_ACQUISITION_TRADEOFF_RESULTS.md) — depends_on target-relative compression and RI-LEAN-06; exact finite Pareto comparison, 80 cases and five controls, hard contexts preserved; complementary acquisitions defeat positive-marginal-gain greedy, separates dictionary-inaccessibility from resource blocking and joint tradeoff. Executed source hash verified. No general optimal policy or cognitive qualification.
 
+[Bounded complementary acquisition](../research/quantum_information/RI_BUNDLE_LOOKAHEAD_RESULTS.md) — depends_on acquisition tradeoffs and RI-LEAN-06; 80 cases and four controls, pair lookahead matches exact weighted loss in 79/80 with 14.3% fewer subset evaluations, acquisition cost higher; triple gives no aggregate benefit. Explicit arbitrary-depth obstruction in coordinate-parity family and conditional search-cost sensitivity. Not a runtime or cognitive qualification.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
