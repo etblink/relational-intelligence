@@ -13,7 +13,9 @@ def span(rows):
     return s
 
 def dim(s):return len(s).bit_length()-1
+
 def key(s):return dim(s),tuple(sorted(s))
+
 def spaces():
     seen={ZERO};todo=[ZERO]
     for s in todo:
