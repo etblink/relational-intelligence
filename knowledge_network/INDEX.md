@@ -97,6 +97,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
+[Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
