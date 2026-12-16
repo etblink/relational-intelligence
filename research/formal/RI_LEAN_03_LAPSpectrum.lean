@@ -1,4 +1,4 @@
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic
 
 /-! Scalar spectral algebra for LAP-8–10, not a source-matrix or dynamics proof. -/
