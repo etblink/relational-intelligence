@@ -1,0 +1,143 @@
+{
+  "scope": "Retrospective source-restricted pilot; not blinded or independent. Three deliberately selected targets; earlier notes manually condensed, not whole-corpus retrieval.",
+  "donors": [
+    {
+      "id": "64",
+      "red": "G18HBD64_R1_RED_R2_ABSTRACT_ZERO_ANGLE_2026_12_05.md",
+      "green": "G18HBD64_R2_GREEN_G18HBD65_INF_STAR_CONTRACT_2026_12_05.md",
+      "pins": [
+        "b3ad7c24401a7f49b38aa1297626079dcb7c7d0d",
+        "7a87cc53bbf5a2a3d7da79b1ba5a4df648d340cf"
+      ],
+      "diagnostic": "rewrite zero_smul did not match concrete operator goal",
+      "method": "Prove elementary identity in abstract complex normed algebra then specialize."
+    },
+    {
+      "id": "67B",
+      "red": "G18HBD67B_R1_RED_R2_EVALUATION_REPAIR_2026_12_05.md",
+      "green": "G18HBD67B_R2_GREEN_G18HBD68A_HIGHEST_SPINOR_HARDY_CONTRACT_2026_12_06.md",
+      "pins": [
+        "c890575f200cd104cf0b4e1788ab122ba7f7a423",
+        "bf827410ee403b88e497e873214a58ee2f07cef2"
+      ],
+      "diagnostic": "deterministic 200000 heartbeat whnf timeout terminal rfl finite sum step",
+      "method": "Name pointwise evaluation bridges and prove finite sum over arbitrary complex module before specializing; retain resource limits."
+    },
+    {
+      "id": "I",
+      "red": "FIXED52_I_R1_RED_R2_EXPLICIT_GRAM_TRACE_REPAIR_2026_12_07.md",
+      "green": "FIXED52_I_R2_GREEN_FIXED52_J_H3_OPERATOR_CONTRACT_2026_12_07.md",
+      "pins": [
+        "0fde286f6885b0db04148604f2ee247f7a841eff",
+        "bb13a6c49bc1cd91b6d5c713e715361ba0fc596a"
+      ],
+      "diagnostic": "private theorem not found missing identifier unsolved function sum evaluation unused _root_.sum_apply strict warning as error",
+      "method": "Reuse exact local Gram proof; replace unused operator-sum evaluation lemma with Finset.sum_apply for Pi functions."
+    },
+    {
+      "id": "O",
+      "red": "FIXED52_O_R2_RED_R3_STRICT_LINTER_REPAIR_2026_12_07.md",
+      "green": "FIXED52_O_R3_GREEN_FIXED52_P_SEED_RECORDS_CONTRACT_2026_12_07.md",
+      "pins": [
+        "3da586680fc33589a2401e5acdf44c6b4c5b0ac5",
+        "62feb5a2aa64da4a19496f334ddb6615bf6a5840"
+      ],
+      "diagnostic": "linter unnecessarySeqFocus Used tac1 <;> tac2 where tac1 tac2 would suffice",
+      "method": "Replace unnecessary sequence focus by sequential simp_wf and omega; keep strict warnings."
+    },
+    {
+      "id": "AC",
+      "red": "FIXED52_AC_R1_RED_R2_LINT_REPAIR_2026_12_09.md",
+      "green": "FIXED52_AC_R2_GREEN_FIXED52_AD_BYTE_PARITY_CONTRACT_2026_12_09.md",
+      "pins": [
+        "db88a0bd33257493cb963daaa66708a9f34a31b8",
+        "f50544d01835888d3aabf2b97951c347ceb40b3c"
+      ],
+      "diagnostic": "unnecessarySimpa linter requests simp in place of simpa",
+      "method": "Replace unnecessary simpa with simp; keep strict warnings."
+    },
+    {
+      "id": "AP",
+      "red": "FIXED52_AP_R1_RED_BOOLEAN_NEGATION_REPAIR_2026_12_11.md",
+      "green": "FIXED52_AP_R2_GREEN_FIXED52_AQ_SECTOR_TRANSPORT_CONTRACT_2026_12_11.md",
+      "pins": [
+        "bc8119d6a94f07a25627d28ca77162814ac5b266",
+        "b48d688ec4a8cb7befa8bab37ce72020ffcbbedb"
+      ],
+      "diagnostic": "deprecated if_neg if_pos warnings as errors change elaborated ! as propositional negation rather than Boolean negation non-definitional target",
+      "method": "Use current conditional lemmas and explicit typed Bool negation in equality transport; preserve statement."
+    },
+    {
+      "id": "AQ",
+      "red": "FIXED52_AQ_R1_RED_UNUSED_SIMP_REPAIR_2026_12_11.md",
+      "green": "FIXED52_AQ_R3_GREEN_FIXED52_AR_CANONICAL_SECTOR_CONTRACT_2026_12_11.md",
+      "pins": [
+        "4cd5f22229360cb718c9798eb89d82990f630355",
+        "b82e4bfe9ef1c3f9465b13a9724524733bfab7a9"
+      ],
+      "diagnostic": "unused simp arguments hu and hs after Boolean case splitting strict linter failure",
+      "method": "Direct cases and simp with only needed arguments; preserve exact four-case proof. Note eventual R3 success does not establish R2 whole-gate success."
+    }
+  ],
+  "targets": [
+    {
+      "id": "68C",
+      "ref": "dcad2c11fd8969bb7ff3a0fd18d44c969db34b18",
+      "run": 47658873624,
+      "job": 146111568926,
+      "lines": [
+        5439,
+        5441
+      ],
+      "diagnostic": "(kernel) deterministic timeout",
+      "secondary": "(kernel) unknown constant pairedPlaneCoreAction_coreForm",
+      "eligible": [
+        "64",
+        "67B"
+      ]
+    },
+    {
+      "id": "AQ1",
+      "ref": "a70de84e36d034d25d49fc6effd0ba8c21128d65",
+      "run": 48891310639,
+      "job": 150358299450,
+      "lines": [
+        3558,
+        3565
+      ],
+      "diagnostic": "This simp argument is unused: hu. Hint: Omit it from the simp argument list. This simp argument is unused: hs.",
+      "eligible": [
+        "I",
+        "O",
+        "AC",
+        "AP"
+      ]
+    },
+    {
+      "id": "AR",
+      "ref": "d70c987264125f907384c5baecf844b8187a906c",
+      "run": 48903874362,
+      "job": 150401622298,
+      "lines": [
+        3578,
+        3588
+      ],
+      "diagnostic": "unsolved goals. Type mismatch bool_not_eq_of_ne has type (!decide (testBit b = testBit a)) = true but is expected to have type (!(testBit b)) = (testBit a)",
+      "eligible": [
+        "I",
+        "O",
+        "AC",
+        "AP",
+        "AQ"
+      ]
+    },
+    {
+      "id": "shutdown-control",
+      "ref": "eccfbeaf1dc8b3d45cacdc88acf41568ba8ed7bd",
+      "run": 46835695659,
+      "job": 143355731810,
+      "diagnostic": "runner shutdown exit code 143; no completed native proof diagnostic",
+      "eligible": []
+    }
+  ]
+}
