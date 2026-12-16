@@ -21,3 +21,10 @@ Use exact pinned Lean 4.34.1 archive digest and Mathlib commit already used by R
 Prior local replay re-executed in this turn: expansion 1440/1440 plus four controls, withdrawal 1440/1440 plus seven controls and 120 rank-loss identities; exact original blob hashes match d4b1fc4e0ab80806736e570e01ad825c80fbdbe9 and 5bbcf34bc4e8785e784f3561dbf5fcc47f927628. Expansion source remains local because its upload was blocked previously; do not claim full repository replay availability. Timing differs across runs; no repeated-update cost claim.
 
 Scope: generic formal identities, not a verified implementation of elimination, quantum measurement, full BFSS dynamics, autonomous cognition or empirical efficiency. Same-author semantic review and independent kernel check are separate. Consolidation and future repeated-update cost study only after evidence review; no new model execution.
+
+
+## R1 failure disposition and R2 repair plan
+
+[Run 49712461932](https://github.com/etblink/relational-intelligence/actions/runs/49712461932), job 153136047635, exact tested commit ae2155d27312057e786518af91946a136ff01492, candidate source blob d7c288dafde636e39e3afe7773aefa810a31dd39. Completed failure after successful pinned toolchain and Mathlib preparation. Actual logs inspected. Nine named roots reported only the three approved axioms (or subsets); withdrawal_rank_loss reported sorryAx from the elaboration error at line 179. No compiled consumer or strict sentinel reached. Preserve R1 RED, not scientific disproof.
+
+The sole diagnostic is a type mismatch: simp [htop] did not transport finrank of P.range to finrank of Z in rank-nullity for the surjective projection. R2 will use explicit rewriting of the range equality followed by Submodule.finrank_top. All ten theorem statements, consumer source, hypotheses, strict warning policy, imports and axiom whitelist remain unchanged. If further errors appear, retain them before repair. No claim of R2 success until actual log audit.
