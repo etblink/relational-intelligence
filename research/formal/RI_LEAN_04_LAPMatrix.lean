@@ -48,6 +48,7 @@ theorem gram_potential (X : Matrix m n ℝ) :
   unfold potential
   rw [h, Matrix.trace_mul_comm X Xᵀ]
 
+omit [Fintype m] in
 theorem gram_update [DecidableEq n] (X : Matrix m n ℝ) (L : Matrix n n ℝ)
     (v : n → ℝ) (a : ℝ) (h : L*Lᵀ = 1 + a • vecMulVec v v) :
     (X*L)*(X*L)ᵀ = X*Xᵀ + a • vecMulVec (X *ᵥ v) (X *ᵥ v) := by
@@ -69,16 +70,16 @@ theorem spatial_response [DecidableEq n] (X : Matrix m n ℝ) (L : Matrix n n �
   have hquad : (X *ᵥ v) ⬝ᵥ ((X*Xᵀ) *ᵥ (X *ᵥ v)) =
       v ⬝ᵥ (((Xᵀ*X)*(Xᵀ*X)) *ᵥ v) := by
     calc
-      _ = (X *ᵥ v) ⬝ᵥ (X *ᵥ (Xᵀ *ᵥ (X *ᵥ v))) := by rw [Matrix.mulVec_mulVec]
+      _ = (X *ᵥ v) ⬝ᵥ (X *ᵥ (Xᵀ *ᵥ (X *ᵥ v))) := by
+        simp only [Matrix.mulVec_mulVec]
       _ = (Xᵀ *ᵥ (X *ᵥ v)) ⬝ᵥ (Xᵀ *ᵥ (X *ᵥ v)) := by
         rw [dotProduct_mulVec, ← Matrix.mulVec_transpose]
       _ = ((Xᵀ*X) *ᵥ v) ⬝ᵥ ((Xᵀ*X) *ᵥ v) := by rw [Matrix.mulVec_mulVec]
       _ = _ := by
-        rw [← Matrix.mulVec_mulVec]
         have ht : (Xᵀ*X)ᵀ = Xᵀ*X := by simp [Matrix.transpose_mul]
         have hh := Matrix.dotProduct_transpose_mulVec (Xᵀ*X) v ((Xᵀ*X) *ᵥ v)
         rw [ht] at hh
-        exact hh.symm
+        simpa only [Matrix.mulVec_mulVec] using hh.symm
   rw [hnorm, hquad, Matrix.trace_mul_comm X Xᵀ]
   simp only [response, Matrix.sub_mulVec, Matrix.smul_mulVec, dotProduct_sub,
     dotProduct_smul, smul_eq_mul]
