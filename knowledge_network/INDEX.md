@@ -141,6 +141,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Selective provenance revalidation](../research/provenance/RI_SELECTIVE_REVALIDATION_RESULTS.md) — depends_on knowledge certificates, Aster and SCC provenance audit. Verified real SCC-TV historical source/consumer pin distinction; 24 counterfactual overlay/restoration events, 216 predicate checks, 62 versus 216 update evaluations, 29 stale unsupported positives. Supplied typed dependencies, no timing/query/storage advantage or autonomous discovery; no actual admission, qualification or gate change.
 
+[RI-LEAN-06 declaration dependency intake](../research/provenance/RI_DECLARATION_DEPENDENCY_RESULTS.md) — depends_on selective provenance revalidation and RI-LEAN-06 receipt. Actual three-revision source/consumer/workflow comparison; 16 local declarations and 16 visible edges, 48 lexical-vs-literal row checks; each consumer has two transitive visible primary theorem references. Only rank-loss proof block changes; module build still required. Candidate source edges, not kernel completeness, semantic necessity or new qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
