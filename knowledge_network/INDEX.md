@@ -89,6 +89,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI witness sufficiency](../research/quantum_information/RI_WITNESS_SUFFICIENCY.md) — depends_on BFSS witness hierarchy and discovery; related_to F5-P3, F5-P2, RI-LEAN-05 (different domain), LAP-12. Target-relative binary query minima 1/3/14 on pure/null promise; signed mixture extension has rank 14, nullity 8178 and explicit kernel defects at every coordinate. Row-space coverage and error bounds; local exact replay, not Lean-qualified or physical/cognitive access.
 
+[RI incremental coverage](../research/quantum_information/RI_INCREMENTAL_COVERAGE.md) — depends_on RI witness sufficiency; related_to F5-P3, F2 and LAP-12. Exact domain-extension criterion via retained left-kernel relations; 1440 rational certificate comparisons plus four controls. Distinguishes retained, repaired, invalidated and unresolved targets; counted elimination savings only, no runtime claim. Local replay source upload blocked, hash and results preserved; not Lean-qualified.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
