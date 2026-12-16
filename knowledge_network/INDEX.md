@@ -159,6 +159,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster verified rule-version inquiry](../research/aster_rule_provenance/README.md) — extends Aster context and scientific question formulation; replaces unverified two-profile cap with stipulated reliable version links. 60,480 synthetic cases; 6,720 old-version decisions recovered, 53,760 fresh open, no wrong cap-free decisions; guided 26,336 vs fixed 36,704 queries. Old cap 7,808 wrong and 36,736 incompatible. Strong oracle/grouping premise, wrong-positive countercontrol, no independent qualification or real archive access.
 
+[Aster source-origin witnesses and trust-minimized provenance](../research/aster_origin_witness/README.md) — extends version inquiry, F2/F5 and grouped conflict repair. 406 synthetic worlds, 52 wrong report-majority guesses, 342 justified definite and 64 open with origin queries; greedy equals exact aggregate 686 vs fixed 702. Owner blockchain motivation; ledger integrity distinct from source independence and truth. Exact origin oracle and one-fault bound supplied; no blockchain selection, independent qualification or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
