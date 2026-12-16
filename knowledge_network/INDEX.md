@@ -155,6 +155,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [BD-to-AM reuse inquiry](../research/provenance/RI_BD_AM_REUSE_INQUIRY.md) — source-bound normalization bridge from qualified BD frozenFiber to originalFixed52Seed; conditional ordered color-square contraction using G3A orthogonality and historical J scalar-order repair. Candidate analytical route, K/profile/H3 binding still open; no new proof qualification, donor edit or measured retrieval benefit.
 
+[Scientific question formulation — external intake](../research/provenance/RI_SCIENTIFIC_QUESTION_FORMULATION_INTAKE.md) — PBS episode, Battleday/Gershman v2, AstroInsight and ASTRA publisher sources; compares F2/F5, bounded rival construction, Aster, family audit and cost-aware stopping. Distinguishes premise validation, representation/target revision and scientific judgment; candidate demonstrator design only, no new architecture, qualification or private archive ingestion.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
