@@ -1,0 +1,125 @@
+{
+  "source": {
+    "tables": 64,
+    "P": [
+      "2299",
+      "9299",
+      "9b99",
+      "bb99"
+    ],
+    "pairFrequencies": [
+      16,
+      16,
+      16,
+      16
+    ]
+  },
+  "totals": [
+    {
+      "d": 0,
+      "checked": 729,
+      "certified": 136,
+      "oldCertificateUnsafe": 0,
+      "fullJointCertified": 36,
+      "fullJointOldUnsafe": 0
+    },
+    {
+      "d": 1,
+      "checked": 729,
+      "certified": 4,
+      "oldCertificateUnsafe": 132,
+      "fullJointCertified": 4,
+      "fullJointOldUnsafe": 32
+    },
+    {
+      "d": 2,
+      "checked": 729,
+      "certified": 0,
+      "oldCertificateUnsafe": 136,
+      "fullJointCertified": 0,
+      "fullJointOldUnsafe": 36
+    }
+  ],
+  "byQuery": [
+    {
+      "channels": 0,
+      "mask": 0,
+      "checks": 81,
+      "certified": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "channels": 1,
+      "mask": 1,
+      "checks": 162,
+      "certified": [
+        18,
+        0,
+        0
+      ]
+    },
+    {
+      "channels": 1,
+      "mask": 2,
+      "checks": 162,
+      "certified": [
+        18,
+        0,
+        0
+      ]
+    },
+    {
+      "channels": 2,
+      "mask": 3,
+      "checks": 324,
+      "certified": [
+        100,
+        4,
+        0
+      ]
+    }
+  ],
+  "coverageChecks": 3840,
+  "privateChecks": 64,
+  "swap": {
+    "stable": [
+      12,
+      10
+    ],
+    "drift": [
+      12,
+      9
+    ],
+    "stableSignature": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "driftSignature": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "stableLaw": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driftLaw": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "exactTV": 0,
+    "stableInput": 1,
+    "driftInput": 0,
+    "commonReport": 1
+  }
+}
