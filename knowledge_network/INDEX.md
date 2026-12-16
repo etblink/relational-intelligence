@@ -111,6 +111,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Target-directed inquiry and exact accessible-span quotient](../research/quantum_information/RI_TARGET_DIRECTED_RESULTS.md) — depends_on bounded complementary acquisition, RI-LEAN-06 and target-relative compression. R1 targeted relaxation, 80 cases, directed beats greedy but loses to pair in three; R2 exact full-access-span DP matches exhaustive objective and cost map in all 80 reused cases, scores 739 spans vs 2073 subsets, extra DP work counted separately. Nine controls across revisions, exact source pins; no measured runtime, general scaling or wider qualification.
 
+[Common-side-information quotient](../research/quantum_information/RI_COMMON_SIDE_QUOTIENT_RESULTS.md) — depends_on target-directed inquiry and exact accessible-span quotient, target-relative compression, RI-LEAN-06. Exact projection/lift theorem under guaranteed common decoder-side information; 80 fresh cases, five controls, identical loss/cost/retained dimension, 706→349 scored states and 72241→5688 containment checks. Coverage-only equivalence fails under future acquisitions; side-information withdrawal can invalidate quotient. Provisional L1, no scaling or deletion claim.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
