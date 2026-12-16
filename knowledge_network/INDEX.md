@@ -139,6 +139,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Relational knowledge certificates — consolidation](../research/quantum_information/RI_KNOWLEDGE_CERTIFICATES.md) — synthesizes F2/F5, RI-LEAN-05/06 within scope, adaptive information, channel calibration/expiry, invariants, cycle audit and conflict repair. Research-level common record, not a new schema or foundation; distinguishes applicability, compatibility, determination, precision and disposition. Reuse-first Aster/provenance handoff; stop narrow synthetic expansion pending concrete gap. Documentary only, no new qualification or gate.
 
+[Selective provenance revalidation](../research/provenance/RI_SELECTIVE_REVALIDATION_RESULTS.md) — depends_on knowledge certificates, Aster and SCC provenance audit. Verified real SCC-TV historical source/consumer pin distinction; 24 counterfactual overlay/restoration events, 216 predicate checks, 62 versus 216 update evaluations, 29 stale unsupported positives. Supplied typed dependencies, no timing/query/storage advantage or autonomous discovery; no actual admission, qualification or gate change.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.

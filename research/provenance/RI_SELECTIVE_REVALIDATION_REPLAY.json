@@ -1,0 +1,210 @@
+{
+  "claims": 9,
+  "scenarios": 12,
+  "initial_setup_evaluations": 9,
+  "totals": {
+    "events": 24,
+    "claim_checks": 216,
+    "full_evaluations": 216,
+    "selective_evaluations": 62,
+    "stale_unsupported_positive": 29,
+    "stale_false_negative": 0,
+    "selective_mismatches": 0,
+    "unchanged_claims": 158,
+    "changed_claims": 58
+  },
+  "rows": [
+    {
+      "event": "no_change",
+      "not_certified": "",
+      "full": 9,
+      "selective": 0,
+      "changed": 0,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "no_change:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 0,
+      "changed": 0,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "historical_R1_consumer_difference",
+      "not_certified": "DE",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 2
+    },
+    {
+      "event": "historical_R1_consumer_difference:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "hypothetical_source_difference",
+      "not_certified": "CEH",
+      "full": 9,
+      "selective": 3,
+      "changed": 3,
+      "stale_unsupported": 3
+    },
+    {
+      "event": "hypothetical_source_difference:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 3,
+      "changed": 3,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "hypothetical_index_repair",
+      "not_certified": "I",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 1
+    },
+    {
+      "event": "hypothetical_index_repair:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "receipt_unavailable",
+      "not_certified": "ACDEHI",
+      "full": 9,
+      "selective": 7,
+      "changed": 6,
+      "stale_unsupported": 6
+    },
+    {
+      "event": "receipt_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 7,
+      "changed": 6,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "audit_unavailable",
+      "not_certified": "",
+      "full": 9,
+      "selective": 1,
+      "changed": 0,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "audit_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 1,
+      "changed": 0,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "both_failure_history_routes_unavailable",
+      "not_certified": "ABCDEHI",
+      "full": 9,
+      "selective": 7,
+      "changed": 7,
+      "stale_unsupported": 7
+    },
+    {
+      "event": "both_failure_history_routes_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 7,
+      "changed": 7,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "unrelated_RI_LEAN_02_receipt_unavailable",
+      "not_certified": "F",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 1
+    },
+    {
+      "event": "unrelated_RI_LEAN_02_receipt_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "calibration_record_unavailable",
+      "not_certified": "GH",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 2
+    },
+    {
+      "event": "calibration_record_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "uniform_model_premise_not_admitted",
+      "not_certified": "GH",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 2
+    },
+    {
+      "event": "uniform_model_premise_not_admitted:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 2,
+      "changed": 2,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "seed_unavailable",
+      "not_certified": "I",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 1
+    },
+    {
+      "event": "seed_unavailable:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 1,
+      "changed": 1,
+      "stale_unsupported": 0
+    },
+    {
+      "event": "source_and_consumer_differ",
+      "not_certified": "CDEH",
+      "full": 9,
+      "selective": 4,
+      "changed": 4,
+      "stale_unsupported": 4
+    },
+    {
+      "event": "source_and_consumer_differ:restore",
+      "not_certified": "",
+      "full": 9,
+      "selective": 4,
+      "changed": 4,
+      "stale_unsupported": 0
+    }
+  ]
+}
