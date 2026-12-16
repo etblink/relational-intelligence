@@ -117,7 +117,11 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Learning revision frequencies](../research/quantum_information/RI_REVISION_LEARNING_RESULTS.md) — depends_on revision-safe abstraction and future memory. 80 cases, 1280 held-out withdrawals per environment; 16-label learner matches stationary risk oracle at equal retained dimension, but reversal increases risk 7.60% versus uniform. Known revision family, stipulated loss and access; no claim of learning unknown contexts or scientific qualification.
 
+[Bounded-regret revision selection](../research/quantum_information/RI_ROBUST_REGRET_RESULTS.md) — depends_on revision-frequency learning and EBMM transfer. 80 new cases, convex-hull endpoint regret identity, 18.56% lower aggregate worst endpoint regret than empirical but only two strict improvements; uniform has lower reverse/midpoint/outside risk. Same-author, known ambiguity set, no broader qualification.
+
 ## Cross-project source intake
+
+[Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
 
 [EBMM and revision robustness](../research/quantum_information/RI_EBMM_RESEARCH_TRANSFER.md) — owner-identified methodological connection; read-only pinned EBMM governance, historical stop and implementation audit. Candidate transfer: regime robustness, holdout discipline, cost accounting and decision-relevant stopping. No empirical market validation of RI, EBMM state change or capital authorization.
 
