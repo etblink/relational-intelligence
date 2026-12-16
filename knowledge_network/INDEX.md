@@ -147,6 +147,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Chronological repair retrieval pilot](../research/provenance/RI_CHRONOLOGICAL_REPAIR_RESULTS.md) — depends_on RED/GREEN research transfer; three selected historical target diagnostics, 22 earlier donor file bindings, recency/lexical/typed ranking and shutdown control. Typed AP analogy for AR Boolean mismatch, partial only; AQ direct diagnostic sufficient, 68C recency ties. Hindsight-informed, not blind/independent or whole-corpus evaluation; no new proof or gate.
 
+[Prospective FIXED52-BD inquiry](../research/provenance/RI_PROSPECTIVE_BD_INQUIRY.md) — actual unresolved BD R1 diagnostics, BC/G7K/H5E8Y source pins, direct typed-index correction and conditional generic flow bridge informed by prior RED/GREEN repairs. Pre-outcome recommendation, explicit assessment criteria; outcome unassessed, no donor changes or qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
