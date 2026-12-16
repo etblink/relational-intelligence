@@ -87,6 +87,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [BFSS witness hierarchy](../research/quantum_information/BFSS_WITNESS_HIERARCHY.md) — depends_on BFSS witness discovery and scrambling; related_to SCC, LAP-12 and RI-LEAN-05 (separate domains). 8,192 hidden transports at grades 6–42, exact scalar-access noninjectivity, adaptive precision-budget obstruction and conditional expansion risk criterion. Local coefficient checks; not Lean-qualified, physical dynamics or cognitive implementation.
 
+[RI witness sufficiency](../research/quantum_information/RI_WITNESS_SUFFICIENCY.md) — depends_on BFSS witness hierarchy and discovery; related_to F5-P3, F5-P2, RI-LEAN-05 (different domain), LAP-12. Target-relative binary query minima 1/3/14 on pure/null promise; signed mixture extension has rank 14, nullity 8178 and explicit kernel defects at every coordinate. Row-space coverage and error bounds; local exact replay, not Lean-qualified or physical/cognitive access.
+
 ## Cross-project source intake
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
