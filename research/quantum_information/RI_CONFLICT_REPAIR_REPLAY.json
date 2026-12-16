@@ -1,0 +1,47 @@
+{
+  "controls": 5,
+  "streams": [
+    {
+      "seed": 20270117,
+      "counts": {
+        "cases": 20,
+        "mask_checks": 320,
+        "hitting_checks": 320,
+        "conflicts": 26,
+        "minimal_repairs": 39,
+        "optimal_repairs": 24,
+        "target_checks": 500,
+        "minimum_cost": 32,
+        "multiple_optima": 4,
+        "known_bad_omitted_some": 11,
+        "known_bad_omitted_all": 7,
+        "necessary_removal": 16,
+        "target_unbounded": 0,
+        "target_point": 16,
+        "union_hole_checks": 4,
+        "union_hole_cases": 4
+      }
+    },
+    {
+      "seed": 20270118,
+      "counts": {
+        "cases": 20,
+        "mask_checks": 320,
+        "hitting_checks": 320,
+        "conflicts": 30,
+        "minimal_repairs": 40,
+        "optimal_repairs": 27,
+        "target_checks": 500,
+        "minimum_cost": 41,
+        "multiple_optima": 7,
+        "known_bad_omitted_some": 8,
+        "known_bad_omitted_all": 1,
+        "necessary_removal": 13,
+        "target_unbounded": 0,
+        "target_point": 13,
+        "union_hole_checks": 7,
+        "union_hole_cases": 7
+      }
+    }
+  ]
+}
