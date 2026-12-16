@@ -1,0 +1,181 @@
+{
+  "pins": [
+    {
+      "label": "R1",
+      "revision": "ae2155d27312057e786518af91946a136ff01492",
+      "primary": "d7c288dafde636e39e3afe7773aefa810a31dd39",
+      "consumer": "c513d3b690f5924c2cae0086b22a4d7ef0acd212"
+    },
+    {
+      "label": "R2",
+      "revision": "e741c416c0199b8dfd366c536dc1acc1711ca48f",
+      "primary": "53dde8a7a7d47295e10516b51d4c21713ab29472",
+      "consumer": "c513d3b690f5924c2cae0086b22a4d7ef0acd212"
+    },
+    {
+      "label": "R3",
+      "revision": "46f8717a50653bc91fc41327b416e1597d0ec2a5",
+      "primary": "677142573a2757c882487cd3535f641e7e72bdf8",
+      "consumer": "c513d3b690f5924c2cae0086b22a4d7ef0acd212"
+    }
+  ],
+  "checks": 48,
+  "local_declarations": 16,
+  "direct_edges": 16,
+  "edges": {
+    "Determines": [],
+    "determines_iff_ker": [
+      "Determines"
+    ],
+    "factorization_iff": [],
+    "defect_iff": [
+      "Determines",
+      "determines_iff_ker"
+    ],
+    "Complete": [],
+    "certificate_fiber": [
+      "Complete"
+    ],
+    "expansion_iff": [
+      "Complete",
+      "certificate_fiber"
+    ],
+    "withdrawal_iff": [
+      "Complete",
+      "certificate_fiber"
+    ],
+    "expansion_old_defect": [],
+    "withdrawal_old_defect": [],
+    "withdrawal_rank_loss": [
+      "Complete"
+    ],
+    "joint_withdrawal_control": [
+      "Determines"
+    ],
+    "Coeff": [],
+    "Old": [],
+    "expansion_consumer": [
+      "Coeff",
+      "Old",
+      "expansion_iff"
+    ],
+    "withdrawal_consumer": [
+      "Coeff",
+      "Old",
+      "withdrawal_iff"
+    ]
+  },
+  "closure": {
+    "Determines": [],
+    "determines_iff_ker": [
+      "Determines"
+    ],
+    "factorization_iff": [],
+    "defect_iff": [
+      "Determines",
+      "determines_iff_ker"
+    ],
+    "Complete": [],
+    "certificate_fiber": [
+      "Complete"
+    ],
+    "expansion_iff": [
+      "Complete",
+      "certificate_fiber"
+    ],
+    "withdrawal_iff": [
+      "Complete",
+      "certificate_fiber"
+    ],
+    "expansion_old_defect": [],
+    "withdrawal_old_defect": [],
+    "withdrawal_rank_loss": [
+      "Complete"
+    ],
+    "joint_withdrawal_control": [
+      "Determines"
+    ],
+    "Coeff": [],
+    "Old": [],
+    "expansion_consumer": [
+      "Coeff",
+      "Complete",
+      "Old",
+      "certificate_fiber",
+      "expansion_iff"
+    ],
+    "withdrawal_consumer": [
+      "Coeff",
+      "Complete",
+      "Old",
+      "certificate_fiber",
+      "withdrawal_iff"
+    ]
+  },
+  "lines": {
+    "Determines": 17,
+    "determines_iff_ker": 20,
+    "factorization_iff": 31,
+    "defect_iff": 52,
+    "Complete": 69,
+    "certificate_fiber": 72,
+    "expansion_iff": 85,
+    "withdrawal_iff": 105,
+    "expansion_old_defect": 127,
+    "withdrawal_old_defect": 135,
+    "withdrawal_rank_loss": 142,
+    "joint_withdrawal_control": 196,
+    "Coeff": 9,
+    "Old": 10,
+    "expansion_consumer": 12,
+    "withdrawal_consumer": 20
+  },
+  "changes": [
+    {
+      "from": "R1",
+      "to": "R2",
+      "changed": [
+        "withdrawal_rank_loss"
+      ],
+      "imports_equal": true
+    },
+    {
+      "from": "R2",
+      "to": "R3",
+      "changed": [
+        "withdrawal_rank_loss"
+      ],
+      "imports_equal": true
+    }
+  ],
+  "consumer_theorem_direct": [
+    [
+      "expansion_consumer",
+      [
+        "expansion_iff"
+      ]
+    ],
+    [
+      "withdrawal_consumer",
+      [
+        "withdrawal_iff"
+      ]
+    ]
+  ],
+  "consumer_theorem_transitive": [
+    [
+      "expansion_consumer",
+      [
+        "certificate_fiber",
+        "expansion_iff"
+      ]
+    ],
+    [
+      "withdrawal_consumer",
+      [
+        "certificate_fiber",
+        "withdrawal_iff"
+      ]
+    ]
+  ]
+}
