@@ -4,7 +4,7 @@ from demo import PARTS, PAIRS, worlds, decision
 from inquiry_r2 import parameterized_worlds, replay, inspect, audit_pairs
 
 
-def run():
+def run(full=False):
     target = lambda w: decision("now", w[2])["Fold"]
     for n in range(32):
         for xyz in ("000", "001"):
@@ -50,7 +50,9 @@ def run():
         coded = [(sum((w[0][p[0]] == w[0][p[1]]) << i for i, p in enumerate(PAIRS)),
                   target(w)) for w in ws]
         vals = {v for _, v in coded}
-        for mask in range(1 << len(PAIRS)):
+        masks = (m for m in range(1 << len(PAIRS))
+                 if full or min(m.bit_count(), len(PAIRS) - m.bit_count()) <= 2)
+        for mask in masks:
             unavailable = tuple(p for i, p in enumerate(PAIRS) if not (mask >> i & 1))
             actual = inspect(ws, {}, unavailable, target)
             sets = [{c & mask for c, v in coded if v == t} for t in sorted(vals)]
@@ -66,4 +68,5 @@ def run():
 
 
 if __name__ == "__main__":
-    print(json.dumps(run(), sort_keys=True, indent=2))
+    import sys
+    print(json.dumps(run(full="--full" in sys.argv), sort_keys=True, indent=2))
