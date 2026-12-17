@@ -163,6 +163,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster integrated inquiry](../research/aster_integrated_inquiry/README.md) — reuses original archive evaluator and combines context/version applicability, grouped origin inquiry and revision; seven designed cases, 43 reference checks, same Fold decisions with 8 vs 9 queries, reopens on witness loss and preserves geometry-only Ring. Supplied typed grammar/oracle, same-author reference, no scientific qualification or new gate.
 
+[BD-to-AM reuse outcome](../research/provenance/RI_BD_AM_REUSE_OUTCOME.md) — donor explicitly adopted both RI interfaces; BE/BF/BG/BH/BI strict success, tested BE/BF/BI sources and logs verified, BJ pending at snapshot. Useful transfer, not controlled RI performance or physical membership.
+
+[Aster independent challenge request](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_REQUEST.md) — frozen R1 candidate, focused independent reconstruction and novel bounded counterexample request; review not received, no qualification or gate change.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
