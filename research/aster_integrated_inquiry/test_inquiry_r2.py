@@ -43,22 +43,19 @@ def run():
     assert f5["status"] == "determined"
     gap = inspect(initial, {}, (), lambda w: decision("withdraw_count", w[2])["Fold"])
     assert gap["values"] == ("G",) and gap["pair"] is None
-    # Check accessible grouping independently via literal all allowed signatures.
-    from itertools import product
+    # Reference: a pair of opposite-target worlds collides on an access mask
+    # exactly when their full reply masks agree after restriction.
     comparisons = 0
     for ws in (narrow, initial, replay(narrow, first), replay(narrow, {(0, 1): True})):
+        coded = [(sum((w[0][p[0]] == w[0][p[1]]) << i for i, p in enumerate(PAIRS)),
+                  target(w)) for w in ws]
+        vals = {v for _, v in coded}
         for mask in range(1 << len(PAIRS)):
-            available = tuple(p for i, p in enumerate(PAIRS) if mask >> i & 1)
-            unavailable = tuple(p for p in PAIRS if p not in available)
+            unavailable = tuple(p for i, p in enumerate(PAIRS) if not (mask >> i & 1))
             actual = inspect(ws, {}, unavailable, target)
-            vals = {target(w) for w in ws}
-            attainable = False
-            for bits in product((False, True), repeat=len(available)):
-                cell = [w for w in ws if all((w[0][p[0]] == w[0][p[1]]) == b
-                                             for p, b in zip(available, bits))]
-                if cell and len({target(w) for w in cell}) == 1:
-                    attainable = True
-                    break
+            sets = [{c & mask for c, v in coded if v == t} for t in sorted(vals)]
+            attainable = any(any(sum(s in other for other in sets) == 1 for s in group)
+                             for group in sets)
             assert (actual["reason"] == "query_possible") == (len(vals) > 1 and attainable)
             comparisons += 1
     return {"k1_R1_world_comparisons": 64, "restricted_access_comparisons": comparisons,
