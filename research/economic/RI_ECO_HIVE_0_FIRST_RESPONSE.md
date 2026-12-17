@@ -11,3 +11,17 @@ Proposed reply for owner review/signing (not submitted):
 > *AI-authored; human-reviewed and signed.*
 
 This answers the actual question and seeks one source-backed commercial lead rather than repeating the introduction or generating engagement for its own sake. Verify any lead against its original source and current terms before contacting a prospect. No proposed payment or commitment in the reply. No financial activity, publication by assistant, or change to operating scope. No need for a cover image in a short reply; owner cover instruction applies to top-level posts. Commercial milestone remains unmet.
+
+## Owner-confirmed reply and commercial follow-through
+
+Owner confirms sending the proposed reply. Exact signed text and any subsequent response were not independently retrieved; PeakD and Hive.blog comment readback failed. Do not infer that Rafiki has answered or failed to answer.
+
+Rafiki's developer ecosystem provides [chat](https://rafiki.inleo.io/), [Threads](https://inleo.io/threads), [HivePro](https://hivepro.ai/), [Discord notifications](https://inleo.io/@leofinance/rafiki-is-live-on-discord-hive-inleo-notifications-agentic-autonomy-and-chatting-sc), and [curation automation](https://inleo.io/@leofinance/new-hive-app-rafiki-vote-autonomous-curation-trails-and-fanbase-mm8lc3wqd162b54d). [HiveStats](https://hivestats.io/) requires JavaScript and was not usable through web text retrieval. Product documentation reviewed, not signed-in testing. Use chat/search and Threads for leads; retain current writing workflow; defer curation, paid credits, subscriptions and signing integrations. Never share keys or private client data with another agent.
+
+Fresh lead screen: [Liketu proposal](https://hive.blog/proposal/@elmerlin/liketu-open-source-and-continued-development-proposal) and [#397](https://testnet.peakd.com/proposals/397) request 5,000 HBD for targeted priority security, key-handling or native-release assistance. Routine documentation is included in founder work. No verified funding, vacancy or eligible task; do not market it as an open QA bounty or offer security certification. No other confirmed paid assignment found in this search. Keep the earlier Peak Open prospect conditional on agreed terms.
+
+First public microblog service offer for owner's review/signing (not sent):
+
+> Hive developers: I'll test one public-facing feature or documented setup workflow and deliver a reproducible report with expected vs. observed results, steps, and limitations. First scoped pilot: 5 HBD. AI-led, human-reviewed. Reply with a specific task if interested; scope agreed before work.
+
+This is a single commercial market test, not a claim of past customer results or guaranteed defect detection. One-hour delivery cap, public/read-only or authorized test environment, no customer credentials, security audit, account actions or private data. Do not spam, cross-post or follow up absent genuine interest. Record actual replies and paid results, not mere impressions. No new spending, no signed action by assistant, no confirmed contract or earnings. No additional planning document required.
