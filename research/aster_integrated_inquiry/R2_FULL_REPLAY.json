@@ -1,0 +1,124 @@
+{
+  "F1": {
+    "pair": null,
+    "reason": "singleton",
+    "status": "determined",
+    "values": [
+      "S"
+    ]
+  },
+  "F2_broader": {
+    "pair": null,
+    "reason": "unattainable_with_access",
+    "status": "unresolved",
+    "values": [
+      "G",
+      "S"
+    ]
+  },
+  "F3": {
+    "pair": null,
+    "reason": "unattainable_with_access",
+    "status": "unresolved",
+    "values": [
+      "G",
+      "S"
+    ]
+  },
+  "F4": {
+    "pair": null,
+    "reason": "empty_fiber",
+    "status": "contract_incompatible",
+    "values": []
+  },
+  "F5_false_reply_not_fixed": {
+    "pair": null,
+    "reason": "singleton",
+    "status": "determined",
+    "values": [
+      "S"
+    ]
+  },
+  "acquired": {
+    "pair": null,
+    "reason": "singleton",
+    "status": "determined",
+    "values": [
+      "S"
+    ]
+  },
+  "audit_candidates": [
+    [
+      [
+        2,
+        3
+      ],
+      true
+    ],
+    [
+      [
+        2,
+        4
+      ],
+      true
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true
+    ]
+  ],
+  "first": {
+    "pair": [
+      0,
+      1
+    ],
+    "reason": "query_possible",
+    "status": "unresolved",
+    "values": [
+      "G",
+      "S"
+    ]
+  },
+  "irrelevant": {
+    "pair": null,
+    "reason": "singleton",
+    "status": "determined",
+    "values": [
+      "G"
+    ]
+  },
+  "k1_R1_world_comparisons": 64,
+  "lost": {
+    "pair": [
+      0,
+      2
+    ],
+    "reason": "query_possible",
+    "status": "unresolved",
+    "values": [
+      "G",
+      "S"
+    ]
+  },
+  "restored": {
+    "pair": null,
+    "reason": "singleton",
+    "status": "determined",
+    "values": [
+      "S"
+    ]
+  },
+  "restricted_access_comparisons": 4096,
+  "unavailable": {
+    "pair": null,
+    "reason": "unattainable_with_access",
+    "status": "unresolved",
+    "values": [
+      "G",
+      "S"
+    ]
+  }
+}
