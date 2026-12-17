@@ -173,6 +173,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Witness request transfer — channel cross-talk](../research/witness_transfer/README.md) — reuses Aster R3 pair separation and channel calibration: 317 generated preparations, 50,086 pairs, finite family one-query gap 1/10 on grid, two-query margin 1/4; 1,585 single and 250,430 pair checks. Continuous-family perpendicular collision and arbitrarily-small cross-talk under positive error. Same-author transfer, supplied physical/access model, no hardware or independent qualification.
 
+[HiVenues editor witness inquiry](../research/provenance/RI_HIVENUES_EDITOR_WITNESS_INQUIRY.md) — read-only transfer to actual rejected operator gate; #374/#398, unmerged PR399. Separate same-revision projection fidelity and selected-object edit transport from operator comprehension, propose scoped W1/W2 diagnostics, preserve existing donor redesign authority. Retrospective analysis, no donor changes, new test or qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
