@@ -167,6 +167,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster independent challenge request](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_REQUEST.md) — frozen R1 candidate, focused independent reconstruction and novel bounded counterexample request; review not received, no qualification or gate change.
 
+[Aster integrated inquiry — independent R1 review and R2 disposition](../research/aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md) — preserves the [owner-supplied Claude review](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_CLAUDE_R1.md), 8,196 reviewed states and 8,120 reported truth runs, one-fault premise and indistinguishable twin limits; additive R2 explicit empty-fiber and per-pair availability interface, 64 R1 equality checks and 4,096 local access-mask comparisons, one-step diagnostic witness, unresolved corruption control. Partial independent R1 review; same-author R2 checks, no new qualification or gate.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
