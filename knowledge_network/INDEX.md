@@ -175,6 +175,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [HiVenues editor witness inquiry](../research/provenance/RI_HIVENUES_EDITOR_WITNESS_INQUIRY.md) — read-only transfer to actual rejected operator gate; #374/#398, unmerged PR399. Separate same-revision projection fidelity and selected-object edit transport from operator comprehension, propose scoped W1/W2 diagnostics, preserve existing donor redesign authority. Retrospective analysis, no donor changes, new test or qualification.
 
+[BK-to-domain closure inquiry](../research/provenance/RI_BK_DOMAIN_CLOSURE_INQUIRY.md) — HiVenues handoff parked pending Friday reset; BJ R2 verified, BK pending at inspected snapshot. Exact 52-row degree and width readback, uniform Gaussian derivative estimates and radial cutoff graph witness for original trial. Conditional analytical route; no Lean execution, quantitative energy claim or donor changes.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
