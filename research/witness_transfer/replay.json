@@ -1,0 +1,200 @@
+{
+  "hypotheses": 9,
+  "probes": 317,
+  "defects": 8,
+  "pairs": 50086,
+  "bestSingleGapScaled": 4,
+  "bestSingleProbes": [
+    [
+      -9,
+      -4
+    ],
+    [
+      -9,
+      4
+    ],
+    [
+      -8,
+      -4
+    ],
+    [
+      -8,
+      4
+    ],
+    [
+      -4,
+      -9
+    ],
+    [
+      -4,
+      -8
+    ],
+    [
+      -4,
+      8
+    ],
+    [
+      -4,
+      9
+    ],
+    [
+      4,
+      -9
+    ],
+    [
+      4,
+      -8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      8,
+      -4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      -4
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "bestPairGapScaled": 10,
+  "bestPair": [
+    [
+      -10,
+      0
+    ],
+    [
+      0,
+      -10
+    ]
+  ],
+  "outcomes": [
+    {
+      "eta": "0/40",
+      "one": 248,
+      "two": 49456,
+      "minQueries": 1,
+      "firstSingle": [
+        -9,
+        -4
+      ],
+      "firstPair": [
+        [
+          -10,
+          0
+        ],
+        [
+          -9,
+          -4
+        ]
+      ],
+      "bestSingleRobust": true,
+      "bestPairRobust": true,
+      "fixedAxesRobust": true
+    },
+    {
+      "eta": "1/40",
+      "one": 64,
+      "two": 36676,
+      "minQueries": 1,
+      "firstSingle": [
+        -9,
+        -4
+      ],
+      "firstPair": [
+        [
+          -10,
+          0
+        ],
+        [
+          -9,
+          -4
+        ]
+      ],
+      "bestSingleRobust": true,
+      "bestPairRobust": true,
+      "fixedAxesRobust": true
+    },
+    {
+      "eta": "2/40",
+      "one": 0,
+      "two": 16868,
+      "minQueries": 2,
+      "firstSingle": null,
+      "firstPair": [
+        [
+          -10,
+          0
+        ],
+        [
+          -8,
+          -6
+        ]
+      ],
+      "bestSingleRobust": false,
+      "bestPairRobust": true,
+      "fixedAxesRobust": true
+    },
+    {
+      "eta": "3/40",
+      "one": 0,
+      "two": 4372,
+      "minQueries": 2,
+      "firstSingle": null,
+      "firstPair": [
+        [
+          -10,
+          0
+        ],
+        [
+          -7,
+          -7
+        ]
+      ],
+      "bestSingleRobust": false,
+      "bestPairRobust": true,
+      "fixedAxesRobust": true
+    },
+    {
+      "eta": "5/40",
+      "one": 0,
+      "two": 0,
+      "minQueries": null,
+      "firstSingle": null,
+      "firstPair": null,
+      "bestSingleRobust": false,
+      "bestPairRobust": false,
+      "fixedAxesRobust": false
+    }
+  ],
+  "singleChecks": 1585,
+  "pairChecks": 250430,
+  "failedSingleWitnesses": 1273,
+  "continuousBlindChecks": 317,
+  "equalityControl": {
+    "probe": [
+      -9,
+      -4
+    ],
+    "alt": [
+      0,
+      -1
+    ],
+    "scaledCenter": 4,
+    "scaledRadius": 2,
+    "commonScaledReply": 2
+  }
+}

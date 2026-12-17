@@ -171,6 +171,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster R3 missing observation request](../research/aster_integrated_inquiry/R3_WITNESS_REQUEST_RESULTS.md) — reuses Aster context semantics and R2/Claude twin; generates 8 primitive questions, one exact complete separator of 2 opposing-target pairs, 128 table checks; hypothetical same-context Q measurement resolves Fold without necessarily determining link, unrelated calibration cannot. Supplied grammar/bridge, no independent R3 qualification, model or gate.
 
+[Witness request transfer — channel cross-talk](../research/witness_transfer/README.md) — reuses Aster R3 pair separation and channel calibration: 317 generated preparations, 50,086 pairs, finite family one-query gap 1/10 on grid, two-query margin 1/4; 1,585 single and 250,430 pair checks. Continuous-family perpendicular collision and arbitrarily-small cross-talk under positive error. Same-author transfer, supplied physical/access model, no hardware or independent qualification.
+
 ## Cross-project source intake
 
 [Hameroff–Penrose Orch OR intake](../research/quantum_information/RI_HAMEROFF_ORCH_OR_INTAKE.md) — owner-raised forward literature intake, empirical microtubule optical and anesthetic evidence separated from speculative consciousness/OR claims. Candidate transfer: noisy-channel target observability and explicit defects; classical controls required, no physical HoE/BFSS or consciousness inference.
