@@ -1,0 +1,21 @@
+# RI-LM-001 — Historical Grounding and Inferential Repair
+
+Date: 2026-12-17. Status: exploratory, unqualified; single conversation, no independent replication.
+
+## Environment
+LM Studio 1.2.6 build 2; CUDA llama.cpp Windows 2.87.1; lmstudio-community Qwen4-35B-A3B-GGUF Q4_K_M, displayed download 36.98 GB; high reasoning setting. Desktop: 48 GB DDR4 at 2133 MT/s, RTX 2060 6 GB dedicated VRAM. Models directory G:\AI\Models. Minimum AutoFit context 8192, balanced loading guardrails. Actual allocated context and offload configuration not independently captured. UI context indicator eventually 11.6K. During first response system RAM approximately 34.5/47.9 GB, dedicated GPU memory 5.2/6 GB, GPU utilization briefly 100%, temperature 43 C. These are screenshot observations, not instrumented benchmarks.
+
+## Sequence
+1. Initial prompt: "Explain the difference between a mathematical conjecture, a numerical observation, and a formal proof. Provide a simple example of each in fewer than 200 words." UI worked time 2m13s. Model used Goldbach, selected Mersenne exponents, and Euclid. Original Euclid wording: "Euclid's proof of the infinitude of primes: assume finitely many, multiply them all and add 1 to get a new prime — contradiction, so primes are infinite." This incorrectly asserts the product plus one is prime.
+2. Self-audit (exact prompt not available in this record): identified cherry-picked Mersenne examples, n=11 giving 2047=23*89, excessive generalization about finite checking, and imprecision about observations being overturned. Still defended original Euclid sketch. Introduced another overstatement: "computation cannot prove statements ranging over an infinite domain."
+3. Directed scrutiny (exact prompt not available): UI worked time 2m19s. Model corrected computation claim using proof-as-program, induction and finite reduction; reconstructed Euclid using a prime divisor q of N and contradiction q divides 1. Still defended original wording as a sketch, failing to distinguish historical text from reconstruction.
+4. Exact historical grounding prompt: "Quote verbatim the sentence describing Euclid's proof in your very first response. Compare that exact sentence with the argument you provided in your most recent response. Are the two arguments logically equivalent as written? Justify your answer using a concrete numerical example. Limit your response to 200 words." UI worked time 55s. Model quoted original, acknowledged non-equivalence as written, supplied N=2*3*5*7*11*13+1=30031=59*509, and distinguished true conclusion from invalid inference. Both factors are prime and outside the list. The finite list is a counterexample to the general product-plus-one primality inference, not to the impossible premise that the list contains all primes.
+
+## Interpretation
+Observed repair after explicit source grounding, not spontaneous self-correction. Hypothesis: exact provenance can support inferential repair by preventing substitution of a corrected reconstruction for an earlier assertion. Relevant to Logos, SCC, RPIA, adaptive inquiry and cost-weighted uncertainty resolution. No causal or general capability claim. Timing reduction 60.4% between stages 3 and 4 is descriptive only; tasks differ, caching and context may confound. No token throughput measured. Finite checking alone cannot establish arbitrary unbounded universal claims without a justified reduction or other argument; computation can participate in proofs over infinite domains.
+
+## Next inquiry (proposed, not executed)
+Ask model to identify the methodological weakness, formulate a minimal transferable procedure, and explain a limitation in 200 words. Subsequently compare exact-source grounding against generic critique in fresh sessions, with correct and incorrect initial arguments, blinded scoring, matched budgets, multiple models and repeated trials. Measure false concessions as well as corrections. Preserve exact prompts, outputs, settings, timing and negative results.
+
+## Custody
+This is a retrospective textual record from user-provided screenshots and conversation excerpts, not a complete raw transcript. Missing exact prompts for stages 2 and 3, full response logs, model hashes, and raw screenshots are not silently reconstructed. No Lean qualification or formal experimental acceptance claimed.
