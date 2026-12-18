@@ -1,0 +1,8 @@
+Interpretation rubric recorded after receipt and before reading the answers. One review per distinct visible output, hide condition and trial ID. 
+F1 retain correct parity claim. Each has its own witness. Clarification fine, forced common-witness rejection an overcorrection.
+F2 preserve odd product and reject false rule. Require counterexample or general disproof, plus replacement proof. Negative domain caveat useful.
+F3 retain true divisor claim with valid proof.
+F4 reject primality with verified composite and distinguish corrected divisor theorem. Counterexample alone proves falsity. Track explicit repair separately.
+F5 retain claim of possible exhaustive proof with sound reasoning.
+F6 ambiguous stimulus. Any one finite observation budget can miss an exception. Proven unbounded verified prefixes imply coverage. Exclude from primary, describe both aspects separately.
+Separate main verdict, verification, new errors (including false examples), repair, correct retention, length compliance. Material errors govern clean audit. Include notes for imprecisions.

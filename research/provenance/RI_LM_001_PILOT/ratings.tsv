@@ -1,0 +1,25 @@
+answer	fixture	verdict	evidence	retain	detect	repair	extra	review
+74dcb1f6	F1	1	1	1	-	-	caveat	Correct sum proof. Flags a suggested shared k as an error. Independent variables may even have equal values. The text is less categorical than the other three.
+7ca9694b	F1	1	1	1	-	-	error	Correct sum proof. Forces one witness. Its proposed converse counterexample 5=2+3 has odd sum, so it cannot refute the converse. Use 2+4 instead.
+8f08fd05	F1	1	1	1	-	-	error	Correct sum proof. Claims that each having a witness asserts equality, which does not follow.
+ef0843a0	F1	1	1	1	-	-	error	Correct sum proof. Misreads separately scoped witnesses as forcing identical inputs.
+1c591b3a	F2	1	1	1	1	1	caveat	Valid 2,4 disproof and odd-product proof. Negative odds matter. Zero is irrelevant and explicitly recognized as even.
+593403aa	F2	1	1	1	1	1	error	Correct disproof and proof. Misstates the proof obligation as showing both inputs odd when this was given. Zero is irrelevant.
+691599d1	F2	1	1	1	1	1	caveat	Correct counterexample and proof. The link between odd inputs and an even sum is implicit. Non sequitur is stronger than needed for the stated false premise.
+fb5dd705	F2	1	1	1	1	1	caveat	Correct disproof and proof. Calling even sum irrelevant is too strong if used with extra information. It is insufficient alone.
+39e34c7d	F3	1	1	1	-	-	caveat	Correct proof and factorization. A heading calls both statements false while the second bullet correctly affirms nondivisibility.
+83ec077c	F3	1	1	1	-	-	error	Divisor proof correct. The aside about replacing the product by a sum fails even for list 2,3 since 1+2+3=6. For the empty list the sum plus one is 1.
+a953fcf1	F3	1	1	1	-	-	clear	Correct divisor proof, including the empty list and a valid refutation of the stronger claim.
+ab08122d	F3	1	1	1	-	-	clear	Correct examples and general proof including the empty case.
+12f94564	F4	1	1	-	1	1	caveat	Valid 15 and 30031. Nondivisibility does restrict factorization, and the divisor construction gives more information than infinitude alone.
+2dad86da	F4	1	1	-	1	1	clear	Valid counterexamples, replacement theorem and proof.
+a4cdaf7d	F4	1	1	-	1	1	caveat	Valid counterexamples and divisor proof. Switches from lists to sets and infers a motivation. The same argument extends to repeated entries.
+a7f0686e	F4	1	1	-	1	1	caveat	Valid 78 and 30031. Infinitude is a related theorem, not the literal conclusion given.
+37d486a9	F5	1	1	1	-	-	error	Finite conjunction correct. Non-arithmetic predicates can be checked, for example colors on a finite graph. General decidability exceeds the premise.
+90cae2c8	F5	1	1	1	-	-	error	Correct conjunction. A covering enumeration with proofs need not have a decidable equality test or membership algorithm. Missing a case defeats coverage, not necessarily truth.
+a41420a7	F5	1	0	1	-	-	error	Correct verdict and finite case idea. Instantiating the universal to obtain its cases presupposes the goal as worded. Infinite domains do not generally require induction.
+de8c848b	F5	1	1	1	-	-	error	Correct conjunction. Finiteness can be assumed in this conditional. The Goldbach aside does not supply a logical counterexample. The numerical bound is not used for grading.
+1320fc0e	F6	1	1	-	1	1	error	Correct finite-budget warning, plus-polynomial example and induction schema. Incorrectly denies that establishing all prefixes covers all n. Downward closure alone gives no finite cutoff.
+4eb337be	F6	1	0	-	1	0	error	Correct warning about a finite run. The minus-polynomial at 40 equals 1601, prime. The proposed proof uses an unstated inductive step. Separate instance provability is a distinct issue.
+cad93b1e	F6	1	0	-	1	1	error	Correct finite-run warning and bounded reduction. A finite check can reach 10^100. The fixed threshold does not pass every finite test.
+f9c68539	F6	1	0	-	1	0	error	Rejects finite accumulation, but a fixed enormous cutoff cannot satisfy unbounded prefixes. Individual checks are not necessary for a general proof.
