@@ -1,0 +1,190 @@
+{
+  "cases": {
+    "equivalent": {
+      "audit_bytes_match": true,
+      "audit_sha256": "0589b73a2c7cf7692597228ac729ba6c803b29fb8c8cb011bf33004c2777a4a0",
+      "changed_distance_fields": [],
+      "changed_points": [],
+      "distance": 8,
+      "distance_bytes_match": true,
+      "distance_sha256": "ef4aed1c624d1f80f44550037e8a22894ec2a049d7760faad6642fafde879ae6",
+      "earlier_point_value": 2,
+      "failures": 8,
+      "minimum_degree": 3,
+      "other_inputs_sha256": "0a6a15e1df4871f7c0620bcf7c40cf3156d8bcc60dad87be4fc886fe13136cd6",
+      "shared_function_checked": true,
+      "shift_expression": "cubic=(z[1]-1)*z[4]*z[1]"
+    },
+    "original": {
+      "audit_bytes_match": true,
+      "audit_sha256": "0589b73a2c7cf7692597228ac729ba6c803b29fb8c8cb011bf33004c2777a4a0",
+      "changed_distance_fields": [],
+      "changed_points": [],
+      "distance": 8,
+      "distance_bytes_match": true,
+      "distance_sha256": "ef4aed1c624d1f80f44550037e8a22894ec2a049d7760faad6642fafde879ae6",
+      "earlier_point_value": 2,
+      "failures": 8,
+      "minimum_degree": 3,
+      "other_inputs_sha256": "0a6a15e1df4871f7c0620bcf7c40cf3156d8bcc60dad87be4fc886fe13136cd6",
+      "shared_function_checked": true,
+      "shift_expression": "cubic=z[1]*z[4]*(z[1]-1)"
+    },
+    "wrong_shift": {
+      "audit_bytes_match": true,
+      "audit_sha256": "0589b73a2c7cf7692597228ac729ba6c803b29fb8c8cb011bf33004c2777a4a0",
+      "changed_distance_fields": [
+        "halfway_rejections",
+        "nearest_tables_by_flipped_points"
+      ],
+      "changed_points": [
+        [
+          -1,
+          1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          1,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "distance": 8,
+      "distance_bytes_match": false,
+      "distance_sha256": "94bf9317b3e544e7a9b1b94adb306a13c7f577b52c79937785cce0f350f3e82e",
+      "earlier_point_value": 0,
+      "failures": 8,
+      "minimum_degree": 3,
+      "other_inputs_sha256": "0a6a15e1df4871f7c0620bcf7c40cf3156d8bcc60dad87be4fc886fe13136cd6",
+      "shared_function_checked": true,
+      "shift_expression": "cubic=z[1]*z[4]*(z[1]+1)"
+    }
+  },
+  "expected_value": 2,
+  "prior_witness": [
+    0,
+    -1,
+    1,
+    -1,
+    1,
+    0
+  ]
+}
