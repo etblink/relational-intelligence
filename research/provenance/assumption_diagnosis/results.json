@@ -1,0 +1,380 @@
+{
+  "baseline_cost": 133,
+  "beyond_error_budget": [
+    {
+      "actual": true,
+      "paid": 0,
+      "reported_passes": 71,
+      "stopped": null,
+      "true_passes": 73,
+      "verdict": false
+    },
+    {
+      "actual": false,
+      "paid": 19,
+      "reported_passes": 73,
+      "stopped": 2,
+      "true_passes": 71,
+      "verdict": false
+    }
+  ],
+  "by_case": {
+    "affine": {
+      "compatible_degree_0_to_4": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "no_rechecks": 0,
+      "observed_errors": 35,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 35,
+        "observed_fits": true,
+        "paid": 61,
+        "worst": 61
+      },
+      "passes": 35,
+      "total_cost": 2696,
+      "worst_cost_histogram": {
+        "1": 9,
+        "2": 26,
+        "61": 1,
+        "64": 24,
+        "68": 4,
+        "69": 4,
+        "71": 2,
+        "87": 4
+      }
+    },
+    "clean": {
+      "compatible_degree_0_to_4": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "no_rechecks": 0,
+      "observed_errors": 73,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 73,
+        "observed_fits": true,
+        "paid": 133,
+        "worst": 133
+      },
+      "passes": 73,
+      "total_cost": 266,
+      "worst_cost_histogram": {
+        "1": 13,
+        "2": 60,
+        "133": 1
+      }
+    },
+    "cubic": {
+      "compatible_degree_0_to_4": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "no_rechecks": 74,
+      "observed_errors": 0,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 0,
+        "observed_fits": false,
+        "paid": 0,
+        "worst": 0
+      },
+      "passes": 65,
+      "total_cost": 0,
+      "worst_cost_histogram": {
+        "0": 74
+      }
+    },
+    "double": {
+      "compatible_degree_0_to_4": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "no_rechecks": 72,
+      "observed_errors": 0,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 0,
+        "observed_fits": false,
+        "paid": 0,
+        "worst": 0
+      },
+      "passes": 71,
+      "total_cost": 4,
+      "worst_cost_histogram": {
+        "0": 72,
+        "2": 2
+      }
+    },
+    "inherited": {
+      "compatible_degree_0_to_4": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "no_rechecks": 0,
+      "observed_errors": 73,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 73,
+        "observed_fits": true,
+        "paid": 133,
+        "worst": 133
+      },
+      "passes": 51,
+      "total_cost": 266,
+      "worst_cost_histogram": {
+        "1": 13,
+        "2": 60,
+        "133": 1
+      }
+    },
+    "mixed": {
+      "compatible_degree_0_to_4": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "no_rechecks": 0,
+      "observed_errors": 73,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 73,
+        "observed_fits": true,
+        "paid": 133,
+        "worst": 133
+      },
+      "passes": 57,
+      "total_cost": 266,
+      "worst_cost_histogram": {
+        "1": 13,
+        "2": 60,
+        "133": 1
+      }
+    },
+    "outside": {
+      "compatible_degree_0_to_4": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "no_rechecks": 0,
+      "observed_errors": 73,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 73,
+        "observed_fits": true,
+        "paid": 133,
+        "worst": 133
+      },
+      "passes": 73,
+      "total_cost": 266,
+      "worst_cost_histogram": {
+        "1": 13,
+        "2": 60,
+        "133": 1
+      }
+    },
+    "single": {
+      "compatible_degree_0_to_4": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "no_rechecks": 72,
+      "observed_errors": 1,
+      "on_clean": {
+        "discrepancy": null,
+        "error": null,
+        "need": 1,
+        "observed_fits": false,
+        "paid": 2,
+        "worst": 2
+      },
+      "passes": 72,
+      "total_cost": 21,
+      "worst_cost_histogram": {
+        "0": 72,
+        "2": 1,
+        "133": 1
+      }
+    }
+  },
+  "same_report": {
+    "correct_recheck": [
+      true,
+      2,
+      2
+    ],
+    "correlated_echo": [
+      false,
+      2,
+      null
+    ],
+    "implication": [
+      [
+        [
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          -2,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "2"
+      ],
+      [
+        [
+          -1,
+          -1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "1"
+      ],
+      [
+        [
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          1
+        ],
+        "1"
+      ],
+      [
+        [
+          -1,
+          0,
+          1,
+          -1,
+          1,
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          1
+        ],
+        "-1"
+      ],
+      [
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          1
+        ],
+        "-1"
+      ],
+      [
+        [
+          -1,
+          1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "1"
+      ],
+      [
+        [
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "1"
+      ]
+    ],
+    "point": [
+      -2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "summary": {
+    "already_decided": 218,
+    "changed_answer": 328,
+    "distinct_reports": 513,
+    "exhaustive_cost": 78736,
+    "latent_checks": 37962,
+    "lost_without_recheck": 327,
+    "missed_without_recheck": 1,
+    "paid_sum": 3785,
+    "raw_wrong": 328,
+    "shortfall_checks": 296,
+    "trials": 592,
+    "verified_certificates": 18586,
+    "worst_sum": 3899
+  }
+}

@@ -121,6 +121,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-04 | Evidence for hidden interactions](../research/provenance/evidence_adequacy/README.md) — challenges RI-WD-03 and applies RI-LEAN-06. Four cross terms survive all single transfers. Four joint questions close the quadratic gap after complete reliable single checks. Shared omissions and an unjustified degree bound both defeat conditional certificates. Same-author provisional L1.
 
+[RI-WD-05 | Rule failure or reporting error?](../research/provenance/assumption_diagnosis/README.md) — tests RI-WD-04 and applies RI-LEAN-06 to Boolean polynomial compatibility. Eight answer changes separate the clean cubic example from two closest quadratic tables. Decisive rechecks recover the correct verdict under a one-error limit. Shared mistakes and two errors can defeat it. Provisional L1.
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
 [Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.

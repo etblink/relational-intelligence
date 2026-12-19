@@ -1,0 +1,5 @@
+# Secondary analysis · How far is the cubic record from a quadratic explanation?
+
+The primary test found eight failures in the 73-point cubic case. All its single-report variants rule out quadratics even after allowing one additional correction. This follow-up asks for the exact minimum number of report changes needed to admit a quadratic explanation.
+
+Plan before evaluating the geometric bound. Split the domain into the two individual triples and their joint transfers. Counting polynomial roots along parallel lines should force a close quadratic to vanish on each individual plane. The remainder is bilinear. Bound its minimum support by counting nonzero directions and compare with explicit attainable alternatives. Check the argument by a finite enumeration of direction patterns and cardinalities. Predict distance eight and compare the consequences for detection and recovery. This is a post-primary analysis of a known example. Preserve any disagreement. No expansion of experimental authority.
