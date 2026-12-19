@@ -1,0 +1,5 @@
+# Follow-up after the frozen learner
+
+The primary results are retained unchanged. The frozen lexical learner uses 13 queries on the archived order, more than the best uniform fixed schedule of 12 for a full span certificate. The repeated negative replies suggest an avoidable cost.
+
+Test a separate rule. If treating a direction as approved would put a known rejection in the approved span, skip the question as forced negative. Retain the same stopping rule and lexical order. Before measuring, predict at most seven questions on the balanced six-coordinate fixture across all permutations. Check the skipped answers against the judge, equality of the determined spaces and the original certificate, and the unresolved control. Attempt a matching deterministic worst-case lower bound for this family, requiring correctness across all affine subsets of the pooled plane through the anchor. This is an exploratory extension informed by the first result. No replacement of the original learner or general claim of optimal adaptive inquiry.
