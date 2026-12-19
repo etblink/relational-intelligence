@@ -1,0 +1,189 @@
+{
+  "0": {
+    "rows": 32805,
+    "shortcuts": {
+      "history_A": 21627,
+      "history_violations": 10260,
+      "unrefuted_A": 7209,
+      "unrefuted_violations": 1188,
+      "unrefuted_exposed": 2772
+    },
+    "coarse": {
+      "contradicted": {
+        "safe": 6264,
+        "unsafe": 11286,
+        "undecided": 4320
+      },
+      "compatible": {
+        "safe": 4437,
+        "unsafe": 2718,
+        "undecided": 3780
+      }
+    },
+    "mean_cost": {
+      "B": "4",
+      "C": "8557/2430",
+      "F": "4624/1215",
+      "CF": "31021/7290",
+      "sequential_blind": "25031/7290",
+      "sequential_aware": "24887/7290",
+      "fixed_blind": "8557/2430",
+      "fixed_aware": "8527/2430"
+    },
+    "aware_paths": {
+      "B": 1944,
+      "CB": 16866,
+      "CFB": 1248,
+      "CFA": 2334,
+      "CA": 10413
+    }
+  },
+  "2": {
+    "rows": 32805,
+    "shortcuts": {
+      "history_A": 21627,
+      "history_violations": 9702,
+      "unrefuted_A": 7209,
+      "unrefuted_violations": 1320,
+      "unrefuted_exposed": 3564
+    },
+    "coarse": {
+      "contradicted": {
+        "safe": 4410,
+        "unsafe": 9684,
+        "undecided": 7776
+      },
+      "compatible": {
+        "safe": 3645,
+        "unsafe": 2430,
+        "undecided": 4860
+      }
+    },
+    "mean_cost": {
+      "B": "4",
+      "C": "1829/486",
+      "F": "4916/1215",
+      "CF": "32813/7290",
+      "sequential_blind": "26887/7290",
+      "sequential_aware": "983/270",
+      "fixed_blind": "1829/486",
+      "fixed_aware": "337/90"
+    },
+    "aware_paths": {
+      "B": 7290,
+      "CB": 15030,
+      "CFB": 1158,
+      "CFA": 2280,
+      "CA": 7047
+    }
+  },
+  "6": {
+    "rows": 32805,
+    "shortcuts": {
+      "history_A": 21627,
+      "history_violations": 10224,
+      "unrefuted_A": 7209,
+      "unrefuted_violations": 1722,
+      "unrefuted_exposed": 6282
+    },
+    "coarse": {
+      "contradicted": {
+        "safe": 1062,
+        "unsafe": 7038,
+        "undecided": 13770
+      },
+      "compatible": {
+        "safe": 927,
+        "unsafe": 1422,
+        "undecided": 8586
+      }
+    },
+    "mean_cost": {
+      "B": "4",
+      "C": "10493/2430",
+      "F": "1804/405",
+      "CF": "1327/270",
+      "sequential_blind": "4",
+      "sequential_aware": "9619/2430",
+      "fixed_blind": "4",
+      "fixed_aware": "4"
+    },
+    "aware_paths": {
+      "B": 21870,
+      "CB": 6480,
+      "CFB": 1002,
+      "CFA": 2526,
+      "CA": 927
+    }
+  },
+  "10": {
+    "rows": 32805,
+    "shortcuts": {
+      "history_A": 21627,
+      "history_violations": 11592,
+      "unrefuted_A": 7209,
+      "unrefuted_violations": 2682,
+      "unrefuted_exposed": 7209
+    },
+    "coarse": {
+      "contradicted": {
+        "safe": 0,
+        "unsafe": 4878,
+        "undecided": 16992
+      },
+      "compatible": {
+        "safe": 0,
+        "unsafe": 144,
+        "undecided": 10791
+      }
+    },
+    "mean_cost": {
+      "B": "4",
+      "C": "9/2",
+      "F": "5",
+      "CF": "40019/7290",
+      "sequential_blind": "4",
+      "sequential_aware": "4",
+      "fixed_blind": "4",
+      "fixed_aware": "4"
+    },
+    "aware_paths": {
+      "B": 32805
+    }
+  },
+  "11": {
+    "rows": 32805,
+    "shortcuts": {
+      "history_A": 21627,
+      "history_violations": 11826,
+      "unrefuted_A": 7209,
+      "unrefuted_violations": 3204,
+      "unrefuted_exposed": 7209
+    },
+    "coarse": {
+      "contradicted": {
+        "safe": 0,
+        "unsafe": 4590,
+        "undecided": 17280
+      },
+      "compatible": {
+        "safe": 0,
+        "unsafe": 0,
+        "undecided": 10935
+      }
+    },
+    "mean_cost": {
+      "B": "4",
+      "C": "9/2",
+      "F": "5",
+      "CF": "11/2",
+      "sequential_blind": "4",
+      "sequential_aware": "4",
+      "fixed_blind": "4",
+      "fixed_aware": "4"
+    },
+    "aware_paths": {
+      "B": 32805
+    }
+  }
+}
