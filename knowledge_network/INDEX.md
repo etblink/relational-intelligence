@@ -111,6 +111,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [18 December RI reassessment](../research/RI_REASSESSMENT_2026_12_18.md) — follows the 15 December consolidation. Pause pricing variants and prioritize selective revision, recovery and the cost of retaining evidence.
 
+[RWSP-08 | Selective rollback](../research/protected_edits/rollback/README.md) — depends_on RWSP-07, target-relative compression and RI-LEAN-06, related_to Aster and selective revalidation. On 5,832 ternary-row histories the minimum additional memory given the current row and ordered obligations is three bits for a specified withdrawal and four for either. With three bits and latest-step recovery guaranteed, 720 earlier-withdrawal abstentions are necessary and attained. Provisional L1.
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
 [Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.
