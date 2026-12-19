@@ -1,0 +1,51 @@
+{
+  "names": [
+    [
+      "Ring",
+      "support"
+    ],
+    [
+      "Ring",
+      "opposition"
+    ],
+    [
+      "Lake",
+      "support"
+    ],
+    [
+      "Lake",
+      "opposition"
+    ],
+    [
+      "Fold",
+      "support"
+    ],
+    [
+      "Fold",
+      "opposition"
+    ]
+  ],
+  "totals": {
+    "settings": 256,
+    "outputs": 1536,
+    "minimal_sets": 1952,
+    "multiple_routes": 608,
+    "without_route": 448,
+    "mandatory_queries": 2808,
+    "union_wrong": 8064,
+    "initial_unresolved": 39808,
+    "common_labels": 55392,
+    "fixed_queries": 14500,
+    "fixed_budget": 3584,
+    "fixed_forced": 32942,
+    "fixed_unresolved": 22450,
+    "adaptive_queries": 7758,
+    "adaptive_budget": 3584,
+    "adaptive_forced": 40958,
+    "adaptive_unresolved": 14434,
+    "low_queries": 8256,
+    "low_budget": 3568,
+    "low_forced": 47755,
+    "low_unresolved": 7637
+  }
+}
