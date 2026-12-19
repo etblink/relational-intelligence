@@ -1,0 +1,85 @@
+{
+  "current": {
+    "Fold": [
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "reply_removed": {
+    "Fold": [
+      "G",
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "restored": {
+    "Fold": [
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "new_fixed_partition": {
+    "Fold": [
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "new_unlinked": {
+    "Fold": [
+      "G",
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "count_withdrawn": {
+    "Fold": [
+      "G"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "broader_fault_bound": {
+    "Fold": [
+      "G",
+      "S"
+    ],
+    "geometry_only_Ring": [
+      "O"
+    ]
+  },
+  "same_partition_twins": [
+    [
+      [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      0,
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      1,
+      0
+    ]
+  ]
+}

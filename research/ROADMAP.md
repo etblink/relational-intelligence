@@ -14,6 +14,8 @@ L0 administratively complete; L1 is the sole active gate (owner authorized 2026-
 
 [15 December research consolidation and next priorities](RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
 
+[18 December research reassessment](RI_REASSESSMENT_2026_12_18.md) connects protected edits, BFSS witnesses and Aster. The next priority is selective revision after evidence changes, including what must be retained for recovery.
+
 ## Tracks
 
 - RWSP: direct neural weight construction and editing, beginning with known computations and replication.

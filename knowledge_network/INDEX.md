@@ -107,6 +107,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RWSP-06 | When should a forecast be checked before acting?](../research/protected_edits/preaction/README.md) — depends_on RWSP-05, RWSP-04, RI-LEAN-06 and costed diagnostic stopping. A compatible check can still admit an unsafe action. Separate current interval evidence from the forecast used to price checks. Five movement budgets, 32,805 weighted cases each. Changing departure weights reverses the cost ranking while preserving the error bound. Provisional L1.
 
+[RWSP-07 | What survives until use?](../research/protected_edits/time_of_use/README.md) — depends_on RWSP-06, channel expiry, Aster R2 and RWSP-01. Delayed checks of the same epoch can lose valid decisions. After replacing a protected direction, 432 of 1,320 revisions admit a rank-one repair, 696 are impossible and 192 retain the zero edit. Provisional L1.
+
+[18 December RI reassessment](../research/RI_REASSESSMENT_2026_12_18.md) — follows the 15 December consolidation. Pause pricing variants and prioritize selective revision, recovery and the cost of retaining evidence.
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
 [Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.

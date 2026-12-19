@@ -1,0 +1,7 @@
+# RWSP-07 | Follow-up on the original protected-edit objective
+
+The timing study and archive replay motivate a separate question about application after revision. This transfer was chosen after seeing their outcomes. It is independent of the numerical movement thresholds.
+
+Reuse [RWSP-01](../README.md) at 8a815ec840d23ad6098e59e75e32988eaff8c9a1, source check.py Git blob d30d339f740162be6c62217a7d1e441c6a66c4c8. On its 16 binary input and 81 ternary request matrices use each of its four single protected directions. Retain every initially feasible request and the canonical exact edit produced by prepare. Replace that protected column by each of the same four directions including itself. Hold all requested responses fixed. Test whether the old edit still works, whether a minimum Frobenius norm correction in the free directions suffices, or whether the revised request is impossible. Count changed and unchanged revisions separately. No assumption that every change requires a repair.
+
+Compare with direct_fit on the revised system and with the correction obtained by solving the stacked original constraints by pseudoinverse. Require exact agreement, no damage to preserved responses, zero update on unchanged protections and an explicit impossibility witness. Include a higher-dimensional retained protection, sensitivity near collapse and a case where undoing the requirement does not identify the previous edit. No new model, learned adaptation, real update or scientific qualification. Scope is a fixed linear layer and stored constraints.
