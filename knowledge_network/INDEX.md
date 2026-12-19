@@ -2,6 +2,27 @@
 
 Each record has one canonical location; link rather than duplicate. Use typed relations such as motivates, specifies, depends_on, tests, supports, challenges, supersedes and related_to. A related_to or motivates link does not imply proof dependency. Pin external code, mathematical results and model revisions before a qualified result relies on them. Preserve negative evidence as first-class nodes.
 
+## Find a research record
+
+[Current direction and reuse guide](../research/RI_CONSOLIDATION_2026_12_19.md) · [Roadmap](../research/ROADMAP.md) · [Open obligations](../research/OPEN_QUESTIONS.md)
+
+- [Foundations and mathematical bridges](#foundations-and-mathematical-bridges)
+- [Program decisions](#program-decisions)
+- [Formal results and BFSS witnesses](#formal-results-and-bfss-witnesses)
+- [Protected edits and rollback](#protected-edits-and-rollback)
+- [Withdrawal and validation](#withdrawal-and-validation)
+- [Information and knowledge certificates](#information-and-knowledge-certificates)
+- [Provenance and mathematics applications](#provenance-and-mathematics-applications)
+- [Aster and source verification](#aster-and-source-verification)
+- [External project inquiries](#external-project-inquiries)
+- [Cross-project source intake](#cross-project-source-intake)
+- [Governance and laboratory preparation](#governance-and-laboratory-preparation)
+- [Learning and revision](#learning-and-revision)
+- [Aster archive studies](#aster-archive-studies)
+- [Costs and calibration](#costs-and-calibration)
+
+## Core records
+
 | Node | Canonical record | Related nodes |
 |---|---|---|
 | F0 | [Foundations](../charter/FOUNDATIONS.md) | motivates F1,F2,F3,F5 |
@@ -20,6 +41,8 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 Current index is human-maintained. Future machine-readable representation must preserve edge types, provenance, context and open status. No qualified cross-project dependency has yet been asserted.
 
 Operational links: [active L1 tracker](https://github.com/etblink/relational-intelligence/issues/28), [historical L0 tracker](https://github.com/etblink/relational-intelligence/issues/1), [issue-to-obligation map](../research/OPEN_QUESTIONS.md), [contribution process](../CONTRIBUTING.md). These coordinate the research graph rather than duplicate its scientific records.
+
+## Foundations and mathematical bridges
 
 [Agape starting sources](AGAPE_SOURCES.md) — motivates F0. Begin further Agape inquiry with the four conversations in the recorded order. Substantive source review remains open.
 
@@ -69,11 +92,19 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [LAP-12 — Adaptive stability versus rigidity](../research/agape/LAP_12_ADAPTIVE_STABILITY.md) — motivated by owner adaptability hypothesis; related_to LAP-8–11 and F5. Five fixed-incidence shape directions, strict balance minimum with nonzero strain response, invertible finite contraction versus terminal information loss. Stability is not inherently rigidity; autonomous adaptability remains open. Provisional analytical scope, no architecture or qualification.
 
+## Program decisions
+
 [15 December research consolidation and next priorities](../research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
 
-[Aster retained evidence](../research/aster_retained/README.md) — follows Aster context and RI consolidation. Same-budget guided/fixed fresh-decision comparison after one companion invalidation and replacement, stale certainty and third-profile controls. Same-author oracle checks; no source-native access claim or qualification.
+[18 December RI reassessment](../research/RI_REASSESSMENT_2026_12_18.md) — follows the 15 December consolidation. Pause pricing variants and prioritize selective revision, recovery and the cost of retaining evidence.
+
+[19 December consolidation](../research/RI_CONSOLIDATION_2026_12_19.md) — supersedes prior sequencing, preserves the historical decisions and connects the research areas to one selective revision task.
+
+## Formal results and BFSS witnesses
 
 [RI-LEAN-01](../research/formal/RI_LEAN_01_RECEIPT.md) — strict Lean 4.34.1 kernel pass for exact per-pair one-error recurrence and withdrawal countercontrol; six axiom-audited roots. Related_to Aster retained evidence and F5. No Python verification, LAP qualification, new gate or physical access claim.
+
+[RI-LEAN-02](../research/formal/RI_LEAN_02_RECEIPT.md) — formalizes the mismatch criterion used in [calibration drift](../research/calibration_drift/README.md). See the receipt for the precise scope.
 
 [RI-LEAN-03](../research/formal/RI_LEAN_03_RECEIPT.md) — LAP-8–10 first scalar spectral formalization: sharp protected minimum/equality, positive ordered response injectivity and rank/product counterexamples. Strict 11-root Lean/Mathlib pass #49685819772; exact source correspondence and R1/R2 REDs preserved. No full source-matrix, physical or scientific qualification.
 
@@ -95,6 +126,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-LEAN-06](../research/formal/RI_LEAN_06_RECEIPT.md) — depends_on RI witness sufficiency, incremental coverage and withdrawal; related_to F5-P3, F2. R3 strict kernel pass #49714491211, ten generic linear-map theorem roots and two compiled-module consumers, no forbidden axioms; complete kernel parameterization explicit. R1/R2 REDs preserved. No verified implementation, physical access or wider scientific qualification.
 
+## Protected edits and rollback
+
 [RWSP-01 | Exact protected linear edits](../research/protected_edits/README.md) — depends_on RI-LEAN-06 factorization and defect criteria, related_to BFSS witness scrambling, witness sufficiency and Yao FWSP v4. Two exact solvers agree on 7,776 small synthetic cases. Error decomposition separates fixed-feature and protection costs. Archived Fock coefficients distinguish target visibility from selective access. Provisional L1 only, no model editing or new qualification.
 
 [RWSP-02 | Least-cost observations](../research/protected_edits/acquisition/README.md) — depends_on RWSP-01, related_to RI-LEAN-06 and target-directed inquiry. Exact linear response with synthetic box errors and edit-size limits. Of 450 decisions, 193 feasible and 20 false acceptances from checking separate minima. Changing the size metric removes all 12 pair requirements in the grid. A separate precision control still requires a pair. Provisional L1.
@@ -109,9 +142,9 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RWSP-07 | What survives until use?](../research/protected_edits/time_of_use/README.md) — depends_on RWSP-06, channel expiry, Aster R2 and RWSP-01. Delayed checks of the same epoch can lose valid decisions. After replacing a protected direction, 432 of 1,320 revisions admit a rank-one repair, 696 are impossible and 192 retain the zero edit. Provisional L1.
 
-[18 December RI reassessment](../research/RI_REASSESSMENT_2026_12_18.md) — follows the 15 December consolidation. Pause pricing variants and prioritize selective revision, recovery and the cost of retaining evidence.
-
 [RWSP-08 | Selective rollback](../research/protected_edits/rollback/README.md) — depends_on RWSP-07, target-relative compression and RI-LEAN-06, related_to Aster and selective revalidation. On 5,832 ternary-row histories the minimum additional memory given the current row and ordered obligations is three bits for a specified withdrawal and four for either. With three bits and latest-step recovery guaranteed, 720 earlier-withdrawal abstentions are necessary and attained. Provisional L1.
+
+## Withdrawal and validation
 
 [RI-WD-01 | Discovering withdrawal dependencies](../research/provenance/withdrawal_discovery/README.md) — follows RWSP-08 and selective provenance revalidation, related_to Aster and declaration intake. Anonymous monotone withdrawal queries recover all minimal evidence sets on two fixed evaluators. Small retained sets resolve more unseen labels at the short budget. Adaptive selection completes in fewer queries. Direct and mediated dependencies can remain indistinguishable. Provisional L1.
 
@@ -123,7 +156,13 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-05 | Rule failure or reporting error?](../research/provenance/assumption_diagnosis/README.md) — tests RI-WD-04 and applies RI-LEAN-06 to Boolean polynomial compatibility. Eight answer changes separate the clean cubic example from two closest quadratic tables. Decisive rechecks recover the correct verdict under a one-error limit. Shared mistakes and two errors can defeat it. Provisional L1.
 
+[RI-WD-06 | Shared source regression](../research/provenance/shared_origin/README.md) — tests the source boundary of RI-WD-05 with the earlier RI-WD-04 witness. Reuses Aster origin checks and selective revalidation. Same-author exploratory L1.
+
+## Information and knowledge certificates
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
+
+[Adaptive information consolidation](../research/quantum_information/RI_ADAPTIVE_INFORMATION_CONSOLIDATION.md) — historical assessment of coverage and retention studies, related_to target-directed inquiry.
 
 [Repeated adaptive coverage R1/R2](../research/quantum_information/RI_REPEATED_COVERAGE_RESULTS.md) — depends_on repeated adaptive coverage handoff and RI-LEAN-06; exact maintained solving/dependency transform, 825/825 target certificates over 180 synthetic events; R2 event-aware rebuild comparison 1.43x summed-median speed ratio, 38.9% fewer counted eliminations, mixed traced memory and coefficient growth. Local replay hashes verified; not Lean-qualified implementation or byte-bounded policy.
 
@@ -167,6 +206,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Relational knowledge certificates — consolidation](../research/quantum_information/RI_KNOWLEDGE_CERTIFICATES.md) — synthesizes F2/F5, RI-LEAN-05/06 within scope, adaptive information, channel calibration/expiry, invariants, cycle audit and conflict repair. Research-level common record, not a new schema or foundation; distinguishes applicability, compatibility, determination, precision and disposition. Reuse-first Aster/provenance handoff; stop narrow synthetic expansion pending concrete gap. Documentary only, no new qualification or gate.
 
+## Provenance and mathematics applications
+
 [Selective provenance revalidation](../research/provenance/RI_SELECTIVE_REVALIDATION_RESULTS.md) — depends_on knowledge certificates, Aster and SCC provenance audit. Verified real SCC-TV historical source/consumer pin distinction; 24 counterfactual overlay/restoration events, 216 predicate checks, 62 versus 216 update evaluations, 29 stale unsupported positives. Supplied typed dependencies, no timing/query/storage advantage or autonomous discovery; no actual admission, qualification or gate change.
 
 [RI-LEAN-06 declaration dependency intake](../research/provenance/RI_DECLARATION_DEPENDENCY_RESULTS.md) — depends_on selective provenance revalidation and RI-LEAN-06 receipt. Actual three-revision source/consumer/workflow comparison; 16 local declarations and 16 visible edges, 48 lexical-vs-literal row checks; each consumer has two transitive visible primary theorem references. Only rank-loss proof block changes; module build still required. Candidate source edges, not kernel completeness, semantic necessity or new qualification.
@@ -183,7 +224,11 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [BD-to-AM reuse inquiry](../research/provenance/RI_BD_AM_REUSE_INQUIRY.md) — source-bound normalization bridge from qualified BD frozenFiber to originalFixed52Seed; conditional ordered color-square contraction using G3A orthogonality and historical J scalar-order repair. Candidate analytical route, K/profile/H3 binding still open; no new proof qualification, donor edit or measured retrieval benefit.
 
+[BD-to-AM reuse outcome](../research/provenance/RI_BD_AM_REUSE_OUTCOME.md) — donor explicitly adopted both RI interfaces; BE/BF/BG/BH/BI strict success, tested BE/BF/BI sources and logs verified, BJ pending at snapshot. Useful transfer, not controlled RI performance or physical membership.
+
 [Scientific question formulation — external intake](../research/provenance/RI_SCIENTIFIC_QUESTION_FORMULATION_INTAKE.md) — PBS episode, Battleday/Gershman v2, AstroInsight and ASTRA publisher sources; compares F2/F5, bounded rival construction, Aster, family audit and cost-aware stopping. Distinguishes premise validation, representation/target revision and scientific judgment; candidate demonstrator design only, no new architecture, qualification or private archive ingestion.
+
+## Aster and source verification
 
 [Aster verified rule-version inquiry](../research/aster_rule_provenance/README.md) — extends Aster context and scientific question formulation; replaces unverified two-profile cap with stipulated reliable version links. 60,480 synthetic cases; 6,720 old-version decisions recovered, 53,760 fresh open, no wrong cap-free decisions; guided 26,336 vs fixed 36,704 queries. Old cap 7,808 wrong and 36,736 incompatible. Strong oracle/grouping premise, wrong-positive countercontrol, no independent qualification or real archive access.
 
@@ -191,15 +236,15 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Aster integrated inquiry](../research/aster_integrated_inquiry/README.md) — reuses original archive evaluator and combines context/version applicability, grouped origin inquiry and revision; seven designed cases, 43 reference checks, same Fold decisions with 8 vs 9 queries, reopens on witness loss and preserves geometry-only Ring. Supplied typed grammar/oracle, same-author reference, no scientific qualification or new gate.
 
-[BD-to-AM reuse outcome](../research/provenance/RI_BD_AM_REUSE_OUTCOME.md) — donor explicitly adopted both RI interfaces; BE/BF/BG/BH/BI strict success, tested BE/BF/BI sources and logs verified, BJ pending at snapshot. Useful transfer, not controlled RI performance or physical membership.
-
-[Aster independent challenge request](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_REQUEST.md) — frozen R1 candidate, focused independent reconstruction and novel bounded counterexample request; review not received, no qualification or gate change.
+[Aster independent challenge request](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_REQUEST.md) — frozen R1 candidate, focused independent reconstruction and novel bounded counterexample request; the subsequent [R1 review and R2 disposition](../research/aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md) records the partial review and its limits.
 
 [Aster integrated inquiry — independent R1 review and R2 disposition](../research/aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md) — preserves the [owner-supplied Claude review](../research/aster_integrated_inquiry/INDEPENDENT_REVIEW_CLAUDE_R1.md), 8,196 reviewed states and 8,120 reported truth runs, one-fault premise and indistinguishable twin limits; additive R2 explicit empty-fiber and per-pair availability interface, 64 R1 equality checks and 4,096 local access-mask comparisons, one-step diagnostic witness, unresolved corruption control. Partial independent R1 review; same-author R2 checks, no new qualification or gate.
 
 [Aster R3 missing observation request](../research/aster_integrated_inquiry/R3_WITNESS_REQUEST_RESULTS.md) — reuses Aster context semantics and R2/Claude twin; generates 8 primitive questions, one exact complete separator of 2 opposing-target pairs, 128 table checks; hypothetical same-context Q measurement resolves Fold without necessarily determining link, unrelated calibration cannot. Supplied grammar/bridge, no independent R3 qualification, model or gate.
 
 [Witness request transfer — channel cross-talk](../research/witness_transfer/README.md) — reuses Aster R3 pair separation and channel calibration: 317 generated preparations, 50,086 pairs, finite family one-query gap 1/10 on grid, two-query margin 1/4; 1,585 single and 250,430 pair checks. Continuous-family perpendicular collision and arbitrarily-small cross-talk under positive error. Same-author transfer, supplied physical/access model, no hardware or independent qualification.
+
+## External project inquiries
 
 [HiVenues editor witness inquiry](../research/provenance/RI_HIVENUES_EDITOR_WITNESS_INQUIRY.md) — read-only transfer to actual rejected operator gate; #374/#398, unmerged PR399. Separate same-revision projection fidelity and selected-object edit transport from operator comprehension, propose scoped W1/W2 diagnostics, preserve existing donor redesign authority. Retrospective analysis, no donor changes, new test or qualification.
 
@@ -211,6 +256,7 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [EBMM and revision robustness](../research/quantum_information/RI_EBMM_RESEARCH_TRANSFER.md) — owner-identified methodological connection; read-only pinned EBMM governance, historical stop and implementation audit. Candidate transfer: regime robustness, holdout discipline, cost accounting and decision-relevant stopping. No empirical market validation of RI, EBMM state change or capital authorization.
 
+## Governance and laboratory preparation
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
 
@@ -252,6 +298,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Hosted execution feasibility design](../research/freeze/hosted-execution-design.md) — owner-approved T2 direction, candidate comparison, trusted control plane / restricted worker boundary, non-inference screening and persistent custody obligations. No dispatch or host qualification.
 
+## Learning and revision
+
 [Review-rule study](../research/review_rule/README.md) — related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Exact one-withdrawal predictions under two stipulated rules. [L1 scope update](../research/L1_ACTIVATION.md#minimum-sufficient-rigor) records the HOST-0 pause. No qualification or RSR implementation.
 
 [Hidden review rules and adaptive questions](../research/rule_transfer/README.md) — follows the review-rule study, related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Tests a fixed schedule against adaptive inquiry under a stipulated rule family. Preserves the failure of identification with a target-specific exception. Exploratory only.
@@ -284,11 +332,17 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [Decision transfer with incomplete views](../research/calibrated_views/README.md) — extends [the aligned memory study](../research/aligned_memory/README.md), tests F1 and F2 and uses the [F5 observation criterion](../specifications/STRUCTURAL_COUNTERFACTUALS.md). Preserves [single-panel calibration limits](../research/calibrated_views/EVIDENCE.md#matching-one-panel-or-two), [which questions can settle a decision](../research/calibrated_views/EVIDENCE.md#which-question-buys-an-answer) and [dependence on question order](../research/calibrated_views/EVIDENCE.md#does-the-order-matter). Exploratory L1 evidence.
 
+## Aster archive studies
+
+[Aster retained evidence](../research/aster_retained/README.md) — follows Aster context and RI consolidation. Same-budget guided/fixed fresh-decision comparison after one companion invalidation and replacement, stale certainty and third-profile controls. Same-author oracle checks; no source-native access claim or qualification.
+
 [The Aster archive](../research/archive_revision/README.md) — combines [revision](../research/review_rule/README.md), [source dependence](../research/source_inquiry/README.md) and [incomplete views](../research/calibrated_views/README.md). Relates F1 incidence and F2 evidence to F5 inquiry before a correction. Preserves [the cost of planning ahead](../research/archive_revision/EVIDENCE.md#the-price-of-asking-ahead) and [wrong answers under repeated meanings](../research/archive_revision/EVIDENCE.md#when-two-words-can-name-one-check). Synthetic L1 prototype. No private archive intake or L5 execution.
 
 [Two questions before the archive closes](../research/aster_meaning/README.md) — extends [the Aster archive](../research/archive_revision/README.md), tests F1 equivalence through incidence and F2 revision, and applies [F5](../specifications/STRUCTURAL_COUNTERFACTUALS.md) to choosing a second observation. Preserves [the finite equivalence bound](../research/aster_meaning/EVIDENCE.md#what-observations-establish) and [the exchange of cases at equal scores](../research/aster_meaning/EVIDENCE.md#what-survives-an-arrival). Exploratory L1 only.
 
 [Aster and the missing check](../research/aster_context/README.md) — extends [operational equivalence](../research/aster_meaning/README.md). Relates F1 context and F2 fallible evidence to [F5](../specifications/STRUCTURAL_COUNTERFACTUALS.md). Preserves [minimal historical requirements](../research/aster_context/EVIDENCE.md#how-much-history-is-needed) and [a reversal under a third profile](../research/aster_context/EVIDENCE.md#a-direct-challenge-to-the-cap). Exploratory L1 only.
+
+## Costs and calibration
 
 [Cost-aware inquiry](../research/cost_inquiry/README.md) — extends [continued inquiry](../research/continued_inquiry/README.md), relates to F2/F5 and the Frames of Reality inquiry premise. Three prespecified existing stopped states; exact finite lookahead, separate pathwise relational burden cap, investigator cost and uncertain frame prevalence. Preserves same-author reference checks, bounded replay, limits of immediate-gain stopping, and the negative policy-transfer control. Related_to AGAPE/LAP as philosophical motivation only; not qualification or new architecture.
 

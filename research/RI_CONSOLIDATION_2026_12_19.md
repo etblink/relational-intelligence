@@ -1,0 +1,49 @@
+# Relational Intelligence · Current research guide
+
+19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
+
+**Prioritize one capability. Can a learner discover that two checks depend on the same source, then revise only the conclusions that lost their justification?** Use the existing Aster, protected-edit and provenance work together. Pause further variations of query prices, error counts and polynomial degrees until a specific unresolved decision requires one.
+
+This updates the sequencing in the [15 December consolidation](RI_CONSOLIDATION_2026_12_15.md) and [18 December reassessment](RI_REASSESSMENT_2026_12_18.md). The goal remains intelligible, revisable learning that respects people affected by its decisions. Retaining evidence under a resource limit is one way to test progress. A solver supplied with the right assumptions has yet to demonstrate that it can acquire them.
+
+## A result that changes how we review evidence
+
+In [RI-WD-06](provenance/shared_origin/README.md), two analyses used the same generator. One deliberately wrong sign changed 16 answers while preserving the primary summary and both headline conclusions. A point preserved in an earlier study caught the difference. The original calculation passed.
+
+That finding limits how we use [RI-WD-05](provenance/assumption_diagnosis/README.md). Its single-report guarantee counts changed answers. A common origin can affect many answers at once. Before applying a fault bound, name the unit that can fail and trace which observations it can affect. A test of the input contract and a test of the calculations that consume it answer different questions.
+
+## One path through the existing work
+
+Use the [knowledge certificate fields](quantum_information/RI_KNOWLEDGE_CERTIFICATES.md#3-research-level-record-fields-not-a-new-wire-format) for the evidence record. Keep the original sources and counterexamples with their studies. The following table identifies what each part contributes to a single decision.
+
+| Decision | Reuse first | What is still missing |
+|---|---|---|
+| What must be preserved? | [F2 evidence semantics](../specifications/EPISTEMIC_SEMANTICS.md), [protected edits](protected_edits/README.md), [selective rollback](protected_edits/rollback/README.md) | Distinguish restoring a past state from satisfying still-valid obligations. RWSP-08 assumes independent justification of the surviving requirement. |
+| Do reports share a failure source? | [Aster origins](aster_origin_witness/README.md), [RWSP-03](protected_edits/shared_errors/README.md), [source-group repair](quantum_information/RI_CONFLICT_REPAIR_RESULTS.md) | Replace supplied origin answers with inspectable evidence of which inputs and operations were actually shared. Similar outputs alone leave this open. |
+| Does the missing evidence matter? | [Witness sufficiency](quantum_information/RI_WITNESS_SUFFICIENCY.md), [RI-LEAN-06](formal/RI_LEAN_06_RECEIPT.md), [withdrawal discovery](provenance/withdrawal_discovery/README.md) | A hidden dependency may be direct or mediated. Check the assumptions behind the observation map and the decision predicate. |
+| Which check could change the answer? | [Aster R3](aster_integrated_inquiry/R3_WITNESS_REQUEST_RESULTS.md), [criterion repair](provenance/criterion_repair/README.md), [interaction tests](provenance/evidence_adequacy/README.md) | Establish that an available observation separates the rival explanations, including any shared blind spot. With no credible separator, retain uncertainty. |
+| What survives a correction? | [Retained evidence](aster_retained/README.md), [selective revalidation](provenance/RI_SELECTIVE_REVALIDATION_RESULTS.md), [FIXED52 dependency test](provenance/fixed52_moment_dependency/README.md) | Compare selective revision against complete replay on a fresh dependency, with the same retained information and access. |
+
+### Where to stop and where to extend
+
+- **Origins and shared errors.** Reuse the existing Aster rules and their [partial independent review](aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md). Count independent support separately for each claim. Do not infer a causal origin from agreement.
+- **Weight-space programming.** Keep the eight [protected-edit studies](../knowledge_network/INDEX.md#protected-edits-and-rollback) as the mathematical test case. The next comparison should challenge the assumed independence of a later obligation. No model or architecture decision follows.
+- **BFSS and formal mathematics.** Reuse the [six formal receipts and witness calculations](../knowledge_network/INDEX.md#formal-results-and-bfss-witnesses) within their stated domains. [BD-to-AM](provenance/RI_BD_AM_REUSE_OUTCOME.md) records actual research uptake. It supplies no controlled measure of RI performance. Keep donor qualifications attached to their original statements.
+- **Foundations.** Preserve [LAP-12](agape/LAP_12_ADAPTIVE_STABILITY.md), [Agape continuity](agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md#owner-directed-continuity-disposition) and the [RSR boundary](../knowledge_network/RSR_FORWARD.md). Incidence Before Identity motivates tracing the relation between reports. SCC applies to the checker and its own assumptions. Questions of agency, consent and whose interests the protections serve remain open.
+- **Program gate.** [#28](https://github.com/etblink/relational-intelligence/issues/28) remains L1. [#32](https://github.com/etblink/relational-intelligence/issues/32) is still open with the formal precheck blocked and HOST-0 paused. [#12](https://github.com/etblink/relational-intelligence/issues/12) remains forward. No new gate, model access, LAB-0 execution, qualification or infrastructure restart.
+
+## The next comparison
+
+Use one held-out source change in a different existing RI computation. The new shared-origin example is a known regression case and cannot serve as that holdout. Freeze the expected consequences independently before testing a dependency-aware method. Give it the source and permitted observations, withholding the answer key and dependency graph.
+
+1. Keep a shared-input case, two independent computations with coincident outputs, a harmless rewrite and a genuinely unrelated later obligation. Include an inaccessible source with no distinguishing observation.
+2. Compare the proposed method against a chronological replay with equal storage and query budgets. Use full recomputation as the reference. Score lost valid obligations, unsupported definite answers, justified abstentions and actual work separately.
+3. Require a trace from the changed input to each revised conclusion and a reason for each retained conclusion. If both methods tie, keep the simpler route. If access alone prevents a verdict, record the missing observation and stop. Preserve the counterexample if the proposed method loses.
+
+This is a proposed research comparison within the current scope. Independent adjudication remains necessary before promoting a capability claim.
+
+## Maintenance and review scope
+
+The review resolved all 159 distinct research Markdown files linked directly from the baseline [knowledge index](https://github.com/etblink/relational-intelligence/blob/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff/knowledge_network/INDEX.md). It examined the source-sensitive studies and prior decisions in detail. The count includes plans, receipts and review documents. It excludes transitive links, and it is not a count of experiments replicated. The [previous README](https://github.com/etblink/relational-intelligence/blob/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff/README.md) and [roadmap](https://github.com/etblink/relational-intelligence/blob/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff/research/ROADMAP.md) both summarized the same 19 early studies. The index now provides subject navigation and preserves the original entries.
+
+Maintain the README as the entry point, the roadmap as the gate and track map, this guide as the current decision, and the knowledge index as the study catalog. Update the specific study when evidence changes. Keep superseded decisions linked as dated history.

@@ -43,4 +43,6 @@ The table above records administrative dispositions and retained scientific burd
 | L1-BUILD | [#31](https://github.com/etblink/relational-intelligence/issues/31) | BUILD_REVIEW_COMPLETE — scoped source review; execution and freeze checks retained |
 | L1-FREEZE | [#32](https://github.com/etblink/relational-intelligence/issues/32) | OPEN — HOST-0 and further infrastructure work paused. FZ-PRECHECK BLOCKED. [Scope update](L1_ACTIVATION.md#minimum-sufficient-rigor) |
 
-[Exploratory review-rule study](review_rule/README.md) records a separate synthetic result. It creates no additional gate requirement.
+## Exploratory priority
+
+The [current research guide](RI_CONSOLIDATION_2026_12_19.md) connects the earlier [review-rule study](review_rule/README.md) to selective revision after a shared source changes. This is separate from the formal obligations above.
