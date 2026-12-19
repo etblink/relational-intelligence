@@ -1,0 +1,19 @@
+# RWSP-04 | Prospective test of difference calibration
+
+18 December 2026 Pacific. Provisional L1 under [#28](https://github.com/etblink/relational-intelligence/issues/28). Base d916891b4f4ac1f38be7ee6740cf05e32fd2781c. [RWSP-03](../shared_errors/README.md) found that passive matching signs cannot establish shared origin with unrestricted future errors. [RWSP-02](../acquisition/PLAN.md) fixes the inputs, prices, coefficient caps and tolerances. Reuse the ordered responses in [RWSP-01](../witness.json) and the nominal factorization criterion from [RI-LEAN-06](../../formal/RI_LEAN_06_RECEIPT.md).
+
+## Question and change of assumptions
+
+Can historical differences between residuals certify a cheaper or previously unavailable protected linear response when no source identities are supplied? Keep the original nominal target (0,1), additive absolute error boxes, and squared coefficient cap. Historical calibration was simultaneous, on a reference where nominal contrasts are known. Only differences of residuals can be retrieved, so a common reference offset cancels. No historical absolute bounds are supplied.
+
+For this study assume a warranted bound h on the change of every pairwise residual difference between calibration and use. Test the cost of losing that premise. For any connected component of retrieved comparisons the archived differences determine s_i up to a component constant. Require |(e_i-e_j)-(s_i-s_j)| <= h for all pairs within it, including pairs inferred by an exact path. No intercomponent comparison is known. Current e_i obey the original radii. Neither shared origin nor independent randomness is assumed. Check any incompatible constraints before inferring a decision.
+
+## Frozen grid
+
+Use all 450 archived decisions. In the order P, first option, second option use three calibration representatives (0,0,0), (0,1/200,-1/200), (1/100,-1/100,-1/100). Test h = 0, 1/100, 1/50, 1/20, 2/5. For each, compare no retrieval, each of the three single edges, and complete recovery via two edges. Retrieval concerns old records, separate from purchase of live probes. Give the prior price, count and alphabetical tie order priority for purchase, then use minimum squared norm for chosen coefficients. Count the fewest historical comparisons sufficient to attain the full-information price, or to certify impossibility with all comparisons available. If full information fails, count zero comparisons for impossibility only if one can certify it without knowing the values of missing contrasts. Keep passive abstention distinct from certifying impossibility. Report the comparison count for feasible cases separately. This is a retrospective subset minimum, not a policy knowing which outcomes to ask for in advance.
+
+## Falsification checks
+
+- Compare an exact construction through a common unknown offset to a second solver based on projected inequality vertices. Test nominal responses, worst-case errors, coefficient caps and price decisions. Reproduce all original no-retrieval decisions and weights and recover the full box at h = 2/5. No improvement as h increases or deterioration as information is added. Enumerate the price and feasibility gains, including positive h separately.
+- Expect at least one positive-h benefit. Evaluate the shortcut that silently treats differences as constant, counting selected readouts that can violate the actual tolerance. Check common offset invariance, sensitivity at the P-minus-A boundary, equal histories with different future errors, and an inconsistent calibration control. Distinguish absolute and normalized sharing. Preserve discrepancies and any repairs.
+- No assumptions of real probe availability, shared-source recognition, independence of errors or a validated drift rate. Synthetic mathematics, same authorship. No model access, LAB-0, gate change, donor edits, paid compute, deployment or scientific qualification.

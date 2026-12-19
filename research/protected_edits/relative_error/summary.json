@@ -1,0 +1,81 @@
+{
+  "by_drift": {
+    "0": {
+      "decisions": 1350,
+      "box_feasible": 579,
+      "full_feasible": 873,
+      "new": 294,
+      "cheaper": 142,
+      "zero_drift_unsafe": 0,
+      "unsafe_same_purchase": 0,
+      "min_edges_0": 437,
+      "impossible_edges_0": 360,
+      "min_edges_1": 360,
+      "impossible_edges_1": 27,
+      "min_edges_2": 76,
+      "impossible_edges_2": 90
+    },
+    "1/100": {
+      "decisions": 1350,
+      "box_feasible": 579,
+      "full_feasible": 793,
+      "new": 214,
+      "cheaper": 106,
+      "zero_drift_unsafe": 134,
+      "unsafe_same_purchase": 7,
+      "min_edges_0": 473,
+      "impossible_edges_0": 360,
+      "min_edges_1": 258,
+      "impossible_edges_1": 75,
+      "min_edges_2": 62,
+      "impossible_edges_2": 122
+    },
+    "1/50": {
+      "decisions": 1350,
+      "box_feasible": 579,
+      "full_feasible": 715,
+      "new": 136,
+      "cheaper": 74,
+      "zero_drift_unsafe": 245,
+      "unsafe_same_purchase": 4,
+      "min_edges_0": 505,
+      "impossible_edges_0": 360,
+      "min_edges_1": 192,
+      "impossible_edges_1": 140,
+      "min_edges_2": 18,
+      "impossible_edges_2": 135
+    },
+    "1/20": {
+      "decisions": 1350,
+      "box_feasible": 579,
+      "full_feasible": 626,
+      "new": 47,
+      "cheaper": 25,
+      "zero_drift_unsafe": 380,
+      "unsafe_same_purchase": 11,
+      "min_edges_0": 554,
+      "impossible_edges_0": 378,
+      "min_edges_1": 72,
+      "impossible_edges_1": 221,
+      "min_edges_2": 0,
+      "impossible_edges_2": 125
+    },
+    "2/5": {
+      "decisions": 1350,
+      "box_feasible": 579,
+      "full_feasible": 579,
+      "new": 0,
+      "cheaper": 0,
+      "zero_drift_unsafe": 445,
+      "unsafe_same_purchase": 9,
+      "min_edges_0": 579,
+      "impossible_edges_0": 432,
+      "min_edges_1": 0,
+      "impossible_edges_1": 225,
+      "min_edges_2": 0,
+      "impossible_edges_2": 114
+    }
+  },
+  "distinct_solver_checks": 8982,
+  "uncertainty_checks": 1125
+}
