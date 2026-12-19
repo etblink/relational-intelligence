@@ -1,0 +1,5 @@
+# RWSP-08 | Implementation pin before reverse order
+
+The first execution stopped on comparison of dictionary keys. Equal halves from SymPy Rational and Python Fraction hashed differently. At the reference boundary all exact rows now use Fraction. No tolerance or label changed. The corrected forward replay gave maximum label counts 3 after the first transition, 5 for undoing the earlier step and 9 for either withdrawal.
+
+After seeing the forward results we added a stronger chronological comparator. A last-step-only record uses at most five of eight labels. Preserve the latest predecessor exactly and spend remaining labels distinguishing the earlier rollback targets. With nine distinct pairs, merge only two sharing a predecessor. This comparator was designed after the forward results and before reverse execution. All earlier forward outputs were checked for equality after adding it. The reverse traversal uses these pinned methods without further tuning. Shared generation rules and signs mean a reversal tests role asymmetry and implementation, not statistical generalization.
