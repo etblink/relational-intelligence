@@ -1,0 +1,35 @@
+{
+  "adaptive_depth": {
+    "0": 1658,
+    "1": 121,
+    "2": 20,
+    "3": 1
+  },
+  "fixed_count": {
+    "0": 1658,
+    "1": 121,
+    "2": 20,
+    "3": 1
+  },
+  "full_identification": {
+    "1": 1350,
+    "3": 450
+  },
+  "solver_comparisons": 5760,
+  "totals": {
+    "adaptive_beats_fixed": 0,
+    "compatible_truths": 4950,
+    "conditional_feasible": 832,
+    "less_than_identification": 1726,
+    "merged_feasible": 888,
+    "merged_unsafe_records": 145,
+    "merged_unsafe_truths": 288,
+    "new_feasible_truths": 176,
+    "price_gain_truths": 39,
+    "records": 1800,
+    "robust_feasible": 772,
+    "stop_despite_ambiguity_and_feasible": 746,
+    "stop_unanimous_impossible": 912,
+    "wrong_cap_unsafe_records": 75
+  }
+}

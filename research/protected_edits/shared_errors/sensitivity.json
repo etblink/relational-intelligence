@@ -1,0 +1,27 @@
+{
+  "0": {
+    "feasible": 1081,
+    "added_feasible": 116,
+    "cheaper_than_box": 26
+  },
+  "1/10": {
+    "feasible": 1055,
+    "added_feasible": 90,
+    "cheaper_than_box": 26
+  },
+  "1/4": {
+    "feasible": 1000,
+    "added_feasible": 35,
+    "cheaper_than_box": 18
+  },
+  "1/2": {
+    "feasible": 983,
+    "added_feasible": 18,
+    "cheaper_than_box": 14
+  },
+  "1": {
+    "feasible": 965,
+    "added_feasible": 0,
+    "cheaper_than_box": 0
+  }
+}
