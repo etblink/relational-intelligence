@@ -1,0 +1,91 @@
+{
+  "order": "forward",
+  "totals": {
+    "public_direction_settings": 108,
+    "public_classes": 504,
+    "classes_over_3_bits": 180,
+    "cases": 2916,
+    "naive_exact": 1164,
+    "unchanged_first": 972,
+    "literal_original_conflicts": 2142,
+    "naive_broken": 1296,
+    "naive_survives_but_wrong": 456,
+    "distinct_live_rows": 171
+  },
+  "methods": {
+    "none": {
+      "first_unresolved": 2844,
+      "second_unresolved": 2736,
+      "second_exact": 180,
+      "first_exact": 72
+    },
+    "latest": {
+      "first_unresolved": 2646,
+      "second_exact": 2916,
+      "first_exact": 270
+    },
+    "selective": {
+      "first_exact": 2916,
+      "second_unresolved": 2322,
+      "second_exact": 594
+    },
+    "either": {
+      "first_exact": 2916,
+      "second_exact": 2916
+    },
+    "packed": {
+      "first_unresolved": 360,
+      "second_exact": 2916,
+      "first_exact": 2556
+    }
+  },
+  "subtraction": {
+    "orthogonal": {
+      "cases": 972,
+      "exact": 972
+    },
+    "overlap": {
+      "cases": 1944,
+      "broken": 1296,
+      "exact": 192,
+      "survives_but_wrong": 456
+    }
+  },
+  "max_labels": {
+    "first": 3,
+    "latest": 5,
+    "selective": 5,
+    "either": 9,
+    "history": 9
+  },
+  "first_max_examples": {
+    "first": [
+      0,
+      "0 -1 -1"
+    ],
+    "latest": [
+      3,
+      4,
+      -1,
+      "-1/2 1/2 -1"
+    ],
+    "selective": [
+      0,
+      3,
+      -1,
+      "0 -1 -1"
+    ],
+    "either": [
+      0,
+      1,
+      -1,
+      "0 -1 -1"
+    ],
+    "history": [
+      0,
+      1,
+      -1,
+      "0 -1 -1"
+    ]
+  }
+}
