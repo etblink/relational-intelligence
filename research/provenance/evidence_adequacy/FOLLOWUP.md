@@ -1,0 +1,5 @@
+# Follow-up · Finding an error early while retaining a complete check
+
+The primary receipt shows that four individual mixed terms evade all single transfers. With five trusted inherited approvals, cost-first order caught them at prices 8, 10, 12 and 14. The original cost of an all-pass quadratic certificate was 14.
+
+Can we select and ask a joint question first that detects every one of these four single-term faults at price 2 and still complete the all-pass certificate at 14? Fix this hypothesis before trying a new ordering. Choose the first cheapest available point maximizing the number of the four terms nonzero. If it passes, add its row and continue with the unchanged cost-first planner. Test clean answers and each of the four challenges. Check every nonzero signed mixture with coefficients in {−1,0,1} for cancellation. No assumed distribution on faults. Compare both orders for early detection and worst-case certification. Preserve regressions. This is a targeted secondary study informed by the primary receipt, with the same contract and source requirements.

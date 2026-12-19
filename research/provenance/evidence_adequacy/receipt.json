@@ -1,0 +1,1880 @@
+{
+  "cubic_omission": {
+    "corrected_result": "refuted",
+    "counterexample": [
+      0,
+      -1,
+      1,
+      -1,
+      1,
+      0
+    ],
+    "detection_cost": 38,
+    "veto_value": 2,
+    "violated_premise_result": "certified"
+  },
+  "degrees": {
+    "2": {
+      "dimension": 15,
+      "modes": {
+        "all_singles_already_validated": {
+          "exhaustive_cost": 120,
+          "exhaustive_questions": 60,
+          "full": {
+            "cost": 8,
+            "dimension": 15,
+            "final_rank": 15,
+            "initial_rank": 11,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 4,
+          "minimum_cost": 8,
+          "one_unit_short": {
+            "displacement": [
+              "-1",
+              "1",
+              "0",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "1"
+          }
+        },
+        "fresh": {
+          "exhaustive_cost": 133,
+          "exhaustive_questions": 73,
+          "full": {
+            "cost": 19,
+            "dimension": 15,
+            "final_rank": 15,
+            "initial_rank": 0,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 15,
+          "minimum_cost": 19,
+          "one_unit_short": {
+            "displacement": [
+              "-1",
+              "1",
+              "0",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "1"
+          }
+        },
+        "reuse": {
+          "exhaustive_cost": 128,
+          "exhaustive_questions": 68,
+          "full": {
+            "cost": 14,
+            "dimension": 15,
+            "final_rank": 15,
+            "initial_rank": 5,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 10,
+          "minimum_cost": 14,
+          "one_unit_short": {
+            "displacement": [
+              "-1",
+              "1",
+              "0",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "1"
+          }
+        }
+      },
+      "one_transfer_gap": {
+        "displacement": [
+          "-1",
+          "1",
+          "0",
+          "-1",
+          "1",
+          "0"
+        ],
+        "polynomial": [
+          [
+            [
+              1,
+              4
+            ],
+            "1"
+          ]
+        ],
+        "value": "1"
+      },
+      "one_transfer_rank": 11
+    },
+    "3": {
+      "dimension": 35,
+      "modes": {
+        "all_singles_already_validated": {
+          "exhaustive_cost": 120,
+          "exhaustive_questions": 60,
+          "full": {
+            "cost": 44,
+            "dimension": 35,
+            "final_rank": 35,
+            "initial_rank": 13,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  0,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  0,
+                  2
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  2,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 22,
+          "minimum_cost": 44,
+          "one_unit_short": {
+            "displacement": [
+              "-2",
+              "0",
+              "2",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  1,
+                  4
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  2,
+                  4
+                ],
+                "2"
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "2"
+          }
+        },
+        "fresh": {
+          "exhaustive_cost": 133,
+          "exhaustive_questions": 73,
+          "full": {
+            "cost": 57,
+            "dimension": 35,
+            "final_rank": 35,
+            "initial_rank": 0,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  -1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  0,
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  0,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  0,
+                  2
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  2,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 35,
+          "minimum_cost": 57,
+          "one_unit_short": {
+            "displacement": [
+              "-2",
+              "0",
+              "2",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  1,
+                  4
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  2,
+                  4
+                ],
+                "2"
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "2"
+          }
+        },
+        "reuse": {
+          "exhaustive_cost": 128,
+          "exhaustive_questions": 68,
+          "full": {
+            "cost": 52,
+            "dimension": 35,
+            "final_rank": 35,
+            "initial_rank": 5,
+            "status": "certified",
+            "trace": [
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 1
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  0,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  0,
+                  1,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  -1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  -1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  -1,
+                  1,
+                  0,
+                  1,
+                  -1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  -1,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  0,
+                  2
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  1,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  0,
+                  0,
+                  -2,
+                  2,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  0,
+                  1,
+                  -1,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  0,
+                  1
+                ],
+                "price": 2
+              },
+              {
+                "approved": true,
+                "delta": [
+                  1,
+                  -1,
+                  0,
+                  -1,
+                  1,
+                  0
+                ],
+                "price": 2
+              }
+            ]
+          },
+          "loss_witnesses": 30,
+          "minimum_cost": 52,
+          "one_unit_short": {
+            "displacement": [
+              "-2",
+              "0",
+              "2",
+              "-1",
+              "1",
+              "0"
+            ],
+            "polynomial": [
+              [
+                [
+                  1,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  1,
+                  4
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  2,
+                  4
+                ],
+                "2"
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4
+                ],
+                "1"
+              ]
+            ],
+            "value": "2"
+          }
+        }
+      },
+      "one_transfer_gap": {
+        "displacement": [
+          "-1",
+          "1",
+          "0",
+          "-1",
+          "1",
+          "0"
+        ],
+        "polynomial": [
+          [
+            [
+              1,
+              4
+            ],
+            "1"
+          ]
+        ],
+        "value": "1"
+      },
+      "one_transfer_rank": 13
+    }
+  },
+  "mixed_challenges": {
+    "1,4": {
+      "cost": 14,
+      "delta": [
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0
+      ]
+    },
+    "1,5": {
+      "cost": 12,
+      "delta": [
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        1
+      ]
+    },
+    "2,4": {
+      "cost": 10,
+      "delta": [
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        0
+      ]
+    },
+    "2,5": {
+      "cost": 8,
+      "delta": [
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        1
+      ]
+    }
+  },
+  "no_reliable_answers": "unresolved",
+  "shared_omission": {
+    "corrected_result": "refuted",
+    "counterexample": [
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "detection_cost": 11,
+    "veto_value": 2,
+    "violated_premise_result": "certified"
+  },
+  "sorted_legacy_approvals": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "unbounded_control": {
+    "all_available": 73,
+    "counterexample": [
+      -3,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "veto_value": 120
+  }
+}
