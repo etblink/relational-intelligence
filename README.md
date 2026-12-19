@@ -4,36 +4,21 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 **Status: L1 — mathematical specification and laboratory preparation (OPEN; owner authorized 2026-12-08).** L0 administrative completion is accepted; scientific qualification remains outstanding. No model, architecture, physical hypothesis, or implementation methodology has been selected as a necessary foundation.
 
-[15 December research consolidation and next priorities](research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
+## Current focus
 
-[18 December research reassessment](research/RI_REASSESSMENT_2026_12_18.md) connects protected edits, BFSS witnesses and Aster. The next priority is selective revision after evidence changes, including what must be retained for recovery.
+Can a learner revise a conclusion when two apparently separate checks turn out to share a source? Start with the [research guide and next comparison](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies
 
-These provisional results concern small synthetic tasks with explicitly stated assumptions.
+| If you want to understand… | Start here |
+|---|---|
+| What evidence warrants a conclusion | [Knowledge certificates](research/quantum_information/RI_KNOWLEDGE_CERTIFICATES.md) and [formal coverage](research/formal/RI_LEAN_06_RECEIPT.md) |
+| How a learner can question a rule | [Assumption inquiry](research/assumption_inquiry/README.md) and [repairing a combined score](research/provenance/criterion_repair/README.md) |
+| Which checks share an origin | [Aster origin witnesses](research/aster_origin_witness/README.md) and [the shared-source regression](research/provenance/shared_origin/README.md) |
+| How to preserve other obligations during repair | [Selective rollback](research/protected_edits/rollback/README.md) and [selective revalidation](research/provenance/RI_SELECTIVE_REVALIDATION_RESULTS.md) |
+| Where RI and mathematics inform each other | [BFSS observables](research/quantum_information/BFSS_WITNESS_SCRAMBLING.md), [FIXED52 replay](research/provenance/fixed52_moment_dependency/README.md) and [documented reuse](research/provenance/RI_BD_AM_REUSE_OUTCOME.md) |
 
-| Study | Question | Finding within the study |
-|---|---|---|
-| [Review rules](research/review_rule/README.md) | What must survive a correction? | Six memory states suffice for one withdrawal. |
-| [Transfer](research/rule_transfer/README.md) | Does the earlier rule still apply? | Adaptive questioning reduced the worst-case cost from ten replies to nine. |
-| [Structure discovery](research/structure_discovery/README.md) | Which competing patterns fit? | Nine adaptive replies resolved 448 of 520 tables versus 280 for the best fixed schedule. |
-| [Explanation repair](research/explanation_repair/README.md) | When should a system question its assumptions? | Testing rival explanations exposed 276 wrong predictions. Follow-up questions corrected 120 and left 156 unresolved. |
-| [Learning distinctions](research/distinction_induction/README.md) | Can a learner recover the repair from small examples? | Twenty judgments recovered the full policy. Two restrictions became visible in predictions only after a second entry was hidden. |
-| [Inquiry from decisions](research/decision_inquiry/README.md) | Can ordinary decisions guide the next question? | Ten adaptive observations detected every exception in a constructed comparison. A fixed schedule required fifteen. |
-| [Continuing an inquiry](research/continued_inquiry/README.md) | When is there a reason to keep asking? | Testing relationships exposed every detectable conflict in 9.12 questions on average. The minimum was 8.91. |
-| [Checking unreliable reports](research/report_checks/README.md) | Can a learner establish a relationship while its participants remain uncertain? | In 384 panels some pair had to exhibit all four combinations of answers. No particular pair was guaranteed. |
-| [Learning across projects](research/linked_projects/README.md) | When can several uncertain reports settle a new decision? | In one example, any two of three reports settled a decision that each alone left open. Allowing a second source restored uncertainty. |
-| [Investigating a shared source](research/source_inquiry/README.md) | Does losing an explanation justify reversing a prediction? | In one case the ninth observation ruled out the explanation. The eighteenth ruled out the answer. |
-| [Constructing rival explanations](research/repair_search/README.md) | Can a learner repair its explanation without losing a valid answer? | The same table supported opposite answers when one reviewer assignment changed. Keeping only the smallest explanations hid that ambiguity. |
-| [Checking its own assumptions](research/assumption_inquiry/README.md) | Can a program detect when its own preferences supplied the answer? | In a five-report problem, two separate challenges missed a false approval. A joint challenge exposed it and two comparisons settled it. |
-| [When to ask about a relationship](research/relational_gram/README.md) | Does a learner need to resolve every ambiguity in its evidence? | Of 10,130 ambiguous five-report records, only 384 needed a three-way comparison to recover the decision information. |
-| [Learning what to remember](research/future_memory/README.md) | Can the learner choose what to retain before it knows the rule? | Two extra teaching replies let it encode a five-report panel in 11 bits while 32 rule combinations remained possible. The final rule arrived at recall. |
-| [What aligned memories can miss](research/aligned_memory/README.md) | Can two aligned views recover the same decisions after a new report? | With the same 11-bit budget, one pairing left 5,248 fresh-report cases beyond the restricted archive. Another made every case recoverable. |
-| [Decision transfer with incomplete views](research/calibrated_views/README.md) | Can a learner use two views before their correspondence is known? | One matched example left two possible correspondences on some panels. Their agreement still justified 5,484 decisions in the complementary-view test. |
-| [The Aster archive](research/archive_revision/README.md) | Which question helps us revisit an old rejection after evidence changes? | In a synthetic archive, the program recognized 372 of 468 cases that now had support alone. Allowing synonyms exposed confident errors in the original rule. |
-| [Two questions before the archive closes](research/aster_meaning/README.md) | Does establishing that two words behave alike settle a proposal? | Allowing pair comparisons resolved 10,880 field relationships against 5,632 with individual checks. The decision totals tied, with 5,920 cases unique to each policy. |
-| [Aster and the missing check](research/aster_context/README.md) | Can a missing distinction be detected before a new answer is justified? | Four cells can refute one shared rule despite one possible error. In the transferable class, using old replies to choose further readings cut the minimum additional historical cells from twelve to six. |
-| [Aster after source withdrawal](research/aster_retained/README.md) | Can retained observations support a fresh decision after correction? | With 12 historical cells, guided acquisition left 2,400 of 26,880 held-out withdrawal branches open versus 5,184 fixed; replacement resolved all guided cases under the stipulated cap. |
+These are scoped results. [Earlier learning and revision studies](knowledge_network/INDEX.md#learning-and-revision) and [Aster archive studies](knowledge_network/INDEX.md#aster-archive-studies) remain available with their original assumptions and counterexamples.
 
 ## Foundational inspiration
 
