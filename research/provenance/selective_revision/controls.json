@@ -1,0 +1,308 @@
+{
+  "blocked_twins": {
+    "queries": [
+      [
+        "scan/count",
+        "distinct",
+        "???S"
+      ],
+      [
+        "count/weaving",
+        "distinct",
+        "C?SS"
+      ],
+      [
+        "count/music",
+        "distinct",
+        "C?SS"
+      ],
+      [
+        "scan/music",
+        "distinct",
+        "C?SS"
+      ],
+      [
+        "scan/weaving",
+        "distinct",
+        "C?SS"
+      ]
+    ],
+    "reasons": {
+      "Fold": {
+        "action": "retain",
+        "after": "S",
+        "before": "S",
+        "one_partition_per_possible_status": {
+          "S": "0122"
+        },
+        "opposed": false,
+        "support_pairs": [
+          "count/weaving",
+          "music/weaving"
+        ]
+      },
+      "Lake": {
+        "action": "open",
+        "after": "?",
+        "before": "C",
+        "one_partition_per_possible_status": {
+          "C": "0123",
+          "O": "0122"
+        },
+        "opposed": true,
+        "support_pairs": [
+          "music/weaving"
+        ]
+      },
+      "Ring": {
+        "action": "retain",
+        "after": "C",
+        "before": "C",
+        "one_partition_per_possible_status": {
+          "C": "0122"
+        },
+        "opposed": true,
+        "support_pairs": [
+          "count/music",
+          "music/weaving"
+        ]
+      },
+      "later Ring": {
+        "action": "retain",
+        "after": "S",
+        "before": "S",
+        "one_partition_per_possible_status": {
+          "S": "0122"
+        },
+        "opposed": false,
+        "support_pairs": [
+          "scan/count"
+        ]
+      }
+    },
+    "remaining": 2,
+    "scores": 30
+  },
+  "case": "++++/EREM",
+  "disjoint": {
+    "0000": "GG",
+    "0001": "SG",
+    "0010": "SG",
+    "0011": "GG",
+    "0012": "SG",
+    "0100": "GS",
+    "0101": "SS",
+    "0102": "SS",
+    "0110": "SS",
+    "0111": "GS",
+    "0112": "SS",
+    "0120": "SS",
+    "0121": "SS",
+    "0122": "GS",
+    "0123": "SS"
+  },
+  "focal_traces": {
+    "coverage": {
+      "queries": [
+        [
+          "music/weaving",
+          "same",
+          "?O??"
+        ],
+        [
+          "count/weaving",
+          "same",
+          "OOG?"
+        ]
+      ],
+      "reasons": {
+        "Fold": {
+          "action": "revise",
+          "after": "G",
+          "before": "S",
+          "one_partition_per_possible_status": {
+            "G": "0000"
+          },
+          "opposed": false,
+          "support_pairs": [
+            "count/weaving",
+            "music/weaving"
+          ]
+        },
+        "Lake": {
+          "action": "revise",
+          "after": "O",
+          "before": "C",
+          "one_partition_per_possible_status": {
+            "O": "0000"
+          },
+          "opposed": true,
+          "support_pairs": [
+            "music/weaving"
+          ]
+        },
+        "Ring": {
+          "action": "revise",
+          "after": "O",
+          "before": "C",
+          "one_partition_per_possible_status": {
+            "O": "0000"
+          },
+          "opposed": true,
+          "support_pairs": [
+            "count/music",
+            "music/weaving"
+          ]
+        },
+        "later Ring": {
+          "action": "open",
+          "after": "?",
+          "before": "S",
+          "one_partition_per_possible_status": {
+            "G": "0000",
+            "S": "0111"
+          },
+          "opposed": false,
+          "support_pairs": [
+            "scan/count"
+          ]
+        }
+      },
+      "remaining": 2,
+      "scores": 22
+    },
+    "recent": {
+      "queries": [
+        [
+          "scan/count",
+          "distinct",
+          "???S"
+        ],
+        [
+          "count/weaving",
+          "same",
+          "???S"
+        ]
+      ],
+      "reasons": {
+        "Fold": {
+          "action": "open",
+          "after": "?",
+          "before": "S",
+          "one_partition_per_possible_status": {
+            "G": "0111",
+            "S": "0101"
+          },
+          "opposed": false,
+          "support_pairs": [
+            "count/weaving",
+            "music/weaving"
+          ]
+        },
+        "Lake": {
+          "action": "open",
+          "after": "?",
+          "before": "C",
+          "one_partition_per_possible_status": {
+            "C": "0101",
+            "O": "0111"
+          },
+          "opposed": true,
+          "support_pairs": [
+            "music/weaving"
+          ]
+        },
+        "Ring": {
+          "action": "open",
+          "after": "?",
+          "before": "C",
+          "one_partition_per_possible_status": {
+            "C": "0101",
+            "O": "0111"
+          },
+          "opposed": true,
+          "support_pairs": [
+            "count/music",
+            "music/weaving"
+          ]
+        },
+        "later Ring": {
+          "action": "retain",
+          "after": "S",
+          "before": "S",
+          "one_partition_per_possible_status": {
+            "S": "0101"
+          },
+          "opposed": false,
+          "support_pairs": [
+            "scan/count"
+          ]
+        }
+      },
+      "remaining": 3,
+      "scores": 0
+    }
+  },
+  "guarded": {
+    "blocked": {
+      "all": {
+        "branch_scores": 21600,
+        "cases": 4860,
+        "changed": 2260,
+        "coverage_fewer_resolved": 0,
+        "coverage_identical": 4780,
+        "coverage_more_resolved": 80,
+        "later_open": 0,
+        "queries": 7560,
+        "recent_fewer_resolved": 96,
+        "recent_identical": 4740,
+        "recent_more_resolved": 0,
+        "resolved": 18300
+      },
+      "focus": {
+        "branch_scores": 1440,
+        "cases": 324,
+        "changed": 128,
+        "coverage_fewer_resolved": 0,
+        "coverage_identical": 308,
+        "coverage_more_resolved": 16,
+        "later_open": 0,
+        "queries": 504,
+        "recent_fewer_resolved": 8,
+        "recent_identical": 316,
+        "recent_more_resolved": 0,
+        "resolved": 1172
+      }
+    },
+    "open": {
+      "all": {
+        "branch_scores": 27000,
+        "cases": 4860,
+        "changed": 2280,
+        "coverage_fewer_resolved": 0,
+        "coverage_identical": 4760,
+        "coverage_more_resolved": 100,
+        "later_open": 0,
+        "queries": 7560,
+        "recent_fewer_resolved": 144,
+        "recent_identical": 4680,
+        "recent_more_resolved": 12,
+        "resolved": 18360
+      },
+      "focus": {
+        "branch_scores": 1800,
+        "cases": 324,
+        "changed": 132,
+        "coverage_fewer_resolved": 0,
+        "coverage_identical": 304,
+        "coverage_more_resolved": 20,
+        "later_open": 0,
+        "queries": 504,
+        "recent_fewer_resolved": 12,
+        "recent_identical": 312,
+        "recent_more_resolved": 0,
+        "resolved": 1176
+      }
+    }
+  }
+}
