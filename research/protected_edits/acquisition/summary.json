@@ -1,0 +1,14 @@
+{
+  "decisions": 450,
+  "higher_price": 134,
+  "infeasible": 257,
+  "joint_feasible": 193,
+  "nominal_pass": 58,
+  "nonempty_solutions_checked": 93,
+  "pair_required": 12,
+  "separate_false_accept": 20,
+  "separate_invalid_pick": 20,
+  "single_feasible": 181,
+  "solution_comparisons": 154,
+  "tie_repair": 1
+}

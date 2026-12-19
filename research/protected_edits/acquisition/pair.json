@@ -1,0 +1,26 @@
+{
+  "P": {
+    "cost": 0,
+    "minimum_error": null,
+    "weights": null
+  },
+  "PA": {
+    "cost": 1,
+    "minimum_error": "3/50",
+    "weights": null
+  },
+  "PAD": {
+    "cost": 4,
+    "minimum_error": "1/50",
+    "weights": [
+      "0",
+      "1",
+      "1"
+    ]
+  },
+  "PD": {
+    "cost": 3,
+    "minimum_error": "3/100",
+    "weights": null
+  }
+}
