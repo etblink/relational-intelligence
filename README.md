@@ -6,6 +6,8 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 [15 December research consolidation and next priorities](research/RI_CONSOLIDATION_2026_12_15.md) — adaptive stability, bounded evidence-preserving revision and withdrawal, targeted independent mathematical review, and existing L1 gate boundaries. Foundational expansion stops at LAP-12; no new architecture or qualification.
 
+[18 December research reassessment](research/RI_REASSESSMENT_2026_12_18.md) connects protected edits, BFSS witnesses and Aster. The next priority is selective revision after evidence changes, including what must be retained for recovery.
+
 ## Exploratory studies
 
 These provisional results concern small synthetic tasks with explicitly stated assumptions.

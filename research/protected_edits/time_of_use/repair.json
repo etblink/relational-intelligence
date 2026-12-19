@@ -1,0 +1,93 @@
+{
+  "initial": 440,
+  "totals": {
+    "same": {
+      "keep": 440
+    },
+    "changed": {
+      "keep": 192,
+      "impossible": 696,
+      "repair": 432
+    }
+  },
+  "by_pair": {
+    "axis1 to axis1": {
+      "keep": 112
+    },
+    "axis1 to axis2": {
+      "keep": 16,
+      "impossible": 72,
+      "repair": 24
+    },
+    "axis1 to plus": {
+      "keep": 16,
+      "repair": 24,
+      "impossible": 72
+    },
+    "axis1 to minus": {
+      "keep": 16,
+      "repair": 48,
+      "impossible": 48
+    },
+    "axis2 to axis1": {
+      "keep": 16,
+      "impossible": 72,
+      "repair": 24
+    },
+    "axis2 to axis2": {
+      "keep": 112
+    },
+    "axis2 to plus": {
+      "keep": 16,
+      "repair": 24,
+      "impossible": 72
+    },
+    "axis2 to minus": {
+      "keep": 16,
+      "repair": 48,
+      "impossible": 48
+    },
+    "plus to axis1": {
+      "keep": 16,
+      "repair": 24,
+      "impossible": 72
+    },
+    "plus to axis2": {
+      "keep": 16,
+      "impossible": 72,
+      "repair": 24
+    },
+    "plus to plus": {
+      "keep": 112
+    },
+    "plus to minus": {
+      "keep": 16,
+      "repair": 48,
+      "impossible": 48
+    },
+    "minus to axis1": {
+      "keep": 16,
+      "repair": 48,
+      "impossible": 40
+    },
+    "minus to axis2": {
+      "keep": 16,
+      "impossible": 40,
+      "repair": 48
+    },
+    "minus to plus": {
+      "keep": 16,
+      "repair": 48,
+      "impossible": 40
+    },
+    "minus to minus": {
+      "keep": 104
+    }
+  },
+  "norm_by_inverse_gap": {
+    "1": "1",
+    "10": "10",
+    "100": "100",
+    "1000": "1000"
+  }
+}
