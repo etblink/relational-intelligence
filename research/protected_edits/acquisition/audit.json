@@ -1,0 +1,12 @@
+{
+  "both_feasible": 151,
+  "both_feasible_different_choice": 21,
+  "both_infeasible": 240,
+  "coefficient_only": 42,
+  "effective_feasible": 168,
+  "effective_only": 17,
+  "effective_pair_required": 0,
+  "pair_with_duplicate_rows": 4,
+  "reconstructed": 450,
+  "separate_false_accept": 20
+}
