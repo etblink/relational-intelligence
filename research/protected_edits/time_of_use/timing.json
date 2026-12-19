@@ -1,0 +1,199 @@
+{
+  "0": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 10701,
+    "both_later": 13611,
+    "lost_if_wait": 0,
+    "rescued_if_wait": 2910,
+    "rescued_vs_late_C": 2910,
+    "exposed": 0,
+    "frozen_violations": 0,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "24887/7290",
+    "replanned": "24887/7290",
+    "paths": {
+      "B": 1944,
+      "CA": 10413,
+      "CFA": 2334,
+      "CB": 16866,
+      "CFB": 1248
+    }
+  },
+  "1": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 9297,
+    "both_later": 11871,
+    "lost_if_wait": 720,
+    "rescued_if_wait": 1890,
+    "rescued_vs_late_C": 2574,
+    "exposed": 492,
+    "frozen_violations": 0,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "1681/486",
+    "replanned": "25193/7290",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CFA": 1482,
+      "CB": 13194,
+      "CFB": 1218
+    }
+  },
+  "2": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 8055,
+    "both_later": 10923,
+    "lost_if_wait": 1032,
+    "rescued_if_wait": 1254,
+    "rescued_vs_late_C": 2868,
+    "exposed": 1080,
+    "frozen_violations": 64,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "25607/7290",
+    "replanned": "25433/7290",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CFA": 666,
+      "CB": 14562,
+      "CFB": 666
+    }
+  },
+  "3": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 6471,
+    "both_later": 9393,
+    "lost_if_wait": 1896,
+    "rescued_if_wait": 588,
+    "rescued_vs_late_C": 2922,
+    "exposed": 1746,
+    "frozen_violations": 460,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26051/7290",
+    "replanned": "25549/7290",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15606,
+      "CFB": 144,
+      "CFA": 144
+    }
+  },
+  "4": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 5283,
+    "both_later": 8469,
+    "lost_if_wait": 2502,
+    "rescued_if_wait": 270,
+    "rescued_vs_late_C": 3186,
+    "exposed": 2064,
+    "frozen_violations": 556,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26263/7290",
+    "replanned": "8527/2430",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15894
+    }
+  },
+  "5": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 3411,
+    "both_later": 7239,
+    "lost_if_wait": 3510,
+    "rescued_if_wait": 48,
+    "rescued_vs_late_C": 3828,
+    "exposed": 2286,
+    "frozen_violations": 730,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26411/7290",
+    "replanned": "8527/2430",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15894
+    }
+  },
+  "6": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 1989,
+    "both_later": 6399,
+    "lost_if_wait": 4302,
+    "rescued_if_wait": 0,
+    "rescued_vs_late_C": 4410,
+    "exposed": 2334,
+    "frozen_violations": 778,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26443/7290",
+    "replanned": "8527/2430",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15894
+    }
+  },
+  "10": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 0,
+    "both_later": 114,
+    "lost_if_wait": 10587,
+    "rescued_if_wait": 0,
+    "rescued_vs_late_C": 114,
+    "exposed": 2334,
+    "frozen_violations": 778,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26443/7290",
+    "replanned": "8527/2430",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15894
+    }
+  },
+  "11": {
+    "rows": 32805,
+    "C_now": 10701,
+    "C_later": 0,
+    "both_later": 0,
+    "lost_if_wait": 10701,
+    "rescued_if_wait": 0,
+    "rescued_vs_late_C": 0,
+    "exposed": 2334,
+    "frozen_violations": 778,
+    "rechecked_violations": 0,
+    "replanned_violations": 0,
+    "best_single": "8527/2430",
+    "rechecked": "26443/7290",
+    "replanned": "8527/2430",
+    "paths": {
+      "B": 7290,
+      "CA": 9621,
+      "CB": 15894
+    }
+  }
+}
