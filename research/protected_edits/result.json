@@ -1,0 +1,70 @@
+{
+  "controls": {
+    "best_protected_fit": [
+      "1/2",
+      "1/2"
+    ],
+    "collision_infeasible": true,
+    "difference_only_change": [
+      1,
+      1
+    ],
+    "joint_squared_residual": "1/2",
+    "joint_witness": [
+      1,
+      -1
+    ],
+    "near_alignment_required_norm": {
+      "0": "infeasible",
+      "1": "1",
+      "1/10": "10",
+      "1/100": "100",
+      "1/1000": "1000"
+    },
+    "redundant_basis_unchanged": true
+  },
+  "grid": {
+    "by_space": {
+      "all": {
+        "both": 576,
+        "feasible": 16,
+        "protection_only": 552,
+        "representation_only": 152
+      },
+      "axis1": {
+        "both": 192,
+        "feasible": 112,
+        "protection_only": 456,
+        "representation_only": 536
+      },
+      "axis2": {
+        "both": 192,
+        "feasible": 112,
+        "protection_only": 456,
+        "representation_only": 536
+      },
+      "minus": {
+        "feasible": 104,
+        "protection_only": 464,
+        "representation_only": 728
+      },
+      "plus": {
+        "both": 192,
+        "feasible": 112,
+        "protection_only": 456,
+        "representation_only": 536
+      },
+      "zero": {
+        "feasible": 568,
+        "representation_only": 728
+      }
+    },
+    "counts": {
+      "both": 1152,
+      "feasible": 1024,
+      "protection_only": 2384,
+      "representation_only": 3216
+    },
+    "rank_attainment_checks": 3408
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "original": {
+    "decision": "representation_only",
+    "rows_on_X_Y": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "pooled": {
+    "decision": "protection_only",
+    "rows_on_X_Y": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "separate": {
+    "decision": "feasible",
+    "rows_on_X_Y": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "transported": {
+    "decision": "feasible",
+    "rows_on_X_Y": [
+      [
+        0,
+        1
+      ]
+    ]
+  }
+}
