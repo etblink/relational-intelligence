@@ -1,0 +1,9 @@
+{
+  "vertex_checks": 168,
+  "counterexample": 2816,
+  "open": 200,
+  "missed_open": 200,
+  "cheap": 308,
+  "missed_cheap": 308,
+  "missed_counterexample": 1344
+}

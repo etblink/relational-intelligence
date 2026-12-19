@@ -1,0 +1,5 @@
+# RWSP-05 | Follow-up after the planned replay
+
+The frozen run returned 996 cheap decisions in 4,320 noisy records, missing 1,852 hindsight opportunities. Preserve it unchanged. How much of that loss can be shown to be unavoidable? This secondary test was designed after seeing those counts.
+
+For every noisy record not certified cheap by the initial rule, use the same continuous rotation family and the same noise box. Test for a compatible alternate path with next absolute value strictly over 10 via fixed-frequency joint residual feasibility. Certify cheapness over intervals of frequencies by common linear inequalities. Use exact rationals, no tolerance for threshold ties. Use the five generating cosine values as initial interior split points for every record, then bisect as needed. Stop at depth 10 per initial segment. Preserve unresolved intervals separately. No true frequency or sixth measurement enters the rule. Test symmetry under sign reversal, agreement with a direct fixed-frequency vertex calculation on a subset, and count impossible-to-certify, recoverable and still open cases after matching the held-out labels. No new model or qualification claim.

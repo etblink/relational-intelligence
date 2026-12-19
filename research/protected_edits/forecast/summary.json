@@ -1,0 +1,42 @@
+{
+  "exact": {
+    "records": 135,
+    "actual_cheap": 89,
+    "narrower": 114,
+    "five_cheap": 89,
+    "five_missed_cheap": 0,
+    "five_false_cheap": 0,
+    "five_outside": 0,
+    "three_cheap": 29,
+    "three_missed_cheap": 60,
+    "three_false_cheap": 0,
+    "three_outside": 0,
+    "past_cheap": 21,
+    "past_missed_cheap": 68,
+    "past_false_cheap": 0,
+    "past_outside": 24
+  },
+  "perturbed": {
+    "records": 4320,
+    "actual_cheap": 2848,
+    "narrower": 3738,
+    "five_cheap": 996,
+    "five_missed_cheap": 1852,
+    "five_false_cheap": 0,
+    "five_outside": 0,
+    "three_cheap": 200,
+    "three_missed_cheap": 2648,
+    "three_false_cheap": 0,
+    "three_outside": 0,
+    "past_cheap": 292,
+    "past_missed_cheap": 2590,
+    "past_false_cheap": 34,
+    "past_outside": 594
+  },
+  "stability_ratios": [
+    "659/25",
+    "19076/625",
+    "1934501/62500",
+    "193720001/6250000"
+  ]
+}
