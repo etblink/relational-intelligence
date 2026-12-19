@@ -1,0 +1,3 @@
+# Pre-transfer checkpoint
+
+The original comparison took 464 queries for the fixed fewest-deletions traversal and 101 for adaptive recovery on the nine-output fixture. The mandatory boundary contains 18 masks. These rules have small sufficient sets. Before Aster, add a second fixed traversal starting with the fewest retained inputs after the same initial probes, tying by smaller deleted mask. Retain the original comparison. Also compare all three on their common unseen masks. This extra baseline was chosen after the primary run. Both fixed orders skip masks already determined. No performance claim about computation or arbitrary fixed strategies.
