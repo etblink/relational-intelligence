@@ -164,6 +164,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-09 | Choosing what to remember](../research/provenance/memory_questions/README.md) — depends_on RI-WD-08 and finite witness sufficiency. The verified worst costs in binary replies are ten for one list, eight for lists selected by initial status and five for a conditional tree. Includes a fixed-list calibration task. Provisional L1.
 
+[RI-WD-10 | Who pays for the second conclusion?](../research/provenance/reviewer_burden/README.md) — transfers RI-WD-09 to the hidden review rules with separate burden and individual caps. The extra guarantee costs one more worst-case burden unit. Deferring it can require two extra calls. Provisional L1.
+
 ## Information and knowledge certificates
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
