@@ -172,6 +172,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 ## Information and knowledge certificates
 
+[RI-WD-13 | Memory for future disclosures](../research/provenance/disclosure_memory/README.md) — applies finite witness sufficiency to RI-WD-08 and RI-WD-12. For four binary switches with affine constraints, the 18 classes for all individual-reading subsets split into 26 when one comparison is available. Provisional L1.
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
 [Adaptive information consolidation](../research/quantum_information/RI_ADAPTIVE_INFORMATION_CONSOLIDATION.md) — historical assessment of coverage and retention studies, related_to target-directed inquiry.
