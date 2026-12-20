@@ -29,3 +29,5 @@ One fully matching block is stop / compare / stop / compare. Stops everywhere ea
 Run `python pilot.py --check` to verify the frozen files or `python test_pilot.py` for simulated responses in temporary directories. Neither contacts a server. The build script regenerates the stimuli for inspection in a separate scratch copy. Do not rebuild files for a live run. Python 3.12.16 was used to generate this release.
 
 [Study plan](https://github.com/etblink/relational-intelligence/commit/f0a97c7117cfa40ba15c6f6318f09f8c5248acaa) · [RI-WD-12](https://github.com/etblink/relational-intelligence/tree/6b5bc5e9472940a4ad1dc8d237bd88ea8765e15c/research/provenance/selective_restraint)
+
+[Prospective scoring controls](evaluation/README.md) use synthetic annotations only. The frozen R2 score is unchanged.
