@@ -1,0 +1,274 @@
+{
+  "30": {
+    "counts": {
+      "already_known": 512,
+      "already_resolved": 1280,
+      "both_unresolved": 256,
+      "contact_only": 256,
+      "protected_plan": 0,
+      "recipient_ambiguous": 256
+    },
+    "example": {
+      "alternatives": [
+        {
+          "row3": "0000",
+          "transfer": true
+        },
+        {
+          "row3": "0100",
+          "transfer": false
+        },
+        {
+          "row3": "1111",
+          "transfer": true
+        },
+        {
+          "row3": "1011",
+          "transfer": false
+        }
+      ],
+      "path": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    }
+  },
+  "31": {
+    "counts": {
+      "already_known": 256,
+      "already_resolved": 1536,
+      "both_unresolved": 256,
+      "contact_only": 0,
+      "protected_plan": 0,
+      "recipient_ambiguous": 256
+    },
+    "example": {
+      "alternatives": [
+        {
+          "row3": "0000",
+          "transfer": true
+        },
+        {
+          "row3": "0100",
+          "transfer": false
+        },
+        {
+          "row3": "1111",
+          "transfer": true
+        },
+        {
+          "row3": "1011",
+          "transfer": false
+        }
+      ],
+      "path": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    }
+  },
+  "32": {
+    "counts": {
+      "already_known": 512,
+      "already_resolved": 1280,
+      "both_unresolved": 256,
+      "contact_only": 256,
+      "protected_plan": 0,
+      "recipient_ambiguous": 256
+    },
+    "example": {
+      "alternatives": [
+        {
+          "row3": "0000",
+          "transfer": true
+        },
+        {
+          "row3": "0100",
+          "transfer": false
+        },
+        {
+          "row3": "1111",
+          "transfer": true
+        },
+        {
+          "row3": "1011",
+          "transfer": false
+        }
+      ],
+      "path": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    }
+  },
+  "33": {
+    "counts": {
+      "already_known": 512,
+      "already_resolved": 1280,
+      "both_unresolved": 256,
+      "contact_only": 256,
+      "protected_plan": 0,
+      "recipient_ambiguous": 256
+    },
+    "example": {
+      "alternatives": [
+        {
+          "row3": "0000",
+          "transfer": true
+        },
+        {
+          "row3": "0100",
+          "transfer": false
+        },
+        {
+          "row3": "1111",
+          "transfer": true
+        },
+        {
+          "row3": "1011",
+          "transfer": false
+        }
+      ],
+      "path": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    }
+  }
+}

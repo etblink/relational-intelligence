@@ -17,9 +17,8 @@ pins = {
 }
 for file, sha in pins.items():
     assert sha256((base / file).read_bytes()).hexdigest() == sha
-sys.path.insert(0, str(base))
-import study as prior
-import check as old
+sys.path.insert(0, str(base.parent))
+from reviewer_burden import study as prior, check as old
 
 # A path contains (cell index, observed bit). No grant is an observed bit.
 def legal(path, q, grants):
