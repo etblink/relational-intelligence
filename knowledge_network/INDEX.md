@@ -160,6 +160,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-07 | Selective revision in Aster](../research/provenance/selective_revision/README.md) — follows RI-WD-06, tests the surviving-obligation premise of RWSP-08 and reuses Aster. Actual origin comparisons recover the status dependencies for the declared merges. Coverage helps at short budgets and can defer valid later obligations. Some inaccessible relationships leave different decisions indistinguishable. Provisional L1.
 
+[RI-WD-08 | Revision memory](../research/provenance/revision_memory/README.md) — follows RI-WD-07 and applies finite witness sufficiency. Separate withdrawal and merger answers can agree while sequential corrections disagree. Aster documents two copies and leaves the upstream music/weaving relationship open in four partitions. Provisional L1.
+
 ## Information and knowledge certificates
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
