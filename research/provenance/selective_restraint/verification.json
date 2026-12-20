@@ -1,0 +1,7 @@
+{
+  "background_checks": 512,
+  "channel_checks": 5440,
+  "incomplete_one_bit_exposing": 3072,
+  "prefixes": 64,
+  "sufficient": 384
+}
