@@ -1,0 +1,96 @@
+{
+  "groups": {
+    "all": {
+      "rules": 254,
+      "classes": {
+        "raw_law": 1,
+        "prior_and_singles": 151,
+        "fixed_menu_risk": 25,
+        "combined_forecasts": 202,
+        "all_statuses": 127,
+        "open_actions": 77,
+        "unchanged_odds_actions": 33,
+        "joint_law": 254
+      },
+      "combined_group_sizes": {
+        "1": 166,
+        "2": 28,
+        "4": 8
+      },
+      "matching_pairs": 76,
+      "matching_pairs_split": {
+        "all_statuses": 72,
+        "open_actions": 48,
+        "unchanged_odds_actions": 48
+      }
+    },
+    "balanced": {
+      "rules": 70,
+      "classes": {
+        "raw_law": 1,
+        "prior_and_singles": 33,
+        "fixed_menu_risk": 11,
+        "combined_forecasts": 36,
+        "all_statuses": 35,
+        "open_actions": 26,
+        "unchanged_odds_actions": 26,
+        "joint_law": 70
+      },
+      "combined_group_sizes": {
+        "1": 14,
+        "2": 16,
+        "4": 6
+      },
+      "matching_pairs": 52,
+      "matching_pairs_split": {
+        "all_statuses": 48,
+        "open_actions": 48,
+        "unchanged_odds_actions": 48
+      }
+    },
+    "affine": {
+      "rules": 14,
+      "classes": {
+        "raw_law": 1,
+        "prior_and_singles": 7,
+        "fixed_menu_risk": 7,
+        "combined_forecasts": 10,
+        "all_statuses": 7,
+        "open_actions": 7,
+        "unchanged_odds_actions": 7,
+        "joint_law": 14
+      },
+      "combined_group_sizes": {
+        "1": 6,
+        "2": 4
+      },
+      "matching_pairs": 4,
+      "matching_pairs_split": {
+        "all_statuses": 0,
+        "open_actions": 0,
+        "unchanged_odds_actions": 0
+      }
+    }
+  },
+  "selector_checks": 192,
+  "subset_order": [
+    "none",
+    "B",
+    "C",
+    "D",
+    "BC",
+    "BD",
+    "CD",
+    "BCD"
+  ],
+  "selector_fixed_risk": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1"
+  ]
+}
