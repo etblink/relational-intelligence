@@ -2,7 +2,9 @@
 
 19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
 
-**Current decision.** Define the corrections a memory must handle before discarding evidence. [RI-WD-08](provenance/revision_memory/README.md) found 76 different answer patterns for separate merger and withdrawal requests. A withdrawal followed by a merger required 86. Both fit in seven bits per history with different shared tables. The ledger establishes two copy paths but lacks evidence to resolve the remaining music/weaving ambiguity. Preserve that uncertainty. Stop this finite memory comparison here.
+**Current decision.** [RI-WD-09](provenance/memory_questions/README.md) isolates how a writer selects the evidence to preserve. A single checklist needs ten replies. Knowing the initial decisions brings this to eight. Using prior replies brings it to five. This closes the Aster comparison. Before model inference, check transfer to a different evidence structure with unequal costs. The fixed-list exercise is a calibration only.
+
+**Memory scope.** Define the corrections a memory must handle before discarding evidence. [RI-WD-08](provenance/revision_memory/README.md) found 76 different answer patterns for separate merger and withdrawal requests. A withdrawal followed by a merger required 86. Both fit in seven bits per history with different shared tables. The ledger establishes two copy paths but lacks evidence to resolve the remaining music/weaving ambiguity. Preserve that uncertainty. Stop this finite memory comparison here.
 
 **Earlier decision.** Use the simpler chronological check when either method can finish. When a later obligation must be preserved, check its justification first. The [selective revision comparison](provenance/selective_revision/README.md) found a benefit from ranking checks at short budgets and a cost to leaving the latest obligation unconfirmed. Stop the query-order studies here.
 

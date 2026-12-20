@@ -1,0 +1,95 @@
+{
+  "complete": {
+    "9": 0,
+    "10": 9
+  },
+  "fewest_open": {
+    "open_cells": 3228,
+    "questions": [
+      "M1/0000/F/O",
+      "M1/0010/R/P",
+      "W1/0000/F/O",
+      "W1/0001/F/P",
+      "W2/0000/F/O"
+    ],
+    "recovered": 98
+  },
+  "five_checked": 8568,
+  "most_complete": {
+    "open_cells": 4512,
+    "questions": [
+      "M1/0000/F/O",
+      "M2/0000/F/O",
+      "W1/0000/F/O",
+      "W1/0001/F/P",
+      "W2/0000/F/O"
+    ],
+    "recovered": 168
+  },
+  "per_status": {
+    "CCCS": [
+      "keep/0001/R/P",
+      "keep/0010/F/P",
+      "M1/0000/F/O",
+      "M1/0001/L/P",
+      "M2/0000/F/O",
+      "W1/0000/F/O",
+      "W1/0001/L/P",
+      "W2/0000/F/O"
+    ],
+    "CCSS": [
+      "keep/0001/R/P",
+      "keep/0010/F/P",
+      "M1/0001/L/P",
+      "W1/0001/L/P"
+    ],
+    "COGS": [
+      "keep/0001/R/P",
+      "M1/0010/R/P",
+      "W1/0001/R/P"
+    ],
+    "COOS": [
+      "keep/0001/R/P",
+      "M1/0000/F/O",
+      "M1/0010/R/P",
+      "M2/0000/F/O",
+      "W1/0000/F/O",
+      "W1/0001/R/P",
+      "W2/0000/F/O"
+    ],
+    "OOCS": [
+      "keep/0010/F/P",
+      "M1/0000/F/O",
+      "M1/0010/F/P",
+      "M2/0000/F/O",
+      "W1/0000/F/O",
+      "W1/0001/F/P",
+      "W2/0000/F/O"
+    ],
+    "OOGS": [],
+    "OOOS": [
+      "M1/0000/F/O",
+      "M2/0000/F/O",
+      "W1/0000/F/O",
+      "W2/0000/F/O"
+    ],
+    "OOSS": [
+      "keep/0010/F/P",
+      "M1/0010/F/P",
+      "W1/0001/F/P"
+    ]
+  },
+  "per_status_total": 1488,
+  "per_status_widths": {
+    "CCCS": 8,
+    "CCSS": 4,
+    "COGS": 3,
+    "COOS": 7,
+    "OOCS": 7,
+    "OOGS": 0,
+    "OOOS": 4,
+    "OOSS": 3
+  },
+  "per_status_worst": 8,
+  "tree_total": 1060
+}
