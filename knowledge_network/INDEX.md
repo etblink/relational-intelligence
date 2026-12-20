@@ -166,6 +166,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-10 | Who pays for the second conclusion?](../research/provenance/reviewer_burden/README.md) — transfers RI-WD-09 to the hidden review rules with separate burden and individual caps. The extra guarantee costs one more worst-case burden unit. Deferring it can require two extra calls. Provisional L1.
 
+[RI-WD-11 | When a reviewer declines](../research/provenance/scoped_inquiry/README.md) — follows RI-WD-10 and relates to F0, F2 and AGAPE-7. A contact restriction and a restriction on learning a fact can have different consequences. The investigator and final recipient can learn different things. Provisional L1.
+
 ## Information and knowledge certificates
 
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
