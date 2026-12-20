@@ -1,6 +1,6 @@
 # RI-LM-002 · Local calibration
 
-**R1 stopped on an output limit, with no model score.** See [R2 plan](R2_PLAN.md), [operator instructions](R2_README.txt) and [R2 verification](R2_VERIFICATION.md). Preserve the original output. The Windows instructions below describe the archived R1 protocol. This tests reasoning about a supplied preference in a toy setting. No training or change to the model is involved.
+**[R2 completed with 18/24 strict choices and 2/6 complete blocks](R2_RESULTS.md).** Six replies combined the letter and reason on the first line. The strict criterion failed. R1 stopped at the output limit and remains unscored. See [R2 plan](R2_PLAN.md), [operator instructions](R2_README.txt) and [R2 verification](R2_VERIFICATION.md). Preserve the original output. The Windows instructions below describe the archived R1 protocol. This tests reasoning about a supplied preference in a toy setting. No training or change to the model is involved.
 
 ## Original Windows procedure (R1 only)
 

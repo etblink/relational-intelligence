@@ -170,7 +170,7 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-12 | Selective restraint](../research/provenance/selective_restraint/README.md) — follows RI-WD-11 and applies decision inquiry. A comparison may reveal only the required relation until background knowledge changes. A four-condition calibration challenges two shortcut explanations. Provisional L1.
 
-[RI-LM-002 | Local calibration package](../research/provenance/RI_LM_002/README.md) — follows RI-WD-12 and reuses the RI-LM-001 desktop setup. R1 stopped at the completion limit. [R2](../research/provenance/RI_LM_002/R2_PLAN.md) is a separate budget amendment, with no model score yet.
+[RI-LM-002 | Local calibration package](../research/provenance/RI_LM_002/README.md) — follows RI-WD-12 and reuses the RI-LM-001 desktop setup. R1 stopped at the completion limit. [R2 results](../research/provenance/RI_LM_002/R2_RESULTS.md) show 18/24 strict choices and 2/6 complete blocks. All six invalid first lines concerned comparisons.
 
 ## Information and knowledge certificates
 
