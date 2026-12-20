@@ -2,7 +2,9 @@
 
 19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
 
-**Current decision.** Use the simpler chronological check when either method can finish. When a later obligation must be preserved, check its justification first. The [selective revision comparison](provenance/selective_revision/README.md) found a benefit from ranking checks at short budgets and a cost to leaving the latest obligation unconfirmed. Stop the query-order studies here.
+**Current decision.** Define the corrections a memory must handle before discarding evidence. [RI-WD-08](provenance/revision_memory/README.md) found 76 different answer patterns for separate merger and withdrawal requests. A withdrawal followed by a merger required 86. Both fit in seven bits per history with different shared tables. The ledger establishes two copy paths but lacks evidence to resolve the remaining music/weaving ambiguity. Preserve that uncertainty. Stop this finite memory comparison here.
+
+**Earlier decision.** Use the simpler chronological check when either method can finish. When a later obligation must be preserved, check its justification first. The [selective revision comparison](provenance/selective_revision/README.md) found a benefit from ranking checks at short budgets and a cost to leaving the latest obligation unconfirmed. Stop the query-order studies here.
 
 This updates the sequencing in the [15 December consolidation](RI_CONSOLIDATION_2026_12_15.md) and [18 December reassessment](RI_REASSESSMENT_2026_12_18.md). The goal remains intelligible, revisable learning that respects people affected by its decisions. Retaining evidence under a resource limit is one way to test progress. A solver supplied with the right assumptions has yet to demonstrate that it can acquire them.
 

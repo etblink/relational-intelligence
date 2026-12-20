@@ -6,7 +6,7 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 ## Current focus
 
-[The selective revision comparison](research/provenance/selective_revision/README.md) traced shared dependencies in Aster. The open question is how to establish a source relationship when a direct check is unavailable. Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
+[Revision memory](research/provenance/revision_memory/README.md) shows how the same stored conclusions can require different revisions. Keep the original evidence when future corrections are unspecified. The missing upstream relationship in Aster remains open. Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies
 
