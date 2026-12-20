@@ -1,0 +1,2072 @@
+{
+  "questions": {
+    "counts": {
+      "1": {
+        "tested": 60,
+        "valid": 0
+      },
+      "2": {
+        "tested": 1770,
+        "valid": 9
+      }
+    },
+    "example": [
+      [
+        "0112",
+        "Ring"
+      ],
+      [
+        "0121",
+        "Fold"
+      ]
+    ],
+    "verified_cases": 324
+  },
+  "withdrawals": {
+    "actual_removals": 864,
+    "order": [
+      "M1",
+      "M2",
+      "W1",
+      "W2"
+    ],
+    "outcomes": {
+      "++++/EREM": [
+        "CCS",
+        "OOS",
+        "CCS",
+        "COG"
+      ],
+      "++++/ERME": [
+        "CCS",
+        "OOS",
+        "COG",
+        "CCS"
+      ],
+      "++++/REEM": [
+        "OOS",
+        "CCS",
+        "CCS",
+        "COG"
+      ],
+      "++++/REME": [
+        "OOS",
+        "CCS",
+        "COG",
+        "CCS"
+      ],
+      "+++-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      "+++-/ERME": [
+        "CCC",
+        "OOC",
+        "COO",
+        "CCS"
+      ],
+      "+++-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "+++-/REME": [
+        "OOC",
+        "CCC",
+        "COO",
+        "CCS"
+      ],
+      "+++./EREM": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      "+++./ERME": [
+        "CCS",
+        "OOS",
+        "COG",
+        "CCS"
+      ],
+      "+++./REEM": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "+++./REME": [
+        "OOS",
+        "CCS",
+        "COG",
+        "CCS"
+      ],
+      "++-+/EREM": [
+        "CCC",
+        "OOC",
+        "CCS",
+        "COO"
+      ],
+      "++-+/ERME": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      "++-+/REEM": [
+        "OOC",
+        "CCC",
+        "CCS",
+        "COO"
+      ],
+      "++-+/REME": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "++--/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "++--/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "++--/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "++--/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "++-./EREM": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      "++-./ERME": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      "++-./REEM": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "++-./REME": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "++.+/EREM": [
+        "CCS",
+        "OOS",
+        "CCS",
+        "COG"
+      ],
+      "++.+/ERME": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      "++.+/REEM": [
+        "OOS",
+        "CCS",
+        "CCS",
+        "COG"
+      ],
+      "++.+/REME": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "++.-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      "++.-/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      "++.-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "++.-/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "++../EREM": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      "++../ERME": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      "++../REEM": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "++../REME": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "+-++/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "+-++/ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "+-++/REEM": [
+        "OOC",
+        "CCS",
+        "CCC",
+        "COO"
+      ],
+      "+-++/REME": [
+        "OOC",
+        "CCS",
+        "COO",
+        "CCC"
+      ],
+      "+-+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+-+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "+-+-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+-+-/REME": [
+        "OOC",
+        "CCC",
+        "COO",
+        "CCC"
+      ],
+      "+-+./EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+-+./ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "+-+./REEM": [
+        "OOO",
+        "COG",
+        "COO",
+        "COO"
+      ],
+      "+-+./REME": [
+        "OOC",
+        "CCS",
+        "COO",
+        "CCC"
+      ],
+      "+--+/EREM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "+--+/ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+--+/REEM": [
+        "OOC",
+        "CCC",
+        "CCC",
+        "COO"
+      ],
+      "+--+/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+---/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "+---/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "+---/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+---/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+--./EREM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+--./ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+--./REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+--./REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+-.+/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "+-.+/ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+-.+/REEM": [
+        "OOC",
+        "CCS",
+        "CCC",
+        "COO"
+      ],
+      "+-.+/REME": [
+        "OOO",
+        "COG",
+        "COO",
+        "COO"
+      ],
+      "+-.-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+-.-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+-.-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+-.-/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+-../EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+-../ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+-../REEM": [
+        "OOO",
+        "COG",
+        "COO",
+        "COO"
+      ],
+      "+-../REME": [
+        "OOO",
+        "COG",
+        "COO",
+        "COO"
+      ],
+      "+.++/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "+.++/ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "+.++/REEM": [
+        "OOS",
+        "CCS",
+        "CCS",
+        "COG"
+      ],
+      "+.++/REME": [
+        "OOS",
+        "CCS",
+        "COG",
+        "CCS"
+      ],
+      "+.+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+.+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "+.+-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "+.+-/REME": [
+        "OOC",
+        "CCC",
+        "COO",
+        "CCS"
+      ],
+      "+.+./EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+.+./ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "+.+./REEM": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "+.+./REME": [
+        "OOS",
+        "CCS",
+        "COG",
+        "CCS"
+      ],
+      "+.-+/EREM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "+.-+/ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+.-+/REEM": [
+        "OOC",
+        "CCC",
+        "CCS",
+        "COO"
+      ],
+      "+.-+/REME": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "+.--/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "+.--/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "+.--/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+.--/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COO"
+      ],
+      "+.-./EREM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+.-./ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "+.-./REEM": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "+.-./REME": [
+        "OOO",
+        "COO",
+        "COG",
+        "COO"
+      ],
+      "+..+/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "+..+/ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+..+/REEM": [
+        "OOS",
+        "CCS",
+        "CCS",
+        "COG"
+      ],
+      "+..+/REME": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "+..-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+..-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "+..-/REEM": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "+..-/REME": [
+        "OOO",
+        "COO",
+        "COO",
+        "COG"
+      ],
+      "+.../EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+.../ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "+.../REEM": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "+.../REME": [
+        "OOG",
+        "COG",
+        "COG",
+        "COG"
+      ],
+      "-+++/EREM": [
+        "CCS",
+        "OOC",
+        "CCC",
+        "COO"
+      ],
+      "-+++/ERME": [
+        "CCS",
+        "OOC",
+        "COO",
+        "CCC"
+      ],
+      "-+++/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "-+++/REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "-++-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-++-/ERME": [
+        "CCC",
+        "OOC",
+        "COO",
+        "CCC"
+      ],
+      "-++-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-++-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "-++./EREM": [
+        "COG",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-++./ERME": [
+        "CCS",
+        "OOC",
+        "COO",
+        "CCC"
+      ],
+      "-++./REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-++./REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "-+-+/EREM": [
+        "CCC",
+        "OOC",
+        "CCC",
+        "COO"
+      ],
+      "-+-+/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+-+/REEM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "-+-+/REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-+--/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+--/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+--/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-+--/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-+-./EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+-./ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+-./REEM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-+-./REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-+.+/EREM": [
+        "CCS",
+        "OOC",
+        "CCC",
+        "COO"
+      ],
+      "-+.+/ERME": [
+        "COG",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+.+/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "-+.+/REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-+.-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+.-/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+.-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-+.-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-+../EREM": [
+        "COG",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+../ERME": [
+        "COG",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      "-+../REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-+../REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "--++/EREM": [
+        "OOS",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "--++/ERME": [
+        "OOS",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "--++/REEM": [
+        "OOC",
+        "OOS",
+        "OOC",
+        "OOO"
+      ],
+      "--++/REME": [
+        "OOC",
+        "OOS",
+        "OOO",
+        "OOC"
+      ],
+      "--+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "--+-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--+-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "--+./EREM": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--+./ERME": [
+        "OOS",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "--+./REEM": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      "--+./REME": [
+        "OOC",
+        "OOS",
+        "OOO",
+        "OOC"
+      ],
+      "---+/EREM": [
+        "OOC",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "---+/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "---+/REEM": [
+        "OOC",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "---+/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "----/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "----/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "----/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "----/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "---./EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "---./ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "---./REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "---./REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--.+/EREM": [
+        "OOS",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "--.+/ERME": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--.+/REEM": [
+        "OOC",
+        "OOS",
+        "OOC",
+        "OOO"
+      ],
+      "--.+/REME": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      "--.-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--.-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--.-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--.-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--../EREM": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--../ERME": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "--../REEM": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      "--../REME": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      "-.++/EREM": [
+        "OOS",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "-.++/ERME": [
+        "OOS",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "-.++/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "-.++/REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "-.+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "-.+-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-.+-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "-.+./EREM": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.+./ERME": [
+        "OOS",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      "-.+./REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-.+./REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "-.-+/EREM": [
+        "OOC",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "-.-+/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.-+/REEM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "-.-+/REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-.--/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.--/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.--/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.--/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.-./EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.-./ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.-./REEM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-.-./REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "-..+/EREM": [
+        "OOS",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      "-..+/ERME": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-..+/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "-..+/REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-..-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-..-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-..-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-..-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "-.../EREM": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.../ERME": [
+        "OOG",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "-.../REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "-.../REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".+++/EREM": [
+        "CCS",
+        "OOS",
+        "CCS",
+        "COG"
+      ],
+      ".+++/ERME": [
+        "CCS",
+        "OOS",
+        "COG",
+        "CCS"
+      ],
+      ".+++/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      ".+++/REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      ".++-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      ".++-/ERME": [
+        "CCC",
+        "OOC",
+        "COO",
+        "CCS"
+      ],
+      ".++-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".++-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      ".++./EREM": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      ".++./ERME": [
+        "CCS",
+        "OOS",
+        "COG",
+        "CCS"
+      ],
+      ".++./REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".++./REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      ".+-+/EREM": [
+        "CCC",
+        "OOC",
+        "CCS",
+        "COO"
+      ],
+      ".+-+/ERME": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      ".+-+/REEM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      ".+-+/REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".+--/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      ".+--/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COO"
+      ],
+      ".+--/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".+--/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".+-./EREM": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      ".+-./ERME": [
+        "COO",
+        "OOO",
+        "COG",
+        "COO"
+      ],
+      ".+-./REEM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".+-./REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".+.+/EREM": [
+        "CCS",
+        "OOS",
+        "CCS",
+        "COG"
+      ],
+      ".+.+/ERME": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      ".+.+/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      ".+.+/REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".+.-/EREM": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      ".+.-/ERME": [
+        "COO",
+        "OOO",
+        "COO",
+        "COG"
+      ],
+      ".+.-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".+.-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".+../EREM": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      ".+../ERME": [
+        "COG",
+        "OOG",
+        "COG",
+        "COG"
+      ],
+      ".+../REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".+../REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".-++/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      ".-++/ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      ".-++/REEM": [
+        "OOC",
+        "OOS",
+        "OOC",
+        "OOO"
+      ],
+      ".-++/REME": [
+        "OOC",
+        "OOS",
+        "OOO",
+        "OOC"
+      ],
+      ".-+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".-+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      ".-+-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".-+-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOC"
+      ],
+      ".-+./EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".-+./ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      ".-+./REEM": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      ".-+./REME": [
+        "OOC",
+        "OOS",
+        "OOO",
+        "OOC"
+      ],
+      ".--+/EREM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      ".--+/ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".--+/REEM": [
+        "OOC",
+        "OOC",
+        "OOC",
+        "OOO"
+      ],
+      ".--+/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".---/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".---/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".---/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".---/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".--./EREM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".--./ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      ".--./REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".--./REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".-.+/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      ".-.+/ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".-.+/REEM": [
+        "OOC",
+        "OOS",
+        "OOC",
+        "OOO"
+      ],
+      ".-.+/REME": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      ".-.-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".-.-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      ".-.-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".-.-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      ".-../EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".-../ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      ".-../REEM": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      ".-../REME": [
+        "OOO",
+        "OOG",
+        "OOO",
+        "OOO"
+      ],
+      "..++/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "..++/ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "..++/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "..++/REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "..+-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "..+-/ERME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "..+-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "..+-/REME": [
+        "OOC",
+        "OOC",
+        "OOO",
+        "OOS"
+      ],
+      "..+./EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "..+./ERME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "..+./REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "..+./REME": [
+        "OOS",
+        "OOS",
+        "OOG",
+        "OOS"
+      ],
+      "..-+/EREM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "..-+/ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "..-+/REEM": [
+        "OOC",
+        "OOC",
+        "OOS",
+        "OOO"
+      ],
+      "..-+/REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "..--/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "..--/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "..--/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "..--/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOO"
+      ],
+      "..-./EREM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "..-./ERME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "..-./REEM": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "..-./REME": [
+        "OOO",
+        "OOO",
+        "OOG",
+        "OOO"
+      ],
+      "...+/EREM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "...+/ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "...+/REEM": [
+        "OOS",
+        "OOS",
+        "OOS",
+        "OOG"
+      ],
+      "...+/REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "...-/EREM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "...-/ERME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "...-/REEM": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "...-/REME": [
+        "OOO",
+        "OOO",
+        "OOO",
+        "OOG"
+      ],
+      "..../EREM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "..../ERME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "..../REEM": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ],
+      "..../REME": [
+        "OOG",
+        "OOG",
+        "OOG",
+        "OOG"
+      ]
+    },
+    "stats": {
+      "M1": {
+        "fixed_bits": 6,
+        "split_classes": 13,
+        "states": 33,
+        "witness": {
+          "after": [
+            "CCS",
+            "OOS"
+          ],
+          "cases": [
+            "++++/EREM",
+            "++++/REEM"
+          ],
+          "merge_class": 4
+        }
+      },
+      "M2": {
+        "fixed_bits": 6,
+        "split_classes": 13,
+        "states": 33,
+        "witness": {
+          "after": [
+            "OOS",
+            "CCS"
+          ],
+          "cases": [
+            "++++/EREM",
+            "++++/REEM"
+          ],
+          "merge_class": 4
+        }
+      },
+      "W1": {
+        "fixed_bits": 6,
+        "split_classes": 14,
+        "states": 33,
+        "witness": {
+          "after": [
+            "CCS",
+            "COG"
+          ],
+          "cases": [
+            "++++/EREM",
+            "++++/ERME"
+          ],
+          "merge_class": 4
+        }
+      },
+      "W2": {
+        "fixed_bits": 6,
+        "split_classes": 14,
+        "states": 33,
+        "witness": {
+          "after": [
+            "COG",
+            "CCS"
+          ],
+          "cases": [
+            "++++/EREM",
+            "++++/ERME"
+          ],
+          "merge_class": 4
+        }
+      },
+      "all_single_removal_answers": {
+        "fixed_bits": 7,
+        "split_classes": 16,
+        "states": 76,
+        "witness": {
+          "after": [
+            [
+              "CCS",
+              "OOS",
+              "CCS",
+              "COG"
+            ],
+            [
+              "CCS",
+              "OOS",
+              "COG",
+              "CCS"
+            ]
+          ],
+          "cases": [
+            "++++/EREM",
+            "++++/ERME"
+          ],
+          "merge_class": 4
+        }
+      }
+    }
+  }
+}
