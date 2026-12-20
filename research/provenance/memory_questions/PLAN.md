@@ -1,0 +1,11 @@
+# RI-WD-09 · Choosing what to remember
+
+19 December 2026 · Exploratory L1, [#28](https://github.com/etblink/relational-intelligence/issues/28). [Baseline](https://github.com/etblink/relational-intelligence/tree/ed65dd55459c4d702c1ef7c92068faa5dbb03d59/research/provenance/revision_memory). The previous study closed the correction family. Keep the same family and test a different claim about the *writer* before planning a model comparison.
+
+**Question.** Given the original statuses, can five individually interpretable yes/no observations replace the five-bit unrestricted index for all 86 response patterns? A bit count does not guarantee a five-question procedure.
+
+Freeze two writer rules. A fixed list is shared across all histories. A conditional rule may branch only on supplied original statuses and earlier replies. Neither sees the case ID, corrections to come, or true partition. Each binary probe reads one support or opposition flag after a hypothetical withdrawal (none or one named import) and hypothetical partition. No free choice of a different list per hidden history. Charge one bit per reply and report decision structures separately. Use a deterministic decoder to isolate information selection from prose and answer generation.
+
+- Reproduce the original-status baseline, the prior two merger probes and the unrestricted bound. Test a fixed greedy rule that splits most remaining pairs of different response patterns, breaking ties by column order. Compare with the exact smallest fixed list and minimum worst-case conditional depth where feasible. Use distinct response patterns for optimization and report recovery over all 324 histories. Retain failures, including infeasible budgets.
+- Check the stored rows against the separate RI-WD-07 key via masked packets. Validate every proposed complete strategy by reconstruction, check rejected budgets via finite search or explicit lower bounds, and include an incomplete control with a concrete disagreement. Fail on any wrong definite result. Disclose incomplete search.
+- Prepare an offline selection task only if it admits an attainable budget and a reproducible scorer. No model execution, architecture, new correction families, LAB-0, external calls by the experiment or scientific qualification. No conclusion about what a model can do from deterministic baselines.
