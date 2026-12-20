@@ -6,7 +6,7 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 ## Current focus
 
-Can a learner revise a conclusion when two apparently separate checks turn out to share a source? Start with the [research guide and next comparison](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
+[The selective revision comparison](research/provenance/selective_revision/README.md) traced shared dependencies in Aster. The open question is how to establish a source relationship when a direct check is unavailable. Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies
 

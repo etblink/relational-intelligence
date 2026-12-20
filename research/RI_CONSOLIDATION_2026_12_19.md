@@ -2,7 +2,7 @@
 
 19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
 
-**Prioritize one capability. Can a learner discover that two checks depend on the same source, then revise only the conclusions that lost their justification?** Use the existing Aster, protected-edit and provenance work together. Pause further variations of query prices, error counts and polynomial degrees until a specific unresolved decision requires one.
+**Current decision.** Use the simpler chronological check when either method can finish. When a later obligation must be preserved, check its justification first. The [selective revision comparison](provenance/selective_revision/README.md) found a benefit from ranking checks at short budgets and a cost to leaving the latest obligation unconfirmed. Stop the query-order studies here.
 
 This updates the sequencing in the [15 December consolidation](RI_CONSOLIDATION_2026_12_15.md) and [18 December reassessment](RI_REASSESSMENT_2026_12_18.md). The goal remains intelligible, revisable learning that respects people affected by its decisions. Retaining evidence under a resource limit is one way to test progress. A solver supplied with the right assumptions has yet to demonstrate that it can acquire them.
 
@@ -32,15 +32,13 @@ Use the [knowledge certificate fields](quantum_information/RI_KNOWLEDGE_CERTIFIC
 - **Foundations.** Preserve [LAP-12](agape/LAP_12_ADAPTIVE_STABILITY.md), [Agape continuity](agape/AGAPE_0_PERSISTENCE_GENERATIVITY.md#owner-directed-continuity-disposition) and the [RSR boundary](../knowledge_network/RSR_FORWARD.md). Incidence Before Identity motivates tracing the relation between reports. SCC applies to the checker and its own assumptions. Questions of agency, consent and whose interests the protections serve remain open.
 - **Program gate.** [#28](https://github.com/etblink/relational-intelligence/issues/28) remains L1. [#32](https://github.com/etblink/relational-intelligence/issues/32) is still open with the formal precheck blocked and HOST-0 paused. [#12](https://github.com/etblink/relational-intelligence/issues/12) remains forward. No new gate, model access, LAB-0 execution, qualification or infrastructure restart.
 
-## The next comparison
+## Selective revision result and remaining gap
 
-Use one held-out source change in a different existing RI computation. The new shared-origin example is a known regression case and cannot serve as that holdout. Freeze the expected consequences independently before testing a dependency-aware method. Give it the source and permitted observations, withholding the answer key and dependency graph.
+The [planned comparison](https://github.com/etblink/relational-intelligence/blob/60d491fd9ca40db32ac6b240b6aea92c3092f596/research/RI_CONSOLIDATION_2026_12_19.md#the-next-comparison) is now recorded in [RI-WD-07](provenance/selective_revision/README.md). The investigator supplied a way to observe actual comparisons in the Aster evaluator. Both methods retained the same evidence. With two questions, prioritizing coverage settled 32 more judgments on the focal correction, while leaving 20 more valid later claims open. Reserving the first check for the later obligation preserved them and still resolved 12 more changes than newest-first on that correction. The advantage was sensitive to ordering and access.
 
-1. Keep a shared-input case, two independent computations with coincident outputs, a harmless rewrite and a genuinely unrelated later obligation. Include an inaccessible source with no distinguishing observation.
-2. Compare the proposed method against a chronological replay with equal storage and query budgets. Use full recomputation as the reference. Score lost valid obligations, unsupported definite answers, justified abstentions and actual work separately.
-3. Require a trace from the changed input to each revised conclusion and a reason for each retained conclusion. If both methods tie, keep the simpler route. If access alone prevents a verdict, record the missing observation and stop. Preserve the counterexample if the proposed method loses.
+When every available comparison gives the same answers under two possible histories, report the surviving alternatives. In the specific Aster case, knowing whether music and weaving shared a source would decide Lake. A distinct record of derivation could potentially supply that information. Before a new study, identify an actual record with a defensible link to the two origins. If none is available, keep the question open. Further price and ordering variants cannot supply that evidence.
 
-This is a proposed research comparison within the current scope. Independent adjudication remains necessary before promoting a capability claim.
+The test verifies status revision in a bounded archive. The source of the comparison replies, the meaning of the labels and independent assessment of the semantic mapping remain outside that result. No gate transition follows.
 
 ## Maintenance and review scope
 
