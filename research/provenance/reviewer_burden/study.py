@@ -62,7 +62,7 @@ def choices(mask):
     return tuple(q for q in Q if (mask >> q) & 1)
 
 
-def solve(joint, cap, limit):
+def solve(joint, cap, limit, inspect=None):
     # Extend the pinned rule-transfer normalization. Minimize remaining
     # calls directly, without passing a depth bound to the subproblems.
     def done(live):
@@ -130,6 +130,8 @@ def solve(joint, cap, limit):
 
     minimum = 1 + fits(MASK)[0] if limit else INF
     result = None if minimum >= INF else replay(policy, joint, cap, limit, minimum)
+    if result and inspect is not None:
+        inspect(policy)
     fits.cache_clear()
     truthful.cache_clear()
     return result
