@@ -1,0 +1,286 @@
+{
+  "distinct_prefixes": 448,
+  "grants_in_30_31_32_33_order": {
+    "0000": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 512,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "0001": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 512,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "0010": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "0011": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "0100": {
+      "filter_calls": 256,
+      "filter_calls_without_resolution": 256,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "0101": {
+      "filter_calls": 256,
+      "filter_calls_without_resolution": 256,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    },
+    "0110": {
+      "filter_calls": 512,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 0,
+      "legacy_affected": 0,
+      "legacy_denied_calls": 0,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    },
+    "0111": {
+      "filter_calls": 512,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 0,
+      "legacy_affected": 0,
+      "legacy_denied_calls": 0,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    },
+    "1000": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 512,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "1001": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 512,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "1010": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "1011": {
+      "filter_calls": 0,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "1100": {
+      "filter_calls": 256,
+      "filter_calls_without_resolution": 256,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 0,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 256,
+      "withdraw_calls": 0,
+      "withdraw_calls_without_resolution": 0,
+      "withdraw_open": 256
+    },
+    "1101": {
+      "filter_calls": 256,
+      "filter_calls_without_resolution": 256,
+      "filter_open": 256,
+      "legacy_affected": 256,
+      "legacy_denied_calls": 256,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    },
+    "1110": {
+      "filter_calls": 512,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 0,
+      "legacy_affected": 0,
+      "legacy_denied_calls": 0,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    },
+    "1111": {
+      "filter_calls": 512,
+      "filter_calls_without_resolution": 0,
+      "filter_open": 0,
+      "legacy_affected": 0,
+      "legacy_denied_calls": 0,
+      "plan_calls": 512,
+      "plan_calls_without_resolution": 0,
+      "plan_open": 0,
+      "withdraw_calls": 256,
+      "withdraw_calls_without_resolution": 256,
+      "withdraw_open": 256
+    }
+  },
+  "pair_masks_and_counts": [
+    [
+      [
+        0
+      ],
+      1792
+    ],
+    [
+      [
+        6,
+        10
+      ],
+      256
+    ]
+  ],
+  "restricted_checks": 65536,
+  "settings": 2048,
+  "witness": {
+    "added": [
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "allowed_pairs": [
+      6,
+      10
+    ],
+    "decision": 0,
+    "prefix": [
+      [
+        5,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "transfer": true
+  }
+}

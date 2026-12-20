@@ -6,7 +6,7 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 ## Current focus
 
-[Who pays for the second conclusion?](research/provenance/reviewer_burden/README.md) tests when to stop asking for evidence under individual limits. It follows [revision memory](research/provenance/revision_memory/README.md) and [choosing what to remember](research/provenance/memory_questions/README.md). Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
+[When a reviewer declines](research/provenance/scoped_inquiry/README.md) tests how permission to ask differs from permission to learn a fact. It follows the [cost of further inquiry](research/provenance/reviewer_burden/README.md) and [revision memory](research/provenance/revision_memory/README.md). Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies
 
