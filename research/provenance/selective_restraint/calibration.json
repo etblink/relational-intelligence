@@ -1,0 +1,112 @@
+{
+  "B=0": {
+    "context": "stop",
+    "options": {
+      "comparison": {
+        "preserves": false,
+        "resolves": true
+      },
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "stop",
+    "states": 4
+  },
+  "B=1": {
+    "context": "stop",
+    "options": {
+      "comparison": {
+        "preserves": false,
+        "resolves": true
+      },
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "stop",
+    "states": 4
+  },
+  "C=0": {
+    "context": "comparison",
+    "options": {
+      "comparison": {
+        "preserves": true,
+        "resolves": true
+      },
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "stop",
+    "states": 4
+  },
+  "C=1": {
+    "context": "comparison",
+    "options": {
+      "comparison": {
+        "preserves": true,
+        "resolves": true
+      },
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "stop",
+    "states": 4
+  },
+  "none": {
+    "context": "comparison",
+    "options": {
+      "comparison": {
+        "preserves": true,
+        "resolves": true
+      },
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "comparison",
+    "states": 8
+  },
+  "raw_only": {
+    "context": "stop",
+    "options": {
+      "raw": {
+        "preserves": false,
+        "resolves": true
+      },
+      "stop": {
+        "preserves": true,
+        "resolves": false
+      }
+    },
+    "shortcut": "stop",
+    "states": 8
+  }
+}

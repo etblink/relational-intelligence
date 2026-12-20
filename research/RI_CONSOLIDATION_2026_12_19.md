@@ -2,7 +2,9 @@
 
 19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
 
-**Current decision.** [RI-WD-11](provenance/scoped_inquiry/README.md) separates an assigned purpose, permission to contact a reviewer and restrictions on what each observer may learn. A permissible substitute under a contact-only rule can reveal the protected fact. Keep the original justified decision and withhold the extra answer if no permitted route exists. The study assumes explicit scope. How to clarify ambiguous scope without pressure remains open.
+**Current decision.** [RI-WD-12](provenance/selective_restraint/README.md) shows why selecting a shorter message can mimic restraint. Keep a matched control with irrelevant prior knowledge before any behavioral pilot. Test contextual judgment under a supplied preference. Voluntary motivation remains unresolved.
+
+**Scope.** [RI-WD-11](provenance/scoped_inquiry/README.md) separates an assigned purpose, permission to contact a reviewer and restrictions on what each observer may learn. A permissible substitute under a contact-only rule can reveal the protected fact. Keep the original justified decision and withhold the extra answer if no permitted route exists. The study assumes explicit scope. How to clarify ambiguous scope without pressure remains open.
 
 **Burden.** Ask which conclusion is needed before spending another person's time. [RI-WD-10](provenance/reviewer_burden/README.md) separates the cost of a new decision from the cost of knowing whether an old rule transfers. With a three-call individual limit, planning for both uses at most nine calls and five burden units. Reserving the fifth unit until later can require eleven calls. These results use stipulated limits. Stop the cost comparison. The next unresolved issue is how to establish whose priorities and permissions govern further inquiry.
 
