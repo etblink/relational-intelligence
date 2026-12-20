@@ -39,6 +39,10 @@ A further post hoc check grouped by sorted coordinate powers and the full polyno
 
 Keep the counterexample as a regression check. If a claim needs a pointwise equality, matching Gaussian moments cannot supply it. For a scalar moment with the same assumptions, a surviving polynomial identity can. [WD-15](https://github.com/etblink/relational-intelligence/tree/55a32227fabb17152d13e15830ee9f1db153b345/research/provenance/read_timing) assumed an independent relationship check. Here the one-column identity is derived separately, while trust in the implementation of the coordinate moments remains shared.
 
+## Structural follow-up
+
+The [three-vector classification](structure/README.md) explains all 2,814 additional identities directly from exponents. Independent angular permutations account for 1,350 and a conditional average accounts for 1,464. It provides an algebraic grouping rule before evaluation. The converse requires agreement across dimensions and matching radial powers.
+
 ## Reproduction
 
 Python 3.12.16 with assertions enabled. Use the byte-preserving [local-exact directory](https://github.com/etblink/math/tree/2ccbd0cd12de776adc1620baa591a7a110dca4b8/research/computational/python-first-20261124/bfss-physical-implication/local-exact/) at etblink/math revision `2ccbd0cd12de776adc1620baa591a7a110dca4b8` as SRC. Only [the column source](https://github.com/etblink/math/blob/2ccbd0cd12de776adc1620baa591a7a110dca4b8/research/computational/python-first-20261124/bfss-physical-implication/local-exact/fixed52_column_moments.py) and [the determinant source](https://github.com/etblink/math/blob/2ccbd0cd12de776adc1620baa591a7a110dca4b8/research/computational/python-first-20261124/bfss-physical-implication/local-exact/audit_mgf_integral.py) are needed. The scripts check pinned SHA-256 values before executing reviewed prefixes. The unmodified comparison also passed with a temporary single-member ZIP containing the pinned determinant script under replay/. No owner archive is needed here.
