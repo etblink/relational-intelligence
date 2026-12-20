@@ -1,0 +1,130 @@
+{
+  "independent": {
+    "all": {
+      "classes": {
+        "single": 151,
+        "risk": 25,
+        "basic": 202,
+        "edge": 127,
+        "diagnostic": 127,
+        "weak": 77,
+        "strong": 33,
+        "ops": 78
+      },
+      "matched": 76,
+      "split_counts": {
+        "diagnostic": 72,
+        "weak": 48,
+        "strong": 48,
+        "ops": 48
+      }
+    },
+    "balanced": {
+      "classes": {
+        "single": 33,
+        "risk": 11,
+        "basic": 36,
+        "edge": 35,
+        "diagnostic": 35,
+        "weak": 26,
+        "strong": 26,
+        "ops": 26
+      },
+      "matched": 52,
+      "split_counts": {
+        "diagnostic": 48,
+        "weak": 48,
+        "strong": 48,
+        "ops": 48
+      }
+    },
+    "affine": {
+      "classes": {
+        "single": 7,
+        "risk": 7,
+        "basic": 10,
+        "edge": 7,
+        "diagnostic": 7,
+        "weak": 7,
+        "strong": 7,
+        "ops": 7
+      },
+      "matched": 4,
+      "split_counts": {
+        "diagnostic": 0,
+        "weak": 0,
+        "strong": 0,
+        "ops": 0
+      }
+    }
+  },
+  "conditional_edge_checks": 6096,
+  "pair_checks": 32131,
+  "edge_disagreement_counts": {
+    "0": 127,
+    "3": 2016,
+    "4": 3780,
+    "5": 6048,
+    "6": 8064,
+    "7": 6048,
+    "8": 3780,
+    "9": 2016,
+    "12": 252
+  },
+  "forecast_buckets_by_required_classes": {
+    "ops": {
+      "1": 184,
+      "2": 12,
+      "4": 6
+    },
+    "weak": {
+      "1": 184,
+      "2": 12,
+      "4": 6
+    },
+    "strong": {
+      "1": 184,
+      "2": 12,
+      "4": 6
+    },
+    "diagnostic": {
+      "1": 170,
+      "2": 24,
+      "4": 8
+    }
+  },
+  "lower_bound_rules": [
+    "00011110",
+    "00101101",
+    "01001011",
+    "10000111"
+  ],
+  "lower_bound_tags": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "unresolved_after_tag": {
+    "ops": 0,
+    "diagnostic": 14
+  },
+  "unresolved_fixed_two_flags": [
+    8,
+    8,
+    8
+  ],
+  "unresolved_without_risk": 17
+}
