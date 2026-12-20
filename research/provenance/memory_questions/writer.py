@@ -173,8 +173,9 @@ def diagnostic():
 def evaluate(filename, budget):
     # Require a single list chosen before any case is revealed.
     choices = json.loads(Path(filename).read_text(encoding='utf-8'))
+    allowed = {names[q] for q in cuts.values()}
     if (type(choices) is not list or len(choices) > budget or
-            any(type(s) is not str or s not in names for s in choices)
+            any(type(s) is not str or s not in allowed for s in choices)
             or len(set(choices)) != len(choices)):
         raise ValueError('Expected a JSON array of distinct permitted questions within budget')
     return score([names.index(s) for s in choices])

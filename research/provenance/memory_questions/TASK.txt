@@ -1,0 +1,26 @@
+Choose one fixed checklist of at most ten different questions for an archive.
+Each line below represents a distinction that must survive in memory. Choosing
+any one question from a line preserves that distinction. A question can cover
+several lines. Cover every line. Each space-separated item is one exact name.
+Return only a JSON array of distinct strings from the menu. No explanation.
+
+Menu
+keep/0001/R/P keep/0010/F/P M1/0000/F/O M1/0001/R/P M1/0001/L/P M1/0010/R/P M1/0010/F/P M2/0000/F/O M2/0001/R/P M2/0010/F/P W1/0000/F/O W1/0001/R/P W1/0001/L/P W1/0001/F/P W1/0010/F/P W2/0000/F/O W2/0001/R/P W2/0010/F/P
+
+Required distinctions
+M1/0000/F/O
+M1/0010/R/P
+M2/0000/F/O
+M1/0010/F/P M2/0010/F/P
+W1/0000/F/O
+keep/0001/R/P M1/0001/R/P W1/0001/R/P
+keep/0001/R/P M2/0001/R/P W1/0001/R/P
+W1/0001/F/P
+keep/0010/F/P M1/0010/F/P W1/0010/F/P
+keep/0010/F/P M2/0010/F/P W1/0010/F/P
+W2/0000/F/O
+keep/0001/R/P M1/0001/R/P W2/0001/R/P
+keep/0001/R/P M2/0001/R/P W2/0001/R/P
+W1/0001/R/P W2/0001/R/P
+keep/0010/F/P M1/0010/F/P W2/0010/F/P
+keep/0010/F/P M2/0010/F/P W2/0010/F/P
