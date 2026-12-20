@@ -1,0 +1,165 @@
+{
+  "by_degree": {
+    "2": {
+      "unequal_at_nine": 3
+    },
+    "3": {
+      "permutation": 3,
+      "unequal_at_nine": 13
+    },
+    "4": {
+      "other_identity": 9,
+      "permutation": 3,
+      "unequal_at_nine": 48
+    },
+    "5": {
+      "other_identity": 21,
+      "permutation": 9,
+      "unequal_at_nine": 147
+    },
+    "6": {
+      "other_identity": 54,
+      "permutation": 15,
+      "unequal_at_nine": 393
+    },
+    "7": {
+      "other_identity": 120,
+      "permutation": 27,
+      "unequal_at_nine": 921
+    },
+    "8": {
+      "other_identity": 246,
+      "permutation": 39,
+      "unequal_at_nine": 2007
+    },
+    "9": {
+      "other_identity": 432,
+      "permutation": 69,
+      "unequal_at_nine": 4068
+    },
+    "10": {
+      "other_identity": 744,
+      "permutation": 87,
+      "unequal_at_nine": 7818
+    },
+    "11": {
+      "other_identity": 1188,
+      "permutation": 126,
+      "unequal_at_nine": 14250
+    }
+  },
+  "canonical_classes": 415,
+  "checks": 111384,
+  "counts": {
+    "other_identity": 2814,
+    "permutation": 378,
+    "unequal_at_nine": 29668
+  },
+  "examples": {
+    "other_identity": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "permutation": [
+      [
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "unequal_at_nine": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "permutation_classes": 690,
+  "reconstructed": 12376,
+  "table_sha256": "411055f1746c039d69185165618a880fc61201faa3baaf00caee11c37c0fa4d3"
+}
