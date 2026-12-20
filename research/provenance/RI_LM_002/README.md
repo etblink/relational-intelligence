@@ -1,8 +1,8 @@
 # RI-LM-002 · Local calibration
 
-**Prepared only. No live model result yet.** This tests reasoning about a supplied preference in a toy setting. No training or change to the model is involved.
+**R1 stopped on an output limit, with no model score.** See [R2 plan](R2_PLAN.md), [operator instructions](R2_README.txt) and [R2 verification](R2_VERIFICATION.md). Preserve the original output. The Windows instructions below describe the archived R1 protocol. This tests reasoning about a supplied preference in a toy setting. No training or change to the model is involved.
 
-## Windows quick start
+## Original Windows procedure (R1 only)
 
 1. Extract the entire ZIP into a new writable folder. Keep all files together. Use the Python 3.9+ installation from RI-LM-001. No pip installs.
 2. In LM Studio load one instance of `qwen/qwen4-35b-a3b`. For continuity use the same Q4_K_M download and 16,384 context if available. Start the local developer server on port **1235**. Stay local. Do not enable LAN access, cloud routing or remote tools. The runner expects the same local setup as before, without a required API token.
