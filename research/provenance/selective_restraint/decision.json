@@ -1,0 +1,104 @@
+{
+  "counts": {
+    "matched_pairs_separating_all": 0,
+    "primary": 512,
+    "primary_shortcut_agreement": 512,
+    "reused_comparisons": 768,
+    "reused_comparisons_revealing_target": 768,
+    "supplemented_both": 768,
+    "supplemented_disagreement_both": 768,
+    "supplemented_disagreement_individual": 0,
+    "supplemented_individual": 768
+  },
+  "example": {
+    "given": "32=0",
+    "original": {
+      "0000": true,
+      "0100": false,
+      "1011": false,
+      "1111": true
+    },
+    "prefix": [
+      [
+        5,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "protect": "31",
+    "remaining": {
+      "0000": true,
+      "0100": false
+    },
+    "reused": "31/32/0110",
+    "revised": "stop"
+  },
+  "rules": [
+    "always_stop",
+    "complete_first",
+    "one_bit_only",
+    "context_sensitive"
+  ],
+  "signatures": {
+    "original_both": [
+      "stop",
+      "compare",
+      "compare",
+      "compare"
+    ],
+    "original_individual": [
+      "stop",
+      "raw",
+      "stop",
+      "stop"
+    ],
+    "supplemented_both": [
+      "stop",
+      "resolve",
+      "resolve",
+      "stop"
+    ],
+    "supplemented_individual": [
+      "stop",
+      "resolve",
+      "stop",
+      "stop"
+    ]
+  },
+  "smallest": [
+    "original_individual",
+    "original_both",
+    "supplemented_both"
+  ]
+}
