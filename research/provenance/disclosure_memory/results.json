@@ -1,0 +1,124 @@
+{
+  "affine_supports": 307,
+  "A_ambiguous": 205,
+  "distinct_spans": 67,
+  "direct_span_checks": 13735,
+  "raw_update_checks": 8448,
+  "raw_permutation_checks": 9840,
+  "menus": {
+    "now": {
+      "report_sets": 1,
+      "classes": 1,
+      "fixed_bits": 0,
+      "class_size_histogram": {
+        "205": 1
+      }
+    },
+    "single": {
+      "report_sets": 4,
+      "classes": 8,
+      "fixed_bits": 3,
+      "class_size_histogram": {
+        "8": 1,
+        "12": 3,
+        "26": 3,
+        "83": 1
+      }
+    },
+    "raw": {
+      "report_sets": 8,
+      "classes": 18,
+      "fixed_bits": 5,
+      "class_size_histogram": {
+        "2": 1,
+        "4": 6,
+        "6": 3,
+        "8": 1,
+        "12": 3,
+        "22": 3,
+        "51": 1
+      }
+    },
+    "parity_BCD": {
+      "report_sets": 128,
+      "classes": 36,
+      "fixed_bits": 6,
+      "class_size_histogram": {
+        "2": 7,
+        "4": 21,
+        "8": 7,
+        "51": 1
+      }
+    },
+    "parity_ABCD": {
+      "report_sets": 32768,
+      "classes": 51,
+      "fixed_bits": 6,
+      "class_size_histogram": {
+        "1": 1,
+        "2": 14,
+        "4": 28,
+        "8": 8
+      }
+    }
+  },
+  "raw_order": [
+    "none",
+    "B",
+    "C",
+    "D",
+    "BC",
+    "BD",
+    "CD",
+    "BCD"
+  ],
+  "joint_example": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "comparison_example": [
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  ],
+  "nonlinear_B_branches": [
+    "fixed",
+    "open"
+  ],
+  "opposite_values_same_profile": true
+}
