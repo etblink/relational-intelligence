@@ -6,7 +6,7 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 ## Current focus
 
-[Revision memory](research/provenance/revision_memory/README.md) shows how the same stored conclusions can require different revisions. Keep the original evidence when future corrections are unspecified. The missing upstream relationship in Aster remains open. [Choosing what to remember](research/provenance/memory_questions/README.md) tests how much can be saved by adapting each question to the replies. Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
+[Who pays for the second conclusion?](research/provenance/reviewer_burden/README.md) tests when to stop asking for evidence under individual limits. It follows [revision memory](research/provenance/revision_memory/README.md) and [choosing what to remember](research/provenance/memory_questions/README.md). Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies
 
