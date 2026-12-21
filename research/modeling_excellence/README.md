@@ -8,6 +8,8 @@
 
 [RI-ME-03](imperfect_teacher/README.md) asks when an imperfect teacher can be corrected and how a common error can make the learner reject a better choice.
 
+[RI-ME-04](self_correction/README.md) tests when the learner can retract its own interpretation before challenging a new choice, including a fault shared across reporting batches.
+
 ## One review, two situations
 
 A reviewer checks three records. Acceptance requires all three. Stop at the first failure. Check A costs one unit and fails half the time. B costs two and fails half the time. C costs two and fails a quarter of the time. The teacher starts with A, then B, then C, ranking by unconditional failure probability per unit of cost.
