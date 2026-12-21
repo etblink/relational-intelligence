@@ -146,6 +146,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 ## Withdrawal and validation
 
+[RI-WD-17 | Research continuity across open branches](../research/provenance/continuity_audit/README.md) — tests evidence withdrawal on the RI-LEAN-07 handoff. The pinned [open research map](../research/provenance/continuity_audit/RI-open-research.md) reaches seven selected records. The same consumer file occurs in two failed builds and a pass. Offline replay reproduces eight outputs. Fresh-reader performance remains untested.
+
 [RI-WD-01 | Discovering withdrawal dependencies](../research/provenance/withdrawal_discovery/README.md) — follows RWSP-08 and selective provenance revalidation, related_to Aster and declaration intake. Anonymous monotone withdrawal queries recover all minimal evidence sets on two fixed evaluators. Small retained sets resolve more unseen labels at the short budget. Adaptive selection completes in fewer queries. Direct and mediated dependencies can remain indistinguishable. Provisional L1.
 
 [RI-WD-02 | FIXED52 moment dependencies](../research/provenance/fixed52_moment_dependency/README.md) — tests RI-WD-01 on a pinned BFSS consumer and supports the universal moment route. Exact replay recovers all blocks, with 684 standard-covariance representatives. Degree-withdrawal stress tests show positive margin can conceal errors and violate monotonicity. Single omissions suffice for exact block recovery on this fixture. Provisional L1.

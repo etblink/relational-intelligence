@@ -62,6 +62,16 @@ for n, h in heads.items():
         primary_links=[key for key,(k,p) in targets.items() if p in paths and p in trees[n]],
         new_rows=len(new), required_bytes=sum(trees[n][p][1] for p in config["required"]))
 
+# The reader exercise also consumes files outside the added index links.
+# Fetch and verify them even in a completely empty working directory.
+for source, files in [
+    (0, ["AGENTS.md", "research/OPEN_QUESTIONS.md"]),
+    (166, ["research/formal/RI_LEAN_07_Integral.lean",
+           "research/formal/RI_LEAN_07_Application.lean"]),
+]:
+    for filename in files:
+        read(source, filename)
+
 # Generate the link list without using the named benchmark paths.
 routes = []
 for n in ns:
