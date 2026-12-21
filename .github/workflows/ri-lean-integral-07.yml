@@ -44,9 +44,9 @@ jobs:
           cp "$GITHUB_WORKSPACE/research/formal/RI_LEAN_07_Application.lean" .
           python3 "$GITHUB_WORKSPACE/research/formal/RI_LEAN_07_extract.py"
           echo "d2a9b60069572e7f342a2a2bf4a82be15b23ecac809e356e02dcf4aef3c14bdb  RI_LEAN_07_Donor.lean" | sha256sum --check
-          lake env lean -Dpp.width=240 -DwarningAsError=true -o RI_LEAN_07_Donor.olean RI_LEAN_07_Donor.lean | tee "$RUNNER_TEMP/axioms.txt"
-          lake env bash -c 'export LEAN_PATH=.:$LEAN_PATH; lean -Dpp.width=240 -DwarningAsError=true -o RI_LEAN_07_Integral.olean RI_LEAN_07_Integral.lean' | tee -a "$RUNNER_TEMP/axioms.txt"
-          lake env bash -c 'export LEAN_PATH=.:$LEAN_PATH; lean -Dpp.width=240 -DwarningAsError=true RI_LEAN_07_Application.lean' | tee -a "$RUNNER_TEMP/axioms.txt"
+          lake env lean -DwarningAsError=true -o RI_LEAN_07_Donor.olean RI_LEAN_07_Donor.lean | tee "$RUNNER_TEMP/axioms.txt"
+          lake env bash -c 'export LEAN_PATH=.:$LEAN_PATH; lean -DwarningAsError=true -o RI_LEAN_07_Integral.olean RI_LEAN_07_Integral.lean' | tee -a "$RUNNER_TEMP/axioms.txt"
+          lake env bash -c 'export LEAN_PATH=.:$LEAN_PATH; lean -DwarningAsError=true RI_LEAN_07_Application.lean' | tee -a "$RUNNER_TEMP/axioms.txt"
           python3 - "$RUNNER_TEMP/axioms.txt" <<'PY'
           import re,sys
           from pathlib import Path
