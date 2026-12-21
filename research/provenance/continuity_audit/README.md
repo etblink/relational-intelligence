@@ -26,6 +26,22 @@ The XZ-compressed JSON fixture holds 23 public inputs from the five [pinned snap
 
 The [first deposit](https://github.com/etblink/relational-intelligence/commit/da093a5df71cd4f59ae7b3c237fb742ebd2fb4db) retains both original reports and all 16 original package entries unpacked under `replay/`. The earlier read-only finding refers to the audit itself. This follow-up archives it in Git. The initial package SHA-256 was `a4868d14bcf0e82f1265eca258b5dd9398647c30b85a183ebfe54a8d52e1616e`.
 
-The original cached replay matched eight digests. An empty-cache online replay then failed in `probe.py` at `snap/0/AGENTS.md`. The navigation script had never fetched four files required only by the reader exercise. The corrected [audit script](replay/audit.py) now fetches and verifies the main instructions and open obligations plus the integral proof and consumer from #166. The expected digests, reader exercises and scoring guide are unchanged. For online replay, follow the [replay instructions](replay/README.md) in a disposable copy.
+The original cached replay matched eight digests. An empty-cache online replay then failed in `probe.py` at `snap/0/AGENTS.md`. The navigation script had never fetched four files required only by the reader exercise. The [first repair](https://github.com/etblink/relational-intelligence/commit/12df9fa23cf8b26673f8750a54501eb3531882ba) added the main instructions and open obligations plus the integral proof and consumer from #166. For online replay, follow the [replay instructions](replay/README.md).
+
+### 21 December 2026 · Clean checkout review
+
+I compared the first deposit with both saved reports and all 16 unpacked entries. They matched byte for byte. With the original scripts and just the 19 inputs used by navigation, the reader step reproduced the missing-file error. After the first repair, a fresh online replay with no cache or reader files retrieved 23 inputs and reproduced all eight digests.
+
+One negative control exposed a separate problem in the offline wrapper. In a disposable copy of the first repair, skipping the write of `reader/02.txt` in `probe.py` still returned success because the wrapper had copied that answer into the work directory. Both replay procedures now start with only scripts, configuration, build observations and the digest list. The offline wrapper also verifies the fixture digest before unpacking it.
+
+| Check with Python 3.12.16 and Git 2.56.1 | Observation |
+|---|---|
+| Compare the fixture with the five pinned revisions using `git ls-tree -rtl` and `git show` | All five tree listings agreed by path, object ID and size. All 18 text files matched byte for byte. The downloaded JSON listings differ only in whitespace from the compressed copies. |
+| Look up push runs for each revision in [builds.json](replay/builds.json) and compare the recorded blob pairs with Git | Two failures and one success agreed with GitHub Actions. All 12 file comparisons matched the record. No Lean build was repeated. |
+| Run the corrected offline wrapper without download fallback | All eight regenerated outputs and all eight archived copies matched the original digests. |
+| Skip each packet write separately in disposable copies, leaving the archived packet intact | All five omissions failed with the missing filename. |
+| Append one byte separately to archived packet 01, the compressed fixture and each of the four restored cache files | The wrapper rejected both archive mutations. The navigation script rejected all four source mutations. |
+
+The reader packets and expected digests are unchanged. The [scoring guide](replay/SCORING.md) now distinguishes the open L1-FREEZE obligation from its blocked FZ-PRECHECK step, as excerpt A does. These are same-project reproduction checks.
 
 The unresolved question is whether an unfamiliar reader actually withholds unsupported conclusions. The exercise supplies cases to test that question. This record gives no authorization for inference, gate changes or deployment.

@@ -10,6 +10,8 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
+SCRIPTS = ("audit.py", "probe.py", "compare.py")
+FIXTURE_SHA256 = "acb660c4f354f9771b84cb9769806d56f281942ac434636496abc0b72c74897e"
 
 
 def check(condition, message):
@@ -18,11 +20,17 @@ def check(condition, message):
 
 
 def main():
-    inputs = json.loads(lzma.decompress((ROOT / "inputs.json.xz").read_bytes()))
+    fixture = (ROOT / "inputs.json.xz").read_bytes()
+    check(hashlib.sha256(fixture).hexdigest() == FIXTURE_SHA256, "Fixture digest mismatch")
+    inputs = json.loads(lzma.decompress(fixture))
     check(len(inputs) == 23, "Wrong number of inputs")
     with TemporaryDirectory() as tmp:
         work = Path(tmp) / "work"
-        shutil.copytree(ROOT / "replay", work, ignore=shutil.ignore_patterns("snap", "__pycache__"))
+        # No archived answers or previous run outputs may satisfy the generation check.
+        for name in (*SCRIPTS, "conf.json", "builds.json", "expected/digests.json"):
+            dest = work / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / "replay" / name, dest)
         for name, content in inputs.items():
             dest = (work / "snap" / name).resolve()
             check(dest.is_relative_to(work / "snap"), "Unexpected input path")
@@ -36,12 +44,14 @@ urllib.request.urlopen = reject
 runpy.run_path(sys.argv[1], run_name="__main__")
 """
         env = dict(os.environ, PYTHONUTF8="1")
-        for script in ("audit.py", "probe.py", "compare.py"):
+        for script in SCRIPTS:
             subprocess.run([sys.executable, "-B", "-c", runner, script], cwd=work,
                            check=True, env=env)
-        expected = json.loads((work / "expected/digests.json").read_bytes())
+        expected = json.loads((ROOT / "replay/expected/digests.json").read_bytes())
         check(len(expected) == 8, "Unexpected output count")
         for name, digest in expected.items():
+            check(hashlib.sha256((work / name).read_bytes()).hexdigest() == digest,
+                  "Regenerated output differs: " + name)
             if name == "RI-open-research.md":
                 original = ROOT / name
             elif name.startswith("reader/"):
