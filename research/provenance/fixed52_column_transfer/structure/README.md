@@ -72,6 +72,28 @@ $$
 
 The odd candidate has the same $a,b$ and changes $y,h$ to $y-1,h-1$. The ratio of its value to the even value is $2h/y=(y-x)/y$. Equality forces $x=0$. The odd candidate then has first entry one and reduces exactly to the even candidate by the conditional average. This proves necessity.
 
+## A second separation argument and the ratio check
+
+This post hoc argument concerns the converse. See [RI-LEAN-07](../../../formal/RI_LEAN_07_RESULTS.md) for the distinct question of forward reuse.
+
+Let $N=D_aD_bF_n$. To derive a recurrence fix $V,W$, take $g$ standard Gaussian, and apply integration by parts to one factor of $g\cdot V$. Differentiating the remaining projections along $V$ produces factors $x-1$ and $y(V\cdot W)$. Divide by the radial moment of order $x+y-2$ and average over $V,W$ to get
+
+$$
+(n+x+y-2)F_n(x,y,z)=(x-1)F_n(x-2,y,z)+yF_n(x-1,y-1,z+1).
+$$
+
+At $x=1$ omit the zero term. This works in dimension one. For $x\ge2$ both children are sorted and clearing the denominators gives
+
+$$
+N(x,y,z)=(x-1)(n+x+z-2)N(x-2,y,z)+yN(x-1,y-1,z+1).
+$$
+
+For $x=0,1$ the numerator is the positive constant $P(y+x)P(z+x)$. Induct on $x$. At a node $n=-2j$ with $0\le j<b$, the second child is positive because its upper index is still $b$. The first child has upper index $b-1$ and is multiplied by a positive number at its own nodes and by zero at the last parent node. Thus $N$ is positive at every denominator root. When $b=0$ there are no nodes. This proves coprimality for this denominator even when a different expansion has extra factors that cancel.
+
+The pairing sum gives $\deg N=\lfloor x/2\rfloor$ and its leading coefficient from the smallest $t$. For even $x$ it is $P(x)P(y)P(z)$. For odd $x$ it is $P(x+1)P(y+1)P(z+1)$. Consequently the sorted odd neighbor divided by the even candidate has **leading coefficient ratio** $x+1$ and **last-node value ratio** $(y-x)/y$. The two tests agree on equality, with different numerical values in general. For $(2,4,6)$ and $(3,3,5)$ the numerators are $45n+1530$ and $135n+1440$. The ratios are $3$ and $1/2$.
+
+[Exact replay](ratios.py) uses integer coefficients and rational division. The grid has 120 even inputs, 20 of which lack a sorted odd neighbor. The 100 valid pairs passed both comparisons. At maximum edge seven the 40 inputs give 34 reduced images including four outside the box. At maximum eight the 55 inputs pass all 220 node checks and agree with the pairing sum at $\lfloor x/2\rfloor+1$ positive dimensions each. These are bounded checks. Across different radial multisets even the expectations of $G_{00}$ and $G_{01}^2$ coincide at every dimension in the variance-one convention.
+
 ## Computational checks and boundaries
 
 The [frozen structural rule](test_rule.py) uses only exponents for grouping. It compares with the archived exact polynomial recurrence and checks the spherical sum both before and after reducing the triple at $d+1$ distinct positive dimensions per nonzero index. Equality of the angular reduction follows from the argument above. The full Gaussian moment is polynomial of degree at most $d$ by expansion over occupied columns.
@@ -96,6 +118,7 @@ set -eu
 out=$(mktemp -d)
 python3 test_rule.py > "$out/results.json"
 python3 poles.py > "$out/poles.json"
+python3 ratios.py
 cmp results.json "$out/results.json"
 cmp poles.json "$out/poles.json"
 ~~~

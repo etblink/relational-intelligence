@@ -47,6 +47,11 @@ def strip(p, stats):
     return bare, tuple(sorted((e, m) for e, m in factors.items() if m))
 
 
+def targets(p):
+    # In each labeling, a usable unit edge needs its opposite diagonal.
+    return {(a,b,c-1,0,j+1,k+1) for a,b,c,i,j,k in orbit(p) if i == 1 and c > 0}
+
+
 def main():
     vertices = [p for d in range(12) for p in inputs(d)
                 if all(e % 2 == 0 for e in degrees(p))]
@@ -86,10 +91,15 @@ def main():
         for p, q in combinations(group, 2):
             if key(p) != key(q) or sorted(p[3:]) == sorted(q[3:]):
                 continue
+            odd, even = (p, q) if p[3] % 2 else (q, p)
+            reachable = targets(odd)
+            # An even image has exactly one zero edge, so the reverse is unique.
+            assert (root(p) == root(q)) == bool(reachable & orbit(even))
             if root(p) == root(q):
                 stats["connected_pairs"] += 1
             else:
                 stats["disconnected_pairs"] += 1
+                stats["different_even_orbit" if reachable else "no_opposite_diagonal"] += 1
                 if witness is None:
                     witness = p, q
     assert stats["connected_pairs"] + stats["disconnected_pairs"] == 1464

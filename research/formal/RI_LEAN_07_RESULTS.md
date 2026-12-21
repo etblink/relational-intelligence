@@ -34,7 +34,36 @@ This exhausts targets of total Gram degree at most eleven with each specified pi
 
 ## R2 · Gaussian integral
 
+[Run 50726442543](https://github.com/etblink/relational-intelligence/actions/runs/50726442543/job/156530263337) passed at [5e73da15ecf5](https://github.com/etblink/relational-intelligence/commit/5e73da15ecf53ba429aeb6d07eec9ae1a16c922c). [Frozen R2 target](https://github.com/etblink/relational-intelligence/commit/db812e3e2caab822e20f00c0b8520c2bc6ec6847) · [Workflow](../../.github/workflows/ri-lean-integral-07.yml). Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, warnings as errors. The compiler checked the donor, transfer module and separate consumer using compiled imports. All seven reports listed exactly propext, Classical.choice and Quot.sound. No separate external kernel replay was run.
+
+```text
+'FCP.BFSSFixed52WeightedMoments.polynomial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCP.BFSSFixed52Stein.stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RIIntegral.operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RIIntegral.cancel_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RIIntegral.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RIIntegralConsumer.integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RIIntegralConsumer.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+RI_LEAN_07_INTEGRAL_STRICT_PASS: 2 donor roots + 3 transfer roots + 2 consumers
+```
+
+The [extractor](RI_LEAN_07_extract.py) verifies the two complete public source files at [math revision 2ccbd0cd12de](https://github.com/etblink/math/commit/2ccbd0cd12de776adc1620baa591a7a110dca4b8). It compiles the moment section from `def moment` up to `def pull` and the Stein namespace up to its audit commands. It supplies the [original index aliases](https://github.com/etblink/math/blob/2ccbd0cd12de776adc1620baa591a7a110dca4b8/research/computational/python-first-20261124/bfss-physical-implication/local-exact/BFSSFixed52GaussianVolume.lean) and only the Mathlib imports needed here. Generated source SHA-256 is `d2a9b60069572e7f342a2a2bf4a82be15b23ecac809e356e02dcf4aef3c14bdb`. This isolated rebuild excludes the rest of the donor project.
+
+For the [polynomial proof](RI_LEAN_07_Integral.lean), G is the Gram matrix of nine rows and three columns. E denotes the normalized moment for independent entries of variance 1/2. D_c differentiates column 0 along column c. For c equal to 1 or 2, summing coordinate Stein gives E(G0c f) = E(D_c f)/2. Write
+
+$$
+Q=G_{01}G_{22}-G_{02}G_{12},\qquad T=G_{22}D_1-G_{12}D_2.
+$$
+
+Then E(Q f) = E(T f)/2. T kills G11, G22, G02 and G12, and sends G00 to 2Q. For any polynomial b killed by T, induction on p now gives E(Q G00^p b) = 0. Choose b = G11^q G22^r G02^y G12^z. This bypasses the pivot hypotheses entirely.
+
+The [consumer](RI_LEAN_07_Application.lean) uses polynomial_moment to translate that equality into two unnormalized real integrals with weight exp(−‖x‖²) on 27 real coordinates. The same normalization factor occurs on both sides. All five free exponents are natural and unbounded. This scope fixes the column count at three and row count at nine. It leaves the general converse and arbitrary covariance open to separate formal work.
+
+### Earlier attempts
+
 [Run 50725930645](https://github.com/etblink/relational-intelligence/actions/runs/50725930645) failed after verifying the generated source digest. Lean rejected the optional display setting `pp.width` before checking the proof. Removed that flag.
+
+[Run 50726213027](https://github.com/etblink/relational-intelligence/actions/runs/50726213027) passed the two donor reports, then failed on deprecated conditional lemmas and redundant rewrites in D_edge and operator. The failed elaboration produced sorryAx in dependent diagnostics. This run is rejected. The repair uses ite_eq_left and ite_eq_right and drops two stale rewrite tactics. No assumptions, warning policy or whitelist changed.
 
 ## R3 · What the literal move misses
 
@@ -43,6 +72,11 @@ This exhausts targets of total Gram degree at most eleven with each specified pi
 **Correction.** The first run stopped at my incorrect assertion of 684 permutation classes. That count covers the 3,405 indices read by WD-02. The complete nonzero domain has 3,430 indices in 690 permutation classes, as recorded by WD-16. I corrected the baseline, retaining the original plan. Both graph components and distinct least orbit members give 690. All subsequent counts below use the full domain, including the constant.
 
 For natural exponents in entry order 00,11,22,01,02,12 and total Gram degree through eleven, join each nonzero vertex to every color permutation and to its R1 replacement whenever the 01 exponent is one and the 22 exponent is positive. Edges can be traversed either way. Including permutations allows the single edge to occupy any position. This leaves **523 components**. Among the 1,464 first-power pairs with equal labeled radial degrees, 1,050 are connected and 414 are disconnected.
+
+**Why 414 pairs fail.** A post hoc cross-check considered a single transfer in every labeling. Every even image has exactly one zero edge, so reversing a transfer recovers a unique odd source up to relabeling. A longer path through such an even vertex cannot connect different odd orbits. This independent reachability criterion agreed with the graph for all 1,464 pairs.
+
+- **84** have no available opposite diagonal on the odd side.
+- **330** admit a move but land in a different even orbit. For example (1,1,1,1,1,3) and (0,0,2,4,0,2) share radial degrees (4,6,6). Any move on the first leaves diagonal powers sorted as (0,1,1). The second has sorted diagonal powers (0,0,2). Relabeling alone cannot reconcile them. Stripping reduces each to bare edges (0,2,4) with multiplier (n+2)(n+4) at variance one.
 
 The first disconnected pair is (0,0,2,3,1,1) and (0,1,0,0,4,2). Both have radial degrees (4,4,6). In the first monomial neither unit edge has a diagonal at its opposite vertex. No choice of color labels fixes this. The second monomial can reverse a move, but that cannot reach the first.
 
@@ -71,6 +105,7 @@ At variance one, collect integer multiplicities of factors n+e and cancel opposi
   "bare_first_power": 729,
   "color_orbits": 690,
   "connected_pairs": 1050,
+  "different_even_orbit": 330,
   "disconnected_pairs": 414,
   "extended_routes": 415,
   "first_disconnected": [
@@ -92,6 +127,7 @@ At variance one, collect integer multiplicities of factors n+e and cancel opposi
     ]
   ],
   "literal_components": 523,
+  "no_opposite_diagonal": 84,
   "nonzero": 3430,
   "stripping_steps_with_repetition": 16980,
   "structural_keys": 415
