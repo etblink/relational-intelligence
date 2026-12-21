@@ -1,0 +1,851 @@
+{
+  "design": {
+    "chosen": [
+      3,
+      33,
+      60,
+      305
+    ],
+    "questions": [
+      {
+        "key": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          3
+        ],
+        "T64": -4,
+        "X64": 80
+      },
+      {
+        "key": [
+          0,
+          2,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        "T64": -36,
+        "X64": 48
+      },
+      {
+        "key": [
+          0,
+          3,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        "T64": -52,
+        "X64": 32
+      },
+      {
+        "key": [
+          0,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1
+        ],
+        "T64": 4,
+        "X64": -12
+      }
+    ],
+    "states": 401,
+    "close": [
+      [
+        95,
+        90,
+        2,
+        3
+      ],
+      [
+        95,
+        91,
+        1,
+        3
+      ],
+      [
+        95,
+        92,
+        2,
+        5
+      ],
+      [
+        95,
+        96,
+        1,
+        3
+      ],
+      [
+        95,
+        97,
+        2,
+        4
+      ],
+      [
+        95,
+        100,
+        0,
+        4
+      ],
+      [
+        100,
+        90,
+        2,
+        4
+      ],
+      [
+        100,
+        91,
+        1,
+        3
+      ],
+      [
+        100,
+        92,
+        2,
+        3
+      ],
+      [
+        100,
+        95,
+        0,
+        4
+      ],
+      [
+        100,
+        96,
+        1,
+        3
+      ],
+      [
+        100,
+        97,
+        2,
+        4
+      ]
+    ],
+    "old_distances": {
+      "95": [
+        190,
+        187,
+        181,
+        178,
+        179,
+        184,
+        178,
+        175,
+        176,
+        173,
+        172,
+        169,
+        170,
+        167,
+        166,
+        166,
+        167,
+        164,
+        163,
+        166,
+        168,
+        165,
+        164,
+        167,
+        165,
+        64,
+        58,
+        52,
+        49,
+        49,
+        52,
+        46,
+        43,
+        43,
+        42,
+        40,
+        37,
+        37,
+        36,
+        36,
+        34,
+        34,
+        33,
+        33,
+        36,
+        34,
+        33,
+        33,
+        36,
+        35,
+        90,
+        85,
+        80,
+        77,
+        76,
+        80,
+        75,
+        72,
+        71,
+        72,
+        70,
+        67,
+        66,
+        67,
+        68,
+        64,
+        63,
+        64,
+        65,
+        68,
+        62,
+        63,
+        64,
+        67,
+        67,
+        36,
+        31,
+        22,
+        19,
+        18,
+        26,
+        17,
+        14,
+        13,
+        14,
+        8,
+        5,
+        4,
+        5,
+        6,
+        2,
+        1,
+        2,
+        3,
+        6,
+        null,
+        1,
+        2,
+        5,
+        5,
+        0
+      ],
+      "100": [
+        190,
+        187,
+        181,
+        178,
+        179,
+        184,
+        178,
+        175,
+        176,
+        173,
+        172,
+        169,
+        170,
+        167,
+        166,
+        166,
+        167,
+        164,
+        163,
+        166,
+        168,
+        165,
+        164,
+        167,
+        165,
+        64,
+        58,
+        52,
+        49,
+        49,
+        52,
+        46,
+        43,
+        43,
+        42,
+        40,
+        37,
+        37,
+        36,
+        36,
+        34,
+        34,
+        33,
+        33,
+        36,
+        34,
+        33,
+        33,
+        36,
+        35,
+        90,
+        85,
+        80,
+        77,
+        76,
+        80,
+        75,
+        72,
+        71,
+        72,
+        70,
+        67,
+        66,
+        67,
+        68,
+        64,
+        63,
+        64,
+        65,
+        68,
+        62,
+        63,
+        64,
+        67,
+        67,
+        36,
+        31,
+        22,
+        19,
+        18,
+        26,
+        17,
+        14,
+        13,
+        14,
+        8,
+        5,
+        4,
+        5,
+        6,
+        2,
+        1,
+        2,
+        3,
+        6,
+        0,
+        1,
+        2,
+        5,
+        5,
+        null
+      ]
+    },
+    "new_distances": {
+      "95": [
+        192,
+        190,
+        185,
+        182,
+        183,
+        186,
+        181,
+        179,
+        180,
+        177,
+        174,
+        171,
+        173,
+        171,
+        170,
+        167,
+        169,
+        167,
+        167,
+        170,
+        168,
+        167,
+        166,
+        170,
+        169,
+        66,
+        61,
+        56,
+        53,
+        53,
+        54,
+        49,
+        47,
+        47,
+        46,
+        42,
+        39,
+        40,
+        40,
+        40,
+        35,
+        36,
+        36,
+        37,
+        40,
+        34,
+        35,
+        35,
+        39,
+        39,
+        92,
+        88,
+        84,
+        81,
+        80,
+        82,
+        78,
+        76,
+        75,
+        76,
+        72,
+        69,
+        69,
+        71,
+        72,
+        65,
+        65,
+        67,
+        69,
+        72,
+        62,
+        65,
+        66,
+        70,
+        71,
+        38,
+        34,
+        26,
+        23,
+        22,
+        28,
+        20,
+        18,
+        17,
+        18,
+        10,
+        7,
+        7,
+        9,
+        10,
+        3,
+        3,
+        5,
+        7,
+        10,
+        null,
+        3,
+        4,
+        8,
+        9,
+        4
+      ],
+      "100": [
+        192,
+        188,
+        181,
+        178,
+        179,
+        186,
+        179,
+        175,
+        176,
+        173,
+        174,
+        171,
+        171,
+        167,
+        166,
+        168,
+        169,
+        165,
+        163,
+        166,
+        172,
+        167,
+        166,
+        168,
+        165,
+        66,
+        59,
+        52,
+        49,
+        49,
+        54,
+        47,
+        43,
+        43,
+        42,
+        42,
+        39,
+        38,
+        36,
+        36,
+        36,
+        36,
+        34,
+        33,
+        36,
+        38,
+        35,
+        35,
+        37,
+        35,
+        92,
+        86,
+        80,
+        77,
+        76,
+        82,
+        76,
+        72,
+        71,
+        72,
+        72,
+        69,
+        67,
+        67,
+        68,
+        66,
+        65,
+        65,
+        65,
+        68,
+        66,
+        65,
+        66,
+        68,
+        67,
+        38,
+        32,
+        22,
+        19,
+        18,
+        28,
+        18,
+        14,
+        13,
+        14,
+        10,
+        7,
+        5,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3,
+        6,
+        4,
+        3,
+        4,
+        6,
+        5,
+        null
+      ]
+    }
+  },
+  "controls": {
+    "dropped": [
+      {
+        "removed": 486,
+        "ambiguity": {
+          "teacher": 95,
+          "rival": 91,
+          "oppositions": [
+            305,
+            488
+          ],
+          "teacher_errors": [
+            488
+          ],
+          "rival_errors": [
+            305
+          ],
+          "retained": [
+            91,
+            95
+          ],
+          "transcript": "BBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCCBBBCBBCCBBBBBBBCBBCCBCCCCCCCBBCCBCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        }
+      },
+      {
+        "removed": 487,
+        "ambiguity": {
+          "teacher": 100,
+          "rival": 91,
+          "oppositions": [
+            305,
+            487
+          ],
+          "teacher_errors": [
+            487
+          ],
+          "rival_errors": [
+            305
+          ],
+          "retained": [
+            91,
+            100
+          ],
+          "transcript": "BBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCCBBBCBBCCBBBBBBBCBBCCBCCCCCCCBBCCBCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBCC"
+        }
+      },
+      {
+        "removed": 488,
+        "ambiguity": {
+          "teacher": 100,
+          "rival": 91,
+          "oppositions": [
+            305,
+            487
+          ],
+          "teacher_errors": [
+            487
+          ],
+          "rival_errors": [
+            305
+          ],
+          "retained": [
+            91,
+            100
+          ],
+          "transcript": "BBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCCBBBCBBCCBBBBBBBCBBCCBCCCCCCCBBCCBCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBCC"
+        }
+      },
+      {
+        "removed": 489,
+        "ambiguity": {
+          "teacher": 95,
+          "rival": 90,
+          "oppositions": [
+            62,
+            305
+          ],
+          "teacher_errors": [
+            305
+          ],
+          "rival_errors": [
+            62
+          ],
+          "retained": [
+            90,
+            91,
+            95
+          ],
+          "transcript": "BBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCCBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+        }
+      }
+    ],
+    "two_errors": {
+      "teacher": 95,
+      "rival": 90,
+      "oppositions": [
+        62,
+        305,
+        489
+      ],
+      "teacher_errors": [
+        305,
+        489
+      ],
+      "rival_errors": [
+        62
+      ],
+      "retained": [
+        90,
+        91
+      ],
+      "transcript": "BBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCBBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCBBBCBBCBBBBBBBBBBBBBBBBBBBBCBBCBBCCBBBBBBBCBBBBBBBBBBBCBBCCBCCCBBBCBBCBBBBBBBBBBBBBBCBBCCBBBBBBBCBBBBBBBBBBBCCBCCCCCCBBBCBBCCBBBBBBBCBBCCCCCCCCCCCBCCCCCCBBBCBBCCBCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    }
+  },
+  "training": {
+    "95": {
+      "original": {
+        "clean": [
+          95,
+          100
+        ],
+        "flips": {
+          "costly_located": 448,
+          "tie_cleared": 38
+        },
+        "survivor_sets": [
+          [
+            [
+              95,
+              100
+            ],
+            486
+          ]
+        ]
+      },
+      "added": {
+        "clean": [
+          95
+        ],
+        "flips": {
+          "costly_located": 452,
+          "tie_cleared": 38
+        },
+        "survivor_sets": [
+          [
+            [
+              95
+            ],
+            490
+          ]
+        ]
+      }
+    },
+    "100": {
+      "original": {
+        "clean": [
+          95,
+          100
+        ],
+        "flips": {
+          "costly_located": 448,
+          "tie_cleared": 38
+        },
+        "survivor_sets": [
+          [
+            [
+              95,
+              100
+            ],
+            486
+          ]
+        ]
+      },
+      "added": {
+        "clean": [
+          100
+        ],
+        "flips": {
+          "costly_located": 452,
+          "tie_cleared": 38
+        },
+        "survivor_sets": [
+          [
+            [
+              100
+            ],
+            490
+          ]
+        ]
+      }
+    }
+  },
+  "transfer": {
+    "examples": {
+      "strict_conflict": {
+        "pair": [
+          0,
+          2
+        ],
+        "c": 2,
+        "terms": [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "action": "B",
+        "gaps64": {
+          "90": 12,
+          "91": 4,
+          "95": 16,
+          "100": -16
+        }
+      },
+      "false_challenge_after_two_errors": {
+        "pair": [
+          0,
+          2
+        ],
+        "c": 2,
+        "terms": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2
+        ],
+        "action": "C",
+        "gaps64": {
+          "90": 4,
+          "91": 12,
+          "95": 0,
+          "100": 32
+        }
+      },
+      "strict_false_challenge_after_two_errors": {
+        "pair": [
+          2,
+          3
+        ],
+        "c": 2,
+        "terms": [
+          1,
+          2,
+          3,
+          0,
+          0,
+          2
+        ],
+        "action": "C",
+        "gaps64": {
+          "90": 4,
+          "91": 18,
+          "95": -8,
+          "100": 48
+        }
+      }
+    },
+    "counts": {
+      "95": {
+        "added costly challenge": 7200,
+        "added optimal accept": 7200,
+        "added tie accept": 1800,
+        "copy_T costly challenge": 7200,
+        "copy_T optimal accept": 7200,
+        "copy_T tie accept": 900,
+        "copy_T tie challenge": 900,
+        "original costly challenge": 6588,
+        "original costly withhold": 612,
+        "original optimal accept": 6822,
+        "original optimal withhold": 378,
+        "original tie accept": 1431,
+        "original tie withhold": 369
+      },
+      "100": {
+        "added costly challenge": 7335,
+        "added optimal accept": 7335,
+        "added tie accept": 1530,
+        "copy_T costly accept": 558,
+        "copy_T costly challenge": 6777,
+        "copy_T optimal accept": 6777,
+        "copy_T optimal challenge": 558,
+        "copy_T tie accept": 765,
+        "copy_T tie challenge": 765,
+        "original costly challenge": 6588,
+        "original costly withhold": 747,
+        "original optimal accept": 6957,
+        "original optimal withhold": 378,
+        "original tie accept": 1296,
+        "original tie withhold": 234
+      }
+    }
+  }
+}
