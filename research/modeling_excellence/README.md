@@ -12,6 +12,8 @@
 
 [RI-ME-05](hidden_incidence/README.md) asks which shared recording failures a learner can discover from anonymous measurements and when hidden alternatives change the teacher it can identify.
 
+[RI-ME-06](intervention/README.md) compares minimal upstream interventions under Gaussian calibration and uses game-theoretic counterfactuals to challenge inference about the reasons for cooperation.
+
 ## One review, two situations
 
 A reviewer checks three records. Acceptance requires all three. Stop at the first failure. Check A costs one unit and fails half the time. B costs two and fails half the time. C costs two and fails a quarter of the time. The teacher starts with A, then B, then C, ranking by unconditional failure probability per unit of cost.
