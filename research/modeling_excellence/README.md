@@ -6,6 +6,8 @@
 
 [RI-ME-02](priorities/README.md) follows this question through partial overlap, missing source records and choices that separate reviewer delay from contributor burden.
 
+[RI-ME-03](imperfect_teacher/README.md) asks when an imperfect teacher can be corrected and how a common error can make the learner reject a better choice.
+
 ## One review, two situations
 
 A reviewer checks three records. Acceptance requires all three. Stop at the first failure. Check A costs one unit and fails half the time. B costs two and fails half the time. C costs two and fails a quarter of the time. The teacher starts with A, then B, then C, ranking by unconditional failure probability per unit of cost.
