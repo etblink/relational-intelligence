@@ -1,6 +1,6 @@
 """Re-extract and reduce the pinned donor's finite-field images in disposable copies."""
 from collections import defaultdict
-from hashlib import sha1, sha256
+from hashlib import sha1
 from itertools import combinations
 import json
 from pathlib import Path
@@ -76,6 +76,13 @@ def audit(source,mix):
             selected.append(key)
         if insert(row,by_weight[n]):
             local[n].append(key)
+    # Confirm that the sector support bound applies to all raw equations.
+    sector=[k for k,d in enumerate(report['model_invariant_dims_Fp']) for _ in range(d)]
+    for m,row in rows.items():
+        n=m.bit_count()
+        assert n in (2,6,10,14,18,22)
+        assert all(4*sector[i] in (n-2,n+2) for i,x in enumerate(row) if x)
+        assert not any(reduce_row(row,by_weight[n]))
     assert len(pivots)==report['G03_rank_Fp']
     result = dict(rank=len(pivots),nonzero_rows=len(rows),rows_per_weight=dict(counts),
                   sector_dims=report['model_invariant_dims_Fp'])
