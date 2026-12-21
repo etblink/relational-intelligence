@@ -314,6 +314,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-ME-01 | Modeling excellence](../research/modeling_excellence/README.md) — follows inquiry from past decisions, RI-WD-06 and RI-WD-12. A demonstration settled 40 tied orders without reducing work. Identical individual risks justified different decisions when two checks shared a source. Exploratory L1.
 
+[RI-ME-02 | What did the reviewer protect?](../research/modeling_excellence/priorities/README.md) — follows RI-ME-01 and RI-WD-10. Removing wait time distinguishes supplied priorities. An outside rival still matches all demonstrations. Preserving optimality needs 612 missing links versus 828 for imitation. Synthetic L1.
+
 [Review-rule study](../research/review_rule/README.md) — related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Exact one-withdrawal predictions under two stipulated rules. [L1 scope update](../research/L1_ACTIVATION.md#minimum-sufficient-rigor) records the HOST-0 pause. No qualification or RSR implementation.
 
 [Hidden review rules and adaptive questions](../research/rule_transfer/README.md) — follows the review-rule study, related_to F1, F2, F5 and [RI-AUDIT-0 G03](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md). Tests a fixed schedule against adaptive inquiry under a stipulated rule family. Preserves the failure of identification with a target-specific exception. Exploratory only.

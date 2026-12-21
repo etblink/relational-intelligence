@@ -4,6 +4,8 @@
 
 **Keep a record of what the reviewer could have checked, what they checked first and what was already known.** In this synthetic task the final verdict reveals nothing about the order. One additional demonstration made the learner match the teacher more closely without saving any work. A change in the relationship between checks made it worthwhile to depart from the teacher's routine.
 
+[RI-ME-02](priorities/README.md) follows this question through partial overlap, missing source records and choices that separate reviewer delay from contributor burden.
+
 ## One review, two situations
 
 A reviewer checks three records. Acceptance requires all three. Stop at the first failure. Check A costs one unit and fails half the time. B costs two and fails half the time. C costs two and fails a quarter of the time. The teacher starts with A, then B, then C, ranking by unconditional failure probability per unit of cost.
