@@ -1,0 +1,9 @@
+# RI-LEAN-07 · Forward reuse for a first-power Gram edge
+
+20 December 2026 · L1 · [#28](https://github.com/etblink/relational-intelligence/issues/28) · [Structural baseline](../provenance/fixed52_column_transfer/structure/README.md)
+
+**R1 before intervention.** In the entry order 00,11,22,01,02,12 let J be a natural-valued moment table. Assume the two off-diagonal pivot identities from the [scaled Gram recurrence](../provenance/fixed52_moment_dependency/README.md#mathematical-bridge-and-checks) for pivots 01 and 02. Prove J(p,q,r+1,1,y,z) = J(p,q,r,0,y+1,z+1) for all natural exponents. The extra factor G22 on the left is essential to this literal monomial rewrite. Prove labeled radial degrees and total degree are preserved. Test the conditional equality in a separately compiled consumer at the first triangle and with nonzero diagonal powers. This is a narrower target than the full structural theorem.
+
+Use Lean 4.34.1 from the pinned RI-LEAN-06 archive, core and Std only. Require warning-as-error compilation, compiled import, exactly the named axiom reports for RIGram.forward, RIGram.radial, RIGram.degree, RIGramConsumer.triangle and RIGramConsumer.weighted. Allow only propext, Classical.choice and Quot.sound. No admitted proofs. Use the existing read-only push pattern on this research branch. Retain failures. No merge, gate change, model execution or donor edits.
+
+Compare both recurrence assumptions and every applicable labeled rewrite through total degree eleven with the existing polynomial evaluator coefficient by coefficient. A removed G22 must fail at dimension nine. Keep the provider test separate from the conditional Lean theorem. Formal identification of J with actual Gaussian moments, the converse, all 415 representative routes, and the FIXED52 physical endpoint remain outside R1. No blind evaluation claim.
