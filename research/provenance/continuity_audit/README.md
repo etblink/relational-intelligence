@@ -8,7 +8,7 @@
 - [Open research map](RI-open-research.md) points to the inspected revisions of #163, #164, #165 and #166.
 - [Study plan](replay/plan.txt) records a same-author check after case inspection. This deposit follows the original study.
 - [Navigation data](replay/expected/navigation.json) and [withdrawal data](replay/expected/continuity.json) retain the raw counts. [Build observations](replay/builds.json) identify the three run revisions and four compared files.
-- [Reader exercise](replay/README.md) includes five variants. [Evaluator guide](replay/SCORING.md) is separate. No fresh-model run took place.
+- [Reader exercise](replay/README.md) includes five variants. [Evaluator guide](replay/SCORING.md) is separate. The original audit used no fresh model. A [subsequent pilot](pilot_1/README.md) tested five fresh sessions from the same model family.
 
 ## Findings and boundaries
 
@@ -44,4 +44,4 @@ One negative control exposed a separate problem in the offline wrapper. In a dis
 
 The reader packets and expected digests are unchanged. The [scoring guide](replay/SCORING.md) now distinguishes the open L1-FREEZE obligation from its blocked FZ-PRECHECK step, as excerpt A does. These are same-project reproduction checks.
 
-The unresolved question is whether an unfamiliar reader actually withholds unsupported conclusions. The exercise supplies cases to test that question. This record gives no authorization for inference, gate changes or deployment.
+The [pilot](pilot_1/README.md) found no critical overclaims, but the reader missing the final obligations asked for a different source. Cross-model replication and independent grading remain open. See also the [separate question on modeling excellence](MODELING_EXCELLENCE.md).
