@@ -1,0 +1,998 @@
+{
+  "baseline_signatures": 572,
+  "moment_signatures": 47492,
+  "reflection_collision": {
+    "eight_draw_laws": [
+      [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "six_collision_count": 0
+  },
+  "results": {
+    "0,2": {
+      "examples": {},
+      "totals": {
+        "0": {
+          "adaptive_0": 534,
+          "adaptive_1": 38,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "fixed_1": 38,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        },
+        "2": {
+          "adaptive_0": 534,
+          "adaptive_1": 38,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "fixed_1": 38,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        }
+      }
+    },
+    "0,3": {
+      "examples": {},
+      "totals": {
+        "0": {
+          "adaptive_0": 534,
+          "adaptive_1": 38,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "fixed_1": 38,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        },
+        "2": {
+          "adaptive_0": 534,
+          "adaptive_1": 38,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "fixed_1": 38,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        }
+      }
+    },
+    "0,4": {
+      "examples": {
+        "0/unresolvable": {
+          "cell_sums": [
+            [
+              -4,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -2,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            12,
+            0,
+            0,
+            6
+          ]
+        },
+        "2/unresolvable": {
+          "cell_sums": [
+            [
+              -4,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -2,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            12,
+            0,
+            0,
+            6
+          ]
+        }
+      },
+      "totals": {
+        "0": {
+          "adaptive_0": 534,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0,
+          "unresolvable": 38
+        },
+        "2": {
+          "adaptive_0": 534,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 534,
+          "max_candidate_patterns": 3,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0,
+          "unresolvable": 38
+        }
+      }
+    },
+    "2,0": {
+      "examples": {},
+      "totals": {
+        "0": {
+          "adaptive_0": 96,
+          "adaptive_2": 476,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 96,
+          "fixed_2": 476,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        },
+        "2": {
+          "adaptive_0": 192,
+          "adaptive_2": 380,
+          "decision_already_safe_but_d_ambiguous": 96,
+          "fixed_0": 192,
+          "fixed_2": 380,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        }
+      }
+    },
+    "2,1": {
+      "examples": {
+        "0/unresolvable": {
+          "cell_sums": [
+            [
+              -2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            6,
+            0,
+            0,
+            6
+          ]
+        }
+      },
+      "totals": {
+        "0": {
+          "adaptive_0": 96,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 96,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0,
+          "unresolvable": 476
+        },
+        "2": {
+          "adaptive_0": 192,
+          "adaptive_2": 380,
+          "decision_already_safe_but_d_ambiguous": 96,
+          "fixed_0": 192,
+          "fixed_2": 380,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 0,
+          "undetected_at_all_zero": 0
+        }
+      }
+    },
+    "2,2": {
+      "examples": {
+        "0/unresolvable": {
+          "cell_sums": [
+            [
+              -2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            6,
+            0,
+            0,
+            6
+          ]
+        },
+        "2/unresolvable": {
+          "cell_sums": [
+            [
+              -2,
+              0,
+              0,
+              0
+            ],
+            [
+              -2,
+              2,
+              0,
+              -2
+            ]
+          ],
+          "common_extra": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            0
+          ],
+          "laws": [
+            [
+              [
+                -2,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -2,
+                1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            12,
+            0,
+            0,
+            6
+          ]
+        }
+      },
+      "totals": {
+        "0": {
+          "adaptive_0": 96,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 96,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 2,
+          "undetected_at_all_zero": 476,
+          "unresolvable": 476
+        },
+        "2": {
+          "adaptive_0": 192,
+          "decision_already_safe_but_d_ambiguous": 96,
+          "fixed_0": 192,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 2,
+          "undetected_at_all_zero": 0,
+          "unresolvable": 380
+        }
+      }
+    },
+    "2,4": {
+      "examples": {
+        "0/unresolvable": {
+          "cell_sums": [
+            [
+              -2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            6,
+            0,
+            0,
+            6
+          ]
+        },
+        "2/unresolvable": {
+          "cell_sums": [
+            [
+              -4,
+              4,
+              0,
+              0
+            ],
+            [
+              -2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "common_extra": [
+            -6,
+            -6,
+            -6,
+            -6,
+            -4,
+            -4
+          ],
+          "laws": [
+            [
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ],
+            [
+              [
+                -2,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1
+              ],
+              [
+                2,
+                -1,
+                -1
+              ]
+            ]
+          ],
+          "recheck": [
+            0,
+            -6,
+            -6,
+            12,
+            0,
+            0,
+            6
+          ]
+        }
+      },
+      "totals": {
+        "0": {
+          "adaptive_0": 96,
+          "decision_already_safe_but_d_ambiguous": 0,
+          "fixed_0": 96,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 2,
+          "undetected_at_all_zero": 476,
+          "unresolvable": 476
+        },
+        "2": {
+          "adaptive_0": 192,
+          "decision_already_safe_but_d_ambiguous": 96,
+          "fixed_0": 192,
+          "max_candidate_patterns": 35,
+          "max_error_numerator_at_all_zero": 2,
+          "undetected_at_all_zero": 0,
+          "unresolvable": 380
+        }
+      }
+    }
+  },
+  "weights": [
+    [
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1
+    ]
+  ]
+}

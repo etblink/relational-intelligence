@@ -94,12 +94,15 @@ def witnesses(items,ds,e,pair):
                 common_extra=[max(a-e,b-e) for a,b in zip(signature(ds[i]),signature(ds[j]))])
 
 
-def main():
+def main(regimes=((0,0),(0,1),(1,1))):
     by_m,baseline,verdicts=catalog()
     results={}
     # Baseline recheck is fixed to the indicated historic low moment vector.
-    for low,high in ((0,0),(0,1),(1,1)):
-        nearby=list(product(range(-low,low+1),repeat=7))
+    for low,high in regimes:
+        assert low<=2
+        offsets=tuple(x for x in range(-low,low+1) if x%2==0)
+        # s² must stay fixed because its possible values differ by 3.
+        nearby=list(product(offsets,offsets,offsets,(0,),offsets,offsets,offsets))
         totals={str(t):Counter() for t in (0,2)}
         examples={}
         for m in baseline:
@@ -129,6 +132,11 @@ def main():
                             dict(recheck=m,depth=depth,fixed=sub,cell_sums=ds))
                 totals[tag]['max_candidate_patterns']=max(totals[tag]['max_candidate_patterns'],len(ds))
                 totals[tag]['decision_already_safe_but_d_ambiguous']+=all(labels) and len(ds)>1
+                zero_live=[d for d,v in zip(ds,vals) if all(abs(a)<=high for a in v)]
+                assert (0,0,0,0) in zero_live
+                totals[tag]['undetected_at_all_zero']+=any(sum(map(abs,d))>t for d in zero_live)
+                totals[tag]['max_error_numerator_at_all_zero']=max(
+                    totals[tag]['max_error_numerator_at_all_zero'],max(sum(map(abs,d)) for d in zero_live))
         results[f'{low},{high}']=dict(totals=totals,examples=examples)
     collision_count=sum(not any(d) and len(v)==2 for (m,d),v in verdicts.items())
     # The first attempt assumed this count was nonzero. It is zero for six draws.
@@ -146,4 +154,10 @@ def main():
 if __name__=='__main__':
     if not __debug__:
         raise SystemExit('Assertions required')
-    print(json.dumps(main(),indent=2,sort_keys=True))
+    import sys
+    if sys.argv[1:] == ['--sensitivity']:
+        data=main(((0,2),(0,3),(0,4),(2,0),(2,1),(2,2),(2,4)))
+    else:
+        assert not sys.argv[1:]
+        data=main()
+    print(json.dumps(data,indent=2,sort_keys=True))
