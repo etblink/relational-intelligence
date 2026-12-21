@@ -41,7 +41,7 @@ lemma D_X (c a : Color) (s : Fin 9) :
       have h : (s,(0 : Color)) ≠ (i,(0 : Color)) := fun e => hi (congrArg Prod.fst e.symm)
       rw [pderiv_X_of_ne h, mul_zero]
     · simp
-  · rw [if_neg ha]
+  · rw [ite_eq_right ha]
     apply Finset.sum_eq_zero
     intro i _
     have h : (s,a) ≠ (i,(0 : Color)) := fun e => ha (congrArg Prod.snd e)
@@ -53,21 +53,21 @@ lemma D_fixed (c a b : Color) (ha : a ≠ 0) (hb : b ≠ 0) :
   rw [map_sum]
   apply Finset.sum_eq_zero
   intro i _
-  rw [D_mul, D_X, D_X, if_neg ha, if_neg hb, zero_mul, mul_zero, add_zero]
+  rw [D_mul, D_X, D_X, ite_eq_right ha, ite_eq_right hb, zero_mul, mul_zero, add_zero]
 
 lemma D_edge (c b : Color) (hb : b ≠ 0) : D c (G 0 b) = G c b := by
   unfold G
   rw [map_sum]
   apply Finset.sum_congr rfl
   intro i _
-  rw [D_mul, D_X, D_X, if_pos rfl, if_neg hb, one_mul, mul_zero, add_zero]
+  rw [D_mul, D_X, D_X, ite_eq_left rfl, ite_eq_right hb, mul_zero, add_zero]
 
 lemma D_norm (c : Color) : D c (G 0 0) = 2 * G 0 c := by
   unfold G
   rw [map_sum, Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro i _
-  rw [D_mul, D_X, if_pos rfl]
+  rw [D_mul, D_X, ite_eq_left rfl]
   ring
 
 lemma projected (c : Color) (hc : c ≠ 0) (f : Poly) :
@@ -91,7 +91,7 @@ theorem operator (f : Poly) : E (Q * f) = 1 / 2 * E (T f) := by
   unfold Q T
   rw [sub_mul, map_sub, mul_assoc, mul_assoc, projected 1 (by decide),
     projected 2 (by decide), D_mul, D_mul, D_fixed 1 2 2 (by decide) (by decide),
-    D_fixed 2 1 2 (by decide) (by decide), zero_mul, zero_add, zero_mul, zero_add,
+    D_fixed 2 1 2 (by decide) (by decide), zero_mul, zero_add, zero_add,
     map_sub, mul_sub]
 
 lemma T_mul (f g : Poly) : T (f*g) = T f * g + f * T g := by
