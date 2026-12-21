@@ -1,0 +1,83 @@
+[
+  {
+    "run": 50725930645,
+    "revision": "14c72de6893e3fc5423df73e54a0fc8ecd54a7da",
+    "result": "failure",
+    "sources": [
+      [
+        ".github/workflows/ri-lean-integral-07.yml",
+        "da0d027035624ba55247cc92b7b42d729cc1e6ca",
+        "ef0cfb6df2600c29ad3a33ffb9430fae93e270b7"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Application.lean",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Integral.lean",
+        "6447682467ce6ca9a2a52b5af6462e2568af9633",
+        "a4bf8394990a9d223340e4764b75bf5a0eaeae1f"
+      ],
+      [
+        "research/formal/RI_LEAN_07_extract.py",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92"
+      ]
+    ]
+  },
+  {
+    "run": 50726213027,
+    "revision": "42678f0bb37e02953af3600943547fa58bd209ee",
+    "result": "failure",
+    "sources": [
+      [
+        ".github/workflows/ri-lean-integral-07.yml",
+        "da0d027035624ba55247cc92b7b42d729cc1e6ca",
+        "da0d027035624ba55247cc92b7b42d729cc1e6ca"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Application.lean",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Integral.lean",
+        "6447682467ce6ca9a2a52b5af6462e2568af9633",
+        "a4bf8394990a9d223340e4764b75bf5a0eaeae1f"
+      ],
+      [
+        "research/formal/RI_LEAN_07_extract.py",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92"
+      ]
+    ]
+  },
+  {
+    "run": 50726442543,
+    "revision": "5e73da15ecf53ba429aeb6d07eec9ae1a16c922c",
+    "result": "success",
+    "sources": [
+      [
+        ".github/workflows/ri-lean-integral-07.yml",
+        "da0d027035624ba55247cc92b7b42d729cc1e6ca",
+        "da0d027035624ba55247cc92b7b42d729cc1e6ca"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Application.lean",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f",
+        "b5d58e07906bb6b178773e7db8cac17f4b424c3f"
+      ],
+      [
+        "research/formal/RI_LEAN_07_Integral.lean",
+        "6447682467ce6ca9a2a52b5af6462e2568af9633",
+        "6447682467ce6ca9a2a52b5af6462e2568af9633"
+      ],
+      [
+        "research/formal/RI_LEAN_07_extract.py",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92",
+        "3c07742f5da7dbb6528fa6d19afad1372c4b2c92"
+      ]
+    ]
+  }
+]

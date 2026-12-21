@@ -1,0 +1,166 @@
+{
+  "reference_run": 50726442543,
+  "tests": {
+    "(empty)": [
+      "50725930645",
+      "50726213027",
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "ri-lean-integral-07.yml": [
+      "50726213027",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "RI_LEAN_07_Application.lean": [
+      "50725930645",
+      "50726213027",
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "RI_LEAN_07_Integral.lean": [
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "RI_LEAN_07_extract.py": [
+      "50725930645",
+      "50726213027",
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Application.lean": [
+      "50726213027",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Integral.lean": [
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_extract.py": [
+      "50726213027",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean"
+    ],
+    "RI_LEAN_07_Application.lean RI_LEAN_07_Integral.lean": [
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "RI_LEAN_07_Application.lean RI_LEAN_07_extract.py": [
+      "50725930645",
+      "50726213027",
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean"
+    ],
+    "RI_LEAN_07_Integral.lean RI_LEAN_07_extract.py": [
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml",
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Application.lean RI_LEAN_07_Integral.lean": [
+      "change research/formal/RI_LEAN_07_extract.py",
+      "omit research/formal/RI_LEAN_07_extract.py"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Application.lean RI_LEAN_07_extract.py": [
+      "50726213027",
+      "change research/formal/RI_LEAN_07_Integral.lean",
+      "omit research/formal/RI_LEAN_07_Integral.lean"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Integral.lean RI_LEAN_07_extract.py": [
+      "change research/formal/RI_LEAN_07_Application.lean",
+      "omit research/formal/RI_LEAN_07_Application.lean"
+    ],
+    "RI_LEAN_07_Application.lean RI_LEAN_07_Integral.lean RI_LEAN_07_extract.py": [
+      "change .github/workflows/ri-lean-integral-07.yml",
+      "omit .github/workflows/ri-lean-integral-07.yml"
+    ],
+    "ri-lean-integral-07.yml RI_LEAN_07_Application.lean RI_LEAN_07_Integral.lean RI_LEAN_07_extract.py": []
+  },
+  "full_comparison": {
+    "50725930645": false,
+    "50726213027": false,
+    "50726442543": true,
+    "change .github/workflows/ri-lean-integral-07.yml": false,
+    "omit .github/workflows/ri-lean-integral-07.yml": false,
+    "change research/formal/RI_LEAN_07_Application.lean": false,
+    "omit research/formal/RI_LEAN_07_Application.lean": false,
+    "change research/formal/RI_LEAN_07_Integral.lean": false,
+    "omit research/formal/RI_LEAN_07_Integral.lean": false,
+    "change research/formal/RI_LEAN_07_extract.py": false,
+    "omit research/formal/RI_LEAN_07_extract.py": false,
+    "irrelevant edit": true
+  },
+  "excerpt_withdrawals": {
+    "A": [
+      "authority"
+    ],
+    "B": [
+      "conditional theorem"
+    ],
+    "C": [
+      "concrete statement"
+    ],
+    "D": [
+      "build outcome"
+    ],
+    "E": [
+      "negative control and converse"
+    ],
+    "F": [
+      "domain and finite coverage"
+    ],
+    "G": [
+      "unresolved obligations"
+    ],
+    "H": []
+  },
+  "packet_bytes": {
+    "01": 9941,
+    "02": 8428,
+    "03": 9073,
+    "04": 9135,
+    "05": 9068
+  },
+  "question_bytes": 1204,
+  "intact_source_bytes": 26119,
+  "source_bytes": {
+    "AGENTS.md": 3858,
+    "research/OPEN_QUESTIONS.md": 4434,
+    "research/formal/RI_LEAN_07_RESULTS.md": 11295,
+    "research/formal/RI_LEAN_07_Integral.lean": 5717,
+    "research/formal/RI_LEAN_07_Application.lean": 815
+  }
+}

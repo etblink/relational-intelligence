@@ -1,0 +1,150 @@
+{
+  "catalogs": {
+    "0": {
+      "files": 1048,
+      "markdown": 392,
+      "index_bytes": 67969,
+      "local_targets": 184,
+      "missing": [],
+      "primary_links": [],
+      "new_rows": 0,
+      "required_bytes": 101560
+    },
+    "163": {
+      "files": 1070,
+      "markdown": 400,
+      "index_bytes": 68314,
+      "local_targets": 186,
+      "missing": [],
+      "primary_links": [
+        "RI-LM-002"
+      ],
+      "new_rows": 1,
+      "required_bytes": 101905
+    },
+    "164": {
+      "files": 1073,
+      "markdown": 400,
+      "index_bytes": 69072,
+      "local_targets": 187,
+      "missing": [],
+      "primary_links": [
+        "RI-WD-13",
+        "RI-WD-14",
+        "RI-WD-15"
+      ],
+      "new_rows": 3,
+      "required_bytes": 102663
+    },
+    "165": {
+      "files": 1054,
+      "markdown": 394,
+      "index_bytes": 68449,
+      "local_targets": 185,
+      "missing": [],
+      "primary_links": [
+        "BFSS future witness"
+      ],
+      "new_rows": 1,
+      "required_bytes": 102040
+    },
+    "166": {
+      "files": 1076,
+      "markdown": 400,
+      "index_bytes": 68984,
+      "local_targets": 187,
+      "missing": [],
+      "primary_links": [
+        "RI-WD-16",
+        "RI-LEAN-07"
+      ],
+      "new_rows": 2,
+      "required_bytes": 102575
+    }
+  },
+  "pairwise_conflicts": {
+    "163+164": 0,
+    "163+165": 0,
+    "163+166": 0,
+    "164+165": 0,
+    "164+166": 0,
+    "165+166": 0
+  },
+  "map_bytes": 2493,
+  "map_links": 9,
+  "aggregate_index_bytes": 274819,
+  "withdrawal": {
+    "163": {
+      "missing_after_removal_or_wrong_revision": [
+        "RI-LM-002"
+      ],
+      "restored": 7
+    },
+    "164": {
+      "missing_after_removal_or_wrong_revision": [
+        "RI-WD-13",
+        "RI-WD-14",
+        "RI-WD-15"
+      ],
+      "restored": 7
+    },
+    "165": {
+      "missing_after_removal_or_wrong_revision": [
+        "BFSS future witness"
+      ],
+      "restored": 7
+    },
+    "166": {
+      "missing_after_removal_or_wrong_revision": [
+        "RI-LEAN-07",
+        "RI-WD-16"
+      ],
+      "restored": 7
+    }
+  },
+  "unique_files_in_four_branch_minimum": 308410,
+  "targets": {
+    "RI-LM-002": {
+      "pr": 163,
+      "path": "research/provenance/RI_LM_002/R2_RESULTS.md",
+      "blob": "bc19087a070d3f98c27ca55d2d2e54795a3ec957",
+      "bytes": 7666
+    },
+    "RI-WD-13": {
+      "pr": 164,
+      "path": "research/provenance/disclosure_memory/README.md",
+      "blob": "e6d0ac33deb3c463d0c78cb1c9ca1fef7aae79e2",
+      "bytes": 9303
+    },
+    "RI-WD-14": {
+      "pr": 164,
+      "path": "research/provenance/conditional_disclosure/README.md",
+      "blob": "56fade2ebbb96a48ffa21296a58dcdf1c9f26c66",
+      "bytes": 10877
+    },
+    "RI-WD-15": {
+      "pr": 164,
+      "path": "research/provenance/read_timing/README.md",
+      "blob": "5ce216548556fd006663df0205900078de957d7f",
+      "bytes": 8641
+    },
+    "BFSS future witness": {
+      "pr": 165,
+      "path": "research/quantum_information/future_witness/README.md",
+      "blob": "f654e41bd60c7b1d115165f09a5336f27e260699",
+      "bytes": 15015
+    },
+    "RI-WD-16": {
+      "pr": 166,
+      "path": "research/provenance/fixed52_column_transfer/README.md",
+      "blob": "ae579505c00d9f180eda8436b9e6b83c58569d8c",
+      "bytes": 8778
+    },
+    "RI-LEAN-07": {
+      "pr": 166,
+      "path": "research/formal/RI_LEAN_07_RESULTS.md",
+      "blob": "fe2032bf3eacf8245b73c1aa7da70267a56cefe8",
+      "bytes": 11295
+    }
+  }
+}
