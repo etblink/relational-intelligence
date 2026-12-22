@@ -1,0 +1,10 @@
+# Adaptive retrieval and conflict-pair witnesses
+2026-12-21. Exploratory; not Lean-qualified or a novelty claim.
+
+For finite compatible set B, target q and candidate observations r_i, define conflict universe U={{x,y}: x,y in B, q(x)≠q(y)}. Observation i covers C_i={{x,y} in U: r_i(x)≠r_i(y)}. A nonadaptive set S resolves q for all B iff union_{i in S} C_i=U. Proof: an uncovered pair has identical joint observations and different target; conversely absence of such pairs makes decoder well-defined. With additive nonnegative retrieval costs, cheapest guaranteed nonadaptive retrieval is weighted set cover on U. This assumes exact observation specifications, trustworthy values, known B, and availability; computing B and coverage may itself be expensive.
+
+Executed JS enumeration: a,b∈{0,1,2,3}, B restricted to even a+b (8 states), q=a mod 2. Candidate (cost, uncovered conflicting pairs): a parity (2,0), b parity (1,0), sum parity (0,16), a high bit (1,8). b parity is cheapest guaranteed resolving observation in this catalog. Costs synthetic. The relational constraint enables indirect retrieval. Without that constraint b parity fails, e.g. (0,0),(1,0). No actual remote retrieval performed.
+
+Adaptive extension: for finite catalog, unused observations R and nonempty B, terminal V=0 if q constant; otherwise V(B,R)=min_{i∈R}[c_i+max_{v∈r_i(B)} V(B∩r_i^{-1}(v),R\{i})], with min empty = infinity. This is worst-case exact resolution, not expected cost or stopping with residual uncertainty. Finite recursion by decreasing R. Model error, uncertain availability, malicious providers, and metadata discovery are outside contract.
+
+IPFS verifies encoded content, not observation semantics or truth. A content-addressed manifest could carry observation specifications and provenance; discovery of useful specifications is a separate problem. Next minimal question: how much metadata is needed to select useful observations without enumerating all compatible states? Compare symbolic witness methods and existing RI research before implementation. No Lean, IPFS deployment, external compute or repository-wide reuse audit.
