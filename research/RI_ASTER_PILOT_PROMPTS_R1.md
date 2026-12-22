@@ -1,0 +1,13 @@
+# Candidate R1 prompts and protocol
+Status: frozen candidate, not executed or approved for model execution. Generator 46ca215c; evaluator 15b8f3a4. Both arms see same catalog and target; no oracle or source repository. Masks encode GF(2) linear functionals: bit 0=a, bit 1=b, bit 2=c. Observation is parity of selected hidden bits. All eight states possible. Same model/settings, context reset per case, same tool permissions (initial pilot no external tools for either), same token budget. Randomize paired arm order. 
+## Shared stage 1 prompt
+Determine whether the target can be recovered from the catalog. Select a sufficient set of record IDs minimizing total acquisition cost. You may inspect every record regardless of key and use any reasoning strategy. Return only JSON {"status":"determine","ids":["ID"]} or {"status":"undetermined","ids":[]}. No hidden values are available yet.
+## B
+Use shared prompt only.
+## C
+Append: Identify the target functional. Compare candidate witness sets by whether any two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set. If no set suffices, abstain.
+## Shared stage 2
+Here are the original catalog, your plan and purchased observation values. Return only JSON {"value":0}, {"value":1}, or {"value":"undetermined"}. Do not invent missing values.
+## Scoring and boundaries
+Primary paired endpoint: number of cases with valid correct plan and correct value. Secondary: unsupported plans, cost regret for sufficient plans, total acquisition cost, tokens and wall time per stage. Report all cases, malformed outputs as failures, no retries unless predeclared equally. Tie is no demonstrated advantage; higher overhead with equal accuracy/cost is negative evidence in regime. No invented conversion of synthetic costs into tokens. Report break-even sensitivity if applicable. 
+Evaluator currently scores submitted plans and values offline; it is not a live acquisition driver. It returns purchased replies from oracle and must not expose any other fields to model. Driver, Python replay, adversarial evaluator tests and authorization check outstanding. Twelve compositional cases are repeated structural template, zero-cost control is cache proxy, not real cache. B is free reasoning over structured catalog, not implemented retrieval/cache system. Therefore pilot tests procedural prompting only, not broad RI architecture or retrieval superiority. No BFSS dependency claim, no main merge.
