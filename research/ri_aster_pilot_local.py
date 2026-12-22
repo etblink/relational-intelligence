@@ -4,8 +4,9 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from ri_aster_pilot_evaluator import score_plan, score_value
 
-SHARED = """All eight binary states are possible. Masks encode GF(2) functionals: bit 0=a, bit 1=b, bit 2=c. An observation is parity of the selected hidden bits. Determine whether the target can be recovered. Select a sufficient set of record IDs minimizing total acquisition cost. Inspect every record regardless of key; use any reasoning strategy. Return only JSON {"status":"determine","ids":["ID"]} or {"status":"undetermined","ids":[]}."""
-REL = """ Identify the target functional. Compare candidate witness sets by whether two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set. If no set suffices, abstain."""
+SHARED = """All eight binary states are possible. Masks encode GF(2) functionals: bit 0=a, bit 1=b, bit 2=c. An observation is parity of the selected hidden bits. Determine whether the target can be recovered. Select a sufficient set of record IDs minimizing total acquisition cost. Inspect every record regardless of key; use any reasoning strategy. No hidden values are available yet."""
+REL = """ Identify the target functional. Compare candidate witness sets by whether any two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set."""
+FINAL = """ Return only a JSON object with status "determine" and ids containing record IDs copied from the catalog. If no set suffices, return exactly {"status":"undetermined","ids":[]}."""
 STAGE2 = 'Using the catalog, plan and purchased observations, return only JSON {"value":0}, {"value":1}, or {"value":"undetermined"}. Do not invent missing values.'
 
 def call(model, prompt, budget):
@@ -30,7 +31,7 @@ def run(directory, output, model, budget, seed):
         for case in cases:
             arms=["B","C"]; rng.shuffle(arms)
             for arm in arms:
-                plan,trace1=call(model,SHARED+(REL if arm=="C" else "")+"\n"+json.dumps(case),budget)
+                plan,trace1=call(model,SHARED+(REL if arm=="C" else "")+FINAL+"\n"+json.dumps(case),budget)
                 p=score_plan(case,keys[case["id"]],plan)
                 result={}; trace2=None
                 if p["valid"]:
