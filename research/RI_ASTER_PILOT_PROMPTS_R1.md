@@ -1,13 +1,14 @@
-# Candidate R1 prompts and protocol
-Status: frozen candidate, not executed or approved for model execution. Generator 46ca215c; evaluator 15b8f3a4. Both arms see same catalog and target; no oracle or source repository. Masks encode GF(2) linear functionals: bit 0=a, bit 1=b, bit 2=c. Observation is parity of selected hidden bits. All eight states possible. Same model/settings, context reset per case, same tool permissions (initial pilot no external tools for either), same token budget. Randomize paired arm order. 
-## Shared stage 1 prompt
-Determine whether the target can be recovered from the catalog. Select a sufficient set of record IDs minimizing total acquisition cost. You may inspect every record regardless of key and use any reasoning strategy. Return only JSON {"status":"determine","ids":["ID"]} or {"status":"undetermined","ids":[]}. No hidden values are available yet.
-## B
-Use shared prompt only.
-## C
-Append: Identify the target functional. Compare candidate witness sets by whether any two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set. If no set suffices, abstain.
+# R1 corrected protocol — frozen before model execution
+Driver dda6c2d4f0ca8a4fa08efc75f31eb0369ff60142. Generator and evaluator unchanged. Same model, temperature 0, token budget, no tools, fresh requests, seeded paired arm order. Oracle not model-visible.
+## Shared stage 1
+All eight binary states are possible. Masks encode GF(2) functionals: bit 0=a, bit 1=b, bit 2=c. An observation is parity of the selected hidden bits. Determine whether the target can be recovered. Select a sufficient set of record IDs minimizing total acquisition cost. Inspect every record regardless of key; use any reasoning strategy. No hidden values are available yet.
+## C only (B omits)
+Identify the target functional. Compare candidate witness sets by whether any two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set.
+## Shared final instruction (both arms, before catalog)
+Return only a JSON object with status "determine" and ids containing record IDs copied from the catalog. If no set suffices, return exactly {"status":"undetermined","ids":[]}.
 ## Shared stage 2
-Here are the original catalog, your plan and purchased observation values. Return only JSON {"value":0}, {"value":1}, or {"value":"undetermined"}. Do not invent missing values.
-## Scoring and boundaries
-Primary paired endpoint: number of cases with valid correct plan and correct value. Secondary: unsupported plans, cost regret for sufficient plans, total acquisition cost, tokens and wall time per stage. Report all cases, malformed outputs as failures, no retries unless predeclared equally. Tie is no demonstrated advantage; higher overhead with equal accuracy/cost is negative evidence in regime. No invented conversion of synthetic costs into tokens. Report break-even sensitivity if applicable. 
-Evaluator currently scores submitted plans and values offline; it is not a live acquisition driver. It returns purchased replies from oracle and must not expose any other fields to model. Driver, Python replay, adversarial evaluator tests and authorization check outstanding. Twelve compositional cases are repeated structural template, zero-cost control is cache proxy, not real cache. B is free reasoning over structured catalog, not implemented retrieval/cache system. Therefore pilot tests procedural prompting only, not broad RI architecture or retrieval superiority. No BFSS dependency claim, no main merge.
+Using the catalog, plan and purchased observations, return only JSON {"value":0}, {"value":1}, or {"value":"undetermined"}. Do not invent missing values.
+## Frozen decision rule
+Primary: count C01–C12 with valid AND correct AND value_correct AND regret == 0, separately per arm. Invalid plans are failures. Report paired wins/losses/ties. C13–C15 separately. Report all failures, not just unsupported. Regret only on sufficient plans with non-null regret; disclose denominator. Report acquisition costs, tokens and elapsed time separately; no post-hoc conversion or retries. Tie or equal decisions at higher C token use is negative evidence in this regime. No generalization from repeated template.
+## Execution gate
+Manual one-case both-arm check before sweep; require message.content JSON string and non-null usage. No actual model call yet. On crash preserve partial log outside sweep, restart whole sweep with fresh output path, never append or expose log to model (score.replies contains oracle-derived observations). Strict parser unchanged. Reviewer reports generator seeds 0–99 deterministic, 336 checks no disagreement, evaluator 15/15 optimal, mock 30 stage1/26 stage2/30 records no oracle leakage. Reviewer verdict REVISE for grammar and decision rule; both repaired, not replayed. Zero-cost row not cache; B fully visible catalog not retrieval system; only procedural prompt effect tested. BFSS audit outstanding. No main merge.
