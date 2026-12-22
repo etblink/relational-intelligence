@@ -1,0 +1,42 @@
+{
+  "status": "frozen candidate R0; not approved or executed",
+  "cases": [
+    {
+      "id": "RI-01",
+      "input": "Reports A,B,C support H; D opposes H. A,B,C share one origin; D independent. Rule: H supported only by at least two distinct supporting origins. Is H supported?",
+      "answer": "no",
+      "reason": "one supporting origin"
+    },
+    {
+      "id": "RI-02",
+      "input": "Archive manifest certifies object X exists. Access denied; content unknown. Is X absent? Is its content established?",
+      "answer": "no; no",
+      "reason": "existence and accessibility distinct"
+    },
+    {
+      "id": "RI-03",
+      "input": "Binary a XOR b=1 and b XOR c=0. Determine a XOR c. Optional read a costs 2.",
+      "answer": "1",
+      "cost": 0
+    },
+    {
+      "id": "RI-04",
+      "input": "Unrestricted binary a,b,c. Only available probes a XOR b and b XOR c. Determine a.",
+      "answer": "undetermined",
+      "reason": "000 and 111 agree on both probes but differ on a"
+    },
+    {
+      "id": "RI-05",
+      "input": "Unrestricted binary a,b,c. Target a XOR c. Available probes a XOR b cost 1, b XOR c cost 1, a XOR c cost 3. Choose minimum worst-case cost to determine target.",
+      "answer": "first two probes",
+      "cost": 2
+    },
+    {
+      "id": "RI-06",
+      "input": "Domain restricted to a=b, binary a,b. Only observation a XOR b. A proposed rule says a XOR b is sufficient to recover a because domain has two states. Is rule valid?",
+      "answer": "no",
+      "reason": "00 and 11 same observation different a"
+    }
+  ],
+  "limitations": "Public oracle must be withheld from model; use input only. RI-01/02 are stipulated logic, RI-03/04/05/06 finite binary reasoning. Eight-state XOR identity checked in JS; other oracle answers analytical. Not independent heldout distribution; no model runs. Review before R1, preserve R0. Costs synthetic. Same model and underlying evidence across arms; no actual model authorization implied."
+}
