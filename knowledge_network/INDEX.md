@@ -100,6 +100,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [19 December consolidation](../research/RI_CONSOLIDATION_2026_12_19.md) — supersedes prior sequencing, preserves the historical decisions and connects the research areas to one selective revision task.
 
+[Is it the system, or the way we looked?](../research/RI_INTRINSIC_OR_APPARATUS_20261223.md) — applies F5-P2, F5-P3 and RI-LEAN-06, related_to RI-WD-06, RWSP-03 and the affine family audit. Conditions for separating a property of a system from one introduced by the method. Assembly of existing results with two known-answer controls. Provisional L1, no qualification or new study line.
+
 ## Formal results and BFSS witnesses
 
 [RI-LEAN-01](../research/formal/RI_LEAN_01_RECEIPT.md) — strict Lean 4.34.1 kernel pass for exact per-pair one-error recurrence and withdrawal countercontrol; six axiom-audited roots. Related_to Aster retained evidence and F5. No Python verification, LAP qualification, new gate or physical access claim.
