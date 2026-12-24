@@ -34,7 +34,7 @@ The separation in [F0](../../charter/FOUNDATIONS.md#separation-of-layers) holds 
 | Keep the reasons with the conclusion | **Yes.** Plans, sources, outputs and failures are kept together |
 | Preserve negative knowledge | **Yes within a study, no across them.** See H1 |
 | Say which conclusions fall when a premise falls | **Not until now, and only by hand.** See H2 and H3 |
-| Do not count shared sources as independent | **Stated honestly, rarely resolved.** Nearly all checks are same-author. RI-WD-06 is the proof that this matters |
+| Do not count shared sources as independent | **Stated honestly, rarely resolved.** Nearly all checks are same-author. RI-WD-06 and the fault test of 23 December show why this matters |
 | Know when to stop | **Yes.** AGAPE-9, LAP-12, RSR-30 and several study lines were stopped with reasons |
 | Regard for others' burden | **Weak for readers.** See H4 |
 
@@ -50,10 +50,11 @@ Three files added besides this one: the [research state](../RESEARCH_STATE.md), 
 
 - The checker reports 0 broken links. In a throwaway copy it caught a missing file, a missing heading, a missing path at a pin and an unknown commit, and ignored bracketed mathematics.
 - 15 of the 18 unmerged branches merge cleanly with this one. The other three (`l1-host0-screen`, `ri-pending-witness`, `sophontic-qsd`) already conflict with `main` without it. Thirteen of the 15, including #163 to #169, also merged one after another in a throwaway copy with no conflict. That is a text check, not approval to merge.
-- The active shared-dependency pilot copies and scores only `research/`, so the checker, which sits outside it, is not a case.
+- The shared-dependency study was active during this review. It copies and scores only `research/`, so the checker, which sits outside it, is not a case. Its files were not touched.
 
 ## Unresolved
 
+- **The state page went out of date within the hour.** The [shared-dependency result](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) was committed at 20:31, during this review, and changed three entries. They were corrected before handoff. Any such page needs an owner and the `--unmerged` command, or it will mislead.
 - The two tables of premises and narrowed results came from reading, not a complete search. Expect omissions. The long mathematical derivations were not re-derived, and no study was rerun.
 - H2 counts links. A record can be narrowed by a note that never cites it, and many citations narrow nothing. For a study README, a link to any file in its folder counts, in either direction.
 - The BD-to-AM and BK notes describe the mathematics project at mid-December. It has since moved on, and those notes were not updated.
@@ -65,7 +66,7 @@ Three files added besides this one: the [research state](../RESEARCH_STATE.md), 
 3. **Decide on #163 to #169 as a set.** They do not conflict. #169 depends on #166.
 4. **Record the authority for model runs** (H9).
 5. **When a study narrows another, add one row** to the narrowed-results table in the same PR. This is the only new habit proposed.
-6. **Commission one outside check** of a result others rest on. [RI-WD-01](../provenance/withdrawal_discovery/README.md) or the [Aster origin rules](../aster_origin_witness/README.md) would teach more than another same-author study.
+6. **Commission one outside check** of a result others rest on. [RI-WD-01](../provenance/withdrawal_discovery/README.md) is a good candidate: four planted faults in its question budget and selection rule [went unnoticed](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md). Ask the reviewer to rebuild the method from its description, not only the answers.
 7. **Shorten required reading.** Proposed first line for `AGENTS.md`, for the owner to accept or reject:
 
    > Read the research state, foundations, governance, roadmap and open obligations before acting. Then open the section of the knowledge index that covers your task.

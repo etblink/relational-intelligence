@@ -59,7 +59,7 @@ The index groups studies by subject. This table groups them by premise, because 
 | Some check is trusted: an origin, a version link, a recheck | [Origins](aster_origin_witness/README.md), [versions](aster_rule_provenance/README.md), [calibration drift](calibration_drift/README.md), [targeted repair](targeted_repair/README.md), [RI-WD-07](provenance/selective_revision/README.md) | One false link gives a [confident wrong answer](aster_rule_provenance/README.md) |
 | The surviving obligation is independently justified | [Rollback](protected_edits/rollback/README.md) | Tested in [RI-WD-07](provenance/selective_revision/README.md): it can depend on the same withdrawn source |
 | Future questions or corrections are known | [Future memory](future_memory/README.md), [compression](quantum_information/RI_TARGET_COMPRESSION_RESULTS.md), [RI-WD-08](provenance/revision_memory/README.md) and [09](provenance/memory_questions/README.md) | A [fresh report](aligned_memory/README.md), or a withdrawal followed by a merger |
-| A second program is a real check | Every Exact result | Same author, often shared code or inputs. External review of research content covers [L0](L0_EXTERNAL_REVIEW_DISPOSITION.md), the [L1 proofs](L1_PROOF_DISPOSITION.md) and [build](L1_BUILD_BOUNDARY.md), [RSR](../knowledge_network/RSR_FORWARD.md) and [Aster R1](aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md) only |
+| A second program is a real check | Every Exact result | Same author, often shared code or inputs. In a [fault test](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) (unmerged), 18 of 661 planted faults passed every listed check. The checks confirm answers better than they confirm the described method. External review of research content covers [L0](L0_EXTERNAL_REVIEW_DISPOSITION.md), the [L1 proofs](L1_PROOF_DISPOSITION.md) and [build](L1_BUILD_BOUNDARY.md), [RSR](../knowledge_network/RSR_FORWARD.md) and [Aster R1](aster_integrated_inquiry/R2_REVIEW_DISPOSITION.md) only |
 
 ## Earlier records that later work narrowed
 
@@ -86,11 +86,11 @@ Studies are kept as written, so an earlier record rarely mentions what came afte
 2. **15 December.** The philosophical and geometric chains had produced mathematics, but no way for a participant to acquire a new distinction. [Expansion stopped](RI_CONSOLIDATION_2026_12_15.md) in favour of testing retention and correction.
 3. **18 December.** [Pricing and timing variants paused](RI_REASSESSMENT_2026_12_18.md). The harder question was whether a learner knows which dependencies to keep before it knows what will change.
 4. **19 December.** [RI-WD-06](provenance/shared_origin/README.md) showed that our own checks can share a mistake. [Query-order, finite-memory and burden studies closed](RI_CONSOLIDATION_2026_12_19.md). This is the latest decision on `main`.
-5. **Since then, on branches only.** First model runs, learning from demonstrations, and two notes of 23 December asking whether a system can find a shared dependency nobody listed. The Project Lead owns that direction.
+5. **Since then, on branches only.** First model runs, learning from demonstrations, and two notes of 23 December on telling a system from its apparatus and on shared dependencies. The second [failed its own gate](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md), so no model comparison follows from it. The Project Lead owns the next step.
 
 ## Open questions that recur
 
-- Can a system find the possible explanations, or a shared source, that nobody gave it?
+- Can a system find the possible explanations, or a shared source, that nobody gave it? There is still no evidence either way.
 - What would count as a trusted check in real records?
 - Does any relational method beat a good ordinary one with the same access? Where ordinary inference was compared, it did as well.
 - Whose priorities and permissions govern an inquiry? [RI-WD-11](provenance/scoped_inquiry/README.md) stipulates the answer. No result bears on Agape as concern for others.
@@ -105,7 +105,7 @@ Each link is pinned to the branch head on 23 December. Status changes, so refres
 | Work | Review | What a reader would miss |
 |---|---|---|
 | [Persistence and model tests](https://github.com/etblink/relational-intelligence/tree/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research) | **No PR, not indexed** | The negative R2 comparison, its diagnosis, and a frozen follow-up benchmark. [Its own summary](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/RI_DRP_CONSOLIDATION_20261221.md) predates the runs |
-| [Shared-dependency pilot](https://github.com/etblink/relational-intelligence/blob/8569692b3631170094fd982ce5edeaa82dbfb36d/research/shared_dependency/RI_SHARED_DEPENDENCY_PILOT_PLAN.md) | No PR, not indexed · **active** | Frozen stage 1 plan. Do not alter |
+| [Shared-dependency audit](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) | No PR · **active** | Stage 1 done. The gate for a model comparison failed: 9 cases with a silent fault and 5 with none, against 15 of each |
 | [System or apparatus?](https://github.com/etblink/relational-intelligence/blob/70da5aa970560d2cbdb4c10da6fa931d027e1e79/research/RI_INTRINSIC_OR_APPARATUS_20261223.md) | No PR · **active** | When a property belongs to the system and when to the method |
 | [RI-LM-001](https://github.com/etblink/relational-intelligence/blob/8652ef1072991d5dfed27e25dd9a598f455794ef/research/provenance/RI_LM_001_PILOT/README.md) | **No PR, not indexed** | First local model pilot. The structured audit prompt gave no observed advantage on truth judgments |
 | [RI-LM-002](https://github.com/etblink/relational-intelligence/blob/414dd9108907d4cae5b3abe37dbaf61764500ac9/research/provenance/RI_LM_002/R2_RESULTS.md) | [#163](https://github.com/etblink/relational-intelligence/pull/163) | Tests RI-WD-12. Strict criterion failed, 2 of 6 blocks. All six failures were format |
