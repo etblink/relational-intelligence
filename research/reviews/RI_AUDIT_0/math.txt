@@ -1,0 +1,6 @@
+3.12.16
+A02 [('u', 1), ('x', 0), ('y', 0), ('z', 1)] [0, 1] ['u', 'y', 'z'] ['u', 'y']
+B02 scheduled comparisons including repeats 5120
+RSR29 [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1)] [(1, 0, 0, 1)]
+C03 parity tests 1024
+C03 first feasible one-error menu size 5 count 6
