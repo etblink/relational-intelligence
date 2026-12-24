@@ -6,6 +6,8 @@ An independent, evidence-driven investigation into the structure, emergence, and
 
 ## Current focus
 
+**New here?** Read the [research state](research/RESEARCH_STATE.md) first. It says what holds, what failed, what is assumed and what is open, and lists recent work that is not yet on `main`.
+
 [Selective restraint](research/provenance/selective_restraint/README.md) tests whether an observer can learn a useful relationship while leaving individual answers unknown. It builds on [when a reviewer declines](research/provenance/scoped_inquiry/README.md). Start with the [research guide](research/RI_CONSOLIDATION_2026_12_19.md). The [roadmap](research/ROADMAP.md) tracks the program stages. The [knowledge index](knowledge_network/INDEX.md) holds the detailed evidence and its limits.
 
 ## Exploratory studies

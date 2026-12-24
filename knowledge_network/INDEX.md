@@ -4,6 +4,8 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 
 ## Find a research record
 
+This is the study catalog. Start with the [research state](../research/RESEARCH_STATE.md) for what the studies add up to, then open only the section you need. The [vocabulary](VOCABULARY.md) explains labels and abbreviations.
+
 [Current direction and reuse guide](../research/RI_CONSOLIDATION_2026_12_19.md) · [Roadmap](../research/ROADMAP.md) · [Open obligations](../research/OPEN_QUESTIONS.md)
 
 - [Foundations and mathematical bridges](#foundations-and-mathematical-bridges)
@@ -190,6 +192,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-LM-002 | Local calibration package](../research/provenance/RI_LM_002/README.md) — follows RI-WD-12 and reuses the RI-LM-001 desktop setup. R1 stopped at the completion limit. [R2 results](../research/provenance/RI_LM_002/R2_RESULTS.md) show 18/24 strict choices and 2/6 complete blocks. All six invalid first lines concerned comparisons.
 
+[Aster R2 | Witness procedure in a prompt, negative result](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/RI_ASTER_R2_EMPIRICAL_RESULTS.md) — tests the finite witness procedure on one local model. 0 of 12 with the procedure, 1 of 12 without; both arms mostly failed. A [later diagnosis](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/RI_ASTER_R2_RECONSTRUCTION_DIAGNOSIS.md) does not change that result. The raw archive is owner-held. [Aster R3](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/ri_aster_r3.py) is frozen, with no recorded run. Unmerged, [draft #172](https://github.com/etblink/relational-intelligence/pull/172).
+
+[RI-LM-001 | First local model pilot](https://github.com/etblink/relational-intelligence/blob/8652ef1072991d5dfed27e25dd9a598f455794ef/research/provenance/RI_LM_001_PILOT/README.md) — precedes RI-LM-002. The structured audit prompt gave no observed advantage on truth judgments. Unmerged.
+
 ## Information and knowledge certificates
 
 [RI-WD-13 | Memory for future disclosures](../research/provenance/disclosure_memory/README.md) — applies finite witness sufficiency to RI-WD-08 and RI-WD-12. For four binary switches with affine constraints, the 18 classes for all individual-reading subsets split into 26 when one comparison is available. Provisional L1.
@@ -295,6 +301,10 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [EBMM and revision robustness](../research/quantum_information/RI_EBMM_RESEARCH_TRANSFER.md) — owner-identified methodological connection; read-only pinned EBMM governance, historical stop and implementation audit. Candidate transfer: regime robustness, holdout discipline, cost accounting and decision-relevant stopping. No empirical market validation of RI, EBMM state change or capital authorization.
 
 ## Governance and laboratory preparation
+
+[RI-AUDIT-0 | Independent investigation](../research/reviews/RI_AUDIT_0/README.md) — reviews the L1 record of 11 December. 28 findings with a [Project Lead reconciliation](../research/reviews/RI_AUDIT_0/LEAD_RECONCILIATION.md). Review record, not a decision or qualification.
+
+[Housekeeping review, 23 December](../research/reviews/RI_HOUSEKEEPING_2026_12_23.md) — tests whether a newcomer can reconstruct the research state. Source of the [research state](../research/RESEARCH_STATE.md), [vocabulary](VOCABULARY.md) and link checker.
 
 [NET-0 inheritance register](INHERITANCE.md) — pinned donor records, evidence ceilings, typed candidate links, mappings and falsification burdens. [SCC and continuity transfer analysis](SCC_CONTINUITY_TRANSFER.md) — structural vs deliberative SCC, finite witness semantics and CCP-0 baseline design. These are candidate transfers, not proof dependencies or target qualification.
 
