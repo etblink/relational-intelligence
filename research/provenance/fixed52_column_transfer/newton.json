@@ -1,0 +1,25 @@
+{
+  "canonical_classes": 415,
+  "classes_within_labeled_powers": 1815,
+  "columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "equal": 3192,
+  "indices": 12376,
+  "nonzero": 3430,
+  "other": 2814,
+  "permuted": 378,
+  "table_sha256": "411055f1746c039d69185165618a880fc61201faa3baaf00caee11c37c0fa4d3",
+  "unequal": 29668
+}

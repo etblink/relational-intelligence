@@ -1,0 +1,5 @@
+# Converse check after the bounded test
+
+The frozen rule made no errors through degree 18. The following proof idea is subsequent to those observations. Test the derivation with a different choice of conditioned vertex, where cancellations can occur. This check is secondary to the argument.
+
+For the sorted same-parity angular exponents x ≤ y ≤ z let a=(x+y)/2, b=(x+z)/2. Predict that b is the last pole index, a the last double pole index, and L=a+ceil(z/2) the decay at infinity, with absent indices zero. At the last pole the normalized numerator after multiplication by D_a D_b should equal (2b−1)!! times y! / (2^h h!) with h=(y−x)/2. Those data should recover the reduced angular signature. Compare exact rational functions via integer numerators with the largest two edges incident at the conditioned vertex, stripping all canceling factors. Include all sorted triples through total edge degree 48, including the constant, a missing edge, equal exponents and adjacent even and odd possibilities. No claim about equality at a single fixed dimension follows.

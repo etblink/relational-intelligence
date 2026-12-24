@@ -1,0 +1,115 @@
+{
+  "11": {
+    "counts": {
+      "indices": 12376,
+      "nonzero_checks": 35500,
+      "zero": 8946
+    },
+    "false_mergers": 0,
+    "first_n9": [],
+    "first_split": null,
+    "keys": 415,
+    "n9_collisions": 0,
+    "polynomials_with_powers": 415,
+    "positive": 3430,
+    "splits": 0
+  },
+  "18": {
+    "counts": {
+      "indices": 134596,
+      "nonzero_checks": 577918,
+      "zero": 99297
+    },
+    "false_mergers": 0,
+    "first_n9": [],
+    "first_split": null,
+    "keys": 3086,
+    "n9_collisions": 0,
+    "polynomials_with_powers": 3086,
+    "positive": 35299,
+    "splits": 0
+  },
+  "archive_digest": "411055f1746c039d69185165618a880fc61201faa3baaf00caee11c37c0fa4d3",
+  "pairs_through_11": {
+    "counts": {
+      "angular_permutation_only": 1350,
+      "color_permutation": 378,
+      "unequal": 29668,
+      "unit_edge_reduction": 1464
+    },
+    "examples": {
+      "angular_permutation_only": [
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "color_permutation": [
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "unequal": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unit_edge_reduction": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  }
+}
