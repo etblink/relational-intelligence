@@ -1,0 +1,5 @@
+# R2 compatibility results
+User supplied API JSON, Qwen qwen/qwen4-35b-a3b, temperature 0, budget 1024. Preregistered 607fd54a4f9c6c1b32d0d18652a2b9de30b8b952.
+B: id chatcmpl-2al4q377ffjdm2mwrt98sq, content {"status":"determine","ids":["R159","R619"]}, prompt232 completion486 reasoning461 total718, stop. Insufficient: 7 XOR 3=4 not target2.
+C: id chatcmpl-a4zg7hceznoomhnztuxpzl, content {"status":"determine","ids":["R474","R619"]}, prompt273 completion515 reasoning490 total788, stop. Sufficient optimal cost2: 1 XOR 3=2.
+Both valid JSON and non-null usage; compatibility gate passes. Total token delta70 (9.7493% relative to B). Both repeat earlier witness decisions; C now completes. No stage2 performed; no primary success claim. Smoke excluded from formal sweep. Single repeated template, no causal generalization. Manual prompts use space before catalog, driver newline. Raw full API response not archived here; selected fields and observations preserved. Next execute pinned driver at 1024 both stages with fresh seed, unchanged primary rule. No model calls by assistant, no main merge.

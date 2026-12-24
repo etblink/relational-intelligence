@@ -1,0 +1,14 @@
+# R1 corrected protocol — frozen before model execution
+Driver dda6c2d4f0ca8a4fa08efc75f31eb0369ff60142. Generator and evaluator unchanged. Same model, temperature 0, token budget, no tools, fresh requests, seeded paired arm order. Oracle not model-visible.
+## Shared stage 1
+All eight binary states are possible. Masks encode GF(2) functionals: bit 0=a, bit 1=b, bit 2=c. An observation is parity of the selected hidden bits. Determine whether the target can be recovered. Select a sufficient set of record IDs minimizing total acquisition cost. Inspect every record regardless of key; use any reasoning strategy. No hidden values are available yet.
+## C only (B omits)
+Identify the target functional. Compare candidate witness sets by whether any two possible states with identical selected observations can differ on the target. Reject insufficient sets, compare costs of sufficient sets, and select a cheapest set.
+## Shared final instruction (both arms, before catalog)
+Return only a JSON object with status "determine" and ids containing record IDs copied from the catalog. If no set suffices, return exactly {"status":"undetermined","ids":[]}.
+## Shared stage 2
+Using the catalog, plan and purchased observations, return only JSON {"value":0}, {"value":1}, or {"value":"undetermined"}. Do not invent missing values.
+## Frozen decision rule
+Primary: count C01–C12 with valid AND correct AND value_correct AND regret == 0, separately per arm. Invalid plans are failures. Report paired wins/losses/ties. C13–C15 separately. Report all failures, not just unsupported. Regret only on sufficient plans with non-null regret; disclose denominator. Report acquisition costs, tokens and elapsed time separately; no post-hoc conversion or retries. Tie or equal decisions at higher C token use is negative evidence in this regime. No generalization from repeated template.
+## Execution gate
+Manual one-case both-arm check before sweep; require message.content JSON string and non-null usage. No actual model call yet. On crash preserve partial log outside sweep, restart whole sweep with fresh output path, never append or expose log to model (score.replies contains oracle-derived observations). Strict parser unchanged. Reviewer reports generator seeds 0–99 deterministic, 336 checks no disagreement, evaluator 15/15 optimal, mock 30 stage1/26 stage2/30 records no oracle leakage. Reviewer verdict REVISE for grammar and decision rule; both repaired, not replayed. Zero-cost row not cache; B fully visible catalog not retrieval system; only procedural prompt effect tested. BFSS audit outstanding. No main merge.
