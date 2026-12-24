@@ -4,6 +4,8 @@ Each record has one canonical location; link rather than duplicate. Use typed re
 
 ## Find a research record
 
+This is the study catalog. Start with the [research state](../research/RESEARCH_STATE.md) for what the studies add up to, then open only the section you need. The [vocabulary](VOCABULARY.md) explains labels and abbreviations.
+
 [Current direction and reuse guide](../research/RI_CONSOLIDATION_2026_12_19.md) · [Roadmap](../research/ROADMAP.md) · [Open obligations](../research/OPEN_QUESTIONS.md)
 
 - [Foundations and mathematical bridges](#foundations-and-mathematical-bridges)
