@@ -1,0 +1,62 @@
+contract	axioms
+RI.M1AContract.reflection	propext, Quot.sound
+RI.M1AContract.inflationary	propext, Quot.sound
+RI.M1AContract.monotone	propext, Quot.sound
+RI.M1AContract.finite_bound	propext, Classical.choice, Quot.sound
+RI.M1AContract.seed_count	propext, Quot.sound
+RI.M1AContract.least_closed	propext, Classical.choice, Quot.sound
+RI.M1AContract.intersection	propext, Classical.choice, Quot.sound
+RI.M1AContract.idempotent	propext, Classical.choice, Quot.sound
+RI.M1AContract.fixed_round_control	propext
+RI.M1AContract.empty_control	Quot.sound
+RI.M1BContract.depth_iff	propext, Quot.sound
+RI.M1BContract.layer_inclusion	propext, Quot.sound
+RI.M1BContract.first_rank_exists	propext, Quot.sound
+RI.M1BContract.first_rank_unique	propext, Quot.sound
+RI.M1BContract.seed_iff_rank_zero	propext, Quot.sound
+RI.M1BContract.minimum_depth	propext, Quot.sound
+RI.M1BContract.closed_iff_derivable	propext, Classical.choice, Quot.sound
+RI.M1BContract.closed_iff_bounded_rank	propext, Classical.choice, Quot.sound
+RI.M1BContract.earliest_edge	propext, Quot.sound
+RI.M1BContract.unfounded_all_rounds	propext, Quot.sound
+RI.M1BContract.unfounded_closed	propext, Quot.sound
+RI.M1BContract.cycle_no_entry	propext, Quot.sound
+RI.M1BContract.cycle_seed_entry	none
+RI.M1BContract.empty_premise_entry	propext, Quot.sound
+RI.M1BContract.empty_type	none
+RI.M1CContract.exact_previous_layer	propext, Quot.sound
+RI.M1CContract.exact_enumeration	propext, Quot.sound
+RI.M1CContract.existence	propext, Classical.choice, Quot.sound
+RI.M1CContract.excludes_seeds	propext, Quot.sound
+RI.M1CContract.excludes_unreached	propext, Classical.choice, Quot.sound
+RI.M1CContract.retains_parallel	propext, Quot.sound
+RI.M1CContract.strict_dependency	none
+RI.M1CContract.acyclic	propext, Quot.sound
+RI.M1CContract.layer_equivariance	propext, Quot.sound
+RI.M1CContract.rank_equivariance	propext, Quot.sound
+RI.M1CContract.closure_equivariance	propext, Classical.choice, Quot.sound
+RI.M1CContract.witness_equivariance	propext, Quot.sound
+RI.M1CContract.complete_family_image	propext, Quot.sound
+RI.M1CContract.both_parallel	propext, Quot.sound
+RI.M1CContract.swap_symmetry	propext, Quot.sound
+RI.M1CContract.impossible_singleton	propext
+RI.M1CContract.later_edge_retained_in_input	propext, Quot.sound
+RI.M1CContract.membership_does_not_recover_witnesses	propext, Quot.sound
+RI.M1DContract.observation_equivalence	none
+RI.M1DContract.exact_residue	propext, Quot.sound
+RI.M1DContract.empty_residue	propext, Classical.choice, Quot.sound
+RI.M1DContract.unordered_coverage	none
+RI.M1DContract.private_pair	propext, Classical.choice, Quot.sound
+RI.M1DContract.deletion_minimal	propext, Classical.choice, Quot.sound
+RI.M1DContract.direct_identification	propext, Classical.choice, Quot.sound
+RI.M1DContract.unordered_identification	propext, Classical.choice, Quot.sound
+RI.M1DContract.realized_factorization	Classical.choice
+RI.M1DContract.impossible_prediction	none
+RI.M1DContract.query_cannot_expand	none
+RI.M1DContract.empty_not_identified	none
+RI.M1DContract.missing_pair	none
+RI.M1DContract.empty_diagonal	none
+RI.M1DContract.duplicate_ids	none
+RI.M1DContract.heterogeneous	propext
+RI.M1DContract.nonminimum	propext
+RI.M1DContract.baseline_obstruction	none

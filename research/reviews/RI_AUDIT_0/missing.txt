@@ -1,0 +1,3 @@
+1 {'unresolved': 5, 'naive extra separations': 4, 'agree': 2, 'separated': 2}
+2 {'unresolved': 45, 'naive extra separations': 40, 'separated': 32, 'agree': 4}
+3 {'unresolved': 335, 'naive extra separations': 316, 'separated': 386, 'agree': 8}
