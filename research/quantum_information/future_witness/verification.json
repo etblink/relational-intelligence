@@ -1,0 +1,37 @@
+{
+  "pair_polynomials": 105,
+  "basis_including_invariant": 16384,
+  "distinct_words": 49152,
+  "pairs_transitions": 1575,
+  "pairs_plus_one_transitions": 1736598,
+  "pairs_negative_signs": 105,
+  "pairs_plus_one_negative_signs": 434176,
+  "pairs_by_step": [
+    1,
+    14
+  ],
+  "fixed_four_by_step": [
+    1,
+    15,
+    36,
+    198,
+    385,
+    1056,
+    1320,
+    1782,
+    2937,
+    1848,
+    2178,
+    2442,
+    660,
+    715,
+    660,
+    44,
+    45,
+    61
+  ],
+  "central_invariant": true,
+  "hidden_pair_old_witnesses": 15,
+  "hidden_pair_gap_before": 0,
+  "hidden_pair_gap_after": 2
+}
