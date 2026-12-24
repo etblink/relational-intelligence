@@ -10,7 +10,7 @@ The [knowledge index](../knowledge_network/INDEX.md) lists studies. This page li
 - **The strongest results are small theorems.** Six Lean receipts on `main` cover 57 named roots about recurrence, matrices and linear maps. They do not verify our programs or say anything about minds.
 - **Most other results are exact counts on synthetic problems,** checked by a second program from the same author.
 - **The recurring gap:** the methods work when someone supplies the possible explanations, the trusted checks and the limit on errors. No study shows a system finding these for itself in ordinary records.
-- **The one model comparison did not favour us.** A prompt describing our witness procedure scored 0 of 12, against 1 of 12 for the same task without it. It is on an [unmerged branch](#work-that-main-cannot-see).
+- **The one model test of our witness procedure did not favour it.** With the procedure in the prompt a local model scored 0 of 12, against 1 of 12 without. Both arms mostly failed. It is on an [unmerged branch](#work-that-main-cannot-see).
 - **Gate:** L1 is open. L1-FREEZE is open, its precheck is blocked and HOST-0 is paused.
 
 ## What holds
