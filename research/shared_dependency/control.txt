@@ -1,0 +1,7 @@
+unmodified reproduces: True
+known fault, expected silent:
+  exit codes [0, 0] changed: ['provenance/assumption_diagnosis/distance.json'] 
+harmless reordering, expected no change:
+  exit codes [0, 0] changed: [] 
+larger fault, expected objection:
+  exit codes [0, 1] changed: ['provenance/assumption_diagnosis/results.json'] AssertionError

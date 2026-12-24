@@ -1,0 +1,132 @@
+[
+{
+"id": "assumption_inquiry/reference#08",
+"same": true,
+"caller": "assumption_inquiry/reference.py:129: require((solved, -cost) == optimum_pair, (key, method))"
+},
+{
+"id": "assumption_inquiry/reference#11",
+"same": true,
+"caller": "assumption_inquiry/reference.py:56: require(w.answer == value and tuple(bool(w.replies & 2**j) for j in range(8)) == bits, w)"
+},
+{
+"id": "assumption_inquiry/reference#15",
+"same": true,
+"caller": "assumption_inquiry/reference.py:56: require(w.answer == value and tuple(bool(w.replies & 2**j) for j in range(8)) == bits, w)"
+},
+{
+"id": "assumption_inquiry/reference#16",
+"same": true,
+"caller": "assumption_inquiry/reference.py:56: require(w.answer == value and tuple(bool(w.replies & 2**j) for j in range(8)) == bits, w)"
+},
+{
+"id": "continued_inquiry/reference#03",
+"same": true,
+"caller": "[]ference.py\", line 49, in partition\n    check(not cover & full, \"overlap\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"reference.py\", line 22, in check\n    raise ValueError(why)\nValueError: overlap\n"
+},
+{
+"id": "continued_inquiry/reference#04",
+"same": true,
+"caller": "[]ference.py\", line 49, in partition\n    check(not cover & full, \"overlap\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"reference.py\", line 22, in check\n    raise ValueError(why)\nValueError: overlap\n"
+},
+{
+"id": "continued_inquiry/reference#18",
+"same": true,
+"caller": "[]ference.py\", line 49, in partition\n    check(not cover & full, \"overlap\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"reference.py\", line 22, in check\n    raise ValueError(why)\nValueError: overlap\n"
+},
+{
+"id": "continued_inquiry/reference#19",
+"same": true,
+"caller": "[]ference.py\", line 49, in partition\n    check(not cover & full, \"overlap\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"reference.py\", line 22, in check\n    raise ValueError(why)\nValueError: overlap\n"
+},
+{
+"id": "future_memory/audit#01",
+"same": true,
+"caller": "future_memory/audit.py:73: require(len(counts) == 3**7,\"coverage\")"
+},
+{
+"id": "future_memory/audit#05",
+"same": true,
+"caller": "future_memory/audit.py:77: require(len(observed) == total,(status,total,len(observed)))"
+},
+{
+"id": "future_memory/audit#08",
+"same": true,
+"caller": "future_memory/audit.py:98: require(decoded(value) == reference[i],(w,state,i))"
+},
+{
+"id": "future_memory/audit#06",
+"same": true,
+"caller": "future_memory/audit.py:94: require(len(set(states)) == counts[w] and max(states) < 2048,w)"
+},
+{
+"id": "future_memory/audit#10",
+"same": true,
+"caller": "future_memory/audit.py:98: require(decoded(value) == reference[i],(w,state,i))"
+},
+{
+"id": "future_memory/audit#13",
+"same": true,
+"caller": "future_memory/audit.py:73: require(len(counts) == 3**7,\"coverage\")"
+},
+{
+"id": "future_memory/audit#15",
+"same": true,
+"caller": "future_memory/audit.py:77: require(len(observed) == total,(status,total,len(observed)))"
+},
+{
+"id": "future_memory/audit#16",
+"same": true,
+"caller": "future_memory/audit.py:77: require(len(observed) == total,(status,total,len(observed)))"
+},
+{
+"id": "protected_edits/forecast/verify#00",
+"same": true,
+"caller": "[('/tmp/stage1/tmp2fdmqpij/research/protected_edits/forecast/replay.py', 18, 'raise AssertionError(detail)')]^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/stage1/tmp2fdmqpij/research/protected_edits/forecast/replay.py\", line 18, in check\n    raise AssertionError(detail)\nAssertionError: ('coverage', (52, 0))\n"
+},
+{
+"id": "protected_edits/forecast/verify#04",
+"same": true,
+"caller": "[('/tmp/stage1/tmpigt4eg0w/research/protected_edits/forecast/replay.py', 18, 'raise AssertionError(detail)')]^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/stage1/tmpigt4eg0w/research/protected_edits/forecast/replay.py\", line 18, in check\n    raise AssertionError(detail)\nAssertionError: ('coverage', (2, 0))\n"
+},
+{
+"id": "protected_edits/forecast/verify#07",
+"same": true,
+"caller": "[('/tmp/stage1/tmpp3_gxk7f/research/protected_edits/forecast/replay.py', 18, 'raise AssertionError(detail)')]^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/stage1/tmpp3_gxk7f/research/protected_edits/forecast/replay.py\", line 18, in check\n    raise AssertionError(detail)\nAssertionError: ('coverage', (52, 0))\n"
+},
+{
+"id": "withdrawal_discovery/audit#02",
+"same": true,
+"caller": "provenance/withdrawal_discovery/audit.py:71: need(found==supports and border<=set(final[0]),'boundary')"
+},
+{
+"id": "withdrawal_discovery/audit#10",
+"same": true,
+"caller": "provenance/withdrawal_discovery/audit.py:37: need(x not in seen,'duplicate')"
+},
+{
+"id": "withdrawal_discovery/audit#13",
+"same": true,
+"caller": "provenance/withdrawal_discovery/audit.py:37: need(x not in seen,'duplicate')"
+},
+{
+"id": "withdrawal_discovery/audit#16",
+"same": true,
+"caller": "provenance/withdrawal_discovery/audit.py:71: need(found==supports and border<=set(final[0]),'boundary')"
+},
+{
+"id": "withdrawal_discovery/audit#19",
+"same": true,
+"caller": "provenance/withdrawal_discovery/audit.py:37: need(x not in seen,'duplicate')"
+},
+{
+"id": "relational_gram/test_selective#10",
+"same": true,
+"caller": "relational_gram/test_selective.py:39: check(total == int(r[\"inputs\"]) and count == 2*int(r[\"excess\"]), r)"
+},
+{
+"id": "repair_search/verify_checks#00",
+"same": true,
+"caller": "repair_search/verify_checks.py:56: require(result == truth and error == (bool(flips) if joint else None), flips)"
+}
+]

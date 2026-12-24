@@ -1,0 +1,630 @@
+[
+ {
+  "check": "research/aligned_memory/verify.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Read the stored messages back against literal identities and outcomes.",
+  "tree": "main"
+ },
+ {
+  "check": "research/archive_revision/audit.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Rebuild answers directly from literal slots, independently of the prototype.",
+  "tree": "main"
+ },
+ {
+  "check": "research/assumption_inquiry/audit.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Record why feasible worlds were dropped and which decisions depend on it.",
+  "tree": "main"
+ },
+ {
+  "check": "research/assumption_inquiry/check_direct.py",
+  "shared_code": [
+   "research/assumption_inquiry/audit.py",
+   "research/assumption_inquiry/direct.py",
+   "research/assumption_inquiry/inquire.py",
+   "research/assumption_inquiry/reference.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Check each possible answer to up to two questions after the direct choice.",
+  "tree": "main"
+ },
+ {
+  "check": "research/assumption_inquiry/reference.py",
+  "shared_code": [
+   "research/assumption_inquiry/audit.py",
+   "research/assumption_inquiry/inquire.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Label every position, erase the names, and compare with direct filtering.",
+  "tree": "main"
+ },
+ {
+  "check": "research/aster_context/audit.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py",
+   "research/aster_meaning/meaning.py"
+  ],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Reconstruct the saved outcomes by literal mismatch counting.",
+  "tree": "main"
+ },
+ {
+  "check": "research/aster_integrated_inquiry/test_inquiry_r2.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py",
+   "research/aster_integrated_inquiry/demo.py",
+   "research/aster_integrated_inquiry/inquiry_r2.py"
+  ],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Focused R2 interface checks, using unchanged R1 worlds and evaluator in repo.",
+  "tree": "main"
+ },
+ {
+  "check": "research/aster_meaning/audit.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py"
+  ],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Separate literal reconstruction. Only the historical check imports prior code.",
+  "tree": "main"
+ },
+ {
+  "check": "research/calibrated_views/audit.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Reconstruct local views and decisions from literal identity strings.",
+  "tree": "main"
+ },
+ {
+  "check": "research/continued_inquiry/check_relations.py",
+  "shared_code": [
+   "research/continued_inquiry/reference.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/cases.csv",
+   "research/decision_inquiry/tree.csv"
+  ],
+  "says": "Check relation widths by distance to a contradiction and replay via bitsets.",
+  "tree": "main"
+ },
+ {
+  "check": "research/continued_inquiry/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/decision_inquiry/tree.csv"
+  ],
+  "says": "Independent calculation within this study. No imports from the planner.",
+  "tree": "main"
+ },
+ {
+  "check": "research/decision_inquiry/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Same-author check. No imports from learner, search, or data generator.",
+  "tree": "main"
+ },
+ {
+  "check": "research/distinction_induction/audit.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/explanation_repair/splits.csv",
+   "research/structure_discovery/observations.csv"
+  ],
+  "says": "Same-author check by direct maps. No imports from either experiment module.",
+  "tree": "main"
+ },
+ {
+  "check": "research/future_memory/audit.py",
+  "shared_code": [
+   "research/future_memory/infer.py",
+   "research/future_memory/memory.py",
+   "research/future_memory/teacher.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Reference check using literal future answer tables on all survivor sets.",
+  "tree": "main"
+ },
+ {
+  "check": "research/future_memory/controls.py",
+  "shared_code": [
+   "research/future_memory/infer.py",
+   "research/future_memory/memory.py",
+   "research/future_memory/schedule.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Equal fixed-width storage caps and simple baselines on five reports.",
+  "tree": "main"
+ },
+ {
+  "check": "research/future_memory/verify_records.py",
+  "shared_code": [
+   "research/future_memory/infer.py",
+   "research/future_memory/memory.py",
+   "research/future_memory/teacher.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Check recorded encodings and comparison scores by direct sets of outcomes.",
+  "tree": "main"
+ },
+ {
+  "check": "research/linked_projects/check_memory.py",
+  "shared_code": [
+   "research/linked_projects/reference.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv"
+  ],
+  "says": "Verify whole histories as sets of labelled targets, without core matching.",
+  "tree": "main"
+ },
+ {
+  "check": "research/linked_projects/check_parents.py",
+  "shared_code": [
+   "research/linked_projects/reference.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv"
+  ],
+  "says": "Direct enumeration of pairs of candidate parents, grouped by history.",
+  "tree": "main"
+ },
+ {
+  "check": "research/linked_projects/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv"
+  ],
+  "says": "Separate calculation by labelled maps and bit sets of complete targets.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "RWSP-01. Exact small matrices only. Python 3.10+, tested with SymPy 1.14.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/forecast/audit.py",
+  "shared_code": [
+   "research/protected_edits/forecast/forecast.py",
+   "research/protected_edits/forecast/reference.py",
+   "research/protected_edits/forecast/replay.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Post-plan certificate search over all rotation angles. Units are 1/625000.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/forecast/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Scalar generator and boundary enumeration, separate from forecast.py.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/forecast/verify.py",
+  "shared_code": [
+   "research/protected_edits/forecast/audit.py",
+   "research/protected_edits/forecast/boundary.py",
+   "research/protected_edits/forecast/forecast.py",
+   "research/protected_edits/forecast/reference.py",
+   "research/protected_edits/forecast/replay.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Recheck every noisy verdict, including those from the initial rule.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/rollback/audit.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Check the transcripts alone. Does each decision follow from its stored bits?",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/rollback/reference.py",
+  "shared_code": [
+   "research/protected_edits/time_of_use/repair.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Independent calculation path, same authorship. Use stationarity equations.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/shared_errors/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Reference using source corners, boundary candidates and explicit probe trees.",
+  "tree": "main"
+ },
+ {
+  "check": "research/protected_edits/time_of_use/archive_check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Use the existing Aster archive and R2 interface without editing either.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/assumption_diagnosis/audit.py",
+  "shared_code": [
+   "research/provenance/assumption_diagnosis/diagnose.py",
+   "research/provenance/evidence_adequacy/audit_evidence.py",
+   "research/provenance/evidence_adequacy/planner.py"
+  ],
+  "shared_upstream_data": [
+   "research/provenance/criterion_repair/followup.json",
+   "research/provenance/criterion_repair/result.json"
+  ],
+  "says": "Score the frozen policy. The learner sees points and Booleans only.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/criterion_repair/audit.py",
+  "shared_code": [
+   "research/provenance/criterion_repair/learn.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Judge, finite challenges and combinatorial cross-check for RI-WD-03.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/evidence_adequacy/audit_evidence.py",
+  "shared_code": [
+   "research/provenance/evidence_adequacy/planner.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Independent coordinate chart, exact audit and counterexample challenges.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/fixed52_moment_dependency/verify.py",
+  "shared_code": [
+   "research/provenance/fixed52_moment_dependency/moments.py",
+   "research/provenance/fixed52_moment_dependency/withdrawal.py",
+   "research/provenance/withdrawal_discovery/learner.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Replay RI-WD-02 with pinned data and the reviewed mathematics consumer.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/memory_questions/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/provenance/selective_revision/key.json"
+  ],
+  "says": "Second implementation. Group the independent key directly without writer.py.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/reviewer_burden/check.py",
+  "shared_code": [
+   "research/provenance/reviewer_burden/study.py",
+   "research/rule_transfer/adaptive.py"
+  ],
+  "shared_upstream_data": [
+   "research/rule_transfer/adaptive.csv"
+  ],
+  "says": "Graph audit and direct transcript search for the deferred second request.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/selective_restraint/verify.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Check pairs directly using latent labels. No import of the policy or solver.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/selective_revision/controls.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py",
+   "research/provenance/selective_revision/observe.py",
+   "research/provenance/selective_revision/policy.py"
+  ],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Post-primary tests. Protect the later decision, check a disjoint pair and an access limit.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/selective_revision/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Independent answer key. Uses the frozen archive facts, no evaluator imports.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/selective_revision/score.py",
+  "shared_code": [
+   "research/archive_revision/prototype.py",
+   "research/provenance/selective_revision/observe.py",
+   "research/provenance/selective_revision/policy.py"
+  ],
+  "shared_upstream_data": [
+   "research/archive_revision/archive.json"
+  ],
+  "says": "Compare both frozen policies against full replay and an independent key.",
+  "tree": "main"
+ },
+ {
+  "check": "research/provenance/withdrawal_discovery/audit.py",
+  "shared_code": [
+   "research/provenance/withdrawal_discovery/learner.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Separate scoring over complete outputs. The learner sees only chosen answers.",
+  "tree": "main"
+ },
+ {
+  "check": "research/relational_gram/test_selective.py",
+  "shared_code": [
+   "research/relational_gram/encode.py",
+   "research/relational_gram/order.py",
+   "research/relational_gram/selective.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Build exact answer callbacks independently for each exposed panel.",
+  "tree": "main"
+ },
+ {
+  "check": "research/repair_search/verify_checks.py",
+  "shared_code": [
+   "research/linked_projects/images.py",
+   "research/linked_projects/reference.py",
+   "research/repair_search/enumerate_repairs.py",
+   "research/repair_search/proofs.py",
+   "research/repair_search/recheck.py",
+   "research/repair_search/repairs.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv",
+   "research/linked_projects/images.csv",
+   "research/linked_projects/scores.csv"
+  ],
+  "says": "Replay queries against all literal worlds and test the reported costs.",
+  "tree": "main"
+ },
+ {
+  "check": "research/repair_search/verify_relations.py",
+  "shared_code": [
+   "research/linked_projects/images.py",
+   "research/linked_projects/reference.py",
+   "research/repair_search/enumerate_repairs.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv",
+   "research/linked_projects/images.csv",
+   "research/linked_projects/scores.csv"
+  ],
+  "says": "Construct unrestricted worlds and check a sharp size example.",
+  "tree": "main"
+ },
+ {
+  "check": "research/report_checks/check_retention.py",
+  "shared_code": [
+   "research/report_checks/decide.py",
+   "research/report_checks/panels.py",
+   "research/report_checks/replay.py",
+   "research/report_checks/retain.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv"
+  ],
+  "says": "Verify retained patterns by direct placements and actual check transcripts.",
+  "tree": "main"
+ },
+ {
+  "check": "research/report_checks/reference.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Separate Bellman calculation with fixed column types and explicit yes states.",
+  "tree": "main"
+ },
+ {
+  "check": "research/rule_transfer/check_eight.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Post-run check of the lower bound. No imports from either study program.",
+  "tree": "main"
+ },
+ {
+  "check": "research/source_inquiry/audit.py",
+  "shared_code": [
+   "research/linked_projects/reference.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv",
+   "research/linked_projects/images.csv",
+   "research/linked_projects/patterns.csv",
+   "research/linked_projects/scores.csv"
+  ],
+  "says": "Independent scoring route. Generate targets by labelled selections and test every tree.",
+  "tree": "main"
+ },
+ {
+  "check": "research/source_inquiry/check_observe.py",
+  "shared_code": [
+   "research/linked_projects/reference.py",
+   "research/source_inquiry/audit.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv",
+   "research/linked_projects/images.csv",
+   "research/linked_projects/patterns.csv",
+   "research/linked_projects/scores.csv"
+  ],
+  "says": "Literal partial labelled tables. Recheck capability and observation limits.",
+  "tree": "main"
+ },
+ {
+  "check": "research/source_inquiry/check_sequence.py",
+  "shared_code": [
+   "research/linked_projects/images.py",
+   "research/linked_projects/reference.py",
+   "research/source_inquiry/audit.py",
+   "research/source_inquiry/families.py",
+   "research/source_inquiry/observe.py",
+   "research/source_inquiry/sequence.py"
+  ],
+  "shared_upstream_data": [
+   "research/decision_inquiry/archive.csv",
+   "research/decision_inquiry/scores.csv",
+   "research/linked_projects/images.csv",
+   "research/linked_projects/patterns.csv",
+   "research/linked_projects/scores.csv"
+  ],
+  "says": "Verify the two-report task by direct parent maps and a second cost recursion.",
+  "tree": "main"
+ },
+ {
+  "check": "research/modeling_excellence/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Same-author second implementation. No imports from the candidate.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/modeling_excellence/hidden_incidence/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/modeling_excellence/imperfect_teacher/results.json",
+   "research/modeling_excellence/priorities/results.json",
+   "research/modeling_excellence/results.json",
+   "research/modeling_excellence/self_correction/format.json"
+  ],
+  "says": "Separate finite check. No import from the discovery program or earlier studies.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/modeling_excellence/imperfect_teacher/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/modeling_excellence/priorities/results.json",
+   "research/modeling_excellence/results.json"
+  ],
+  "says": "Second computation by outcome enumeration and sets. No candidate imports.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/modeling_excellence/intervention/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/modeling_excellence/hidden_incidence/results.json",
+   "research/modeling_excellence/results.json"
+  ],
+  "says": "Independent column enumeration, exact covariance checks and bottom-up minimax.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/modeling_excellence/priorities/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/modeling_excellence/results.json"
+  ],
+  "says": "Outcome enumeration and separate checks of labels, minimality and transfer.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/modeling_excellence/self_correction/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/modeling_excellence/imperfect_teacher/results.json",
+   "research/modeling_excellence/priorities/results.json",
+   "research/modeling_excellence/results.json"
+  ],
+  "says": "Check archived results by recomputing expected costs and matching bit sets. Uses no study scripts. Same author, fixtures and assumptions.",
+  "tree": "ri-me-01-modeling-excellence-20261221"
+ },
+ {
+  "check": "research/conditional_reflection/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Separate arithmetic for the compact data. Python standard library only.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/conditional_reflection/inquiry/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [
+   "research/conditional_reflection/monitoring/audit.json",
+   "research/conditional_reflection/monitoring/results.json",
+   "research/conditional_reflection/monitoring/sensitivity.json"
+  ],
+  "says": "Same-author reference: histograms, explicit reports, budget feasibility.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/conditional_reflection/monitoring/audit.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Audit a reported zero when at most one occupation group can be wrong.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/conditional_reflection/monitoring/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Separate finite verification by cell counts and direct noisy report intersections.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/provenance/fixed52_column_transfer/check.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "RI-WD-16. Python 3.12. Only execute reviewed, pinned source prefixes.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/provenance/fixed52_column_transfer/structure/test_rule.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "RI-WD-16. Structural predictions versus the frozen Gram recurrence.",
+  "tree": "ri-reflection-sufficient-evidence-20261221"
+ },
+ {
+  "check": "research/provenance/conditional_disclosure/crosscheck.py",
+  "shared_code": [
+   "research/provenance/conditional_disclosure/study.py"
+  ],
+  "shared_upstream_data": [],
+  "says": "Compare the two implementations per rule, then compare all pair partitions.",
+  "tree": "ri-wd-13-disclosure-memory-20261220"
+ },
+ {
+  "check": "research/provenance/conditional_disclosure/verify.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "RI-WD-14. Bit masks, reachable transcripts and cube edges. No study imports.",
+  "tree": "ri-wd-13-disclosure-memory-20261220"
+ },
+ {
+  "check": "research/provenance/read_timing/verify.py",
+  "shared_code": [],
+  "shared_upstream_data": [],
+  "says": "Full-history verification. No imports from the other studies.",
+  "tree": "ri-wd-13-disclosure-memory-20261220"
+ }
+]
