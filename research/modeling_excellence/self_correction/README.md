@@ -1,6 +1,6 @@
 # RI-ME-04 · When should the learner correct itself?
 
-21 December 2026 · Exploratory L1 · [Plan](https://github.com/etblink/relational-intelligence/commit/85dfd2637cb527866b044f18372e38afcb505d8e) · [Initial results and follow-up plan](https://github.com/etblink/relational-intelligence/commit/2758422a9f2acfc6701e3a8539ec124f4dfa830e) · [Tracker](https://github.com/etblink/relational-intelligence/issues/28)
+21 December 2026 · Exploratory L1 · [Plan](https://github.com/etblink/relational-intelligence/commit/85dfd2637cb527866b044f18372e38afcb505d8e) · [Initial results and follow-up plan](https://github.com/etblink/relational-intelligence/commit/2758422a9f2acfc6701e3a8539ec124f4ebb2973) · [Tracker](https://github.com/etblink/relational-intelligence/issues/28)
 
 **A learner could recognize that its confidence was unjustified before knowing which interpretation was right.** In the shared-error case, one new answer left the old interpretation possible. A second answer from a separate source ruled it out. Most proposed actions needed neither answer because both plausible teachers already agreed about them.
 
