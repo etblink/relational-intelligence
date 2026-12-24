@@ -1,0 +1,73 @@
+{
+  "targets": {
+    "RI-LM-002": [
+      163,
+      "research/provenance/RI_LM_002/R2_RESULTS.md"
+    ],
+    "RI-WD-13": [
+      164,
+      "research/provenance/disclosure_memory/README.md"
+    ],
+    "RI-WD-14": [
+      164,
+      "research/provenance/conditional_disclosure/README.md"
+    ],
+    "RI-WD-15": [
+      164,
+      "research/provenance/read_timing/README.md"
+    ],
+    "BFSS future witness": [
+      165,
+      "research/quantum_information/future_witness/README.md"
+    ],
+    "RI-WD-16": [
+      166,
+      "research/provenance/fixed52_column_transfer/README.md"
+    ],
+    "RI-LEAN-07": [
+      166,
+      "research/formal/RI_LEAN_07_RESULTS.md"
+    ]
+  },
+  "heads": {
+    "0": "36e1e3b22003dc30bdc0d30738a9176f063832d2",
+    "163": "414dd9108907d4cae5b3abe37dbaf61764500ac9",
+    "164": "55a32227fabb17152d13e15830ee9f1db153b345",
+    "165": "a7620ddeeac2c525956a9433178a9f7ac8e7cf49",
+    "166": "0712ec3f024da95e74fe63b435e360e16067c755"
+  },
+  "prs": [
+    [
+      166,
+      "RI-WD-16 | Which FIXED52 moment identities survive a source withdrawal?",
+      "0712ec3f024da95e74fe63b435e360e16067c755",
+      "36e1e3b22003dc30bdc0d30738a9176f063832d2"
+    ],
+    [
+      165,
+      "BFSS | Minimal future witness space under reversible source transformations",
+      "a7620ddeeac2c525956a9433178a9f7ac8e7cf49",
+      "36e1e3b22003dc30bdc0d30738a9176f063832d2"
+    ],
+    [
+      164,
+      "RI-WD-13 to RI-WD-15 | What to retain, when to read and when to check a relationship",
+      "55a32227fabb17152d13e15830ee9f1db153b345",
+      "36e1e3b22003dc30bdc0d30738a9176f063832d2"
+    ],
+    [
+      163,
+      "RI-LM-002 | Local calibration of context-sensitive restraint",
+      "414dd9108907d4cae5b3abe37dbaf61764500ac9",
+      "36e1e3b22003dc30bdc0d30738a9176f063832d2"
+    ]
+  ],
+  "required": [
+    "AGENTS.md",
+    "charter/FOUNDATIONS.md",
+    "charter/GOVERNANCE.md",
+    "research/ROADMAP.md",
+    "research/OPEN_QUESTIONS.md",
+    "knowledge_network/INDEX.md"
+  ]
+}
