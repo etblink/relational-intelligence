@@ -1,0 +1,143 @@
+{
+  "independent": {
+    "all": {
+      "cases_per_policy": 384,
+      "early": {
+        "policies": 4,
+        "best": 64,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 128,
+        "ties": 4
+      },
+      "late": {
+        "policies": 4096,
+        "best": 192,
+        "ties": 4
+      },
+      "opposite": [
+        0,
+        0
+      ]
+    },
+    "intact": {
+      "cases_per_policy": 128,
+      "early": {
+        "policies": 4,
+        "best": 32,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 64,
+        "ties": 4
+      },
+      "late": {
+        "policies": 16,
+        "best": 64,
+        "ties": 4
+      },
+      "opposite": [
+        0,
+        0
+      ]
+    },
+    "withdrawal": {
+      "cases_per_policy": 256,
+      "early": {
+        "policies": 4,
+        "best": 32,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 64,
+        "ties": 4
+      },
+      "late": {
+        "policies": 256,
+        "best": 128,
+        "ties": 1
+      },
+      "opposite": [
+        0,
+        0
+      ]
+    },
+    "false_sharing": {
+      "unsupported": 192,
+      "exposed": 96,
+      "cases": 384
+    }
+  },
+  "shared": {
+    "all": {
+      "cases_per_policy": 192,
+      "early": {
+        "policies": 4,
+        "best": 80,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 96,
+        "ties": 4
+      },
+      "late": {
+        "policies": 4096,
+        "best": 96,
+        "ties": 1296
+      },
+      "opposite": [
+        96,
+        96
+      ]
+    },
+    "intact": {
+      "cases_per_policy": 64,
+      "early": {
+        "policies": 4,
+        "best": 32,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 32,
+        "ties": 16
+      },
+      "late": {
+        "policies": 16,
+        "best": 32,
+        "ties": 16
+      },
+      "opposite": [
+        32,
+        32
+      ]
+    },
+    "withdrawal": {
+      "cases_per_policy": 128,
+      "early": {
+        "policies": 4,
+        "best": 48,
+        "ties": 4
+      },
+      "target": {
+        "policies": 16,
+        "best": 64,
+        "ties": 4
+      },
+      "late": {
+        "policies": 256,
+        "best": 64,
+        "ties": 81
+      },
+      "opposite": [
+        64,
+        64
+      ]
+    }
+  }
+}

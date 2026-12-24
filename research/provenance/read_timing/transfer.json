@@ -1,0 +1,89 @@
+{
+  "channels": [
+    [
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "faults": {
+    "flipped_exposures": 8,
+    "honest_exposures": 0
+  },
+  "live_target_1": {
+    "link_first_budget_2": "1/2",
+    "optima": {
+      "0": {
+        "fixed_with_link_option": "0",
+        "link_available": "0",
+        "ordinary": "0"
+      },
+      "1": {
+        "fixed_with_link_option": "1/2",
+        "link_available": "1/2",
+        "ordinary": "1/2"
+      },
+      "2": {
+        "fixed_with_link_option": "1/2",
+        "link_available": "3/4",
+        "ordinary": "1/2"
+      },
+      "3": {
+        "fixed_with_link_option": "3/4",
+        "link_available": "7/8",
+        "ordinary": "1/2"
+      },
+      "4": {
+        "fixed_with_link_option": "7/8",
+        "link_available": "7/8",
+        "ordinary": "1/2"
+      },
+      "5": {
+        "fixed_with_link_option": "7/8",
+        "link_available": "7/8",
+        "ordinary": "1/2"
+      }
+    }
+  },
+  "live_target_2": {
+    "link_first_budget_2": "1/2",
+    "optima": {
+      "0": {
+        "fixed_with_link_option": "0",
+        "link_available": "0",
+        "ordinary": "0"
+      },
+      "1": {
+        "fixed_with_link_option": "1/2",
+        "link_available": "1/2",
+        "ordinary": "1/2"
+      },
+      "2": {
+        "fixed_with_link_option": "3/4",
+        "link_available": "3/4",
+        "ordinary": "3/4"
+      },
+      "3": {
+        "fixed_with_link_option": "3/4",
+        "link_available": "7/8",
+        "ordinary": "3/4"
+      },
+      "4": {
+        "fixed_with_link_option": "7/8",
+        "link_available": "15/16",
+        "ordinary": "3/4"
+      },
+      "5": {
+        "fixed_with_link_option": "15/16",
+        "link_available": "15/16",
+        "ordinary": "3/4"
+      }
+    }
+  },
+  "supports_by_size": {
+    "1": 4,
+    "2": 4,
+    "4": 1
+  }
+}

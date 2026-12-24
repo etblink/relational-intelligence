@@ -1,0 +1,408 @@
+{
+  "independent": {
+    "intact": {
+      "all": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 262144,
+        "supported": 49152,
+        "unsupported": 0
+      },
+      "fixed0": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed1": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed2": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed3": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "ignore_notice": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "late": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "late_reverse": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "none": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 49152,
+        "reads": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "target0": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "target1": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "target_all": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 131072,
+        "supported": 49152,
+        "unsupported": 0
+      }
+    },
+    "revision": {
+      "both_identify_preserved": 32768,
+      "lost_only_discriminator": 32768,
+      "withdrawals": 131072
+    },
+    "withdrawal": {
+      "all": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 393216,
+        "supported": 65536,
+        "unsupported": 0
+      },
+      "fixed0": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 49152,
+        "reads": 131072,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed1": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 49152,
+        "reads": 131072,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed2": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 49152,
+        "reads": 131072,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed3": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 49152,
+        "reads": 131072,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "ignore_notice": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 16384,
+        "reads": 131072,
+        "supported": 32768,
+        "unsupported": 32768
+      },
+      "late": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 131072,
+        "supported": 65536,
+        "unsupported": 0
+      },
+      "late_reverse": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 131072,
+        "supported": 65536,
+        "unsupported": 0
+      },
+      "none": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 65536,
+        "reads": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "target0": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 131072,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "target1": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 131072,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "target_all": {
+        "cases": 131072,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 131072,
+        "supported": 65536,
+        "unsupported": 0
+      }
+    }
+  },
+  "shared": {
+    "intact": {
+      "all": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 131072,
+        "supported": 30720,
+        "unsupported": 0
+      },
+      "fixed0": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed1": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed2": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "fixed3": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "ignore_notice": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "late": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "late_reverse": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "none": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 30720,
+        "reads": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "target0": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "target1": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 14336,
+        "reads": 32768,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "target_all": {
+        "cases": 32768,
+        "exposed": 0,
+        "missed_by_stop": 6144,
+        "reads": 65536,
+        "supported": 24576,
+        "unsupported": 0
+      }
+    },
+    "revision": {
+      "both_identify_preserved": 16384,
+      "lost_only_discriminator": 4096,
+      "withdrawals": 65536
+    },
+    "withdrawal": {
+      "all": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 0,
+        "reads": 196608,
+        "supported": 57344,
+        "unsupported": 0
+      },
+      "fixed0": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 24576,
+        "unsupported": 0
+      },
+      "fixed1": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 24576,
+        "unsupported": 0
+      },
+      "fixed2": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 24576,
+        "unsupported": 0
+      },
+      "fixed3": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 32768,
+        "reads": 65536,
+        "supported": 24576,
+        "unsupported": 0
+      },
+      "ignore_notice": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 26624,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 16384
+      },
+      "late": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 24576,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "late_reverse": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 24576,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      },
+      "none": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 57344,
+        "reads": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "target0": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 40960,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "target1": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 40960,
+        "reads": 65536,
+        "supported": 16384,
+        "unsupported": 0
+      },
+      "target_all": {
+        "cases": 65536,
+        "exposed": 0,
+        "missed_by_stop": 24576,
+        "reads": 65536,
+        "supported": 32768,
+        "unsupported": 0
+      }
+    }
+  }
+}

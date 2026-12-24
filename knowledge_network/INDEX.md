@@ -178,6 +178,12 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 ## Information and knowledge certificates
 
+[RI-WD-13 | Memory for future disclosures](../research/provenance/disclosure_memory/README.md) — applies finite witness sufficiency to RI-WD-08 and RI-WD-12. For four binary switches with affine constraints, the 18 classes for all individual-reading subsets split into 26 when one comparison is available. Provisional L1.
+
+[RI-WD-15 | When is a relationship worth checking?](../research/provenance/read_timing/README.md) — extends RI-WD-14. In a two-rule family after withdrawal, an adaptive pair of accesses permits 1,536/2,048 decisions versus 1,024 for the best fixed pair. Requires a trusted comparison with surviving support. The advantage vanishes at two accesses with both local records intact. Exploratory L1.
+
+[RI-WD-14 | Which reading after the first reply?](../research/provenance/conditional_disclosure/README.md) — extends RI-WD-13 to nonlinear rules. Among 76 pairs with the same specified forecasts, 48 require different permitted paths. Two appended bits suffice for these decisions in the three-input domain. Full hypothetical diagnosis requires separate checks. Exploratory L1.
+
 [Repeated adaptive coverage handoff](../research/quantum_information/RI_REPEATED_COVERAGE_PLAN.md) — depends_on incremental coverage and witness withdrawal; exact analytical maintenance identities for a complete independent dependency basis under expansion, withdrawal and admission; prospective matched repeated-update cost and memory comparison, not executed or qualified.
 
 [Adaptive information consolidation](../research/quantum_information/RI_ADAPTIVE_INFORMATION_CONSOLIDATION.md) — historical assessment of coverage and retention studies, related_to target-directed inquiry.

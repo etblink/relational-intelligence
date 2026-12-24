@@ -1,0 +1,9 @@
+# RI-WD-15 · Can the learner justify transfer?
+
+Post hoc question, fixed before the next check. [Earlier controls](FOLLOWUP.md) treated sharing as known or mistakenly assumed. Use all four rule pairs as the initial support. Distinguish equal current rule bits from a common causal source or a guarantee about future contexts.
+
+1. Enumerate all consistent supports after two ordinary records per context with any subset withdrawn. Predict that equality becomes certain only when each local rule is already settled. Check also after one read. Seek an example where a source is withdrawn and reusing the derived equality would be circular.
+2. As an explicit extra premise allow one reliable binary observation about the pair before reading a record. Enumerate all nonconstant truth tables up to complement. Require that neither output settles either bit by itself and that either known bit together with the output always determines its partner. Check uniqueness and test loss of the observation. Score both possible fresh selector values. Keep its provenance distinct from the records. Count this channel as extra access.
+3. Compare spending two accesses on live records versus the relationship observation plus a single live record, including adaptive address choices and cases with one target withdrawal. Assume the exogenous notice and target are available first, the observation costs one access, and no record metadata is free. Predict no strict gain for the observation in this one-decision setting. Report if a direct observation of the relationship offers a benefit at a different budget. Preserve unresolved exceptions, including false or withdrawn relationship evidence.
+
+No model calls or claims about learning a universal rule from agreement. Source commitments remain as in [the plan](PLAN.md).
