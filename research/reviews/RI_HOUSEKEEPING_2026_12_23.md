@@ -10,7 +10,7 @@ I am one newcomer who read it once, with tools. That is a report of a route, not
 
 | # | Finding | Evidence | Action |
 |---|---|---|---|
-| H1 | **The negative result is the hardest one to find.** The only frozen model test of our witness procedure scored 0/12, against 1/12 without it. Both arms mostly failed. It is on a branch with no PR and no index entry. Seven unmerged branches have no PR | `--unmerged`, GitHub PR list | Listed in the state page. PR needed |
+| H1 | **The negative result is the hardest one to find.** The only frozen model test of our witness procedure scored 0/12, against 1/12 without it. Both arms mostly failed. It is on a branch with no PR and no index entry. Seven unmerged branches had no PR when this was measured, and five still have none | `--unmerged`, GitHub PR list | Listed in the state page. PR needed |
 | H2 | **Corrections do not reach the record they correct.** Of 145 indexed research notes, 130 are cited by a later one. Only 7 link forward to a later note that cites them. RI-WD-05 does not mention RI-WD-06, which limits it | Link analysis, method below | Table of narrowed results. Studies left unchanged |
 | H3 | **Shared premises were invisible.** The index groups by subject. At least ten studies assume one fault at most, and RI-WD-06 shows how one fault can exceed it | Source reading | Table of shared premises |
 | H4 | **Required reading is mostly catalogue.** `AGENTS.md` asks for 101,560 bytes before acting. The index is 67% of it | Byte counts | Page added. Change to `AGENTS.md` proposed, not made |
@@ -49,12 +49,12 @@ From [ICM](https://arxiv.org/abs/2603.16021) I used only the idea of plain files
 Three files added besides this one: the [research state](../RESEARCH_STATE.md), the [vocabulary](../../knowledge_network/VOCABULARY.md) and a read-only [checker](../../knowledge_network/check_network.py). Four files received short edits: README, index header, RSR_FORWARD and CONTRIBUTING. No study, plan, script, receipt or result changed.
 
 - The checker reports 0 broken links. In a throwaway copy it caught a missing file, a missing heading, a missing path at a pin and an unknown commit, and ignored bracketed mathematics.
-- 15 of the 18 unmerged branches merge cleanly with this one. The other three (`l1-host0-screen`, `ri-pending-witness`, `sophontic-qsd`) already conflict with `main` without it. Thirteen of the 15, including #163 to #169, also merged one after another in a throwaway copy with no conflict. That is a text check, not approval to merge.
+- At the baseline, 15 of the 18 unmerged branches merged cleanly with this one. The other three (`l1-host0-screen`, `ri-pending-witness`, `sophontic-qsd`) already conflict with `main` without it. Thirteen of the 15, including #163 to #169, also merged one after another in a throwaway copy with no conflict. That is a text check, not approval to merge.
 - The shared-dependency study was active during this review. It copies and scores only `research/`, so the checker, which sits outside it, is not a case. Its files were not touched.
 
 ## Unresolved
 
-- **The state page went out of date within the hour.** The [shared-dependency result](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) was committed at 20:31, during this review, and changed three entries. They were corrected before handoff. Any such page needs an owner and the `--unmerged` command, or it will mislead.
+- **The state page went out of date within the hour.** The [shared-dependency result](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) was committed at 20:31, during this review, and `main` moved to [c8756ae](https://github.com/etblink/relational-intelligence/commit/c8756ae7ab69b4c4755cccde1c15f0e998c3ef36) soon after. Both changed entries here, which were corrected before handoff. Counts in the findings refer to the baseline. Any such page needs an owner and the `--unmerged` command, or it will mislead.
 - The two tables of premises and narrowed results came from reading, not a complete search. Expect omissions. The long mathematical derivations were not re-derived, and no study was rerun.
 - H2 counts links. A record can be narrowed by a note that never cites it, and many citations narrow nothing. For a study README, a link to any file in its folder counts, in either direction.
 - The BD-to-AM and BK notes describe the mathematics project at mid-December. It has since moved on, and those notes were not updated.
