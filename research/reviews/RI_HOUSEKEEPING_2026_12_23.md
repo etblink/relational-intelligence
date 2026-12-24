@@ -54,7 +54,7 @@ Three files added besides this one: the [research state](../RESEARCH_STATE.md), 
 
 ## Unresolved
 
-- **The state page went out of date within the hour.** The [shared-dependency result](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) was committed at 20:31, during this review, and `main` moved to [c8756ae](https://github.com/etblink/relational-intelligence/commit/c8756ae7ab69b4c4755cccde1c15f0e998c3ef36) soon after. Both changed entries here, which were corrected before handoff. Counts in the findings refer to the baseline. Any such page needs an owner and the `--unmerged` command, or it will mislead.
+- **The state page went out of date within the hour.** The [shared-dependency result](../shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) was committed at 20:31, during this review, and `main` moved to [c8756ae](https://github.com/etblink/relational-intelligence/commit/c8756ae7ab69b4c4755cccde1c15f0e998c3ef36) soon after. Both changed entries here, which were corrected before handoff. Counts in the findings refer to the baseline. Any such page needs an owner and the `--unmerged` command, or it will mislead.
 - The two tables of premises and narrowed results came from reading, not a complete search. Expect omissions. The long mathematical derivations were not re-derived, and no study was rerun.
 - H2 counts links. A record can be narrowed by a note that never cites it, and many citations narrow nothing. For a study README, a link to any file in its folder counts, in either direction.
 - The BD-to-AM and BK notes describe the mathematics project at mid-December. It has since moved on, and those notes were not updated.
@@ -66,7 +66,7 @@ Three files added besides this one: the [research state](../RESEARCH_STATE.md), 
 3. **Decide on #163 to #169 as a set.** They do not conflict. #169 depends on #166.
 4. **Record the authority for model runs** (H9).
 5. **When a study narrows another, add one row** to the narrowed-results table in the same PR. This is the only new habit proposed.
-6. **Commission one outside check** of a result others rest on. [RI-WD-01](../provenance/withdrawal_discovery/README.md) is a good candidate: four planted faults in its question budget and selection rule [went unnoticed](https://github.com/etblink/relational-intelligence/blob/320d808738f11923871435ba734253d638642693/research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md). Ask the reviewer to rebuild the method from its description, not only the answers.
+6. **Commission one outside check** of a result others rest on. [RI-WD-01](../provenance/withdrawal_discovery/README.md) is a good candidate: four planted faults in its question budget and selection rule [went unnoticed](../shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md). Ask the reviewer to rebuild the method from its description, not only the answers.
 7. **Shorten required reading.** Proposed first line for `AGENTS.md`, for the owner to accept or reject:
 
    > Read the research state, foundations, governance, roadmap and open obligations before acting. Then open the section of the knowledge index that covers your task.
