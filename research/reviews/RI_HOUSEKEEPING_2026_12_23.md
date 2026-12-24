@@ -6,6 +6,8 @@
 
 I am one newcomer who read it once, with tools. That is a report of a route, not a test of comprehension. RI-WD-17 holds the only reader test so far, and none of its five readers gave a complete answer.
 
+> **Project Lead disposition, 23 December 2026.** Recommendations 1, 3, 5 and 7 are done, and the citation in H10 is corrected. Recommendation 2 is half done: RI-AUDIT-0 is merged, but the HOST-0 commit still depends on its branch. Recommendation 4 awaits the owner. Recommendation 6 is open. See the [decision log](../DECISIONS.md). The findings below describe the baseline and are unchanged.
+
 ## Findings
 
 | # | Finding | Evidence | Action |

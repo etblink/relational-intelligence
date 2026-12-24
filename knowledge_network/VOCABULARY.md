@@ -52,6 +52,6 @@ Use the types in the [index](INDEX.md). In practice: **depends_on** if withdrawi
 | RI-WD | Withdrawal and validation |
 | RI-LEAN | Kernel-checked statements |
 | Aster | A small invented archive used to test revision |
-| RI-LM, RI-ME, RI-CR, RI-DRP | Model pilots, learning from demonstrations, sufficient evidence, distributed persistence. On branches at 23 December |
+| RI-LM, RI-ME, RI-CR, RI-DRP | Model pilots, learning from demonstrations, sufficient evidence, distributed persistence. RI-LM-001 and RI-DRP are still on branches |
 
 **Donors.** NFC: Nested Fibrational Cosmology. BIO, SCC, LING and CRYST name parts of it. FCP: Foundational Convergence Program. PCR: Project Continuity Research. EBMM: Evidence-Based Market Methods. RSKA: Relational Scientific Knowledge Architecture, the [mathematics project's](https://github.com/etblink/math) searchable record. FIXED52: its fixed 52-term BFSS trial state. HPC, ART, CSQ, HARDY and W0C1 are donor record IDs. RI never expands them, so follow the pinned link beside them.

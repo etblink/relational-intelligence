@@ -1,16 +1,16 @@
 # Research state
 
-Snapshot of 23 December 2026 Pacific · `main` at [c8756ae](https://github.com/etblink/relational-intelligence/tree/c8756ae7ab69b4c4755cccde1c15f0e998c3ef36) plus 16 unmerged branches · housekeeping summary, not new evidence, a decision or a qualification
+Snapshot of 23 December 2026 Pacific · `main` at [2bf4a87](https://github.com/etblink/relational-intelligence/tree/2bf4a877cb47b9bd59aa27ec199200871fe5a1fe) plus eight unmerged branches · housekeeping summary, not new evidence, a decision or a qualification
 
 The [knowledge index](../knowledge_network/INDEX.md) lists studies. This page lists what they add up to: what holds, what failed, what is assumed, what is open, and why we are looking where we are. The linked study is always the authority. If this page disagrees with it, this page is wrong.
 
 ## In one minute
 
 - **Nothing in RI is qualified.** No RI result has the [F4](../charter/GOVERNANCE.md#2-separate-scientific-status-review-and-workflow) verdict GREEN_QUALIFIED. "Qualified" beside a mathematics result refers to the donor project, at the donor's scope.
-- **The strongest results are small theorems.** Six Lean receipts on `main` cover 57 named roots about recurrence, matrices and linear maps. They do not verify our programs or say anything about minds.
+- **The strongest results are small theorems.** Six Lean receipts on `main` cover 57 named roots about recurrence, matrices and linear maps. A [seventh](formal/RI_LEAN_07_RESULTS.md) covers one Gaussian moment transfer. They do not verify our programs or say anything about minds.
 - **Most other results are exact counts on synthetic problems,** checked by a second program from the same author.
 - **The recurring gap:** the methods work when someone supplies the possible explanations, the trusted checks and the limit on errors. No study shows a system finding these for itself in ordinary records.
-- **The one model test of our witness procedure did not favour it.** With the procedure in the prompt a local model scored 0 of 12, against 1 of 12 without. Both arms mostly failed. It is on an [unmerged branch](#work-that-main-cannot-see).
+- **The one model test of our witness procedure did not favour it.** With the procedure in the prompt a local model scored 0 of 12, against 1 of 12 without. Both arms mostly failed. The record is in a [draft pull request](https://github.com/etblink/relational-intelligence/pull/172).
 - **Gate:** L1 is open. L1-FREEZE is open, its precheck is blocked and HOST-0 is paused.
 
 ## What holds
@@ -86,7 +86,7 @@ Studies are kept as written, so an earlier record rarely mentions what came afte
 2. **15 December.** The philosophical and geometric chains had produced mathematics, but no way for a participant to acquire a new distinction. [Expansion stopped](RI_CONSOLIDATION_2026_12_15.md) in favour of testing retention and correction.
 3. **18 December.** [Pricing and timing variants paused](RI_REASSESSMENT_2026_12_18.md). The harder question was whether a learner knows which dependencies to keep before it knows what will change.
 4. **19 December.** [RI-WD-06](provenance/shared_origin/README.md) showed that our own checks can share a mistake. [Query-order, finite-memory and burden studies closed](RI_CONSOLIDATION_2026_12_19.md). This is the latest direction decision on `main`.
-5. **Since then, mostly on branches.** First model runs, learning from demonstrations, and two notes of 23 December: [telling a system from its apparatus](RI_INTRINSIC_OR_APPARATUS_20261223.md), and an audit of shared dependencies. Both are now on `main`. The audit [failed its own gate](shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md), so no model comparison follows from it. The Project Lead owns the next step.
+5. **Since then.** First model runs, learning from demonstrations, and two notes of 23 December: [telling a system from its apparatus](RI_INTRINSIC_OR_APPARATUS_20261223.md), and an audit of shared dependencies. The audit [failed its own gate](shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md), so no model comparison follows from it. The Project Lead owns the next step.
 
 ## Open questions that recur
 
@@ -98,24 +98,34 @@ Studies are kept as written, so an earlier record rarely mentions what came afte
 
 [OPEN_QUESTIONS](OPEN_QUESTIONS.md) remains the register of formal obligations.
 
+## Merged on 23 December, not yet summarised above
+
+The merge review replayed the stored checks. It was same-author review, not independent. These results are provisional like the rest.
+
+| Work | What it adds |
+|---|---|
+| [RI-LM-002](provenance/RI_LM_002/R2_RESULTS.md) | Tests RI-WD-12 on a local model. Strict criterion failed, 2 of 6 blocks. All six failures were format |
+| [RI-WD-13](provenance/disclosure_memory/README.md), [14](provenance/conditional_disclosure/README.md) and [15](provenance/read_timing/README.md) | What to retain and when to check. Records a failed prediction |
+| [BFSS future witness](quantum_information/future_witness/README.md) | One added operation raises the memory needed from 15 to 16,383 |
+| [RI-WD-16](provenance/fixed52_column_transfer/README.md) and [RI-LEAN-07](formal/RI_LEAN_07_RESULTS.md) | Which moment identities survive a withdrawal. Keeps two failed builds. The converse is not machine-checked |
+| [RI-WD-17](provenance/continuity_audit/README.md) | Whether a new reader can recover the evidence. Five fresh readers, none complete |
+| [RI-ME-01 to 06](modeling_excellence/README.md) | Learning from demonstrations. Hidden groupings recovered within a supplied model |
+| [RI-CR-01 to 03](conditional_reflection/README.md) | Sufficient evidence and its cost. No worst-case gain from adaptive inquiry |
+| [RI-AUDIT-0](reviews/RI_AUDIT_0/README.md) | 28 audit findings, merged as a review record. Dispositions are in its [reconciliation](reviews/RI_AUDIT_0/LEAD_RECONCILIATION.md) |
+
 ## Work that `main` cannot see
+
+**Do not delete a branch listed here** until its commit is tagged or merged. This page or a study on `main` cites every one.
+
 
 Each link is pinned to the branch head on 23 December. Status changes, so refresh with `python3 -I knowledge_network/check_network.py --unmerged`.
 
 | Work | Review | What a reader would miss |
 |---|---|---|
-| [Persistence and model tests](https://github.com/etblink/relational-intelligence/tree/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research) | **No PR, not indexed** | The negative R2 comparison, its diagnosis, and a frozen follow-up benchmark. [Its own summary](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/RI_DRP_CONSOLIDATION_20261221.md) predates the runs |
-| [RI-LM-001](https://github.com/etblink/relational-intelligence/blob/8652ef1072991d5dfed27e25dd9a598f455794ef/research/provenance/RI_LM_001_PILOT/README.md) | **No PR, not indexed** | First local model pilot. The structured audit prompt gave no observed advantage on truth judgments |
-| [RI-LM-002](https://github.com/etblink/relational-intelligence/blob/414dd9108907d4cae5b3abe37dbaf61764500ac9/research/provenance/RI_LM_002/R2_RESULTS.md) | [#163](https://github.com/etblink/relational-intelligence/pull/163) | Tests RI-WD-12. Strict criterion failed, 2 of 6 blocks. All six failures were format |
-| [RI-WD-13](https://github.com/etblink/relational-intelligence/tree/55a32227fabb17152d13e15830ee9f1db153b345/research/provenance/disclosure_memory), [14](https://github.com/etblink/relational-intelligence/tree/55a32227fabb17152d13e15830ee9f1db153b345/research/provenance/conditional_disclosure), [15](https://github.com/etblink/relational-intelligence/tree/55a32227fabb17152d13e15830ee9f1db153b345/research/provenance/read_timing) | [#164](https://github.com/etblink/relational-intelligence/pull/164) | What to retain and when to check. Records a failed prediction |
-| [BFSS future witness](https://github.com/etblink/relational-intelligence/blob/a7620ddeeac2c525956a9433178a9f7ac8e7cf49/research/quantum_information/future_witness/README.md) | [#165](https://github.com/etblink/relational-intelligence/pull/165) | One added operation raises the memory needed from 15 to 16,383 |
-| [RI-WD-16](https://github.com/etblink/relational-intelligence/tree/0712ec3f024da95e74fe63b435e360e16067c755/research/provenance/fixed52_column_transfer) and [RI-LEAN-07](https://github.com/etblink/relational-intelligence/blob/0712ec3f024da95e74fe63b435e360e16067c755/research/formal/RI_LEAN_07_RESULTS.md) | [#166](https://github.com/etblink/relational-intelligence/pull/166) | Seventh kernel-checked result, with two retained failures |
-| [RI-WD-17](https://github.com/etblink/relational-intelligence/blob/df35b67d09bc5b86846efcae17bbe109ded0f029/research/provenance/continuity_audit/README.md) | [#167](https://github.com/etblink/relational-intelligence/pull/167) | Whether a new reader can recover the evidence. Five fresh readers, none complete |
-| [RI-ME-01 to 06](https://github.com/etblink/relational-intelligence/tree/0e1c671dc6af2a90baad7ee7a1a86cb2c1eb6ec5/research/modeling_excellence) | [#168](https://github.com/etblink/relational-intelligence/pull/168) | Learning from demonstrations. Hidden groupings recovered within a supplied model |
-| [RI-CR-01 to 03](https://github.com/etblink/relational-intelligence/tree/e1ffd8abe645d37f064742c8fddf5dd446070b57/research/conditional_reflection) | [#169](https://github.com/etblink/relational-intelligence/pull/169), based on #166 | Sufficient evidence and its cost. No worst-case gain from adaptive inquiry |
+| [Persistence and model tests](https://github.com/etblink/relational-intelligence/tree/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research) | [#172](https://github.com/etblink/relational-intelligence/pull/172) draft, R2 result indexed | The negative R2 comparison, its diagnosis, and a frozen follow-up benchmark. [Its own summary](https://github.com/etblink/relational-intelligence/blob/db4e4c058a17483950b54b9d7ba3506dd7e1d34d/research/RI_DRP_CONSOLIDATION_20261221.md) predates the runs |
+| [RI-LM-001](https://github.com/etblink/relational-intelligence/blob/8652ef1072991d5dfed27e25dd9a598f455794ef/research/provenance/RI_LM_001_PILOT/README.md) | **No PR**, indexed | First local model pilot. The structured audit prompt gave no observed advantage on truth judgments. **`main` cites this commit** |
 | [Pending witness](https://github.com/etblink/relational-intelligence/blob/c6f2faefc41c512393f5a44a3f0eb95e1955e27f/research/pending_witness/README.md) | **No PR** | When to wait for evidence that is on its way |
 | [FIXED52 certificate reuse](https://github.com/etblink/relational-intelligence/blob/6edb662b4468403c3e79b7500c4bfddc91954bc3/research/provenance/fixed52_certificate_reuse/REPORT.md) | **No PR, not indexed** | Which donor checks need no repeat |
-| [RI-AUDIT-0](https://github.com/etblink/relational-intelligence/blob/44486dd5b484ee465c0a17ac699179a22a8bef38/research/reviews/RI_AUDIT_0/REPORT.md) | [#54](https://github.com/etblink/relational-intelligence/pull/54) draft, not indexed | 28 audit findings. **`main` cites this commit** |
 | [HOST-0 staging](https://github.com/etblink/relational-intelligence/blob/b3f242ae3aa3d058a58547c0ba107560a5aec77f/research/freeze/host0/STAGING_TRANSFER_INTAKE.md) | **No PR, not indexed** | Paused. **`main` cites this commit** |
 | [QSD native proofs](https://github.com/etblink/relational-intelligence/tree/137ae27c6dfa5d677ba670de0833be666338cd83/research) | [#53](https://github.com/etblink/relational-intelligence/pull/53) draft | 61 kernel-checked roots on closure and witnesses, awaiting independent review |
 | [HOST-0 screen](https://github.com/etblink/relational-intelligence/tree/d292a62837f776028a165aececfe165c5a1dbd64), [RI-ECO-0](https://github.com/etblink/relational-intelligence/tree/b737c39684c056655d5699b4b356bf07c9395746/research/economic) | [#51](https://github.com/etblink/relational-intelligence/pull/51), [#142](https://github.com/etblink/relational-intelligence/pull/142) drafts | Paused host route. Economic feasibility |

@@ -11,7 +11,7 @@ Start with the [roadmap](research/ROADMAP.md), [open obligations](research/OPEN_
 | Branches | Isolated changes; use names such as research/f1-relational-semantics |
 | Pull requests | Reviewable changes, linked evidence and decision record |
 | Main | Canonical, reviewed research record |
-| Actions | Six workflows run named Lean checks for RI-LEAN-01 to 06. No general CI; a passing run is not GREEN_QUALIFIED |
+| Actions | Eight workflows run named Lean checks for RI-LEAN-01 to 07, each on its own research branch. No general CI; a passing run is not GREEN_QUALIFIED |
 | Releases | Future versioned, qualified research snapshots; not yet configured |
 
 Use stable research IDs and short descriptive titles. Reuse existing issues rather than duplicating them. Use existing labels for now (documentation, enhancement, question, bug). Keep dependencies explicit with issue links and keep forward work separate. Do not assign contributors without consent or infer authority from an assignee field.
@@ -29,4 +29,4 @@ No experimental model access, paid compute, weight edits or deployment without a
 
 ## Scaling deliberately
 
-The [L0 milestone](https://github.com/etblink/relational-intelligence/milestone/1) is historical; the [L1 tracker](https://github.com/etblink/relational-intelligence/issues/28) is the active operational checklist. The owner created [L1 milestone #2](https://github.com/etblink/relational-intelligence/milestone/2); #28–#32 are assigned. L0 milestone #1 is closed. Delete merged branch refs only after verifying the exact head is reachable from main and required evidence/links survive; prefer immutable commit or canonical document links over temporary branch URLs. Projects boards remain deferred until a demonstrated need; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
+The [L0 milestone](https://github.com/etblink/relational-intelligence/milestone/1) is historical; the [L1 tracker](https://github.com/etblink/relational-intelligence/issues/28) is the active operational checklist. The owner created [L1 milestone #2](https://github.com/etblink/relational-intelligence/milestone/2); #28–#32 are assigned. L0 milestone #1 is closed. When a study narrows an earlier one, add a row to the [narrowed results](research/RESEARCH_STATE.md#earlier-records-that-later-work-narrowed) in the same PR. Delete merged branch refs only after verifying the exact head is reachable from main and required evidence/links survive; prefer immutable commit or canonical document links over temporary branch URLs. Projects boards remain deferred until a demonstrated need; deferred items remain explicitly marked. Keep scientific status distinct from workflow state. Do not create future-gate issues speculatively. Do not add heavyweight CI until it has a clearly defined independent check.
