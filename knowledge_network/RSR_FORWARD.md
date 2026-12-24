@@ -60,4 +60,6 @@ These links are navigation relations, not proof dependencies or gate requirement
 
 ## Return to active work
 
+> **Later status, added 23 December 2026.** The owner-delegated [scope update of 12 December](../research/L1_ACTIVATION.md#minimum-sufficient-rigor) paused HOST-0. L1-FREEZE is open and its precheck is still blocked. Do not resume HOST-0 from the paragraph below, which records the position on 9 December. The RSR stopping boundary is unchanged.
+
 [Roadmap](../research/ROADMAP.md), [L1 activation](../research/L1_ACTIVATION.md), [open obligations](../research/OPEN_QUESTIONS.md), and [F4](../charter/GOVERNANCE.md) remain controlling. L1 sole active gate; L1-FREEZE IN_PROGRESS; FZ-PRECHECK BLOCKED. Resume [hosted execution feasibility design](../research/freeze/hosted-execution-design.md) at HOST-0 preparation/review; T2 direction approved, host not verified. No dispatch or LAB-0 execution by integration. L2 and all later gates remain proposed and require separate owner authorization. Human/formal assurance, materially independent evaluation, actual relational participation/transfer/use and a natural cognitive carrier remain open. Preserve historical branch commits and exact artifacts; no wholesale rewriting or new qualification.

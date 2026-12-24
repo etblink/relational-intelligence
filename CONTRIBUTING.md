@@ -11,7 +11,7 @@ Start with the [roadmap](research/ROADMAP.md), [open obligations](research/OPEN_
 | Branches | Isolated changes; use names such as research/f1-relational-semantics |
 | Pull requests | Reviewable changes, linked evidence and decision record |
 | Main | Canonical, reviewed research record |
-| Actions | Future independent checks; not yet configured |
+| Actions | Six workflows run named Lean checks for RI-LEAN-01 to 06. No general CI; a passing run is not GREEN_QUALIFIED |
 | Releases | Future versioned, qualified research snapshots; not yet configured |
 
 Use stable research IDs and short descriptive titles. Reuse existing issues rather than duplicating them. Use existing labels for now (documentation, enhancement, question, bug). Keep dependencies explicit with issue links and keep forward work separate. Do not assign contributors without consent or infer authority from an assignee field.
