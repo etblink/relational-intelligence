@@ -1,0 +1,5 @@
+# RI-CR-01 · Follow-up after the first enumeration
+
+The first four-draw run (see [output](reflection.json)) found no two laws with equal first and second moments that disagree on any cancellation verdict. Also, cancellation given t and cancellation given (t, norm squared) had identical pass sets. Check six draws over the same alphabet to test whether this is a small-sample artifact. Retain the first negative result. Verify the conditional Gaussian criterion by directly enumerating polynomial moments through degree six for the specified three-dimensional grid. Check for a violation hidden from linear features.
+
+The first finite-field replay gave 15 independent rows in both mixing generators. Their six occupation groups have ranks 1,4,7,7,4,1. Test the resulting conjecture that each group's constraint fixes the two adjacent sectors up to common scale, for either generator. Compare direct nullspaces with the implied component rule for all 3^6 choices of first, second or missing group. Check whether a global 15-row basis alone remains valid after removing a group. Preserve any failures. This is a follow-up analysis on the same data, not a held-out test.
