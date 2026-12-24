@@ -1,0 +1,10 @@
+# RI-LM-002-R2 · Operator package verification
+
+20 December 2026 · [Amendment](https://github.com/etblink/relational-intelligence/commit/ca9284fff4b49c69f342cbf2bf032e08db2e9ec1) · [#28](https://github.com/etblink/relational-intelligence/issues/28) · Synthetic checks, Python 3.12.16 on Linux.
+
+- The pinned R1 source, key and stimuli remain unchanged. The R2 wrapper calls the original payload function and replaces only the token cap. It uses the original score function. The plan, output, terminal messages and review file distinguish R2.
+- All 15 cases in [test_r2.py](test_r2.py) passed. Synthetic full answers, invalid answers and a shortcut reproduced the original scoring. A T11 length stop with text, a timeout, a keyboard interrupt, an incorrect model, a tool call and empty content each preserved ten received entries and one incomplete entry without a review or summary. Missing, duplicate, wrong-context and missing-quantization model profiles stopped before inference. Unreported usage remained unknown. Existing output blocked requests.
+- A temporary loopback server at 127.0.0.1:1235 checked the extracted copy in a path with spaces. Every body matched the original request with the 8,192-token limit. The 24 scripted replies produced the three-file review ZIP with no private marker. The simulated T11 length stop made exactly 11 POSTs and no review ZIP. Both runs left a sentinel in the old output directory untouched. Repeat launches made no further requests. Altering either input or the source failed the offline check.
+- The Windows launcher was inspected for CRLF and path handling. Its Python invocation was exercised on Linux. No Windows shell or live R2 model test was performed. The checks establish runner behavior on fixtures only.
+
+Run `python3 test_r2.py` from this directory. Run `python3 package_r2.py` in a clean copy to create the separate operator ZIP. Use that ZIP for the Windows procedure. SHA-256 of RI-LM-002-R2.zip is `10e4a4740b2fdad4988956d8964dfb436dfd03fd7ace8675fd4b5fbd91524abc`. Preserve original JSON bytes when checking out the repository.

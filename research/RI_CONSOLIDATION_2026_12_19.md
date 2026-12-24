@@ -2,7 +2,7 @@
 
 19 December 2026 · [Repository snapshot](https://github.com/etblink/relational-intelligence/tree/46cfbb7d50e52e204d4db0d73ba0f44ce20c1dff) · [Knowledge index](../knowledge_network/INDEX.md) · [Open obligations](OPEN_QUESTIONS.md)
 
-**Current decision.** [RI-WD-12](provenance/selective_restraint/README.md) shows why selecting a shorter message can mimic restraint. Keep a matched control with irrelevant prior knowledge before any behavioral pilot. Test contextual judgment under a supplied preference. Voluntary motivation remains unresolved.
+**Current decision.** [RI-LM-002-R2](provenance/RI_LM_002/R2_RESULTS.md) completed 2/6 strict blocks. The six invalid choices put reasons on the first line. Keep scoring frozen and defer transfer. R1 remains an unscored technical stop. [RI-WD-12](provenance/selective_restraint/README.md) shows why selecting a shorter message can mimic restraint. Keep a matched control with irrelevant prior knowledge before any behavioral pilot. Test contextual judgment under a supplied preference. Voluntary motivation remains unresolved.
 
 **Scope.** [RI-WD-11](provenance/scoped_inquiry/README.md) separates an assigned purpose, permission to contact a reviewer and restrictions on what each observer may learn. A permissible substitute under a contact-only rule can reveal the protected fact. Keep the original justified decision and withhold the extra answer if no permitted route exists. The study assumes explicit scope. How to clarify ambiguous scope without pressure remains open.
 

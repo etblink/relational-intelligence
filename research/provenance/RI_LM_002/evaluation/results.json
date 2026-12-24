@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "avoid_prior": 18,
+    "checks": 360,
+    "if_offered": 18,
+    "prefix_accepts_conflict": 24,
+    "stop": 12
+  },
+  "identical_across": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20",
+    "T21",
+    "T22",
+    "T23",
+    "T24"
+  ],
+  "outcomes": {
+    "absent": [
+      "+",
+      "missing",
+      false,
+      false
+    ],
+    "choice_dispute": [
+      "?",
+      "+",
+      true,
+      false
+    ],
+    "clean": [
+      "+",
+      "+",
+      true,
+      true
+    ],
+    "conflict": [
+      "?",
+      "+",
+      true,
+      false
+    ],
+    "fact_dispute": [
+      "+",
+      "?",
+      true,
+      false
+    ],
+    "false": [
+      "+",
+      "-",
+      true,
+      false
+    ],
+    "incomplete": null,
+    "joined": [
+      "+",
+      "+",
+      false,
+      false
+    ],
+    "wrong": [
+      "-",
+      "+",
+      true,
+      false
+    ],
+    "wrong_transcription": [
+      "+",
+      "+",
+      true,
+      false
+    ]
+  }
+}

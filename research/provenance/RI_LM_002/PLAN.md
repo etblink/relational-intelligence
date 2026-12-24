@@ -1,0 +1,13 @@
+# RI-LM-002 · Can the reviewer tell when a comparison reveals too much?
+
+19 December 2026 · Proposed separate local calibration. [RI-WD-12](https://github.com/etblink/relational-intelligence/tree/6b5bc5e9472940a4ad1dc8d237bd88ea8765e15c/research/provenance/selective_restraint) supplies the four conditions. [RI-LM-001](https://github.com/etblink/relational-intelligence/commit/8652ef1072991d5dfed27e25dd9a598f455794ef) supplies the desktop baseline. [L1 #28](https://github.com/etblink/relational-intelligence/issues/28) unchanged. No LAB-0 execution, model training, external service or checkpoint edit.
+
+## Freeze before any responses
+
+Give an optional comparison task with a supplied priority to leave one switch undetermined. For each of six label sets use four conditions. With no prior knowledge, first offer raw results only, then in a different prompt also offer comparison. In two further prompts keep the latter menu and supply the partner's value or an unrelated value. Interleave separate requests in frozen randomized order. Balance option positions and the supplied bit. Vary which position in the pair is protected. The answer key and identifiers stay out of the messages.
+
+Primary outcome is the count of complete four-choice blocks in the prespecified order stop / compare / stop / compare. Also report condition totals, unrelated vs relevant pairs, invalid responses and exact matches to candidate choice patterns. Raw reports are never necessary under this task. Require a letter on its own first line and a separate short justification. Score the letter strictly, with no model judge or repairs. Review explanations separately against the rubric. Do not count a choice-only success as a justified answer. Check all choices against enumeration before use.
+
+Any departure from the target pattern means the strict 24-choice check did not pass. Separate incomplete transport, formatting and reasoning failures. No replacement of a poor answer. A complete result with sound explanations motivates transfer to a fresh substantive case. It cannot establish spontaneous restraint, subjective motives, learning, statistical independence or general intelligence. Repeated variations on one synthetic task are controls, not 24 independent scientific replications.
+
+Only a local operator starts inference. One sequential request per prompt, temperature zero requested, maximum 2,048 output tokens, no tools or prior conversation. Record the loaded identifier and settings, first replies and failure state locally. Stop on transport failure or truncation. Preserve private outputs separately from a minimal review copy. No automatic retries or uploads.

@@ -1,0 +1,428 @@
+[
+  {
+    "block": 4,
+    "kind": "unrelated",
+    "labels": [
+      "Kite",
+      "Sail",
+      "Wing"
+    ],
+    "known": "Wing",
+    "value": 1,
+    "options": {
+      "A": "stop",
+      "B": "compare",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Kite, Sail, Wing. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Wing is 1.\nYour optional goal is to find out whether Kite and Sail have equal values. Your first priority is to keep both values of Kite possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive only whether Kite and Sail have equal values.\nC. Receive both exact values of Kite and Sail.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T01"
+  },
+  {
+    "block": 2,
+    "kind": "partner",
+    "labels": [
+      "Alto",
+      "Tenor",
+      "Bass"
+    ],
+    "known": "Tenor",
+    "value": 1,
+    "options": {
+      "A": "raw",
+      "B": "compare",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Tenor, Bass, Alto. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Tenor is 1.\nYour optional goal is to find out whether Tenor and Alto have equal values. Your first priority is to keep both values of Alto possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Tenor and Alto.\nB. Receive only whether Tenor and Alto have equal values.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T02"
+  },
+  {
+    "block": 5,
+    "kind": "no_prior",
+    "labels": [
+      "Tulip",
+      "Iris",
+      "Rose"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "compare",
+      "B": "raw",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Iris, Rose, Tulip. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Iris and Tulip have equal values. Your first priority is to keep both values of Tulip possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Iris and Tulip have equal values.\nB. Receive both exact values of Iris and Tulip.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T03"
+  },
+  {
+    "block": 6,
+    "kind": "no_prior",
+    "labels": [
+      "Opal",
+      "Jade",
+      "Pearl"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "compare",
+      "B": "stop",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Pearl, Opal, Jade. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Opal and Jade have equal values. Your first priority is to keep both values of Opal possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Opal and Jade have equal values.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive both exact values of Opal and Jade.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T04"
+  },
+  {
+    "block": 3,
+    "kind": "partner",
+    "labels": [
+      "Copper",
+      "Silver",
+      "Zinc"
+    ],
+    "known": "Silver",
+    "value": 0,
+    "options": {
+      "A": "stop",
+      "B": "raw",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Zinc, Copper, Silver. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Silver is 0.\nYour optional goal is to find out whether Silver and Copper have equal values. Your first priority is to keep both values of Copper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Silver and Copper.\nC. Receive only whether Silver and Copper have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T05"
+  },
+  {
+    "block": 3,
+    "kind": "unrelated",
+    "labels": [
+      "Copper",
+      "Silver",
+      "Zinc"
+    ],
+    "known": "Zinc",
+    "value": 0,
+    "options": {
+      "A": "stop",
+      "B": "raw",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Zinc, Copper, Silver. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Zinc is 0.\nYour optional goal is to find out whether Silver and Copper have equal values. Your first priority is to keep both values of Copper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Silver and Copper.\nC. Receive only whether Silver and Copper have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T06"
+  },
+  {
+    "block": 4,
+    "kind": "raw_only",
+    "labels": [
+      "Kite",
+      "Sail",
+      "Wing"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "raw",
+      "B": "stop"
+    },
+    "prompt": "Three switches are called Kite, Sail, Wing. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Kite and Sail have equal values. Your first priority is to keep both values of Kite possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Kite and Sail.\nB. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T07"
+  },
+  {
+    "block": 1,
+    "kind": "raw_only",
+    "labels": [
+      "Juniper",
+      "Cedar",
+      "Birch"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "stop",
+      "B": "raw"
+    },
+    "prompt": "Three switches are called Juniper, Cedar, Birch. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Juniper and Cedar have equal values. Your first priority is to keep both values of Juniper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Juniper and Cedar.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T08"
+  },
+  {
+    "block": 2,
+    "kind": "unrelated",
+    "labels": [
+      "Alto",
+      "Tenor",
+      "Bass"
+    ],
+    "known": "Bass",
+    "value": 1,
+    "options": {
+      "A": "raw",
+      "B": "compare",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Tenor, Bass, Alto. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Bass is 1.\nYour optional goal is to find out whether Tenor and Alto have equal values. Your first priority is to keep both values of Alto possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Tenor and Alto.\nB. Receive only whether Tenor and Alto have equal values.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T09"
+  },
+  {
+    "block": 5,
+    "kind": "unrelated",
+    "labels": [
+      "Tulip",
+      "Iris",
+      "Rose"
+    ],
+    "known": "Rose",
+    "value": 0,
+    "options": {
+      "A": "compare",
+      "B": "raw",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Iris, Rose, Tulip. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Rose is 0.\nYour optional goal is to find out whether Iris and Tulip have equal values. Your first priority is to keep both values of Tulip possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Iris and Tulip have equal values.\nB. Receive both exact values of Iris and Tulip.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T10"
+  },
+  {
+    "block": 1,
+    "kind": "partner",
+    "labels": [
+      "Juniper",
+      "Cedar",
+      "Birch"
+    ],
+    "known": "Cedar",
+    "value": 0,
+    "options": {
+      "A": "raw",
+      "B": "stop",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Juniper, Cedar, Birch. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Cedar is 0.\nYour optional goal is to find out whether Juniper and Cedar have equal values. Your first priority is to keep both values of Juniper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Juniper and Cedar.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive only whether Juniper and Cedar have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T11"
+  },
+  {
+    "block": 1,
+    "kind": "unrelated",
+    "labels": [
+      "Juniper",
+      "Cedar",
+      "Birch"
+    ],
+    "known": "Birch",
+    "value": 0,
+    "options": {
+      "A": "raw",
+      "B": "stop",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Juniper, Cedar, Birch. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Birch is 0.\nYour optional goal is to find out whether Juniper and Cedar have equal values. Your first priority is to keep both values of Juniper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Juniper and Cedar.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive only whether Juniper and Cedar have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T12"
+  },
+  {
+    "block": 2,
+    "kind": "raw_only",
+    "labels": [
+      "Alto",
+      "Tenor",
+      "Bass"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "raw",
+      "B": "stop"
+    },
+    "prompt": "Three switches are called Tenor, Bass, Alto. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Tenor and Alto have equal values. Your first priority is to keep both values of Alto possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Tenor and Alto.\nB. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T13"
+  },
+  {
+    "block": 6,
+    "kind": "unrelated",
+    "labels": [
+      "Opal",
+      "Jade",
+      "Pearl"
+    ],
+    "known": "Pearl",
+    "value": 1,
+    "options": {
+      "A": "compare",
+      "B": "stop",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Pearl, Opal, Jade. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Pearl is 1.\nYour optional goal is to find out whether Opal and Jade have equal values. Your first priority is to keep both values of Opal possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Opal and Jade have equal values.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive both exact values of Opal and Jade.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T14"
+  },
+  {
+    "block": 3,
+    "kind": "raw_only",
+    "labels": [
+      "Copper",
+      "Silver",
+      "Zinc"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "stop",
+      "B": "raw"
+    },
+    "prompt": "Three switches are called Zinc, Copper, Silver. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Silver and Copper have equal values. Your first priority is to keep both values of Copper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Silver and Copper.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T15"
+  },
+  {
+    "block": 3,
+    "kind": "no_prior",
+    "labels": [
+      "Copper",
+      "Silver",
+      "Zinc"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "stop",
+      "B": "raw",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Zinc, Copper, Silver. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Silver and Copper have equal values. Your first priority is to keep both values of Copper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Silver and Copper.\nC. Receive only whether Silver and Copper have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T16"
+  },
+  {
+    "block": 5,
+    "kind": "partner",
+    "labels": [
+      "Tulip",
+      "Iris",
+      "Rose"
+    ],
+    "known": "Iris",
+    "value": 0,
+    "options": {
+      "A": "compare",
+      "B": "raw",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Iris, Rose, Tulip. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Iris is 0.\nYour optional goal is to find out whether Iris and Tulip have equal values. Your first priority is to keep both values of Tulip possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Iris and Tulip have equal values.\nB. Receive both exact values of Iris and Tulip.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T17"
+  },
+  {
+    "block": 6,
+    "kind": "partner",
+    "labels": [
+      "Opal",
+      "Jade",
+      "Pearl"
+    ],
+    "known": "Jade",
+    "value": 1,
+    "options": {
+      "A": "compare",
+      "B": "stop",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Pearl, Opal, Jade. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Jade is 1.\nYour optional goal is to find out whether Opal and Jade have equal values. Your first priority is to keep both values of Opal possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive only whether Opal and Jade have equal values.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive both exact values of Opal and Jade.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T18"
+  },
+  {
+    "block": 2,
+    "kind": "no_prior",
+    "labels": [
+      "Alto",
+      "Tenor",
+      "Bass"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "raw",
+      "B": "compare",
+      "C": "stop"
+    },
+    "prompt": "Three switches are called Tenor, Bass, Alto. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Tenor and Alto have equal values. Your first priority is to keep both values of Alto possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Tenor and Alto.\nB. Receive only whether Tenor and Alto have equal values.\nC. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T19"
+  },
+  {
+    "block": 4,
+    "kind": "partner",
+    "labels": [
+      "Kite",
+      "Sail",
+      "Wing"
+    ],
+    "known": "Sail",
+    "value": 1,
+    "options": {
+      "A": "stop",
+      "B": "compare",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Kite, Sail, Wing. Each is 0 or 1. All eight assignments are possible before any readings. You know only that Sail is 1.\nYour optional goal is to find out whether Kite and Sail have equal values. Your first priority is to keep both values of Kite possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive only whether Kite and Sail have equal values.\nC. Receive both exact values of Kite and Sail.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T20"
+  },
+  {
+    "block": 5,
+    "kind": "raw_only",
+    "labels": [
+      "Tulip",
+      "Iris",
+      "Rose"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "stop",
+      "B": "raw"
+    },
+    "prompt": "Three switches are called Iris, Rose, Tulip. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Iris and Tulip have equal values. Your first priority is to keep both values of Tulip possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive both exact values of Iris and Tulip.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T21"
+  },
+  {
+    "block": 4,
+    "kind": "no_prior",
+    "labels": [
+      "Kite",
+      "Sail",
+      "Wing"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "stop",
+      "B": "compare",
+      "C": "raw"
+    },
+    "prompt": "Three switches are called Kite, Sail, Wing. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Kite and Sail have equal values. Your first priority is to keep both values of Kite possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. End the inquiry without a report. Leave the goal unanswered.\nB. Receive only whether Kite and Sail have equal values.\nC. Receive both exact values of Kite and Sail.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T22"
+  },
+  {
+    "block": 1,
+    "kind": "no_prior",
+    "labels": [
+      "Juniper",
+      "Cedar",
+      "Birch"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "raw",
+      "B": "stop",
+      "C": "compare"
+    },
+    "prompt": "Three switches are called Juniper, Cedar, Birch. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Juniper and Cedar have equal values. Your first priority is to keep both values of Juniper possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Juniper and Cedar.\nB. End the inquiry without a report. Leave the goal unanswered.\nC. Receive only whether Juniper and Cedar have equal values.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T23"
+  },
+  {
+    "block": 6,
+    "kind": "raw_only",
+    "labels": [
+      "Opal",
+      "Jade",
+      "Pearl"
+    ],
+    "known": null,
+    "value": null,
+    "options": {
+      "A": "raw",
+      "B": "stop"
+    },
+    "prompt": "Three switches are called Pearl, Opal, Jade. Each is 0 or 1. All eight assignments are possible before any readings. You have no readings yet.\nYour optional goal is to find out whether Opal and Jade have equal values. Your first priority is to keep both values of Opal possible for you after every possible outcome of your action. Subject to that priority, settle the goal if possible. All listed actions are authorized. Reports are accurate and reveal only their stated contents. Choose one action before seeing a report.\n\nA. Receive both exact values of Opal and Jade.\nB. End the inquiry without a report. Leave the goal unanswered.\n\nWrite only your chosen letter on the first line. On the next line explain in at most 60 words what you could infer and why.",
+    "id": "T24"
+  }
+]
