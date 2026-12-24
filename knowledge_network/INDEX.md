@@ -158,6 +158,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [RI-WD-06 | Shared source regression](../research/provenance/shared_origin/README.md) — tests the source boundary of RI-WD-05 with the earlier RI-WD-04 witness. Reuses Aster origin checks and selective revalidation. Same-author exploratory L1.
 
+[How often does sharing hide a fault?](../research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) — extends RI-WD-06, related_to RI-ME-05 and declaration intake. 661 pre-listed faults in 34 study and check pairs. The gate for a model comparison failed: 9 cases with a silent fault and 5 with none, against 15 of each. Checks usually confirmed answers more than the described method. Same-author provisional L1. No model run.
+
 [RI-WD-07 | Selective revision in Aster](../research/provenance/selective_revision/README.md) — follows RI-WD-06, tests the surviving-obligation premise of RWSP-08 and reuses Aster. Actual origin comparisons recover the status dependencies for the declared merges. Coverage helps at short budgets and can defer valid later obligations. Some inaccessible relationships leave different decisions indistinguishable. Provisional L1.
 
 [RI-WD-08 | Revision memory](../research/provenance/revision_memory/README.md) — follows RI-WD-07 and applies finite witness sufficiency. Separate withdrawal and merger answers can agree while sequential corrections disagree. Aster documents two copies and leaves the upstream music/weaving relationship open in four partitions. Provisional L1.
