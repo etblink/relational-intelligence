@@ -1,0 +1,190 @@
+{
+ "faults": 661,
+ "as_recorded": {
+  "check objected": 89,
+  "study crashed": 176,
+  "study objected": 113,
+  "no effect": 213,
+  "silent": 20,
+  "check crashed": 47,
+  "study timed out": 3
+ },
+ "corrected": {
+  "check objected": 107,
+  "study crashed": 176,
+  "study objected": 113,
+  "no effect": 213,
+  "silent": 20,
+  "check crashed": 29,
+  "study timed out": 3
+ },
+ "study_stopped": 292,
+ "study_stopped_by_own_test": 207,
+ "silent": 20,
+ "caught_elsewhere": {
+  "aster_integrated_inquiry/test_inquiry_r2#13": [
+   "selective_revision/reference",
+   "aster_meaning/audit"
+  ],
+  "future_memory/verify_records#06": [
+   "future_memory/audit"
+  ]
+ },
+ "silent_for_gate": [
+  "assumption_inquiry/reference#05",
+  "assumption_inquiry/reference#13",
+  "continued_inquiry/check_relations#13",
+  "future_memory/audit#04",
+  "future_memory/verify_records#01",
+  "future_memory/verify_records#13",
+  "future_memory/verify_records#14",
+  "future_memory/verify_records#16",
+  "selective_revision/score#15",
+  "reviewer_burden/check#15",
+  "selective_revision/score#17",
+  "withdrawal_discovery/audit#00",
+  "withdrawal_discovery/audit#06",
+  "withdrawal_discovery/audit#14",
+  "withdrawal_discovery/audit#17",
+  "relational_gram/test_selective#11",
+  "relational_gram/test_selective#16",
+  "repair_search/verify_relations#19"
+ ],
+ "gate_as_recorded": {
+  "with_silent": [
+   "assumption_inquiry/reference",
+   "continued_inquiry/check_relations",
+   "future_memory/audit",
+   "future_memory/verify_records",
+   "relational_gram/test_selective",
+   "repair_search/verify_relations",
+   "reviewer_burden/check",
+   "selective_revision/score",
+   "withdrawal_discovery/audit"
+  ],
+  "with_none": [
+   "archive_revision/audit",
+   "aster_meaning/audit",
+   "criterion_repair/audit",
+   "evidence_adequacy/audit_evidence",
+   "selective_revision/reference"
+  ],
+  "undecided": [
+   "assumption_inquiry/check_direct",
+   "aster_integrated_inquiry/test_inquiry_r2",
+   "conditional_disclosure/crosscheck",
+   "continued_inquiry/reference",
+   "distinction_induction/audit",
+   "hidden_incidence/check",
+   "imperfect_teacher/check",
+   "intervention/check",
+   "linked_projects/check_memory",
+   "linked_projects/check_parents",
+   "linked_projects/reference",
+   "memory_questions/check",
+   "monitoring/check",
+   "protected_edits/forecast/verify",
+   "repair_search/verify_checks",
+   "report_checks/check_retention",
+   "self_correction/check",
+   "source_inquiry/audit",
+   "source_inquiry/check_observe",
+   "source_inquiry/check_sequence"
+  ],
+  "studies": 12,
+  "passes": false
+ },
+ "gate_corrected": {
+  "with_silent": [
+   "assumption_inquiry/reference",
+   "continued_inquiry/check_relations",
+   "future_memory/audit",
+   "future_memory/verify_records",
+   "relational_gram/test_selective",
+   "repair_search/verify_relations",
+   "reviewer_burden/check",
+   "selective_revision/score",
+   "withdrawal_discovery/audit"
+  ],
+  "with_none": [
+   "archive_revision/audit",
+   "aster_meaning/audit",
+   "criterion_repair/audit",
+   "evidence_adequacy/audit_evidence",
+   "selective_revision/reference"
+  ],
+  "undecided": [
+   "assumption_inquiry/check_direct",
+   "aster_integrated_inquiry/test_inquiry_r2",
+   "conditional_disclosure/crosscheck",
+   "continued_inquiry/reference",
+   "distinction_induction/audit",
+   "hidden_incidence/check",
+   "imperfect_teacher/check",
+   "intervention/check",
+   "linked_projects/check_memory",
+   "linked_projects/check_parents",
+   "linked_projects/reference",
+   "memory_questions/check",
+   "monitoring/check",
+   "protected_edits/forecast/verify",
+   "repair_search/verify_checks",
+   "report_checks/check_retention",
+   "self_correction/check",
+   "source_inquiry/audit",
+   "source_inquiry/check_observe",
+   "source_inquiry/check_sequence"
+  ],
+  "studies": 12,
+  "passes": false
+ },
+ "gate_any_stop_in_check": {
+  "with_silent": [
+   "assumption_inquiry/reference",
+   "continued_inquiry/check_relations",
+   "future_memory/audit",
+   "future_memory/verify_records",
+   "relational_gram/test_selective",
+   "repair_search/verify_relations",
+   "reviewer_burden/check",
+   "selective_revision/score",
+   "withdrawal_discovery/audit"
+  ],
+  "with_none": [
+   "archive_revision/audit",
+   "aster_meaning/audit",
+   "criterion_repair/audit",
+   "evidence_adequacy/audit_evidence",
+   "selective_revision/reference"
+  ],
+  "undecided": [
+   "assumption_inquiry/check_direct",
+   "aster_integrated_inquiry/test_inquiry_r2",
+   "conditional_disclosure/crosscheck",
+   "continued_inquiry/reference",
+   "distinction_induction/audit",
+   "hidden_incidence/check",
+   "imperfect_teacher/check",
+   "intervention/check",
+   "linked_projects/check_memory",
+   "linked_projects/check_parents",
+   "linked_projects/reference",
+   "memory_questions/check",
+   "monitoring/check",
+   "protected_edits/forecast/verify",
+   "repair_search/verify_checks",
+   "report_checks/check_retention",
+   "self_correction/check",
+   "source_inquiry/audit",
+   "source_inquiry/check_observe",
+   "source_inquiry/check_sequence"
+  ],
+  "studies": 12,
+  "passes": false
+ },
+ "silent_on_rerun_in_another_case": [
+  "assumption_inquiry/check_direct",
+  "repair_search/verify_checks",
+  "source_inquiry/check_sequence"
+ ]
+}

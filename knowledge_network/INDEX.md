@@ -102,6 +102,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 
 [19 December consolidation](../research/RI_CONSOLIDATION_2026_12_19.md) — supersedes prior sequencing, preserves the historical decisions and connects the research areas to one selective revision task.
 
+[Is it the system, or the way we looked?](../research/RI_INTRINSIC_OR_APPARATUS_20261223.md) — applies F5-P2, F5-P3 and RI-LEAN-06, related_to RI-WD-06, RWSP-03 and the affine family audit. Conditions for separating a property of a system from one introduced by the method. Assembly of existing results with two known-answer controls. Provisional L1, no qualification or new study line.
+
 ## Formal results and BFSS witnesses
 
 [RI-LEAN-01](../research/formal/RI_LEAN_01_RECEIPT.md) — strict Lean 4.34.1 kernel pass for exact per-pair one-error recurrence and withdrawal countercontrol; six axiom-audited roots. Related_to Aster retained evidence and F5. No Python verification, LAP qualification, new gate or physical access claim.
@@ -159,6 +161,8 @@ Operational links: [active L1 tracker](https://github.com/etblink/relational-int
 [RI-WD-05 | Rule failure or reporting error?](../research/provenance/assumption_diagnosis/README.md) — tests RI-WD-04 and applies RI-LEAN-06 to Boolean polynomial compatibility. Eight answer changes separate the clean cubic example from two closest quadratic tables. Decisive rechecks recover the correct verdict under a one-error limit. Shared mistakes and two errors can defeat it. Provisional L1.
 
 [RI-WD-06 | Shared source regression](../research/provenance/shared_origin/README.md) — tests the source boundary of RI-WD-05 with the earlier RI-WD-04 witness. Reuses Aster origin checks and selective revalidation. Same-author exploratory L1.
+
+[How often does sharing hide a fault?](../research/shared_dependency/RI_SHARED_DEPENDENCY_RESULTS.md) — extends RI-WD-06, related_to RI-ME-05 and declaration intake. 661 pre-listed faults in 34 study and check pairs. The gate for a model comparison failed: 9 cases with a silent fault and 5 with none, against 15 of each. Checks usually confirmed answers more than the described method. Same-author provisional L1. No model run.
 
 [RI-WD-07 | Selective revision in Aster](../research/provenance/selective_revision/README.md) — follows RI-WD-06, tests the surviving-obligation premise of RWSP-08 and reuses Aster. Actual origin comparisons recover the status dependencies for the declared merges. Coverage helps at short budgets and can defer valid later obligations. Some inaccessible relationships leave different decisions indistinguishable. Provisional L1.
 
